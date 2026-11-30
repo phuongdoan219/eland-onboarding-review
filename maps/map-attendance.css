@@ -20,17 +20,17 @@
 }
 .attendance-trigger-label {
   position:absolute;
-  left:49.2%;
+  left:50%;
   top:45.8%;
   z-index:2;
-  transform:translate(-50%,-50%) scaleX(.91);
+  transform:translate(-50%,-50%) scaleX(.89);
   white-space:nowrap;
-  color:#f9bb48;
-  font:900 9.6px/1 Arial,sans-serif;
-  letter-spacing:-.025em;
-  -webkit-text-stroke:1.5px #542c46;
+  color:#fff9e4;
+  font:900 10.3px/1 Arial,sans-serif;
+  letter-spacing:-.018em;
+  -webkit-text-stroke:1.15px #382034;
   paint-order:stroke fill;
-  text-shadow:0 .7px 0 #4b2447,0 1.1px 0 #3a203f;
+  text-shadow:0 1px 0 #2b1927;
 }
 .attendance-trigger-label[hidden] {display:none}
 .attendance-trigger-label::before,
@@ -45,10 +45,10 @@
   background-clip:text;
 }
 .attendance-trigger-label::before {
-  background-image:linear-gradient(#fff5bd 21%,#ffdc70 48%,#ffbb39 78%);
+  background-image:linear-gradient(#fffdf4 32%,#fff6d9 56%,#f9e8ae 82%);
 }
 .attendance-trigger-label::after {
-  background-image:linear-gradient(105deg,transparent 36%,#ffcd7755 46%,#fffdfa 50%,#ffd78366 54%,transparent 63%);
+  background-image:linear-gradient(105deg,transparent 36%,#fffdf5a0 48%,#fff 50%,#fffdf570 53%,transparent 63%);
   background-size:320% 100%;
   background-position:0 center;
 }
@@ -74,44 +74,6 @@
   object-fit:contain;
   filter:drop-shadow(0 1px 1px #65391042);
 }
-.map-attendance-trigger[data-attendance-state="pending"] .attendance-trigger-chest::before,
-.map-attendance-trigger[data-attendance-state="pending"] .attendance-trigger-chest::after {
-  content:'';
-  position:absolute;
-  pointer-events:none;
-}
-.map-attendance-trigger[data-attendance-state="pending"] .attendance-trigger-chest::before {
-  z-index:0;
-  inset:-10px -8px -6px;
-  background:
-    radial-gradient(ellipse at 50% 45%, #fff4ae 16%, #ffd458ed 39%, #ffaf2fbd 54%, #ffbe5267 65%, transparent 75%),
-    repeating-conic-gradient(from 9deg at 50% 45%, #eba429a6 0 8deg, transparent 10deg 33deg);
-  mask-image:radial-gradient(ellipse at 50% 45%, #000 46%, #000e 54%, #0008 65%, transparent 75%);
-  animation:attendance-halo-breathe 2.4s ease-in-out 2;
-}
-.map-attendance-trigger[data-attendance-state="pending"] .attendance-trigger-chest::after {
-  z-index:2;
-  inset:-5px -4px 0;
-  --attendance-spark:radial-gradient(ellipse closest-side, #fff8dc 19%, #ffc347 62%, transparent 100%);
-  background:
-    var(--attendance-spark) 12% 10% / 3px 13px,
-    var(--attendance-spark) 8% 18% / 12px 3px,
-    var(--attendance-spark) 89% 5% / 3px 11px,
-    var(--attendance-spark) 94% 11% / 9px 3px,
-    var(--attendance-spark) 3% 62% / 2.5px 8px,
-    var(--attendance-spark) 0% 61% / 7px 2.5px;
-  background-repeat:no-repeat;
-  filter:drop-shadow(0 0 1px #aa581b) drop-shadow(0 0 3px #ffbd45);
-  animation:attendance-halo-twinkle 2.4s ease-in-out 2;
-}
-@keyframes attendance-halo-breathe {
-  0%, 100% {opacity:.86}
-  50% {opacity:1}
-}
-@keyframes attendance-halo-twinkle {
-  0%, 100% {opacity:.72}
-  42% {opacity:1}
-}
 .attendance-trigger-chest-closed,
 .map-attendance-trigger[data-attendance-state="claimed"] .attendance-trigger-chest-open {visibility:hidden}
 .map-attendance-trigger[data-attendance-state="claimed"] .attendance-trigger-chest {transform:translateY(-5px)}
@@ -119,9 +81,7 @@
 .map-attendance-trigger:hover .attendance-trigger-chest {filter:brightness(1.06)}
 
 @media (prefers-reduced-motion:reduce) {
-  .attendance-trigger-sheen .attendance-trigger-label::after,
-  .map-attendance-trigger[data-attendance-state="pending"] .attendance-trigger-chest::before,
-  .map-attendance-trigger[data-attendance-state="pending"] .attendance-trigger-chest::after {animation:none}
+  .attendance-trigger-sheen .attendance-trigger-label::after {animation:none}
 }
 @media (max-width:650px) {
   .map-header-actions > .map-attendance-trigger {
@@ -132,17 +92,16 @@
   }
   .attendance-trigger-label {
     top:46.1%;
-    font-size:8.9px;
-    -webkit-text-stroke-width:1.3px;
-    transform:translate(-50%,-50%) scaleX(.85);
-    text-shadow:0 .55px 0 #4b2447,0 .85px 0 #3a203f;
+    font-size:9.5px;
+    -webkit-text-stroke-width:1px;
+    transform:translate(-50%,-50%) scaleX(.845);
+    text-shadow:0 .75px 0 #2b1927;
   }
   .attendance-trigger-chest {width:52px;height:47px}
-  .map-attendance-trigger[data-attendance-state="pending"] .attendance-trigger-chest::before {inset:-8px -6px -4px}
 }
 @media (max-width:340px) {
   .map-header-actions > .map-attendance-trigger {flex-basis:53px;width:53px;height:49px}
-  .attendance-trigger-label {font-size:8.6px}
+  .attendance-trigger-label {font-size:9px}
   .attendance-trigger-chest {width:49px;height:44px}
 }
 
