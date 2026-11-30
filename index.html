@@ -1172,7 +1172,7 @@
         <h1 id="eland-desktop-signup">Tạo tài khoản phụ huynh</h1>
         <form class="eland-form" method="dialog" autocomplete="off" data-form="signup">
           <label class="eland-field">Số điện thoại
-            <input type="tel" inputmode="numeric" placeholder="Nhập 10 chữ số" required pattern="0[0-9]{9}" maxlength="10" title="Nhập 10 chữ số, bắt đầu bằng 0" data-account data-focus>
+            <input type="tel" inputmode="numeric" placeholder="Nhập 10 chữ số" required pattern="0[1-9][0-9]{8}" maxlength="10" title="Nhập 10 chữ số, bắt đầu bằng 0" data-account data-focus>
           </label>
           <label class="eland-field">Mật khẩu
             <input type="password" placeholder="Ít nhất 8 ký tự" autocomplete="new-password" required minlength="8" maxlength="80" data-password>
@@ -1233,7 +1233,9 @@
     const answersKey = 'eland:onboarding-answers-v2';
     const previousAnswersKey = 'eland:onboarding-answers-v1';
     const historyKey = 'elandOnboarding';
+    const buyerPhoneKey = 'eland:preview-buyer-phone';
     let current;
+    let verifiedSignupPhone = '';
     let answers = Array(questions.length).fill(null);
 
     const validChoice = value => Number.isInteger(value) && value >= 0 && value < 4;
@@ -1360,7 +1362,23 @@
       else goTo(pane, true);
     }
 
-    function openMap(flow, mapKey) {
+    function buyerPhone(value) {
+      const number = value.trim().replace(/[\s().-]/g, '');
+      return /^(?:0[1-9][0-9]{8}|\+84[1-9][0-9]{8})$/.test(number) ? number : '';
+    }
+
+    function saveBuyerPhone(account) {
+      try {
+        const number = buyerPhone(account);
+        if (number) sessionStorage.setItem(buyerPhoneKey, number);
+        else sessionStorage.removeItem(buyerPhoneKey);
+      } catch {
+        // A blocked tab store does not prevent the map from opening.
+      }
+    }
+
+    function openMap(flow, mapKey, account = '') {
+      saveBuyerPhone(flow === 'signup' ? account : '');
       clearPasswords(login);
       clearPasswords(signup);
       window.location.assign(mapUrl(flow, mapKey).href);
@@ -1399,7 +1417,7 @@
       const account = login.querySelector('[data-account]');
       const password = login.querySelector('[data-password]');
       if (!account.value.trim() || password.value.length < 8) return;
-      openMap('signup');
+      openMap('signup', undefined, account.value);
     });
 
     function validateConfirmation() {
@@ -1409,7 +1427,7 @@
 
     successDialog.addEventListener('cancel', event => event.preventDefault());
     continueButton.addEventListener('click', () => {
-      if (successDialog.open) openMap('signup');
+      if (successDialog.open) openMap('signup', undefined, verifiedSignupPhone);
     });
 
     signup.addEventListener('input', validateConfirmation);
@@ -1418,8 +1436,9 @@
       if (successDialog.open) return;
       validateConfirmation();
       if (!signup.reportValidity()) return;
-      if (!/^0[0-9]{9}$/.test(signup.querySelector('[data-account]').value) ||
-          signup.querySelector('[data-password]').value.length < 8) return;
+      const number = buyerPhone(signup.querySelector('[data-account]').value);
+      if (!number || signup.querySelector('[data-password]').value.length < 8) return;
+      verifiedSignupPhone = number;
       goTo('signup-success');
     });
 

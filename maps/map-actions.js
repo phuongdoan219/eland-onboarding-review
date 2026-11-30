@@ -33,7 +33,22 @@
     ['Cơ bản', '6 tháng', '329.000₫', '579.000₫'],
   ];
   const photoTypes = new Set(['image/jpeg', 'image/png', 'image/webp']);
-  const pricingUrl = 'https://eland.edu.vn/pricing?from=map_menu';
+  const pricingUrl = '../pricing/index.html';
+  const buyerPhoneKey = 'eland:preview-buyer-phone';
+
+  function clearBuyerPhone() {
+    try {
+      sessionStorage.removeItem(buyerPhoneKey);
+    } catch {
+      // A blocked store has no phone to carry between pages.
+    }
+  }
+
+  if (new URLSearchParams(window.location.search).get('flow') !== 'signup') {
+    clearBuyerPhone();
+    window.addEventListener('pageshow', clearBuyerPhone);
+  }
+  window.addEventListener('wonderland:logout', clearBuyerPhone);
 
   function bind(openDialog) {
     const reportTrigger = document.querySelector('#map-report-open');
@@ -134,7 +149,7 @@
       openDialog('map-pricing', 'Gói học', '', `
         <ul class="map-pricing-plans">${items}</ul>
         <p>Mọi gói đều mở đầy đủ chức năng, khác nhau về thời hạn.</p>
-        <a class="map-pricing-link" href="${pricingUrl}" target="_blank" rel="noopener noreferrer">Xem gói học trên ELand</a>
+        <a class="map-pricing-link" href="${pricingUrl}">Xem gói học trên ELand</a>
       `);
     });
   }
