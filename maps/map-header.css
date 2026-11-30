@@ -1,3 +1,5 @@
+@import url("./map-attendance.css");
+
 body {
   display: grid;
   grid-template-rows: auto minmax(0, 1fr);

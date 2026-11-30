@@ -51,6 +51,10 @@
   window.addEventListener('wonderland:logout', clearBuyerPhone);
 
   function bind(openDialog) {
+    const attendanceScript = document.createElement('script');
+    attendanceScript.src = './map-attendance.js';
+    document.head.append(attendanceScript);
+
     const reportTrigger = document.querySelector('#map-report-open');
     const pricingTrigger = document.querySelector('#map-pricing-open');
     const body = document.querySelector('#dialog-body');
