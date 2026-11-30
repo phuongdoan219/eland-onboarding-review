@@ -1,24 +1,68 @@
 .map-header-actions > .map-attendance-trigger {
-  display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:44px;padding:3px 15px 3px 6px;
-  border:1px solid #694ead;border-radius:12px;background:linear-gradient(165deg,#6344bb,#5038bc 50%,#3f2699);
-  color:#fffaf2;white-space:nowrap;font-size:14px;box-shadow:0 2px 0 #362475,0 4px 10px #43258a32,inset 0 1px 0 #e5d4ff42;
-  transition:background .16s,box-shadow .16s,transform .16s;
+  gap:7px;
+  min-height:40px;
+  padding:0 11px;
+  border:1px solid #e4dbf9;
+  border-radius:10px;
+  background:#f4effd;
+  color:#5038bc;
 }
-.map-header-actions > .map-attendance-trigger:hover {background:linear-gradient(165deg,#7252cd,#5233b6);box-shadow:0 3px 0 #362475,0 6px 14px #43258a44,inset 0 1px 0 #e5d4ff45;transform:translateY(-1px)}
-.map-header-actions > .map-attendance-trigger:active {transform:translateY(1px);box-shadow:0 1px 0 #362475,inset 0 1px 0 #e5d4ff45}
-.map-header-actions > .map-attendance-trigger:focus-visible {outline:3px solid #7f59d9;outline-offset:3px}
+.map-header-actions > .map-attendance-trigger:hover {
+  border-color:#cbbcf3;
+  background:#ece4fb;
+}
+.map-header-actions > .map-attendance-trigger:active {
+  background:#e4d9f9;
+}
+.map-header-actions > .map-attendance-trigger:focus-visible {
+  outline:2px solid #7555ce;
+  outline-offset:3px;
+}
 .attendance-calendar-badge {
-  display:grid;place-items:center;width:31px;height:30px;flex:none;border:1px solid #ffe791;border-radius:8px;
-  background:linear-gradient(146deg,#fff0a6,#ffd749 68%,#e7af32);color:#45308d;box-shadow:0 1px 2px #25125c88;
+  display:grid;
+  place-items:center;
+  width:16px;
+  height:16px;
+  flex:none;
 }
-.attendance-calendar {position:relative;display:grid;place-items:center;width:16px;height:14px;margin-top:1px;border:1.5px solid currentColor;border-radius:3px}
-.attendance-calendar::before {content:'';position:absolute;width:1.6px;height:4px;left:3px;top:-3px;background:currentColor;border-radius:2px;box-shadow:6px 0 currentColor}
-.attendance-calendar::after {content:'✦';font-size:10px;line-height:1;margin-top:1px}
-@media (prefers-reduced-motion:reduce) {.map-header-actions > .map-attendance-trigger{transition:none}.map-header-actions > .map-attendance-trigger:hover,.map-header-actions > .map-attendance-trigger:active{transform:none}}
+.attendance-calendar {
+  position:relative;
+  display:block;
+  width:15px;
+  height:14px;
+  margin-top:2px;
+  border:1.5px solid currentColor;
+  border-radius:3px;
+}
+.attendance-calendar::before {
+  content:'';
+  position:absolute;
+  left:2.5px;
+  top:-3px;
+  width:1.5px;
+  height:4px;
+  border-radius:1px;
+  background:currentColor;
+  box-shadow:5.5px 0 currentColor;
+}
+.attendance-calendar::after {
+  content:'';
+  position:absolute;
+  left:3px;
+  top:3px;
+  width:5px;
+  height:3px;
+  border-left:1.5px solid currentColor;
+  border-bottom:1.5px solid currentColor;
+  transform:rotate(-45deg);
+}
 
 @media (max-width: 650px) {
   .map-header-actions > .map-attendance-trigger {
-    width:44px;padding:3px;flex:none;
+    width:44px;
+    min-height:44px;
+    padding:0;
+    flex:none;
   }
   .attendance-trigger-label {
     position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;
