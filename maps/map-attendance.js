@@ -15,7 +15,12 @@
   trigger.type = 'button';
   trigger.setAttribute('aria-haspopup', 'dialog');
   trigger.setAttribute('aria-controls', 'map-attendance-dialog');
-  trigger.innerHTML = `<span class="attendance-trigger-chest" aria-hidden="true">${giftIcon(false)}</span><span class="attendance-trigger-label">Điểm danh</span>`;
+  trigger.innerHTML = `
+    <span class="attendance-trigger-label" data-label="Điểm danh">Điểm danh</span>
+    <span class="attendance-trigger-chest" aria-hidden="true">
+      <img class="attendance-trigger-chest-open" src="../assets/attendance-chest-open.webp" alt="" width="144" height="139">
+      <img class="attendance-trigger-chest-closed" src="../assets/attendance-chest-closed.webp" alt="" width="144" height="139">
+    </span>`;
   reportTrigger.before(trigger);
 
   const dialog = document.createElement('dialog');
@@ -41,7 +46,9 @@
   const days = dialog.querySelector('.attendance-days');
   const status = dialog.querySelector('[role="status"]');
   const existingOverlay = document.querySelector('#overlay');
+  const triggerLabel = trigger.querySelector('.attendance-trigger-label');
   let state = readSession();
+  let hasSwept = false;
 
   function readSession() {
     try {
@@ -60,6 +67,28 @@
     } catch {
       // The in-memory state keeps opening and checking in usable on this page.
     }
+  }
+
+  function renderTrigger() {
+    const claimed = state === 'claimed';
+    const name = claimed ? 'Đã điểm danh – xem hành trình' : 'Điểm danh';
+    trigger.dataset.attendanceState = claimed ? 'claimed' : 'pending';
+    triggerLabel.hidden = claimed;
+    trigger.setAttribute('aria-label', name);
+    if (claimed) trigger.title = name;
+  }
+
+  function playPendingSheen() {
+    if (hasSwept || state === 'claimed' || dialog.open) return;
+    hasSwept = true;
+    trigger.classList.add('attendance-trigger-sheen');
+  }
+
+  function syncFromSession() {
+    if (state === 'claimed' || readSession() !== 'claimed') return;
+    state = 'claimed';
+    renderTrigger();
+    if (dialog.open) renderDays();
   }
 
   function giftIcon(claimed) {
@@ -103,6 +132,7 @@
   function markToday() {
     if (state === 'claimed') return;
     remember('claimed');
+    renderTrigger();
     renderDays();
     days.querySelector('.attendance-today').classList.add('attendance-celebrate');
     status.textContent = `Đã điểm danh lượt ${today} và nhận quà!`;
@@ -111,8 +141,7 @@
 
   function open() {
     if (dialog.open || (existingOverlay && !existingOverlay.hidden)) return;
-    const saved = readSession();
-    if (saved === 'claimed') state = saved;
+    syncFromSession();
     renderDays();
     dialog.showModal();
     if (state === 'new') remember('opened');
@@ -121,8 +150,14 @@
 
   trigger.addEventListener('click', open);
   close.addEventListener('click', () => dialog.close());
-  dialog.addEventListener('close', () => trigger.focus({ preventScroll: true }));
+  dialog.addEventListener('close', () => {
+    trigger.focus({ preventScroll: true });
+    playPendingSheen();
+  });
+  window.addEventListener('pageshow', syncFromSession);
   // The native dialog handles Tab and Escape. Map shortcuts stay behind it.
   dialog.addEventListener('keydown', event => event.stopPropagation());
+  renderTrigger();
   if (state === 'new') open();
+  playPendingSheen();
 })();
