@@ -56,6 +56,44 @@
   object-fit:contain;
   filter:drop-shadow(0 1px 1px #65391042);
 }
+.map-attendance-trigger[data-attendance-state="pending"] .attendance-trigger-chest::before,
+.map-attendance-trigger[data-attendance-state="pending"] .attendance-trigger-chest::after {
+  content:'';
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  /* Follow the cavity of the open artwork, including the lock and hinge cutouts. */
+  clip-path:polygon(
+    13% 30%, 35% 30%, 38% 33%, 49% 33%, 53% 31%, 77% 31%,
+    86% 46%, 82% 48%, 82% 51%, 85% 52%, 76% 61%, 12% 60%,
+    23% 49%, 27% 49%, 28% 46%, 22% 45%
+  );
+}
+.map-attendance-trigger[data-attendance-state="pending"] .attendance-trigger-chest::before {
+  z-index:2;
+  background:
+    radial-gradient(ellipse 42% 19% at 48% 60%, #ffd37f50, #f9a04c4f 48%, transparent),
+    linear-gradient(#fbbb771c 28%, #d980352b 42%, #d9823a3f 54%, #ffb45b5a 63%);
+  mix-blend-mode:screen;
+}
+.map-attendance-trigger[data-attendance-state="pending"] .attendance-trigger-chest::after {
+  z-index:3;
+  --gold-face:#fff5bd 0 38%, #ffdb63 45% 64%, #fce39a 69% 75%, #a4601b 85% 91%, transparent 100%;
+  --gold-edge:#c47923 0 62%, #f8c14f 70%, #7b3b13 86% 91%, transparent 100%;
+  --silver-face:#fffdf4 0 37%, #c9cad7 48% 60%, #fbf2e1 69% 74%, #73647b 86% 91%, transparent 100%;
+  --silver-edge:#aba3b9 0 65%, #d0c4ca 71%, #564153 87% 91%, transparent 100%;
+  background:
+    radial-gradient(ellipse 9% 4.6% at 63% 55%, var(--silver-face)),
+    radial-gradient(ellipse 9% 4.6% at 63% 57%, var(--silver-edge)),
+    radial-gradient(ellipse 10% 5.2% at 72% 48%, var(--silver-face)),
+    radial-gradient(ellipse 10% 5.2% at 72% 51%, var(--silver-edge)),
+    radial-gradient(ellipse 9.5% 4.6% at 48% 55%, var(--gold-face)),
+    radial-gradient(ellipse 9.5% 4.6% at 48% 57%, var(--gold-edge)),
+    radial-gradient(ellipse 11% 5.2% at 39% 44%, var(--gold-face)),
+    radial-gradient(ellipse 11% 5.2% at 39% 47%, var(--gold-edge)),
+    radial-gradient(ellipse 11% 5.2% at 39% 50%, var(--gold-edge)),
+    radial-gradient(ellipse 11% 5.2% at 39% 53%, var(--gold-edge));
+}
 .attendance-trigger-chest-closed,
 .map-attendance-trigger[data-attendance-state="claimed"] .attendance-trigger-chest-open {visibility:hidden}
 .map-attendance-trigger[data-attendance-state="pending"] .attendance-trigger-chest {transform:translateY(8px)}
