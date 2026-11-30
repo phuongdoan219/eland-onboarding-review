@@ -15,7 +15,7 @@
   trigger.type = 'button';
   trigger.setAttribute('aria-haspopup', 'dialog');
   trigger.setAttribute('aria-controls', 'map-attendance-dialog');
-  trigger.innerHTML = '<span class="attendance-calendar-badge" aria-hidden="true"><span class="attendance-calendar"></span></span><span class="attendance-trigger-label">Điểm danh</span>';
+  trigger.innerHTML = `<span class="attendance-trigger-chest" aria-hidden="true">${giftIcon(false)}</span><span class="attendance-trigger-label">Điểm danh</span>`;
   reportTrigger.before(trigger);
 
   const dialog = document.createElement('dialog');
