@@ -18,8 +18,8 @@
   trigger.innerHTML = `
     <span class="attendance-trigger-label" data-label="Điểm danh">Điểm danh</span>
     <span class="attendance-trigger-chest" aria-hidden="true">
-      <img class="attendance-trigger-chest-open" src="../assets/attendance-chest-open.webp" alt="" width="144" height="139">
-      <img class="attendance-trigger-chest-closed" src="../assets/attendance-chest-closed.webp" alt="" width="144" height="139">
+      <img class="attendance-trigger-chest-open" src="../assets/attendance-chest-open.webp" alt="" width="144" height="130">
+      <img class="attendance-trigger-chest-closed" src="../assets/attendance-chest-closed.webp" alt="" width="144" height="130">
     </span>`;
   reportTrigger.before(trigger);
 
