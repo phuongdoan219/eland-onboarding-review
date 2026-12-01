@@ -5,9 +5,17 @@
   const reportTrigger = headerActions?.querySelector('#map-report-open');
   if (!reportTrigger || document.querySelector('#map-attendance-open')) return;
 
-  const storageKey = 'eland:preview-map-attendance-v1';
-  const today = 7;
+  const storagePrefix = 'eland:attendance-calendar:v1:';
+  const startKey = storagePrefix + 'start';
+  const shownKey = storagePrefix + 'shown';
+  const checkPrefix = storagePrefix + 'check:';
+  const dayMs = 24 * 60 * 60 * 1000;
+  const vietnamOffsetMs = 7 * 60 * 60 * 1000;
+  const cycleLength = 30;
   const rewardInterval = 7;
+  const themes = { '07-': 'forest', '08-': 'sandstone', '09-': 'ocean' };
+  const mapPrefix = location.pathname.split('/').pop().slice(0, 3);
+  const memory = new Map();
   const stamp = '<span class="attendance-stamp-check" aria-hidden="true"><span class="attendance-tick"></span></span>';
   const trigger = document.createElement('button');
   trigger.id = 'map-attendance-open';
@@ -35,17 +43,15 @@
   const dialog = document.createElement('dialog');
   dialog.id = 'map-attendance-dialog';
   dialog.className = 'attendance-dialog';
+  dialog.dataset.theme = themes[mapPrefix] || 'stars';
   dialog.setAttribute('aria-labelledby', 'map-attendance-title');
   dialog.innerHTML = `
     <div class="attendance-book">
       <header class="attendance-dialog-header">
-        <div class="attendance-title-group">
-          <span class="attendance-title-stamp" aria-hidden="true">✦</span>
-          <h2 class="attendance-content-title" id="map-attendance-title" tabindex="-1">Hành trình điểm danh</h2>
-        </div>
+        <h2 class="attendance-content-title" id="map-attendance-title" tabindex="-1">Điểm danh</h2>
         <button type="button" class="attendance-close" aria-label="Đóng bảng điểm danh">×</button>
       </header>
-      <ol class="attendance-days" aria-label="30 lượt điểm danh"></ol>
+      <ol class="attendance-days" aria-label="30 ngày điểm danh"></ol>
       <p class="attendance-sr-only" role="status"></p>
     </div>`;
   document.body.append(dialog);
@@ -55,107 +61,172 @@
   const days = dialog.querySelector('.attendance-days');
   const status = dialog.querySelector('[role="status"]');
   const existingOverlay = document.querySelector('#overlay');
-  let state = readSession();
+  let renderedState = '';
+  let renderedDay;
+  let midnightTimer;
 
-  function readSession() {
-    try {
-      const saved = sessionStorage.getItem(storageKey);
-      if (saved === 'claimed' || saved === 'opened') return saved;
-    } catch {
-      // If storage is blocked, keep using this document's in-memory state.
-    }
-    return 'new';
+  function vietnamDay() {
+    return Math.floor((Date.now() + vietnamOffsetMs) / dayMs);
   }
 
-  function remember(nextState) {
-    state = nextState;
+  function read(key) {
+    if (memory.has(key)) return memory.get(key);
     try {
-      sessionStorage.setItem(storageKey, state);
+      return localStorage.getItem(key);
     } catch {
-      // The in-memory state keeps opening and checking in usable on this page.
+      return null;
     }
   }
 
-  function renderTrigger() {
-    const claimed = state === 'claimed';
+  function write(key, value) {
+    try {
+      localStorage.setItem(key, value);
+      memory.delete(key);
+    } catch {
+      // Keep this document usable if browser storage is blocked or full.
+      memory.set(key, value);
+    }
+  }
+
+  function storedStart() {
+    const start = Number(read(startKey));
+    return Number.isSafeInteger(start) && start > 0 ? start : null;
+  }
+
+  function loadState() {
+    const day = vietnamDay();
+    const start = storedStart() ?? day;
+    const keys = new Set(memory.keys());
+    try {
+      for (let index = 0; index < localStorage.length; index += 1) {
+        keys.add(localStorage.key(index));
+      }
+    } catch {
+      // A blocked store still has the in-memory keys.
+    }
+    const recorded = [];
+    for (const key of keys) {
+      if (!key?.startsWith(checkPrefix) || read(key) !== '1') continue;
+      const date = Number(key.slice(checkPrefix.length));
+      if (Number.isSafeInteger(date) && date >= start && date <= day) recorded.push(date);
+    }
+    recorded.sort((a, b) => a - b);
+    return {
+      day,
+      start,
+      checked: new Set(recorded),
+      rewards: new Set(recorded.filter((_, index) => (index + 1) % rewardInterval === 0)),
+      signature: `${start}:${day}:${recorded.join(',')}`,
+    };
+  }
+
+  function renderTrigger(claimed) {
     const name = claimed ? 'Đã điểm danh – xem hành trình' : 'Điểm danh';
     trigger.dataset.attendanceState = claimed ? 'claimed' : 'pending';
     trigger.setAttribute('aria-label', name);
-    if (claimed) trigger.title = name;
+    trigger.title = claimed ? name : '';
   }
 
-  function syncFromSession() {
-    if (state === 'claimed' || readSession() !== 'claimed') return;
-    state = 'claimed';
-    renderTrigger();
-    if (dialog.open) renderDays();
+  function chestImage(claimed) {
+    const chestState = claimed ? 'open' : 'closed';
+    return `<img class="attendance-cell-chest" src="../assets/attendance-chest-${chestState}.webp" alt="" width="144" height="130">`;
   }
 
-  function giftIcon(claimed) {
-    return `<span class="attendance-gift-art" aria-hidden="true"><i class="attendance-chest-body"></i><i class="attendance-chest-lid"></i><i class="attendance-chest-lock">✦</i>${claimed ? stamp : ''}</span>`;
+  function cellMarkup(number, date, today, checked, reward, missed) {
+    const current = date === today;
+    const classes = ['attendance-day', current && 'attendance-today', checked && 'attendance-done',
+      reward && 'attendance-gift', missed && 'attendance-missed'].filter(Boolean).join(' ');
+    const caption = current ? (checked ? (reward ? 'Đã nhận quà' : 'Đã điểm danh') : 'Hôm nay') : '';
+    const label = `<span class="attendance-cell-main"><span class="attendance-day-number">${number}</span>${reward ? chestImage(checked) : ''}</span>`;
+    const contents = label + (caption ? `<span class="attendance-cell-caption">${caption}</span>` : '') + (checked ? stamp : '');
+    const hint = checked ? (reward ? 'Đã nhận quà' : 'Đã điểm danh') : (reward ? 'Dự kiến có quà' : (missed ? 'Đã bỏ lỡ' : 'Chưa đến ngày'));
+    const cell = current && !checked
+      ? `<button type="button" class="attendance-cell attendance-today-control" id="map-attendance-today" data-date="${date}" aria-label="Điểm danh hôm nay, ngày ${number}${reward ? ', có quà' : ''}">${contents}</button>`
+      : `<span class="attendance-cell">${contents}${current ? '' : `<span class="attendance-sr-only">${hint}</span>`}</span>`;
+    return `<li class="${classes}" data-day="${number}"${current ? ' aria-current="date"' : ''}>${cell}</li>`;
   }
 
-  function renderDays() {
-    const completed = state === 'claimed' ? today : today - 1;
-    days.innerHTML = Array.from({ length: 30 }, (_, index) => {
-      const day = index + 1;
-      const isToday = day === today;
-      const checked = day <= completed;
-      const hasReward = day % rewardInterval === 0;
-      const row = Math.floor(index / 6);
-      const reversed = row % 2 === 1;
-      const indexInRow = index % 6;
-      const endOfRow = indexInRow === 5;
-      const column = reversed ? 6 - indexInRow : indexInRow + 1;
-      const outgoingLink = reversed ? indexInRow > 0 : !endOfRow;
-      const classes = ['day', checked && 'done', isToday && 'today',
-        outgoingLink && 'branch', endOfRow && day < 30 && 'turn', reversed && 'left']
-        .filter(Boolean).map(name => `attendance-${name}`).join(' ');
-      const position = `style="grid-area:${row + 1}/${column}"`;
-      const number = `<span class="attendance-day-number">${day}</span>`;
-      const rewardStatus = checked ? 'Đã nhận quà' : 'Có quà tại mốc này';
-      if (isToday) {
-        const label = `<span class="attendance-cell-label">${number}<span class="attendance-today-word">${checked ? rewardStatus : 'Hôm nay'}</span></span>`;
-        const content = checked
-          ? `<span class="attendance-today-control">${label}${giftIcon(true)}</span>`
-          : `<button type="button" class="attendance-today-control" id="map-attendance-today" aria-label="Điểm danh hôm nay, lượt ${day}, có quà">${label}${giftIcon(false)}</button>`;
-        return `<li class="${classes}" ${position} aria-current="date">${content}</li>`;
-      }
-      if (hasReward) {
-        return `<li class="${classes}" ${position}><span class="attendance-reward-static">${number}${giftIcon(checked)}</span><span class="attendance-sr-only">${rewardStatus}</span></li>`;
-      }
-      return `<li class="${classes}" ${position}><span class="attendance-seal">${number}${checked ? `${stamp}<span class="attendance-sr-only">Đã điểm danh</span>` : ''}</span></li>`;
+  function renderDays(state) {
+    const cycle = Math.floor(Math.max(0, state.day - state.start) / cycleLength);
+    const cycleStart = state.start + cycle * cycleLength;
+    let projected = state.checked.size;
+    days.innerHTML = Array.from({ length: cycleLength }, (_, index) => {
+      const date = cycleStart + index;
+      const checked = state.checked.has(date);
+      const missed = date < state.day && !checked;
+      // Forecast future chests assuming every remaining day gets checked.
+      const reward = date >= state.day && !checked
+        ? ++projected % rewardInterval === 0
+        : state.rewards.has(date);
+      return cellMarkup(index + 1, date, state.day, checked, reward, missed);
     }).join('');
-    days.querySelector('#map-attendance-today')?.addEventListener('click', markToday);
   }
 
-  function markToday() {
-    if (state === 'claimed') return;
-    remember('claimed');
-    renderTrigger();
-    renderDays();
-    days.querySelector('.attendance-today').classList.add('attendance-celebrate');
-    status.textContent = `Đã điểm danh lượt ${today} và nhận quà!`;
-    close.focus({ preventScroll: true });
+  function render(state) {
+    renderTrigger(state.checked.has(state.day));
+    if (!dialog.open) return;
+    if (read(shownKey) !== String(state.day)) write(shownKey, String(state.day));
+    if (renderedState === state.signature) return;
+    if (renderedDay !== state.day) status.textContent = '';
+    renderedDay = state.day;
+    renderedState = state.signature;
+    const activeToday = document.activeElement?.id === 'map-attendance-today';
+    renderDays(state);
+    if (activeToday) {
+      (days.querySelector('#map-attendance-today') || close).focus({ preventScroll: true });
+    }
+  }
+
+  function sync() {
+    const state = loadState();
+    render(state);
+    clearTimeout(midnightTimer);
+    const nextMidnight = (state.day + 1) * dayMs - vietnamOffsetMs;
+    midnightTimer = setTimeout(sync, Math.max(0, nextMidnight - Date.now() + 10));
+  }
+
+  function markToday(event) {
+    const button = event.target.closest('#map-attendance-today');
+    if (!button || !dialog.open) return;
+    const state = loadState();
+    if (Number(button.dataset.date) !== state.day || state.checked.has(state.day)) {
+      sync();
+      return;
+    }
+    // Both tabs write the same value to the same calendar-day key.
+    write(checkPrefix + state.day, '1');
+    const result = loadState();
+    render(result);
+    status.textContent = result.rewards.has(state.day)
+      ? 'Đã điểm danh và nhận quà!'
+      : 'Đã điểm danh hôm nay!';
   }
 
   function open() {
     if (dialog.open || (existingOverlay && !existingOverlay.hidden)) return;
-    syncFromSession();
-    renderDays();
+    const day = vietnamDay();
+    if (!storedStart()) write(startKey, String(day));
+    status.textContent = '';
     dialog.showModal();
-    if (state === 'new') remember('opened');
+    sync();
     title.focus({ preventScroll: true });
   }
 
   trigger.addEventListener('click', open);
+  days.addEventListener('click', markToday);
   close.addEventListener('click', () => dialog.close());
-  dialog.addEventListener('close', () => {
-    trigger.focus({ preventScroll: true });
-  });
-  window.addEventListener('pageshow', syncFromSession);
-  // The native dialog handles Tab and Escape. Map shortcuts stay behind it.
+  dialog.addEventListener('close', () => trigger.focus({ preventScroll: true }));
   dialog.addEventListener('keydown', event => event.stopPropagation());
-  renderTrigger();
-  if (state === 'new') open();
+  window.addEventListener('storage', event => {
+    if (event.storageArea === localStorage && (event.key === null || event.key.startsWith(storagePrefix))) sync();
+  });
+  window.addEventListener('pageshow', sync);
+  window.addEventListener('focus', sync);
+  document.addEventListener('visibilitychange', () => {
+    if (!document.hidden) sync();
+  });
+
+  sync();
+  const day = vietnamDay();
+  if (read(shownKey) !== String(day) && read(checkPrefix + day) !== '1') open();
 })();
