@@ -31,12 +31,12 @@
 .attendance-trigger-label text {
   fill:url(#map-attendance-caption-fill);
   stroke:#46264e;
-  stroke-width:1.45px;
+  stroke-width:1.08px;
   stroke-linejoin:round;
   paint-order:stroke fill;
-  filter:drop-shadow(0 .7px 0 #482746);
-  font:900 10.8px Arial,sans-serif;
-  letter-spacing:-.015em;
+  filter:drop-shadow(0 .5px 0 #482746);
+  font:800 10.8px Nunito,"Segoe UI",sans-serif;
+  letter-spacing:0;
 }
 .map-attendance-trigger[data-attendance-state="claimed"] .attendance-trigger-label {
   display:none;
