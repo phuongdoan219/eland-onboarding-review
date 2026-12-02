@@ -296,15 +296,18 @@
 }
 .attendance-cell-main {
   display:flex;
-  gap:7px;
   align-items:center;
   justify-content:center;
 }
 .attendance-cell-chest {
+  position:absolute;
+  inset-block-start:3px;
+  inset-inline-start:4px;
   display:block;
-  width:37px;
-  height:32px;
+  width:24px;
+  height:21px;
   object-fit:contain;
+  pointer-events:none;
   filter:drop-shadow(0 1px 1px #783e4540);
 }
 .attendance-stamp-check {
@@ -346,6 +349,14 @@
   font:800 11px/1.05 Nunito,"Segoe UI",sans-serif;
   text-align:center;
 }
+.attendance-gift .attendance-cell-caption {
+  position:absolute;
+  inset-block-end:4px;
+  inset-inline-start:50%;
+  width:max-content;
+  max-width:calc(100% - 4px);
+  transform:translateX(-50%);
+}
 .attendance-today.attendance-done .attendance-cell-caption {
   background:var(--attendance-check);
   color:#fff;
@@ -362,6 +373,13 @@
   clip-path:inset(50%);
   white-space:nowrap;
   border:0;
+}
+@media (max-width:960px) {
+  .attendance-cell-chest { inset-block-start:2px;inset-inline-start:3px;width:20px;height:17px; }
+  .attendance-gift .attendance-cell-caption { inset-block-end:2px;max-width:calc(100% - 2px);padding:1px;font-size:9px; }
+}
+@media (min-width:641px) and (max-width:960px) {
+  .attendance-gift .attendance-stamp-check { top:3px;width:16px;height:16px; }
 }
 @media (max-width:640px) {
   .attendance-dialog {
@@ -380,8 +398,10 @@
   .attendance-weekdays { padding-block:7px 3px;font-size:11px; }
   .attendance-days { row-gap:4px;padding-block:1px 9px; }
   .attendance-cell { min-height:53px;padding:2px 1px;gap:2px;border-radius:7px;font-size:17px; }
-  .attendance-cell-main { gap:3px; }
-  .attendance-cell-chest { width:19px;height:17px; }
+  .attendance-cell-chest { inset-block-start:1px;inset-inline-start:2px;width:17px;height:14px; }
+  .attendance-today.attendance-gift .attendance-cell { min-height:61px; }
+  .attendance-today.attendance-gift .attendance-day-number { transform:translateY(-4px); }
+  .attendance-gift .attendance-today-control .attendance-cell-caption { padding:2px 1px;font-size:8.5px;white-space:nowrap; }
   .attendance-stamp-check { top:2px;right:2px;width:12px;height:12px; }
   .attendance-tick { width:5.5px;height:3.5px;border-width:1.5px; }
   .attendance-cell-caption { padding:2px 3px;font-size:9px; }
@@ -391,7 +411,7 @@
   .attendance-weekdays,.attendance-days { column-gap:0;padding-inline:0; }
   .attendance-days { row-gap:3px; }
   .attendance-cell { font-size:15px; }
-  .attendance-cell-main { gap:2px; }
-  .attendance-cell-chest { width:17px;height:16px; }
+  .attendance-cell-chest { inset-inline-start:1px;width:15px;height:13px; }
   .attendance-cell-caption { padding-inline:2px;font-size:8.5px; }
+  .attendance-gift .attendance-cell-caption { font-size:8.5px; }
 }
