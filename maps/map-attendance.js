@@ -11,7 +11,8 @@
   const checkPrefix = storagePrefix + 'check:';
   const dayMs = 24 * 60 * 60 * 1000;
   const vietnamOffsetMs = 7 * 60 * 60 * 1000;
-  const cycleLength = 30;
+  const weekdayLabels = ['CN', 'T2', 'T3', 'T4', 'T5', 'T6', 'T7'];
+  const weekdayNames = ['Chủ nhật', 'Thứ hai', 'Thứ ba', 'Thứ tư', 'Thứ năm', 'Thứ sáu', 'Thứ bảy'];
   const rewardInterval = 7;
   const themes = { '07-': 'forest', '08-': 'sandstone', '09-': 'ocean' };
   const mapPrefix = location.pathname.split('/').pop().slice(0, 3);
@@ -48,10 +49,14 @@
   dialog.innerHTML = `
     <div class="attendance-book">
       <header class="attendance-dialog-header">
-        <h2 class="attendance-content-title" id="map-attendance-title" tabindex="-1">Điểm danh</h2>
+        <div class="attendance-heading">
+          <h2 class="attendance-content-title" id="map-attendance-title" tabindex="-1">Điểm danh</h2>
+          <p class="attendance-month" id="map-attendance-month"></p>
+        </div>
         <button type="button" class="attendance-close" aria-label="Đóng bảng điểm danh">×</button>
       </header>
-      <ol class="attendance-days" aria-label="30 ngày điểm danh"></ol>
+      <div class="attendance-weekdays" aria-hidden="true"></div>
+      <ol class="attendance-days" aria-labelledby="map-attendance-month"></ol>
       <p class="attendance-sr-only" role="status"></p>
     </div>`;
   document.body.append(dialog);
@@ -59,6 +64,9 @@
   const title = dialog.querySelector('#map-attendance-title');
   const close = dialog.querySelector('.attendance-close');
   const days = dialog.querySelector('.attendance-days');
+  const monthTitle = dialog.querySelector('.attendance-month');
+  const weekdays = dialog.querySelector('.attendance-weekdays');
+  weekdays.innerHTML = weekdayLabels.map(label => `<span>${label}</span>`).join('');
   const status = dialog.querySelector('[role="status"]');
   const existingOverlay = document.querySelector('#overlay');
   let renderedState = '';
@@ -95,7 +103,7 @@
 
   function loadState() {
     const day = vietnamDay();
-    const start = storedStart() ?? day;
+
     const keys = new Set(memory.keys());
     try {
       for (let index = 0; index < localStorage.length; index += 1) {
@@ -108,9 +116,10 @@
     for (const key of keys) {
       if (!key?.startsWith(checkPrefix) || read(key) !== '1') continue;
       const date = Number(key.slice(checkPrefix.length));
-      if (Number.isSafeInteger(date) && date >= start && date <= day) recorded.push(date);
+      if (Number.isSafeInteger(date) && date > 0 && date <= day) recorded.push(date);
     }
     recorded.sort((a, b) => a - b);
+    const start = storedStart() ?? recorded[0] ?? day;
     return {
       day,
       start,
@@ -134,31 +143,51 @@
 
   function cellMarkup(number, date, today, checked, reward, missed) {
     const current = date === today;
+    const weekday = weekdayNames[new Date(date * dayMs).getUTCDay()];
     const classes = ['attendance-day', current && 'attendance-today', checked && 'attendance-done',
       reward && 'attendance-gift', missed && 'attendance-missed'].filter(Boolean).join(' ');
-    const caption = current ? (checked ? (reward ? 'Đã nhận quà' : 'Đã điểm danh') : 'Hôm nay') : '';
+    const confirmation = reward ? 'Đã nhận quà' : 'Đã điểm danh';
+    const caption = current ? (checked ? confirmation : 'Hôm nay') : '';
     const label = `<span class="attendance-cell-main"><span class="attendance-day-number">${number}</span>${reward ? chestImage(checked) : ''}</span>`;
     const contents = label + (caption ? `<span class="attendance-cell-caption">${caption}</span>` : '') + (checked ? stamp : '');
-    const hint = checked ? (reward ? 'Đã nhận quà' : 'Đã điểm danh') : (reward ? 'Dự kiến có quà' : (missed ? 'Đã bỏ lỡ' : 'Chưa đến ngày'));
+    let hint = 'Chưa đến ngày';
+    if (checked) hint = confirmation;
+    else if (reward) hint = 'Dự kiến có quà';
+    else if (date < today) hint = missed ? 'Đã bỏ lỡ' : 'Trước ngày bắt đầu';
     const cell = current && !checked
-      ? `<button type="button" class="attendance-cell attendance-today-control" id="map-attendance-today" data-date="${date}" aria-label="Điểm danh hôm nay, ngày ${number}${reward ? ', có quà' : ''}">${contents}</button>`
-      : `<span class="attendance-cell">${contents}${current ? '' : `<span class="attendance-sr-only">${hint}</span>`}</span>`;
-    return `<li class="${classes}" data-day="${number}"${current ? ' aria-current="date"' : ''}>${cell}</li>`;
+      ? `<button type="button" class="attendance-cell attendance-today-control" id="map-attendance-today" data-date="${date}" aria-label="Điểm danh hôm nay, ngày ${number}, ${weekday}${reward ? ', có quà' : ''}">${contents}</button>`
+      : `<span class="attendance-cell">${contents}${current ? '' : `<span class="attendance-sr-only">${weekday}, ${hint}</span>`}</span>`;
+    return `<li class="${classes}" data-day="${number}" data-date="${date}"${current ? ' aria-current="date"' : ''}>${cell}</li>`;
+  }
+
+  function currentMonth(day) {
+    const current = new Date(day * dayMs);
+    const year = current.getUTCFullYear();
+    const month = current.getUTCMonth();
+    const first = Date.UTC(year, month, 1) / dayMs;
+    const next = Date.UTC(year, month + 1, 1) / dayMs;
+    const offset = new Date(first * dayMs).getUTCDay();
+    return { title: `Tháng ${month + 1}, ${year}`, first, next, offset };
   }
 
   function renderDays(state) {
-    const cycle = Math.floor(Math.max(0, state.day - state.start) / cycleLength);
-    const cycleStart = state.start + cycle * cycleLength;
+    const month = currentMonth(state.day);
+    const cellCount = Math.ceil((month.offset + month.next - month.first) / 7) * 7;
+    monthTitle.textContent = month.title;
     let projected = state.checked.size;
-    days.innerHTML = Array.from({ length: cycleLength }, (_, index) => {
-      const date = cycleStart + index;
+    days.innerHTML = Array.from({ length: cellCount }, (_, index) => {
+      const date = month.first - month.offset + index;
+      const number = new Date(date * dayMs).getUTCDate();
+      if (date < month.first || date >= month.next) {
+        return `<li class="attendance-day attendance-outside" aria-hidden="true"><span class="attendance-cell">${number}</span></li>`;
+      }
       const checked = state.checked.has(date);
-      const missed = date < state.day && !checked;
-      // Forecast future chests assuming every remaining day gets checked.
+      const missed = date >= state.start && date < state.day && !checked;
+      // Forecast remaining dates in this month using all previous recorded days.
       const reward = date >= state.day && !checked
         ? ++projected % rewardInterval === 0
         : state.rewards.has(date);
-      return cellMarkup(index + 1, date, state.day, checked, reward, missed);
+      return cellMarkup(number, date, state.day, checked, reward, missed);
     }).join('');
   }
 

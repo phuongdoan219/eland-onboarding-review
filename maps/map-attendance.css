@@ -236,12 +236,28 @@
 }
 .attendance-close:hover { background:#fff9c333; }
 .attendance-close:focus-visible { outline-color:#ffdb78; }
+.attendance-heading { min-width:0; }
+.attendance-month {
+  margin:3px 0 0;
+  color:#fff0c2;
+  font:800 17px/1.15 Nunito,"Segoe UI",sans-serif;
+}
+.attendance-weekdays,
 .attendance-days {
   display:grid;
-  grid-template-columns:repeat(6,minmax(0,1fr));
-  gap:7px;
+  grid-template-columns:repeat(7,minmax(0,1fr));
+  column-gap:7px;
+  padding-inline:19px;
+}
+.attendance-weekdays {
+  padding-block:11px 4px;
+  font:800 13px/1.2 Nunito,"Segoe UI",sans-serif;
+  text-align:center;
+}
+.attendance-days {
+  row-gap:7px;
   margin:0;
-  padding:15px 19px 19px;
+  padding-block:2px 19px;
   list-style:none;
 }
 .attendance-day { min-width:0; }
@@ -270,6 +286,12 @@
   border-color:#b9aeb96f;
   background:linear-gradient(146deg,#ffffffb5,#f2eef2bf);
   color:#74697b;
+  box-shadow:none;
+}
+.attendance-outside .attendance-cell {
+  border-color:transparent;
+  background:none;
+  color:#7b71858c;
   box-shadow:none;
 }
 .attendance-cell-main {
@@ -353,7 +375,10 @@
   .attendance-dialog-header::before { width:16px;height:16px;left:calc(50% - 8px);top:-6px; }
   .attendance-content-title { font-size:24px; }
   .attendance-close { font-size:25px; }
-  .attendance-days { gap:4px;padding:7px 6px 9px; }
+  .attendance-month { font-size:13px; }
+  .attendance-weekdays,.attendance-days { column-gap:4px;padding-inline:6px; }
+  .attendance-weekdays { padding-block:7px 3px;font-size:11px; }
+  .attendance-days { row-gap:4px;padding-block:1px 9px; }
   .attendance-cell { min-height:53px;padding:2px 1px;gap:2px;border-radius:7px;font-size:17px; }
   .attendance-cell-main { gap:3px; }
   .attendance-cell-chest { width:19px;height:17px; }
@@ -361,7 +386,10 @@
   .attendance-tick { width:5.5px;height:3.5px;border-width:1.5px; }
   .attendance-cell-caption { padding:2px 3px;font-size:9px; }
 }
-@media (max-width:355px) {
+@media (max-width:365px) {
+  .attendance-dialog { width:calc(100vw - 4px);padding:1px; }
+  .attendance-weekdays,.attendance-days { column-gap:0;padding-inline:0; }
+  .attendance-days { row-gap:3px; }
   .attendance-cell { font-size:15px; }
   .attendance-cell-main { gap:2px; }
   .attendance-cell-chest { width:17px;height:16px; }
