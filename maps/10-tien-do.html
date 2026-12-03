@@ -188,6 +188,43 @@ main{margin-top:24px;margin-bottom:36px}
 
 .map-back{display:inline-flex;align-items:center;gap:8px;margin-bottom:18px;text-decoration:none}.map-back .icon{width:18px;height:18px}
 
+.payment-history{min-width:0;overflow:hidden}
+.payment-history-heading{display:flex;align-items:center;flex-wrap:wrap;gap:10px;justify-content:space-between;padding:20px 24px 16px}
+.payment-history-heading h2{font-size:21px}
+.payment-sample-note{color:#685878;font-size:12px}
+.payment-history-table{width:100%;border-collapse:collapse;text-align:left;font-size:14px}
+.payment-history-table th,.payment-history-table td{padding:12px 14px;border-bottom:1px solid #EFEAF7}
+.payment-history-table :is(th,td):first-child{padding-left:24px}
+.payment-history-table :is(th,td):last-child{padding-right:24px}
+.payment-history-table th{background:#F6F1FC;color:#66537E;font-size:12px}
+.payment-history-table tr:last-child td{border-bottom:0}
+.payment-id{display:block;color:#5038BC}
+.payment-plan{display:block;margin-top:2px;color:#685878;font-size:12px}
+.payment-status{display:inline-block;padding:4px 8px;border-radius:999px;background:#EBF7F0;color:#275943;font-size:12px;font-weight:800}
+.payment-amount{white-space:nowrap;font-weight:800}
+.payment-view{min-height:44px;white-space:nowrap}
+.payment-empty{padding:0 24px 24px;color:#685878}
+.payment-invoice-reference{margin:0 0 14px;color:#685878}
+.payment-invoice-details{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:0 0 18px}
+.payment-invoice-details>div{padding:12px;border-radius:10px;background:#F6F1FC}
+.payment-invoice-details dt{font-size:12px;color:#685878}
+.payment-invoice-details dd{margin:2px 0 0;font-size:14px;font-weight:800}
+@media(max-width:700px){
+  .payment-history-heading{padding:16px}
+  .payment-history-table{display:block;padding:0 12px 12px}
+  .payment-history-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .payment-history-table tbody{display:grid;gap:10px}
+  .payment-history-table tr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:12px;border:1px solid #EAE2F6;border-radius:12px}
+  .payment-history-table tr td,.payment-history-table tr td:first-child,.payment-history-table tr td:last-child{padding:0;border:0}
+  .payment-history-table td:first-child,.payment-history-table td:last-child{grid-column:1/-1}
+  .payment-history-table td[data-label]::before{content:attr(data-label);display:block;color:#685878;font-size:11px;margin-bottom:1px}
+  .payment-view{width:100%}
+}
+@media(max-width:460px){
+  .progress-tabs{gap:3px}
+  .progress-tabs button{gap:5px;padding:11px 7px;font-size:12px;min-height:44px}
+  .progress-tabs .icon{width:14px;height:14px;flex:none}
+}
 </style>
 </head>
 <body data-view="profile">
@@ -200,9 +237,25 @@ main{margin-top:24px;margin-bottom:36px}
   'use strict';
   const $=s=>document.querySelector(s);
   const escape=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  const paths={arrow:'m14 6-6 6 6 6M8 12h12',book:'M12 6C9 3 5 3 3 4v15c3-1 6-1 9 2m0-15c3-3 7-3 9-2v15c-3-1-6-1-9 2V6Z',trophy:'M8 3h8v6a4 4 0 0 1-8 0V3ZM8 5H4v2a4 4 0 0 0 4 4m8-6h4v2a4 4 0 0 1-4 4m-4 2v6m-4 2h8',check:'m5 12 4 4L19 6',close:'m6 6 12 12M6 18 18 6'};
+  const paths={arrow:'m14 6-6 6 6 6M8 12h12',book:'M12 6C9 3 5 3 3 4v15c3-1 6-1 9 2m0-15c3-3 7-3 9-2v15c-3-1-6-1-9 2V6Z',trophy:'M8 3h8v6a4 4 0 0 1-8 0V3ZM8 5H4v2a4 4 0 0 0 4 4m8-6h4v2a4 4 0 0 1-4 4m-4 2v6m-4 2h8',check:'m5 12 4 4L19 6',close:'m6 6 12 12M6 18 18 6',receipt:'M6 3h12v18l-3-2-3 2-3-2-3 2V3Zm3 5h6m-6 4h6'};
   const icon=name=>`<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${paths[name]||paths.book}"/></svg>`;
-  const state={view:['profile','report','ranking'].includes(document.body.dataset.view)?document.body.dataset.view:'profile',profile:{name:'',phone:'',imageUri:null}};
+  const tabs = [
+    { id:'profile', label:'Hồ sơ', icon:'book' },
+    { id:'ranking', label:'Bảng xếp hạng', icon:'trophy' },
+    { id:'payments', label:'Lịch sử thanh toán', icon:'receipt' },
+  ];
+  const initialView = document.body.dataset.view;
+  const state = {
+    view: tabs.some(tab => tab.id === initialView) || initialView === 'report' ? initialView : 'profile',
+    profile: { name:'', phone:'', imageUri:null },
+  };
+  const paymentSamples = [
+    {"id":"ELAND-MAU-1003","date":"2026-11-30","plan":"Tự tin · 1 năm","amount":499000,"bank":"TPBank"},
+    {"id":"ELAND-MAU-1002","date":"2026-10-18","plan":"Cơ bản · 6 tháng","amount":329000,"bank":"ACB"},
+    {"id":"ELAND-MAU-1001","date":"2026-08-17","plan":"Khởi động · 3 tháng","amount":289000,"bank":"VIB"}
+  ];
+  const paymentDate = new Intl.DateTimeFormat('vi-VN', { day:'2-digit', month:'2-digit', year:'numeric', timeZone:'UTC' });
+  const paymentAmount = new Intl.NumberFormat('vi-VN', { style:'currency', currency:'VND' });
   const maps={'pre-a1':'06d-map-noi-cau-20-unit.html','a1':'07-map-a1-rung-thi-tham-30-unit.html','pre-a2':'08-map-prea2-vuong-quoc-pha-le-20-unit.html','a2':'09-map-a2-thanh-pho-phieu-luu-30-unit.html'};
   const params=new URLSearchParams(window.location.search);
   const mapKey=Object.hasOwn(maps,params.get('map'))?params.get('map'):'pre-a1';
@@ -217,8 +270,15 @@ main{margin-top:24px;margin-bottom:36px}
     return './'+file+(flow?'?flow='+flow:'');
   }
   function shell(){
-    $('#app').innerHTML=`<main id="main" tabindex="-1"><a class="button quiet map-back" href="${mapUrl()}">${icon('arrow')} Quay lại bản đồ</a><h1 class="sr-only">${state.view==='profile'?'Hồ sơ':state.view==='ranking'?'Bảng xếp hạng':'Báo cáo học tập'}</h1><nav class="progress-tabs" aria-label="Các mục"><button data-view="profile" class="${state.view!=='ranking'?'active':''}" ${state.view!=='ranking'?'aria-current="page"':''}>${icon('book')} Hồ sơ</button><button data-view="ranking" class="${state.view==='ranking'?'active':''}" ${state.view==='ranking'?'aria-current="page"':''}>${icon('trophy')} Bảng xếp hạng</button></nav><div id="progress-panel">${state.view==='profile'?profilePage():unavailablePage()}</div></main>`;
-    document.title=state.view==='profile'?'Hồ sơ':state.view==='ranking'?'Bảng xếp hạng':'Báo cáo học tập';
+    const active = tabs.find(tab => tab.id === state.view);
+    const title = active?.label ?? 'Báo cáo học tập';
+    const navigation = tabs.map(tab => {
+      const selected = tab.id === (active?.id ?? 'profile');
+      return `<button type="button" data-view="${tab.id}"${selected ? ' class="active" aria-current="page"' : ''}>${icon(tab.icon)} ${tab.label}</button>`;
+    }).join('');
+    const pages = { profile:profilePage, payments:paymentHistoryPage };
+    $('#app').innerHTML = `<main id="main" tabindex="-1"><a class="button quiet map-back" href="${mapUrl()}">${icon('arrow')} Quay lại bản đồ</a><h1 class="sr-only">${title}</h1><nav class="progress-tabs" aria-label="Các mục">${navigation}</nav><div id="progress-panel">${(pages[state.view] ?? unavailablePage)()}</div></main>`;
+    document.title = title;
   }
 
   function profilePage(){
@@ -229,6 +289,42 @@ main{margin-top:24px;margin-bottom:36px}
     }
     const me=learner();
     return `<div class="profile-layout"><section class="card account-card"><div class="account-identity"><button class="avatar-button" data-action="profile-edit" aria-label="Thay ảnh đại diện">${avatar(me,'profile-avatar')}</button><div><h2>${escape(me.name||'Bạn nhỏ')}</h2></div></div><dl class="account-fields"><div><dt>Số điện thoại</dt><dd class="${me.phone?'':'not-set'}">${escape(me.phone||'Chưa cập nhật')}</dd></div></dl><button class="button quiet profile-edit" data-action="profile-edit">Chỉnh sửa</button></section><section class="card proficiency-card"><div class="card-heading"><h2>Trình độ của con</h2></div><div class="feature-placeholder"><p class="availability-message">Chưa có đánh giá trình độ.</p></div></section></div>`;
+  }
+
+  function paymentHistoryPage(){
+    if (flow === 'survey') {
+      return `<section class="card payment-history" aria-labelledby="payment-history-title">
+        <div class="payment-history-heading"><h2 id="payment-history-title">Lịch sử thanh toán</h2></div>
+        <p class="payment-empty">Đăng nhập để xem lịch sử thanh toán và tải hóa đơn.</p>
+      </section>`;
+    }
+
+    const rows = paymentSamples.map(order => `<tr role="row">
+      <td role="cell"><strong class="payment-id">${escape(order.id)}</strong><span class="payment-plan">${escape(order.plan)}</span></td>
+      <td role="cell" data-label="Ngày"><time datetime="${escape(order.date)}">${paymentDate.format(new Date(order.date))}</time></td>
+      <td role="cell" data-label="Trạng thái"><span class="payment-status">Đã thanh toán</span></td>
+      <td role="cell" data-label="Tổng thanh toán" class="payment-amount">${paymentAmount.format(order.amount)}</td>
+      <td role="cell" data-label="Ngân hàng">${escape(order.bank)}</td>
+      <td role="cell"><button type="button" class="button quiet payment-view" data-action="view-invoice" data-order="${escape(order.id)}" aria-label="Xem hóa đơn ${escape(order.id)}">Xem hóa đơn</button></td>
+    </tr>`).join('');
+    return `<section class="card payment-history" aria-labelledby="payment-history-title">
+      <div class="payment-history-heading"><h2 id="payment-history-title">Lịch sử thanh toán</h2><p class="payment-sample-note">Dữ liệu mẫu</p></div>
+      <table role="table" class="payment-history-table" aria-label="Các lần thanh toán"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Đơn hàng</th><th role="columnheader" scope="col">Ngày</th><th role="columnheader" scope="col">Trạng thái</th><th role="columnheader" scope="col">Tổng thanh toán</th><th role="columnheader" scope="col">Ngân hàng</th><th role="columnheader" scope="col">Hành động</th></tr></thead><tbody role="rowgroup">${rows}</tbody></table>
+    </section>`;
+  }
+
+  function viewInvoice(id){
+    const order = paymentSamples.find(payment => payment.id === id);
+    if (!order || flow === 'survey') return;
+    const pdf = `./invoices/${order.id.toLowerCase()}.pdf`;
+    showDialog('Hóa đơn mẫu', `<p class="payment-invoice-reference">Đơn hàng <strong>${escape(order.id)}</strong></p>
+      <dl class="payment-invoice-details">
+        <div><dt>Gói học</dt><dd>${escape(order.plan)}</dd></div>
+        <div><dt>Ngày thanh toán</dt><dd>${paymentDate.format(new Date(order.date))}</dd></div>
+        <div><dt>Ngân hàng</dt><dd>${escape(order.bank)}</dd></div>
+        <div><dt>Tổng thanh toán</dt><dd>${paymentAmount.format(order.amount)}</dd></div>
+      </dl>
+      <a class="button primary full" href="${pdf}" download>Tải hóa đơn PDF</a>`);
   }
 
   function unavailablePage(){const title=state.view==='ranking'?'Bảng xếp hạng':'Báo cáo học tập';return '<section class="card feature-placeholder" aria-label="'+title+'"><p class="availability-message">'+title+' chưa khả dụng.</p></section>';}
@@ -255,7 +351,14 @@ main{margin-top:24px;margin-bottom:36px}
 
   document.addEventListener('click',e=>{
     const b=e.target.closest('button');if(!b||b.disabled)return;
-    if(['profile','ranking'].includes(b.dataset.view)){state.view=b.dataset.view;shell();window.scrollTo?.(0,0);return;}
+    if(tabs.some(tab => tab.id === b.dataset.view)){
+      state.view=b.dataset.view;
+      shell();
+      $('.progress-tabs [aria-current="page"]')?.focus({ preventScroll:true });
+      window.scrollTo?.(0,0);
+      return;
+    }
+    if(b.dataset.action==='view-invoice')viewInvoice(b.dataset.order);
     if(b.dataset.action==='profile-edit')editProfile();
     if(b.dataset.action==='close')closeDialog();
   });
