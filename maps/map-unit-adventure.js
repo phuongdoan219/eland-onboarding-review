@@ -23,16 +23,20 @@
     return 4;
   }
 
+  function inside(bounds, frame, inset) {
+    return bounds.left >= frame.left + inset && bounds.right <= frame.right - inset &&
+      bounds.top >= frame.top + inset && bounds.bottom <= frame.bottom - inset;
+  }
+
   function placeCaptions() {
     pendingFrame = 0;
     if (pins.hidden) return;
 
     const frame = stage.getBoundingClientRect();
     const visiblePins = Array.from(pins.querySelectorAll('.pin:not([hidden])'));
-    const iconBounds = visiblePins.map(pin => ({
-      pin,
-      bounds: pin.querySelector('.unit-object')?.getBoundingClientRect() || pin.getBoundingClientRect()
-    }));
+    const iconBounds = new Map(visiblePins.map(pin => [
+      pin, pin.querySelector('.unit-object')?.getBoundingClientRect() || pin.getBoundingClientRect()
+    ]));
     const candidates = visiblePins
       .map(pin => ({ pin, caption: pin.querySelector('.unit-caption') }))
       .filter(({ caption }) => caption)
@@ -41,10 +45,9 @@
 
     const accepted = [];
     for (const { pin, caption, bounds } of candidates) {
-      const clipped = bounds.left < frame.left + 3 || bounds.right > frame.right - 3 ||
-        bounds.top < frame.top || bounds.bottom > frame.bottom - 3;
+      const clipped = !inside(bounds, frame, 3) || !inside(iconBounds.get(pin), frame, 0);
       const covered = accepted.some(other => intersects(bounds, other)) ||
-        iconBounds.some(icon => icon.pin !== pin && intersects(bounds, icon.bounds));
+        visiblePins.some(other => other !== pin && intersects(bounds, iconBounds.get(other)));
       const crowded = clipped || covered;
       if (caption.hasAttribute('data-crowded') !== crowded) {
         caption.toggleAttribute('data-crowded', crowded);
