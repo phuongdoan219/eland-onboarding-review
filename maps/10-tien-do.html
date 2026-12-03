@@ -204,11 +204,13 @@ main{margin-top:24px;margin-bottom:36px}
 .payment-amount{white-space:nowrap;font-weight:800}
 .payment-view{min-height:44px;white-space:nowrap}
 .payment-empty{padding:0 24px 24px;color:#685878}
-.payment-invoice-reference{margin:0 0 14px;color:#685878}
-.payment-invoice-details{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:0 0 18px}
-.payment-invoice-details>div{padding:12px;border-radius:10px;background:#F6F1FC}
-.payment-invoice-details dt{font-size:12px;color:#685878}
-.payment-invoice-details dd{margin:2px 0 0;font-size:14px;font-weight:800}
+#dialog:has(.payment-invoice-preview){width:min(820px,calc(100vw - 24px));padding:0}
+#dialog:has(.payment-invoice-preview) .dialog-heading{position:sticky;top:0;z-index:1;margin:0;padding:12px 18px;background:#fff;border-bottom:1px solid #EFEAF7}
+#dialog:has(.payment-invoice-preview) .dialog-heading h2{font-size:clamp(16px,4vw,21px)}
+.payment-invoice-preview{padding:14px clamp(10px,3vw,20px) 20px}
+.payment-invoice-toolbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px}
+.payment-invoice-reference{color:#685878;font-size:13px}
+.payment-invoice-image{display:block;width:100%;height:auto;border:1px solid #EFEAF7;border-radius:4px}
 @media(max-width:700px){
   .payment-history-heading{padding:16px}
   .payment-history-table{display:block;padding:0 12px 12px}
@@ -315,15 +317,15 @@ main{margin-top:24px;margin-bottom:36px}
   function viewInvoice(id){
     const order = paymentSamples.find(payment => payment.id === id);
     if (!order || flow === 'survey') return;
-    const pdf = `./invoices/${order.id.toLowerCase()}.pdf`;
-    showDialog('Hóa đơn mẫu', `<p class="payment-invoice-reference">Đơn hàng <strong>${escape(order.id)}</strong></p>
-      <dl class="payment-invoice-details">
-        <div><dt>Gói học</dt><dd>${escape(order.plan)}</dd></div>
-        <div><dt>Ngày thanh toán</dt><dd>${paymentDate.format(new Date(order.date))}</dd></div>
-        <div><dt>Ngân hàng</dt><dd>${escape(order.bank)}</dd></div>
-        <div><dt>Tổng thanh toán</dt><dd>${paymentAmount.format(order.amount)}</dd></div>
-      </dl>
-      <a class="button primary full" href="${pdf}" download>Tải hóa đơn PDF</a>`);
+    const file = `./invoices/${order.id.toLowerCase()}`;
+    const description = `Hóa đơn GTGT mẫu ${order.id}, gói ${order.plan}, ngày ${paymentDate.format(new Date(order.date))}, tổng tiền ${paymentAmount.format(order.amount)}`;
+    showDialog('Hóa đơn giá trị gia tăng', `<section class="payment-invoice-preview">
+      <div class="payment-invoice-toolbar">
+        <p class="payment-invoice-reference">Mẫu minh họa · ${escape(order.id)}</p>
+        <a class="button primary" href="${file}.pdf" download>Tải hóa đơn PDF</a>
+      </div>
+      <img class="payment-invoice-image" src="${file}.webp" alt="${escape(description)}" width="951" height="1345">
+    </section>`);
   }
 
   function unavailablePage(){const title=state.view==='ranking'?'Bảng xếp hạng':'Báo cáo học tập';return '<section class="card feature-placeholder" aria-label="'+title+'"><p class="availability-message">'+title+' chưa khả dụng.</p></section>';}
