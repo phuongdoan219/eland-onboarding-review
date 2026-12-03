@@ -833,6 +833,55 @@
     cursor: pointer;
   }
   #eland-onboarding-desktop-1123 .eland-auth-card [type="submit"]:hover { background: #402a9c; }
+  #eland-onboarding-desktop-1123 .eland-signup-privacy {
+    display: grid;
+    grid-template-columns: 44px minmax(0, 1fr);
+    align-items: start;
+    border: 1px solid #e4daf7;
+    border-radius: 12px;
+    background: #f7f3ff;
+  }
+  #eland-onboarding-desktop-1123 .eland-signup-privacy-target {
+    display: grid;
+    min-height: 44px;
+    place-items: center;
+    cursor: pointer;
+  }
+  #eland-onboarding-desktop-1123 .eland-auth-card .eland-signup-privacy input {
+    width: 18px;
+    height: 18px;
+    min-height: 0;
+    margin: 0;
+    accent-color: #5038bc;
+    cursor: pointer;
+  }
+  #eland-onboarding-desktop-1123 .eland-signup-privacy-text {
+    padding: 9px 12px 9px 0;
+    font-size: 14px;
+    line-height: 1.45;
+  }
+  #eland-onboarding-desktop-1123 .eland-signup-privacy-text label { cursor: pointer; }
+  #eland-onboarding-desktop-1123 .eland-signup-privacy-text a {
+    color: #5038bc;
+    font-weight: 800;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  #eland-onboarding-desktop-1123 .eland-signup-privacy-note:not(:empty) {
+    display: block;
+    margin-top: 4px;
+    color: #566078;
+  }
+  #eland-onboarding-desktop-1123 .eland-signup-privacy :is(a, input):focus-visible {
+    outline: 2px solid #5038bc;
+    outline-offset: 2px;
+  }
+  #eland-onboarding-desktop-1123 .eland-auth-card [data-signup-submit]:disabled {
+    background: #ebe6f5;
+    color: #635884;
+    box-shadow: none;
+    cursor: default;
+  }
   #eland-onboarding-desktop-1123 .eland-login-password-head {
     display: flex;
     flex-wrap: wrap;
@@ -1180,7 +1229,16 @@
           <label class="eland-field">Nhập lại mật khẩu
             <input type="password" autocomplete="new-password" required minlength="8" maxlength="80" data-confirm>
           </label>
-          <button class="eland-button" type="submit">Đăng ký</button>
+          <div class="eland-signup-privacy">
+            <label class="eland-signup-privacy-target">
+              <input id="eland-signup-privacy" type="checkbox" aria-labelledby="eland-signup-privacy-text" required>
+            </label>
+            <div class="eland-signup-privacy-text">
+              <div id="eland-signup-privacy-text"><label for="eland-signup-privacy">Tôi đã đọc và đồng ý với</label> <a href="#eland-signup-privacy-note" data-privacy-document>Điều khoản sử dụng</a> và <a href="#eland-signup-privacy-note" data-privacy-document>Chính sách bảo vệ dữ liệu cá nhân</a></div>
+              <span id="eland-signup-privacy-note" class="eland-signup-privacy-note" role="status"></span>
+            </div>
+          </div>
+          <button class="eland-button" type="submit" data-signup-submit disabled>Đăng ký</button>
         </form>
       </div>
     </div>
@@ -1212,6 +1270,9 @@
     const login = root.querySelector('[data-form="login"]');
     const signup = root.querySelector('[data-form="signup"]');
     const confirmation = signup.querySelector('[data-confirm]');
+    const signupConsent = signup.querySelector('#eland-signup-privacy');
+    const signupConsentNote = signup.querySelector('#eland-signup-privacy-note');
+    const signupSubmit = signup.querySelector('[data-signup-submit]');
     const successDialog = root.querySelector('#eland-signup-success-dialog');
     const continueButton = successDialog.querySelector('[data-success-continue]');
     const signupBack = root.querySelector('[data-signup-back]');
@@ -1302,6 +1363,11 @@
       const previous = current?.pane;
       if (previous === 'login' && name !== 'login') clearPasswords(login);
       if (previous === 'signup' && name !== 'signup') clearPasswords(signup);
+      if (name === 'signup' && previous !== 'signup') {
+        signupConsent.checked = false;
+        signupSubmit.disabled = true;
+        signupConsentNote.textContent = '';
+      }
       current = entry;
 
       const showingSuccess = name === 'signup-success';
@@ -1381,7 +1447,9 @@
       saveBuyerPhone(flow === 'signup' ? account : '');
       clearPasswords(login);
       clearPasswords(signup);
-      window.location.assign(mapUrl(flow, mapKey).href);
+      const url = mapUrl(flow, mapKey);
+      if (flow === 'survey') url.searchParams.set('privacy', 'guest');
+      window.location.assign(url.href);
     }
 
     function advanceSurvey(index) {
@@ -1430,12 +1498,22 @@
       if (successDialog.open) openMap('signup', undefined, verifiedSignupPhone);
     });
 
+    signupConsent.addEventListener('change', () => {
+      signupSubmit.disabled = !signupConsent.checked;
+    });
+    signup.addEventListener('click', event => {
+      const link = event.target.closest('[data-privacy-document]');
+      if (!link) return;
+      event.preventDefault();
+      signupConsentNote.textContent = link.textContent + ' sẽ được cập nhật trong bản xem thử.';
+    });
+
     signup.addEventListener('input', validateConfirmation);
     signup.addEventListener('submit', event => {
       event.preventDefault();
       if (successDialog.open) return;
       validateConfirmation();
-      if (!signup.reportValidity()) return;
+      if (!signupConsent.checked || !signup.reportValidity()) return;
       const number = buyerPhone(signup.querySelector('[data-account]').value);
       if (!number || signup.querySelector('[data-password]').value.length < 8) return;
       verifiedSignupPhone = number;
