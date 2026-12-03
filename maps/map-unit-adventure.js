@@ -8,6 +8,45 @@
 
   let pendingFrame = 0;
   let hoveredPin = null;
+  const forestCaptionMeasure = pins.dataset.unitTheme === 'a1'
+    ? document.createElement('canvas').getContext('2d')
+    : null;
+  const balancedCaptions = new WeakMap();
+
+  function compactForestCaption(caption) {
+    if (document.fonts.status !== 'loaded' || balancedCaptions.get(caption) === innerWidth) return;
+    balancedCaptions.set(caption, innerWidth);
+    const text = caption.textContent.trim();
+    const style = getComputedStyle(caption);
+    forestCaptionMeasure.font = style.fontWeight + ' ' + style.fontSize + ' ' + style.fontFamily;
+    const textWidth = Number.parseFloat(style.maxWidth) - Number.parseFloat(style.paddingLeft)
+      - Number.parseFloat(style.paddingRight) - Number.parseFloat(style.borderLeftWidth)
+      - Number.parseFloat(style.borderRightWidth);
+
+    if (forestCaptionMeasure.measureText(text).width <= textWidth) {
+      if (caption.querySelector('br')) caption.textContent = text;
+      return;
+    }
+
+    const words = text.split(/\s+/);
+    let best = null;
+    let bestWidth = textWidth;
+    for (let i = 1; i < words.length; i++) {
+      const first = words.slice(0, i).join(' ');
+      const second = words.slice(i).join(' ');
+      const width = Math.max(forestCaptionMeasure.measureText(first).width,
+        forestCaptionMeasure.measureText(second).width);
+      if (width <= bestWidth) {
+        best = [first, second];
+        bestWidth = width;
+      }
+    }
+    if (best) {
+      caption.replaceChildren(best[0], document.createElement('br'), ' ' + best[1]);
+    } else if (caption.querySelector('br')) {
+      caption.textContent = text;
+    }
+  }
 
   function intersects(a, b) {
     const gap = 3;
@@ -34,14 +73,17 @@
 
     const frame = stage.getBoundingClientRect();
     const visiblePins = Array.from(pins.querySelectorAll('.pin:not([hidden])'));
+    const candidates = visiblePins
+      .map(pin => ({ pin, caption: pin.querySelector('.unit-caption') }))
+      .filter(({ caption }) => caption);
+    if (forestCaptionMeasure) {
+      for (const { caption } of candidates) compactForestCaption(caption);
+    }
     const iconBounds = new Map(visiblePins.map(pin => [
       pin, pin.querySelector('.unit-object')?.getBoundingClientRect() || pin.getBoundingClientRect()
     ]));
-    const candidates = visiblePins
-      .map(pin => ({ pin, caption: pin.querySelector('.unit-caption') }))
-      .filter(({ caption }) => caption)
-      .map(item => ({ ...item, bounds: item.caption.getBoundingClientRect() }))
-      .sort((a, b) => priority(a.pin) - priority(b.pin));
+    for (const item of candidates) item.bounds = item.caption.getBoundingClientRect();
+    candidates.sort((a, b) => priority(a.pin) - priority(b.pin));
 
     const accepted = [];
     for (const { pin, caption, bounds } of candidates) {
