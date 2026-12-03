@@ -27,11 +27,6 @@
     ['Tải trang', ['Trang không tải hoặc tải chậm']],
     ['Vấn đề khác', ['Không rõ lỗi gì', 'Đề xuất cải thiện tính năng']],
   ];
-  const plans = [
-    ['Khởi động', '3 tháng', '289.000₫', '419.000₫'],
-    ['Tự tin', '1 năm', '499.000₫', '1.299.000₫'],
-    ['Cơ bản', '6 tháng', '329.000₫', '579.000₫'],
-  ];
   const photoTypes = new Set(['image/jpeg', 'image/png', 'image/webp']);
   const pricingUrl = '../pricing/index.html';
   const buyerPhoneKey = 'eland:preview-buyer-phone';
@@ -147,14 +142,7 @@
     });
 
     pricingTrigger.addEventListener('click', () => {
-      const items = plans.map(([name, duration, price, listPrice]) => (
-        `<li><b>${name}</b><span>${duration}</span><strong>${price}</strong><s>${listPrice}</s></li>`
-      )).join('');
-      openDialog('map-pricing', 'Gói học', '', `
-        <ul class="map-pricing-plans">${items}</ul>
-        <p>Mọi gói đều mở đầy đủ chức năng, khác nhau về thời hạn.</p>
-        <a class="map-pricing-link" href="${pricingUrl}">Xem gói học trên ELand</a>
-      `);
+      window.location.assign(pricingUrl);
     });
   }
 

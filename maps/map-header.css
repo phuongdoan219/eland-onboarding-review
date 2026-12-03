@@ -111,14 +111,12 @@ body .stage {
   background: #fff;
 }
 
-.dialog.map-report h2,
-.dialog.map-pricing h2 {
+.dialog.map-report h2 {
   margin: 0 32px 18px 0;
   font-size: 23px;
 }
 
-.dialog.map-report #dialog-kicker,
-.dialog.map-pricing #dialog-kicker {
+.dialog.map-report #dialog-kicker {
   display: none;
 }
 
@@ -228,49 +226,6 @@ body .stage {
   display: none;
 }
 
-.dialog.map-pricing {
-  width: min(660px, 100%);
-  background: #fff;
-}
-
-.map-pricing-plans {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 10px;
-  margin: 14px 0;
-  padding: 0;
-  list-style: none;
-}
-
-.map-pricing-plans li {
-  display: grid;
-  align-content: start;
-  gap: 4px;
-  padding: 12px;
-  border: 1px solid #e1d8fa;
-  border-radius: 11px;
-  background: #faf7ff;
-  color: #30214f;
-  font-size: 13px;
-}
-
-.map-pricing-plans strong {
-  color: #5038bc;
-  font-size: 16px;
-}
-
-.map-pricing-plans s {
-  color: #756988;
-}
-
-.map-pricing-link {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  color: #5038bc;
-  font-weight: 800;
-}
-
 @media (max-width: 650px) {
   .topbar {
     padding: 6px 12px;
@@ -315,11 +270,5 @@ body .stage {
 
   .map-header-actions {
     margin-left: auto;
-  }
-}
-
-@media (max-width: 460px) {
-  .map-pricing-plans {
-    grid-template-columns: minmax(0, 1fr);
   }
 }
