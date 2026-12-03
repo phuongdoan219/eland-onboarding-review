@@ -41,6 +41,7 @@
   function createDialog() {
     const modal = document.createElement('dialog');
     modal.className = 'eland-privacy-dialog';
+    modal.setAttribute('closedby', 'none');
     modal.setAttribute('aria-labelledby', 'eland-privacy-title');
     modal.setAttribute('aria-describedby', 'eland-privacy-intro');
     modal.innerHTML = `
@@ -69,7 +70,10 @@
     });
 
     modal.addEventListener('cancel', event => event.preventDefault());
-    modal.addEventListener('keydown', event => event.stopPropagation());
+    modal.addEventListener('keydown', event => {
+      if (event.key === 'Escape') event.preventDefault();
+      event.stopPropagation();
+    });
     modal.querySelector('button').addEventListener('click', () => {
       rememberAcceptance();
       finishPrompt(new URL(window.location.href));
