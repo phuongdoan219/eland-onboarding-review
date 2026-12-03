@@ -97,10 +97,10 @@
     if (!dialog.open) dialog.showModal();
   }
 
-  if (document.readyState === 'complete') {
-    showForSurveyGuest();
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', showForSurveyGuest, { once: true });
   } else {
-    window.addEventListener('load', showForSurveyGuest, { once: true });
+    showForSurveyGuest();
   }
 
   window.addEventListener('pageshow', event => {
