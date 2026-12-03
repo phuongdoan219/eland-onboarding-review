@@ -232,7 +232,7 @@
   }
 
   function open() {
-    if (dialog.open || (existingOverlay && !existingOverlay.hidden)) return;
+    if (dialog.open || privacyPending() || (existingOverlay && !existingOverlay.hidden)) return;
     const day = vietnamDay();
     if (!storedStart()) write(startKey, String(day));
     status.textContent = '';
@@ -255,7 +255,20 @@
     if (!document.hidden) sync();
   });
 
+  function privacyPending() {
+    const params = new URLSearchParams(location.search);
+    return params.get('flow') === 'survey' && params.get('privacy') === 'guest';
+  }
+
+  function maybeAutoOpen() {
+    const day = vietnamDay();
+    if (read(shownKey) !== String(day) && read(checkPrefix + day) !== '1') open();
+  }
+
   sync();
-  const day = vietnamDay();
-  if (read(shownKey) !== String(day) && read(checkPrefix + day) !== '1') open();
+  if (privacyPending()) {
+    window.addEventListener('eland:map-privacy-resolved', maybeAutoOpen, { once: true });
+  } else {
+    maybeAutoOpen();
+  }
 })();
