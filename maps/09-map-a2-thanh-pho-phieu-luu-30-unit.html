@@ -150,6 +150,8 @@ body{background:#327997}.stage{background:#327997}.world{width:1px;height:1px;ov
 
 </style>
 <link rel="stylesheet" href="./map-header.css">
+<link rel="stylesheet" href="./map-unit-adventure.css">
+<script defer src="./map-unit-adventure.js"></script>
 </head>
 <body data-onboarding-url="../index.html">
 <script src="./map-actions.js"></script>
@@ -191,7 +193,7 @@ body{background:#327997}.stage{background:#327997}.world{width:1px;height:1px;ov
 <img class="junction-source" data-junction="24-25" src="../assets/4e3d14758916e477c9531a94.webp" alt="" hidden>
 <img class="junction-source" data-junction="28-29" src="../assets/82c3f84f4410d33fa7ea0cf6.webp" alt="" hidden>
 </div>
-<div id="pins" class="pins"></div><div id="overview-labels" class="overview-labels"></div>
+<div id="pins" class="pins" data-unit-theme="a2"></div><div id="overview-labels" class="overview-labels"></div>
 <div id="toast" class="toast ui" role="status" aria-live="polite" hidden></div>
 </main>
 <div id="overlay" class="overlay" hidden><div id="backdrop" class="backdrop"></div><section id="dialog" class="dialog" role="dialog" aria-modal="true" aria-labelledby="dialog-title" tabindex="-1"><button id="dialog-close" type="button" class="dialog-close" aria-label="Đóng"><svg><use href="#close"/></svg></button><span id="dialog-kicker" class="eyebrow"></span><h2 id="dialog-title"></h2><div id="dialog-body"></div></section></div>
@@ -209,7 +211,8 @@ body{background:#327997}.stage{background:#327997}.world{width:1px;height:1px;ov
     const exit=[[1350,370],[1430,440],[1390,350],[1390,700],[1390,300],[1380,350],[1370,350],null];
     const layout=[[0,2600,false],[1450,1950,false],[2900,1400,false],[4350,1450,false],[4350,50,true],[2900,-600,true],[1450,-1200,true],[0,-1800,true]];
     const districts=ids.map((id,i)=>({id,index:i,name:names[i],hint:hints[i],x:layout[i][0],y:layout[i][1],flip:layout[i][2],label:[layout[i][0]+768,layout[i][1]+40],width:1536,height:1024,entry:entry[i],exit:exit[i],first:i*4+1,last:Math.min(30,i*4+4),image:'assets/'+id+'-cutout.png'}));
-    const units=districts.flatMap((d,i)=>anchors[i].map((p,j)=>({id:i*4+j+1,title:'Unit '+(i*4+j+1),hasTitle:false,district:i,x:d.x+(d.flip?1536-p[0]:p[0]),y:d.y+p[1]})));
+    const titles=["People and Feelings", "Learning and Practising", "Choosing an Activity"];
+    const units=districts.flatMap((d,i)=>anchors[i].map((p,j)=>({id:i*4+j+1,title:titles[i*4+j]||'Unit '+(i*4+j+1),hasTitle:i*4+j<titles.length,district:i,x:d.x+(d.flip?1536-p[0]:p[0]),y:d.y+p[1]})));
     const bends=[[[1450,2850]],[[3050,2300]],[[4350,1740]],[[6040,2100],[6200,1850],[6200,1150],[6000,900]],[[4400,300]],[[2900,-280]],[[1450,-925]]];
     const connections=districts.slice(0,7).map((d,i)=>{const points=[dock(d,d.exit),...bends[i],dock(districts[i+1],districts[i+1].entry)];const xs=points.map(p=>p[0]),ys=points.map(p=>p[1]),pad=280,x=Math.min(...xs)-pad,y=Math.min(...ys)-pad;return {from:i,to:i+1,id:d.last+'-'+districts[i+1].first,patchRect:[x,y,Math.max(...xs)-x+pad,Math.max(...ys)-y+pad],points,stairs:true};});
     return {districts,units,connections,bounds:{x:-180,y:-2000,width:6660,height:5900}};
@@ -376,9 +379,9 @@ body{background:#327997}.stage{background:#327997}.world{width:1px;height:1px;ov
     for(const pin of pinNodes){
       const u=unit(pin.dataset.unit),status=state.status(u.id);pin.className=`pin ${status}${state.selected===u.id?' selected':''}`;
       const learned=learnedLessons(u);
-      pin.innerHTML=`<span class="pin-disc">${status==='done'?icon('star'):u.id}</span>${status==='locked'?'<span class="pin-lock">'+icon('lock')+'</span>':''}<span class="pin-copy"><span class="pin-name">${escape(u.title)}</span><span class="pin-progress">${learned}/4 bài</span></span>`;
+      pin.innerHTML=`<span class="unit-object" aria-hidden="true"><span class="unit-number${u.id>9?' unit-number-two':''}">${u.id}</span>${status==='locked'?'<span class="unit-seal unit-seal-lock">'+icon('lock')+'</span>':status==='done'?'<span class="unit-seal unit-seal-done">'+icon('check')+'</span>':''}</span>${u.hasTitle?'<span class="unit-caption" aria-hidden="true">'+escape(u.title)+'</span>':''}`;
       pin.setAttribute('title',u.title+' — '+learned+'/4 bài');
-      pin.setAttribute('aria-label',`Unit ${u.id}: ${u.title}, ${learned}/4 bài, ${status==='done'?'đã hoàn thành':status==='active'?'đang học':'chưa mở'}`);
+      pin.setAttribute('aria-label',`Unit ${u.id}${u.hasTitle?': '+u.title:''}, ${learned}/4 bài, ${status==='done'?'đã hoàn thành':status==='active'?'đang học':'chưa mở'}`);
       if(status==='active')pin.setAttribute('aria-current','step');else pin.removeAttribute('aria-current');
     }
     model.districts.forEach(d=>$(`[data-image="${d.id}"]`).classList.toggle('future',d.first>state.active));

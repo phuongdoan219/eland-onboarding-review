@@ -149,6 +149,8 @@ body{background:#243c35}.stage{background:#263f38}.world{width:1px;height:1px;ov
 
 </style>
 <link rel="stylesheet" href="./map-header.css">
+<link rel="stylesheet" href="./map-unit-adventure.css">
+<script defer src="./map-unit-adventure.js"></script>
 </head>
 <body data-onboarding-url="../index.html">
 <script src="./map-actions.js"></script>
@@ -190,7 +192,7 @@ body{background:#243c35}.stage{background:#263f38}.world{width:1px;height:1px;ov
 <img class="junction-source" data-junction="24-25" src="../assets/4dc136889f66fbfd579a18b2.webp" alt="" hidden>
 <img class="junction-source" data-junction="28-29" src="../assets/0a63ca28613d03b0fcf7c08b.webp" alt="" hidden>
 </div>
-<div id="pins" class="pins"></div><div id="overview-labels" class="overview-labels"></div>
+<div id="pins" class="pins" data-unit-theme="a1"></div><div id="overview-labels" class="overview-labels"></div>
 <div id="toast" class="toast ui" role="status" aria-live="polite" hidden></div>
 </main>
 <div id="overlay" class="overlay" hidden><div id="backdrop" class="backdrop"></div><section id="dialog" class="dialog" role="dialog" aria-modal="true" aria-labelledby="dialog-title" tabindex="-1"><button id="dialog-close" type="button" class="dialog-close" aria-label="Đóng"><svg><use href="#close"/></svg></button><span id="dialog-kicker" class="eyebrow"></span><h2 id="dialog-title"></h2><div id="dialog-body"></div></section></div>
@@ -220,7 +222,8 @@ body{background:#243c35}.stage{background:#263f38}.world{width:1px;height:1px;ov
     for(let i=0;i<8;i++){
       districts.push({id:ids[i],index:i,name:names[i],hint:hints[i],x:layout[i][0],y:layout[i][1],flip:layout[i][2],label:[layout[i][0]+836,layout[i][1]+30],width:1672,height:941,entry:entry[i],exit:exit[i],first:i*4+1,last:Math.min(30,i*4+4),image:'assets/'+ids[i]+'-cutout.png'});
     }
-    const units=districts.flatMap((d,i)=>anchors[i].map((p,j)=>({id:i*4+j+1,title:'Unit '+(i*4+j+1),hasTitle:false,district:i,x:d.x+(d.flip?1672-p[0]:p[0]),y:d.y+p[1]})));
+    const titles=["My Family and Me", "What Do They Look Like?", "My Morning Routine", "My Week", "How Often Do You...?"];
+    const units=districts.flatMap((d,i)=>anchors[i].map((p,j)=>({id:i*4+j+1,title:titles[i*4+j]||'Unit '+(i*4+j+1),hasTitle:i*4+j<titles.length,district:i,x:d.x+(d.flip?1672-p[0]:p[0]),y:d.y+p[1]})));
     const bends=[[[1650,2930]],[[3290,2900]],[[4880,2390]],[[6710,1640],[6750,1420],[6690,1210]],[[4800,520]],[[3200,-20]],[[1600,-560]]];
     const connections=districts.slice(0,7).map((d,i)=>{
       const points=[dock(d,d.exit),...bends[i],dock(districts[i+1],districts[i+1].entry)];
@@ -392,9 +395,9 @@ body{background:#243c35}.stage{background:#263f38}.world{width:1px;height:1px;ov
     for(const pin of pinNodes){
       const u=unit(pin.dataset.unit),status=state.status(u.id);pin.className=`pin ${status}${state.selected===u.id?' selected':''}`;
       const learned=learnedLessons(u);
-      pin.innerHTML=`<span class="pin-disc">${status==='done'?icon('star'):u.id}</span>${status==='locked'?'<span class="pin-lock">'+icon('lock')+'</span>':''}<span class="pin-copy"><span class="pin-name">${escape(u.title)}</span><span class="pin-progress">${learned}/4 bài</span></span>`;
+      pin.innerHTML=`<span class="unit-object" aria-hidden="true"><span class="unit-number${u.id>9?' unit-number-two':''}">${u.id}</span>${status==='locked'?'<span class="unit-seal unit-seal-lock">'+icon('lock')+'</span>':status==='done'?'<span class="unit-seal unit-seal-done">'+icon('check')+'</span>':''}</span>${u.hasTitle?'<span class="unit-caption" aria-hidden="true">'+escape(u.title)+'</span>':''}`;
       pin.setAttribute('title',u.title+' — '+learned+'/4 bài');
-      pin.setAttribute('aria-label',`Unit ${u.id}: ${u.title}, ${learned}/4 bài, ${status==='done'?'đã hoàn thành':status==='active'?'đang học':'chưa mở'}`);
+      pin.setAttribute('aria-label',`Unit ${u.id}${u.hasTitle?': '+u.title:''}, ${learned}/4 bài, ${status==='done'?'đã hoàn thành':status==='active'?'đang học':'chưa mở'}`);
       if(status==='active')pin.setAttribute('aria-current','step');else pin.removeAttribute('aria-current');
     }
     model.districts.forEach(d=>$(`[data-image="${d.id}"]`).classList.toggle('future',d.first>state.active));

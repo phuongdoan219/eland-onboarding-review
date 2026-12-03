@@ -1,0 +1,174 @@
+#pins[data-unit-theme="pre-a1"] {
+  --unit-atlas-x: 0%;
+  --unit-number-y: 51%;
+  --unit-rim: #ffdc84;
+}
+
+#pins[data-unit-theme="a1"] {
+  --unit-atlas-x: 33.333333%;
+  --unit-number-y: 65%;
+  --unit-rim: #d8efa6;
+}
+
+#pins[data-unit-theme="pre-a2"] {
+  --unit-atlas-x: 66.666667%;
+  --unit-number-y: 56%;
+  --unit-rim: #9af1ff;
+}
+
+#pins[data-unit-theme="a2"] {
+  --unit-atlas-x: 100%;
+  --unit-number-y: 61%;
+  --unit-rim: #ffe0a8;
+}
+
+#pins[data-unit-theme] .pin {
+  --unit-size: 54px;
+  --unit-atlas-y: 0%;
+  position: absolute;
+  width: 44px;
+  height: 44px;
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  box-shadow: none;
+  filter: none;
+}
+
+#pins[data-unit-theme] .pin::before,
+#pins[data-unit-theme] .pin::after {
+  display: none;
+}
+
+#pins[data-unit-theme] .pin.locked {
+  --unit-size: 42px;
+  --unit-atlas-y: 100%;
+}
+
+#pins[data-unit-theme] .pin.active {
+  z-index: 2;
+}
+
+#pins[data-unit-theme] .pin:hover,
+#pins[data-unit-theme] .pin:focus-visible {
+  z-index: 5;
+}
+
+#pins[data-unit-theme] .pin:focus-visible {
+  outline: 2px solid #fff8d9;
+  outline-offset: 4px;
+  border-radius: 10px;
+}
+
+.unit-object {
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  width: var(--unit-size);
+  height: var(--unit-size);
+  transform: translate(-50%, -50%);
+  background-image: url("../assets/map-unit-adventure.webp");
+  background-size: 400% 200%;
+  background-position: var(--unit-atlas-x) var(--unit-atlas-y);
+  background-repeat: no-repeat;
+  filter: drop-shadow(0 2px 2px #170f10c7);
+  pointer-events: none;
+}
+
+.pin:not(.locked) .unit-object {
+  filter: drop-shadow(0 1px 0 var(--unit-rim)) drop-shadow(0 2px 3px #171025a6);
+}
+
+.unit-number {
+  position: absolute;
+  top: var(--unit-number-y);
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #fffdf6;
+  font: 800 17px/1 Nunito, "Segoe UI", sans-serif;
+  text-shadow: 0 1px 2px #15111d;
+  font-variant-numeric: tabular-nums;
+}
+
+.pin.locked .unit-number {
+  font-size: 15px;
+}
+
+.pin .unit-number.unit-number-two {
+  font-size: 13px;
+}
+
+.unit-seal {
+  position: absolute;
+  right: 1px;
+  bottom: 3px;
+  display: grid;
+  place-items: center;
+  width: 12px;
+  height: 12px;
+  border: 1px solid #fff8e9;
+  border-radius: 50%;
+  background: #343039;
+  color: #fff8e9;
+}
+
+#pins .unit-seal svg {
+  width: 8px;
+  height: 8px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.5;
+}
+
+.unit-seal-done {
+  background: #257065;
+}
+
+.unit-caption {
+  position: absolute;
+  top: calc(24px + var(--unit-size) / 2);
+  left: 50%;
+  display: -webkit-box;
+  width: max-content;
+  max-width: 160px;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  transform: translateX(-50%);
+  color: #fffbf2;
+  font: 800 15px/1.16 Nunito, "Segoe UI", sans-serif;
+  text-align: center;
+  text-shadow: 0 1px 2px #100c09, 0 2px 7px #100c09, 0 -1px 2px #100c09;
+  overflow-wrap: anywhere;
+  pointer-events: none;
+}
+
+.pin.locked .unit-caption {
+  color: #f4eee4;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.unit-caption[data-crowded] {
+  visibility: hidden;
+}
+
+@media (max-width: 650px) {
+  #pins[data-unit-theme] .pin {
+    --unit-size: 48px;
+  }
+
+  #pins[data-unit-theme] .pin.locked {
+    --unit-size: 38px;
+  }
+
+  .unit-caption {
+    max-width: 126px;
+    font-size: 14px;
+  }
+
+  .pin.locked .unit-caption {
+    font-size: 13px;
+  }
+}

@@ -130,6 +130,8 @@ body,.brand h1,.location h2,.unit-card h2,.overview-hint h2,.zone-badge strong,.
 
 </style>
 <link rel="stylesheet" href="./map-header.css">
+<link rel="stylesheet" href="./map-unit-adventure.css">
+<script defer src="./map-unit-adventure.js"></script>
 </head>
 <body data-onboarding-url="../index.html">
 <script src="./map-actions.js"></script>
@@ -163,7 +165,7 @@ body,.brand h1,.location h2,.unit-card h2,.overview-hint h2,.zone-badge strong,.
 <img class="junction-source" data-junction="12-13" src="../assets/f71a3b63091d3e625216841e.webp" alt="" hidden>
 <img class="junction-source" data-junction="16-17" src="../assets/8af1ed07967f77e16b5e0a68.webp" alt="" hidden>
 </div>
-<div id="pins" class="pins"></div><div id="overview-labels" class="overview-labels"></div>
+<div id="pins" class="pins" data-unit-theme="pre-a1"></div><div id="overview-labels" class="overview-labels"></div>
 <div id="toast" class="toast ui" role="status" aria-live="polite" hidden></div>
 </main>
 <div id="overlay" class="overlay" hidden><div id="backdrop" class="backdrop"></div><section id="dialog" class="dialog" role="dialog" aria-modal="true" aria-labelledby="dialog-title" tabindex="-1"><button id="dialog-close" type="button" class="dialog-close" aria-label="Đóng"><svg><use href="#close"/></svg></button><span id="dialog-kicker" class="eyebrow"></span><h2 id="dialog-title"></h2><div id="dialog-body"></div></section></div>
@@ -392,9 +394,9 @@ body,.brand h1,.location h2,.unit-card h2,.overview-hint h2,.zone-badge strong,.
     for(const pin of pinNodes){
       const u=unit(pin.dataset.unit),status=state.status(u.id);pin.className=`pin ${status}${state.selected===u.id?' selected':''}`;
       const learned=learnedLessons(u);
-      pin.innerHTML=`<span class="pin-disc">${status==='done'?icon('star'):u.id}</span>${status==='locked'?'<span class="pin-lock">'+icon('lock')+'</span>':''}<span class="pin-copy"><span class="pin-name">${escape(u.title)}</span><span class="pin-progress">${learned}/4 bài</span></span>`;
+      pin.innerHTML=`<span class="unit-object" aria-hidden="true"><span class="unit-number${u.id>9?' unit-number-two':''}">${u.id}</span>${status==='locked'?'<span class="unit-seal unit-seal-lock">'+icon('lock')+'</span>':status==='done'?'<span class="unit-seal unit-seal-done">'+icon('check')+'</span>':''}</span>${u.hasTitle?'<span class="unit-caption" aria-hidden="true">'+escape(u.title)+'</span>':''}`;
       pin.setAttribute('title',u.title+' — '+learned+'/4 bài');
-      pin.setAttribute('aria-label',`Unit ${u.id}: ${u.title}, ${learned}/4 bài, ${status==='done'?'đã hoàn thành':status==='active'?'đang học':'chưa mở'}`);
+      pin.setAttribute('aria-label',`Unit ${u.id}${u.hasTitle?': '+u.title:''}, ${learned}/4 bài, ${status==='done'?'đã hoàn thành':status==='active'?'đang học':'chưa mở'}`);
       if(status==='active')pin.setAttribute('aria-current','step');else pin.removeAttribute('aria-current');
     }
     model.districts.forEach(d=>$(`[data-image="${d.id}"]`).classList.toggle('future',d.first>state.active));
