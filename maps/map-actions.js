@@ -142,7 +142,11 @@
     });
 
     pricingTrigger.addEventListener('click', () => {
-      window.location.assign(pricingUrl);
+      const checkout = new URL(pricingUrl, window.location.href);
+      checkout.searchParams.set('fromMap', window.location.pathname.split('/').pop());
+      const flow = new URLSearchParams(window.location.search).get('flow');
+      if (flow === 'survey' || flow === 'signup') checkout.searchParams.set('fromFlow', flow);
+      window.location.assign(checkout.href);
     });
   }
 
