@@ -1447,9 +1447,7 @@
       saveBuyerPhone(flow === 'signup' ? account : '');
       clearPasswords(login);
       clearPasswords(signup);
-      const url = mapUrl(flow, mapKey);
-      if (flow === 'survey') url.searchParams.set('privacy', 'guest');
-      window.location.assign(url.href);
+      window.location.assign(mapUrl(flow, mapKey).href);
     }
 
     function advanceSurvey(index) {
