@@ -304,12 +304,11 @@ main{margin-top:24px;margin-bottom:36px}
       <td role="cell" data-label="Ngày"><time datetime="${escape(order.date)}">${paymentDate.format(new Date(order.date))}</time></td>
       <td role="cell" data-label="Trạng thái"><span class="payment-status">Đã thanh toán</span></td>
       <td role="cell" data-label="Tổng thanh toán" class="payment-amount">${paymentAmount.format(order.amount)}</td>
-      <td role="cell" data-label="Ngân hàng">${escape(order.bank)}</td>
       <td role="cell"><button type="button" class="button quiet payment-view" data-action="view-invoice" data-order="${escape(order.id)}" aria-label="Xem hóa đơn ${escape(order.id)}">Xem hóa đơn</button></td>
     </tr>`).join('');
     return `<section class="card payment-history" aria-labelledby="payment-history-title">
       <div class="payment-history-heading"><h2 id="payment-history-title">Lịch sử thanh toán</h2><p class="payment-sample-note">Dữ liệu mẫu</p></div>
-      <table role="table" class="payment-history-table" aria-label="Các lần thanh toán"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Đơn hàng</th><th role="columnheader" scope="col">Ngày</th><th role="columnheader" scope="col">Trạng thái</th><th role="columnheader" scope="col">Tổng thanh toán</th><th role="columnheader" scope="col">Ngân hàng</th><th role="columnheader" scope="col">Hành động</th></tr></thead><tbody role="rowgroup">${rows}</tbody></table>
+      <table role="table" class="payment-history-table" aria-label="Các lần thanh toán"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Đơn hàng</th><th role="columnheader" scope="col">Ngày</th><th role="columnheader" scope="col">Trạng thái</th><th role="columnheader" scope="col">Tổng thanh toán</th><th role="columnheader" scope="col">Hành động</th></tr></thead><tbody role="rowgroup">${rows}</tbody></table>
     </section>`;
   }
 
