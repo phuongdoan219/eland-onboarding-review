@@ -79,6 +79,19 @@ main{padding-block:28px 48px}
 .intro{margin:5px 0 14px;color:var(--muted);font-size:14px;line-height:1.4}
 .fields{display:grid;gap:10px}
 label{display:block;margin-bottom:4px;font-size:15px;font-weight:800}
+.field-optional{color:var(--muted);font-size:13px;font-weight:600}
+.business-toggle{
+  display:flex;align-items:flex-start;gap:9px;padding-block:8px;margin:0;
+  min-height:44px;font-size:14px;font-weight:600;cursor:pointer;
+}
+.business-toggle input{
+  appearance:auto;flex:0 0 18px;width:18px;height:18px;min-height:0;margin:2px 0 0;
+  padding:0;accent-color:var(--brand);cursor:pointer;
+}
+.business-fields{
+  min-inline-size:0;margin:0;padding:14px;border:1px solid var(--sep);
+  border-radius:12px;background:#faf7ff;
+}
 
 .address-fields{display:grid;gap:10px;min-inline-size:0;margin:0;padding:0;border:0}
 .address-fields legend{padding:0;font-weight:800}
@@ -387,12 +400,18 @@ body[data-step="qr"] main{padding-top:30px}
         <div class="fields">
           <div>
             <label for="buyer-name">Tên</label>
-            <input id="buyer-name" name="name" autocomplete="name" placeholder="Nhập họ và tên">
+            <input id="buyer-name" name="name" autocomplete="name" placeholder="Nhập họ và tên" required aria-describedby="name-error">
+            <p class="field-error" id="name-error" hidden></p>
           </div>
           <div>
             <label for="buyer-phone">Số điện thoại</label>
             <input id="buyer-phone" name="phone" type="tel" autocomplete="tel" placeholder="Nhập số điện thoại" required aria-describedby="phone-error">
             <p class="field-error" id="phone-error" hidden></p>
+          </div>
+          <div>
+            <label for="buyer-email">Email <span class="field-optional">(không bắt buộc)</span></label>
+            <input id="buyer-email" name="email" type="email" autocomplete="section-buyer email" placeholder="Nhập email" aria-describedby="email-error">
+            <p class="field-error" id="email-error" hidden></p>
           </div>
           <fieldset class="address-fields">
             <legend>Địa chỉ</legend>
@@ -417,6 +436,29 @@ body[data-step="qr"] main{padding-top:30px}
               <label for="buyer-address">Số nhà, đường</label>
               <input id="buyer-address" name="address" autocomplete="address-line1" placeholder="Nhập số nhà, tên đường hoặc thôn, ấp" required aria-describedby="address-error">
               <p class="field-error" id="address-error" hidden></p>
+            </div>
+          </fieldset>
+          <label class="business-toggle" for="buyer-business">
+            <input id="buyer-business" type="checkbox" aria-controls="business-fields">
+            Tôi đang mua hàng với tư cách là một doanh nghiệp
+          </label>
+          <fieldset class="fields business-fields" id="business-fields" aria-label="Thông tin doanh nghiệp" disabled hidden>
+            <div>
+              <label for="business-name">Tên doanh nghiệp</label>
+              <input id="business-name" name="businessName" autocomplete="section-business organization" placeholder="Nhập tên doanh nghiệp">
+            </div>
+            <div>
+              <label for="business-tax-code">Mã số thuế</label>
+              <input id="business-tax-code" name="businessTaxCode" placeholder="Nhập mã số thuế">
+            </div>
+            <div>
+              <label for="business-address">Địa chỉ</label>
+              <input id="business-address" name="businessAddress" autocomplete="section-business street-address" placeholder="Nhập địa chỉ doanh nghiệp">
+            </div>
+            <div>
+              <label for="business-email">Email</label>
+              <input id="business-email" name="businessEmail" type="email" autocomplete="section-business email" placeholder="Nhập email doanh nghiệp" aria-describedby="business-email-error">
+              <p class="field-error" id="business-email-error" hidden></p>
             </div>
           </fieldset>
         </div>
@@ -476,7 +518,12 @@ body[data-step="qr"] main{padding-top:30px}
   const $ = selector => document.querySelector(selector);
   const panes = { plans:$('#plans'), info:$('#info'), qr:$('#qr') };
   const form = $('#buyer-form');
+  const nameField = $('#buyer-name');
   const phoneField = $('#buyer-phone');
+  const emailField = $('#buyer-email');
+  const businessToggle = $('#buyer-business');
+  const businessFields = $('#business-fields');
+  const businessEmailField = $('#business-email');
   const provinceField = $('#buyer-province');
   const wardField = $('#buyer-ward');
   const streetField = $('#buyer-address');
@@ -658,6 +705,8 @@ body[data-step="qr"] main{padding-top:30px}
     const value = field.value.trim();
     const selection = selectedAddress();
     let error = '';
+    if (field === nameField && !value) error = 'Nhập họ và tên.';
+    if (field.type === 'email' && field.validity.typeMismatch) error = 'Nhập địa chỉ email hợp lệ.';
     if (field === phoneField) {
       if (!value) error = 'Nhập số điện thoại.';
       else if (!buyerPhone(value)) error = 'Nhập số điện thoại Việt Nam hợp lệ.';
@@ -670,6 +719,12 @@ body[data-step="qr"] main{padding-top:30px}
     return fieldError(field, error);
   }
 
+  function syncBusinessFields() {
+    businessFields.hidden = !businessToggle.checked;
+    businessFields.disabled = !businessToggle.checked;
+  }
+
+  businessToggle.addEventListener('change', syncBusinessFields);
   provinceField.addEventListener('change', updateWardOptions);
   form.addEventListener('change', event => {
     if (event.target.matches('select[aria-invalid="true"]')) validate(event.target);
@@ -682,7 +737,9 @@ body[data-step="qr"] main{padding-top:30px}
   form.addEventListener('submit', event => {
     event.preventDefault();
     if (current.step !== 'info') return;
-    const fields = [phoneField, provinceField, wardField, streetField];
+    syncBusinessFields();
+    const fields = [nameField, phoneField, emailField, provinceField, wardField, streetField];
+    if (businessToggle.checked) fields.push(businessEmailField);
     const invalid = fields.filter(field => !validate(field));
     if (invalid.length) {
       (invalid.find(field => !field.disabled) || catalogError).focus();
@@ -690,10 +747,18 @@ body[data-step="qr"] main{padding-top:30px}
     }
     const { province, ward } = selectedAddress();
     const id = ++nextOrder;
+    const values = new FormData(form);
     orders.set(id, {
       code:'ELAND-MAU-' + String(id).padStart(3, '0'),
       plan:current.plan,
-      buyerName:$('#buyer-name').value.trim() || buyerPhone(phoneField.value),
+      buyerName:nameField.value.trim(),
+      email:emailField.value.trim(),
+      business:businessToggle.checked ? {
+        name:values.get('businessName').trim(),
+        taxCode:values.get('businessTaxCode').trim(),
+        address:values.get('businessAddress').trim(),
+        email:businessEmailField.value.trim(),
+      } : null,
       address: { province:province.code, ward:ward.code, street:streetField.value.trim() },
       deadline:Date.now() + clockDuration,
     });
@@ -743,6 +808,7 @@ body[data-step="qr"] main{padding-top:30px}
     if (!event.persisted) return;
     checkoutPhone = readBuyerPhone();
     form.reset();
+    syncBusinessFields();
     resetAddressOptions();
     for (const input of form.querySelectorAll('[aria-invalid]')) input.removeAttribute('aria-invalid');
     for (const error of form.querySelectorAll('.field-error')) {
@@ -754,6 +820,7 @@ body[data-step="qr"] main{padding-top:30px}
     prefillPhone();
     navigate({ step:'plans' }, true, false);
   });
+  syncBusinessFields();
   resetAddressOptions();
   prefillPhone();
   navigate({ step:'plans' }, true, false);
