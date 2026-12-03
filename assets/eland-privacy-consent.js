@@ -35,7 +35,11 @@
   function finishPrompt(url) {
     url.searchParams.delete('privacy');
     history.replaceState(history.state, '', url.href);
-    if (dialog?.open) dialog.close();
+    if (dialog?.open) {
+      dialog.close();
+      document.querySelector('.topbar .journey-button')?.focus({ preventScroll: true });
+    }
+    window.dispatchEvent(new Event('eland:map-privacy-resolved'));
   }
 
   function createDialog() {
@@ -77,7 +81,6 @@
     modal.querySelector('button').addEventListener('click', () => {
       rememberAcceptance();
       finishPrompt(new URL(window.location.href));
-      document.querySelector('.topbar .journey-button')?.focus({ preventScroll: true });
     });
 
     document.body.append(modal);
