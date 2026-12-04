@@ -8,22 +8,20 @@
 
   let pendingFrame = 0;
   let hoveredPin = null;
-  const forestCaptionMeasure = pins.dataset.unitTheme === 'a1'
-    ? document.createElement('canvas').getContext('2d')
-    : null;
+  const captionMeasure = document.createElement('canvas').getContext('2d');
   const balancedCaptions = new WeakMap();
 
-  function compactForestCaption(caption) {
+  function compactCaption(caption) {
     if (document.fonts.status !== 'loaded' || balancedCaptions.get(caption) === innerWidth) return;
     balancedCaptions.set(caption, innerWidth);
     const text = caption.textContent.trim();
     const style = getComputedStyle(caption);
-    forestCaptionMeasure.font = style.fontWeight + ' ' + style.fontSize + ' ' + style.fontFamily;
+    captionMeasure.font = style.fontWeight + ' ' + style.fontSize + ' ' + style.fontFamily;
     const textWidth = Number.parseFloat(style.maxWidth) - Number.parseFloat(style.paddingLeft)
       - Number.parseFloat(style.paddingRight) - Number.parseFloat(style.borderLeftWidth)
       - Number.parseFloat(style.borderRightWidth);
 
-    if (forestCaptionMeasure.measureText(text).width <= textWidth) {
+    if (captionMeasure.measureText(text).width <= textWidth) {
       if (caption.querySelector('br')) caption.textContent = text;
       return;
     }
@@ -34,8 +32,8 @@
     for (let i = 1; i < words.length; i++) {
       const first = words.slice(0, i).join(' ');
       const second = words.slice(i).join(' ');
-      const width = Math.max(forestCaptionMeasure.measureText(first).width,
-        forestCaptionMeasure.measureText(second).width);
+      const width = Math.max(captionMeasure.measureText(first).width,
+        captionMeasure.measureText(second).width);
       if (width <= bestWidth) {
         best = [first, second];
         bestWidth = width;
@@ -76,8 +74,8 @@
     const candidates = visiblePins
       .map(pin => ({ pin, caption: pin.querySelector('.unit-caption') }))
       .filter(({ caption }) => caption);
-    if (forestCaptionMeasure) {
-      for (const { caption } of candidates) compactForestCaption(caption);
+    if (captionMeasure) {
+      for (const { caption } of candidates) compactCaption(caption);
     }
     const iconBounds = new Map(visiblePins.map(pin => [
       pin, pin.querySelector('.unit-object')?.getBoundingClientRect() || pin.getBoundingClientRect()
