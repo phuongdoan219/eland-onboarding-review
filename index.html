@@ -1268,7 +1268,7 @@
 </main>
 <footer class="eland-site-footer eland-site-footer--welcome">
   <div class="eland-site-footer__inner">
-    <div class="eland-site-footer__owner">
+    <div class="eland-site-footer__owner" id="ve-chung-toi">
       <img class="eland-site-footer__logo" src="./assets/4ce346ba2079b6504a12aef6.webp" alt="ELand" width="115" height="39" loading="lazy">
       <h2>Đơn vị chủ quản</h2>
       <p class="eland-site-footer__company">CÔNG TY CỔ PHẦN VH EDTECH</p>
@@ -1279,22 +1279,27 @@
         <dt>Nơi cấp</dt><dd>Sở Kế hoạch và Đầu tư thành phố Hà Nội</dd>
       </dl>
     </div>
-    <div class="eland-site-footer__contact" id="lien-he">
-      <h2>Liên hệ và hỗ trợ</h2>
-      <ul>
-        <li>
-          <a href="mailto:hotro@vuihoc.vn">
-            <span class="eland-site-footer__contact-label">Email</span>
-            <span class="eland-site-footer__contact-value">hotro@vuihoc.vn</span>
-          </a>
-        </li>
-        <li>
-          <a href="tel:0987810990">
-            <span class="eland-site-footer__contact-label">Điện thoại</span>
-            <span class="eland-site-footer__contact-value">0987810990</span>
-          </a>
-        </li>
-      </ul>
+    <div class="eland-site-footer__intro">
+      <h2>GIỚI THIỆU</h2>
+      <a class="eland-site-footer__intro-link" href="./ve-eland/index.html">Về Eland</a>
+      <a class="eland-site-footer__intro-link" href="./pricing/index.html#chon-goi">Gói học</a>
+      <details class="eland-site-footer__contact">
+        <summary class="eland-site-footer__intro-link">Hỗ trợ và liên hệ</summary>
+        <ul id="lien-he">
+          <li>
+            <a href="mailto:hotro@vuihoc.vn">
+              <span class="eland-site-footer__contact-label">Email</span>
+              <span class="eland-site-footer__contact-value">hotro@vuihoc.vn</span>
+            </a>
+          </li>
+          <li>
+            <a href="tel:0987810990">
+              <span class="eland-site-footer__contact-label">Điện thoại</span>
+              <span class="eland-site-footer__contact-value">0987810990</span>
+            </a>
+          </li>
+        </ul>
+      </details>
     </div>
     <nav id="chinh-sach" class="eland-site-footer__policies" aria-label="Chính sách ELand">
       <h2>Chính sách</h2>
@@ -1343,7 +1348,8 @@
     const source = params.get('from');
     const fromGuest = Object.hasOwn(maps, sourceMap) && ['guest-profile', 'guest-map'].includes(source);
     const defaultMap = new URL('./maps/' + maps[gradeMapKeys[0]], window.location.href);
-    const initialPane = fromGuest ? 'signup' : 'welcome';
+    const requestedPane = params.get('start') === 'survey' ? questions[0] : 'welcome';
+    const initialPane = fromGuest ? 'signup' : requestedPane;
     const answersKey = 'eland:onboarding-answers-v2';
     const previousAnswersKey = 'eland:onboarding-answers-v1';
     const historyKey = 'elandOnboarding';
@@ -1462,7 +1468,12 @@
     }
 
     function storeEntry(entry, replace) {
-      history[replace ? 'replaceState' : 'pushState']({ [historyKey]: entry }, '');
+      let url;
+      if (entry.pane === 'welcome' && initialPane === questions[0]) {
+        url = new URL(window.location.href);
+        url.searchParams.delete('start');
+      }
+      history[replace ? 'replaceState' : 'pushState']({ [historyKey]: entry }, '', url);
     }
 
     function goTo(pane, replace = false) {

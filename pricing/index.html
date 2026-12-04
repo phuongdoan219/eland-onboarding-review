@@ -360,7 +360,7 @@ body[data-step="qr"] main{padding-top:30px}
 </style>
 <link rel="stylesheet" href="../site-chrome.css">
 </head>
-<body data-step="plans">
+<body id="chon-goi" data-step="plans">
 <header class="eland-site-header--pricing">
   <div class="shell head">
     <span class="official-wordmark">ELand</span>
@@ -512,7 +512,7 @@ body[data-step="qr"] main{padding-top:30px}
 </main>
 <footer class="eland-site-footer eland-site-footer--pricing">
   <div class="eland-site-footer__inner">
-    <div class="eland-site-footer__owner">
+    <div class="eland-site-footer__owner" id="ve-chung-toi">
       <img class="eland-site-footer__logo" src="../assets/4ce346ba2079b6504a12aef6.webp" alt="ELand" width="115" height="39" loading="lazy">
       <h2>Đơn vị chủ quản</h2>
       <p class="eland-site-footer__company">CÔNG TY CỔ PHẦN VH EDTECH</p>
@@ -523,22 +523,27 @@ body[data-step="qr"] main{padding-top:30px}
         <dt>Nơi cấp</dt><dd>Sở Kế hoạch và Đầu tư thành phố Hà Nội</dd>
       </dl>
     </div>
-    <div class="eland-site-footer__contact" id="lien-he">
-      <h2>Liên hệ và hỗ trợ</h2>
-      <ul>
-        <li>
-          <a href="mailto:hotro@vuihoc.vn">
-            <span class="eland-site-footer__contact-label">Email</span>
-            <span class="eland-site-footer__contact-value">hotro@vuihoc.vn</span>
-          </a>
-        </li>
-        <li>
-          <a href="tel:0987810990">
-            <span class="eland-site-footer__contact-label">Điện thoại</span>
-            <span class="eland-site-footer__contact-value">0987810990</span>
-          </a>
-        </li>
-      </ul>
+    <div class="eland-site-footer__intro">
+      <h2>GIỚI THIỆU</h2>
+      <a class="eland-site-footer__intro-link" href="../ve-eland/index.html">Về Eland</a>
+      <a class="eland-site-footer__intro-link" href="#chon-goi">Gói học</a>
+      <details class="eland-site-footer__contact">
+        <summary class="eland-site-footer__intro-link">Hỗ trợ và liên hệ</summary>
+        <ul id="lien-he">
+          <li>
+            <a href="mailto:hotro@vuihoc.vn">
+              <span class="eland-site-footer__contact-label">Email</span>
+              <span class="eland-site-footer__contact-value">hotro@vuihoc.vn</span>
+            </a>
+          </li>
+          <li>
+            <a href="tel:0987810990">
+              <span class="eland-site-footer__contact-label">Điện thoại</span>
+              <span class="eland-site-footer__contact-value">0987810990</span>
+            </a>
+          </li>
+        </ul>
+      </details>
     </div>
     <nav id="chinh-sach" class="eland-site-footer__policies" aria-label="Chính sách ELand">
       <h2>Chính sách</h2>
@@ -568,6 +573,7 @@ body[data-step="qr"] main{padding-top:30px}
     basic: {"name":"Cơ bản","term":"6 tháng","price":"329.000đ","original":"579.000đ","discount":"43,18%","details":["Có thêm thời gian ôn lại để kiến thức bớt học trước, quên sau.","Luyện nghe và dùng mẫu câu nhiều lần trong các tình huống quen thuộc.","Hướng tới khả năng vận dụng chủ động hơn, thay vì chỉ nhận biết đáp án."]},
   };
   const fragments = { plans:'#chon-goi', info:'#thong-tin', qr:'#vietqr' };
+  const footerFragments = new Set(['#ve-chung-toi', '#lien-he', '#chinh-sach']);
   const $ = selector => document.querySelector(selector);
   const panes = { plans:$('#plans'), info:$('#info'), qr:$('#qr') };
   const form = $('#buyer-form');
@@ -694,6 +700,12 @@ body[data-step="qr"] main{padding-top:30px}
   function navigate(entry, replace = false, focus = true) {
     history[replace ? 'replaceState' : 'pushState']({ checkout:entry }, '', fragments[entry.step]);
     show(entry, focus);
+  }
+
+  function restorePlans() {
+    const entry = { step:'plans' };
+    if (footerFragments.has(location.hash)) show(entry, false);
+    else navigate(entry, true, false);
   }
 
   function stopClock() {
@@ -857,7 +869,8 @@ body[data-step="qr"] main{padding-top:30px}
   $('#edit-info').addEventListener('click', () => history.back());
   window.addEventListener('popstate', event => {
     const entry = stateFor(event.state?.checkout);
-    if (location.hash === fragments[entry.step]) show(entry);
+    if (entry.step === 'plans' && footerFragments.has(location.hash)) show(entry, false);
+    else if (location.hash === fragments[entry.step]) show(entry);
     else navigate(entry, true);
   });
   // Crossing a document boundary may include a logout or a different account.
@@ -875,12 +888,12 @@ body[data-step="qr"] main{padding-top:30px}
     orders.clear();
     orderBuyer.textContent = '';
     prefillPhone();
-    navigate({ step:'plans' }, true, false);
+    restorePlans();
   });
   syncBusinessFields();
   resetAddressOptions();
   prefillPhone();
-  navigate({ step:'plans' }, true, false);
+  restorePlans();
 })();
 </script>
 </body>

@@ -198,7 +198,7 @@ body:not([data-step="plans"]) .eland-site-footer--pricing {
   border-block-start: 1px solid var(--eland-site-line);
 }
 
-.eland-site-footer__contact {
+.eland-site-footer__intro {
   box-sizing: border-box;
   justify-self: end;
   width: min(100%, 316px);
@@ -206,11 +206,70 @@ body:not([data-step="plans"]) .eland-site-footer--pricing {
   border: 1px solid var(--eland-site-lavender);
   border-radius: 18px;
   background: #f6f2fd;
-  scroll-margin-top: 20px;
 }
 
-.eland-site-footer__contact h2 {
-  margin-block-end: 4px;
+.eland-site-footer__intro h2 {
+  margin-block-end: 5px;
+  font-size: 16px;
+  letter-spacing: 0.025em;
+}
+
+.eland-site-footer__intro-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  min-height: 44px;
+  color: var(--eland-site-purple);
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.eland-site-footer__intro-link:hover {
+  text-decoration: underline;
+}
+
+.eland-site-footer__intro-link + .eland-site-footer__intro-link,
+.eland-site-footer__contact {
+  border-block-start: 1px solid var(--eland-site-line);
+}
+
+.eland-site-footer__intro-link::after {
+  flex: 0 0 6px;
+  height: 6px;
+  margin-inline-end: 3px;
+  border: solid currentColor;
+  border-width: 1px 1px 0 0;
+  content: "";
+  transform: rotate(45deg);
+}
+
+.eland-site-footer__contact summary {
+  list-style: none;
+  cursor: pointer;
+}
+
+.eland-site-footer__contact summary::-webkit-details-marker {
+  display: none;
+}
+
+.eland-site-footer__contact summary:focus-visible {
+  outline: 2px solid var(--eland-site-purple);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.eland-site-footer__contact summary::after {
+  transform: rotate(135deg);
+}
+
+.eland-site-footer__contact[open] summary::after {
+  transform: rotate(-45deg);
+}
+
+#ve-chung-toi,
+#lien-he {
+  scroll-margin-top: 20px;
 }
 
 .eland-site-footer__contact a {
@@ -337,7 +396,7 @@ body:not([data-step="plans"]) .eland-site-footer--pricing {
     gap: 23px;
   }
 
-  .eland-site-footer__contact {
+  .eland-site-footer__intro {
     width: 100%;
   }
 
