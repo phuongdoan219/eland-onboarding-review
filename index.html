@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; form-action 'none'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; form-action 'none'; base-uri 'none'">
 <title>ELand · Hành trình học tiếng Anh</title>
 <style>
   body { margin: 0; }
@@ -14,6 +14,7 @@
     min-height: 100dvh;
   }
 </style>
+<link rel="stylesheet" href="./site-chrome.css">
 </head>
 <body>
 <style>
@@ -1079,6 +1080,11 @@
 <main id="eland-onboarding-desktop-1123" aria-label="ELand">
   <header class="eland-header">
     <img class="eland-logo" src="./assets/4ce346ba2079b6504a12aef6.webp" alt="ELand" width="115" height="39">
+    <nav class="eland-site-nav eland-site-nav--welcome" aria-label="Điều hướng chính">
+      <a href="./index.html" aria-current="page">Trang chủ</a>
+      <a href="./pricing/index.html#chon-goi">Gói học</a>
+      <a href="#lien-he">Liên hệ</a>
+    </nav>
     <button type="button" class="eland-link eland-route-switch" data-route-switch hidden>Về trang đầu</button>
   </header>
 
@@ -1260,6 +1266,47 @@
     <img class="eland-map-image" src="./assets/7c1b0fa5c48bb3a31ef03a36.webp" alt="Bản đồ ELand Học viện Ánh Sao" width="1000" height="486">
   </section>
 </main>
+<footer class="eland-site-footer eland-site-footer--welcome">
+  <div class="eland-site-footer__inner">
+    <div class="eland-site-footer__owner">
+      <img class="eland-site-footer__logo" src="./assets/4ce346ba2079b6504a12aef6.webp" alt="ELand" width="115" height="39" loading="lazy">
+      <h2>Đơn vị chủ quản</h2>
+      <p class="eland-site-footer__company">CÔNG TY CỔ PHẦN VH EDTECH</p>
+      <address>Tầng 1, Toà nhà Rivera Park, số 69 Vũ Trọng Phụng, Phường Thanh Xuân Trung, Quận Thanh Xuân, Thành phố Hà Nội, Việt Nam.</address>
+      <dl class="eland-site-footer__registration">
+        <dt>Mã số thuế</dt><dd>0109906427</dd>
+        <dt>Ngày cấp</dt><dd>16/02/2022</dd>
+        <dt>Nơi cấp</dt><dd>Sở Kế hoạch và Đầu tư thành phố Hà Nội</dd>
+      </dl>
+    </div>
+    <nav class="eland-site-footer__policies" aria-label="Chính sách ELand">
+      <h2>Chính sách</h2>
+      <ul>
+        <li><a href="./chinh-sach/index.html#dieu-khoan">Điều khoản sử dụng và Điều kiện giao dịch</a></li>
+        <li><a href="./chinh-sach/index.html#bao-mat">Chính sách bảo mật dữ liệu cá nhân</a></li>
+        <li><a href="./chinh-sach/index.html#khieu-nai">Chính sách khiếu nại</a></li>
+        <li><a href="./chinh-sach/index.html#gia">Chính sách giá</a></li>
+      </ul>
+    </nav>
+    <div class="eland-site-footer__contact" id="lien-he">
+      <h2>Liên hệ và hỗ trợ</h2>
+      <ul>
+        <li>
+          <a href="mailto:hotro@vuihoc.vn">
+            <span class="eland-site-footer__contact-label">Email</span>
+            <span class="eland-site-footer__contact-value">hotro@vuihoc.vn</span>
+          </a>
+        </li>
+        <li>
+          <a href="tel:0987810990">
+            <span class="eland-site-footer__contact-label">Điện thoại</span>
+            <span class="eland-site-footer__contact-value">0987810990</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</footer>
 
 <script>
   (() => {
