@@ -80,7 +80,7 @@ body:not([data-step="plans"]) .eland-site-footer--pricing {
 .eland-site-footer__inner {
   box-sizing: border-box;
   display: grid;
-  grid-template-columns: minmax(0, 1.4fr) minmax(0, 0.9fr);
+  grid-template-columns: minmax(0, 1.4fr) minmax(225px, 0.9fr);
   align-items: start;
   gap: clamp(24px, 3vw, 46px) clamp(28px, 6vw, 88px);
   max-width: 1224px;
@@ -381,7 +381,7 @@ body:not([data-step="plans"]) .eland-site-footer--pricing {
 @media (max-width: 620px) {
   .eland-site-footer__contact ul {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: minmax(0, 1fr) max-content;
     gap: 14px;
   }
 
@@ -449,10 +449,6 @@ body:not([data-step="plans"]) .eland-site-footer--pricing {
 }
 
 @media (max-width: 360px) {
-  .eland-site-footer__contact ul {
-    grid-template-columns: minmax(0, 1fr) max-content;
-  }
-
   .eland-site-nav {
     gap: 0;
   }
@@ -463,6 +459,16 @@ body:not([data-step="plans"]) .eland-site-footer--pricing {
 }
 
 @media (max-width: 380px) {
+  .eland-site-footer__contact ul {
+    display: block;
+  }
+
+  .eland-site-footer__contact li + li {
+    padding-inline-start: 0;
+    border-block-start: 1px solid var(--eland-site-line);
+    border-inline-start: 0;
+  }
+
   #eland-onboarding-desktop-1123:has(> .eland-hero:not([hidden])) > .eland-header:has(> .eland-site-nav--welcome) {
     padding-inline: 10px 8px;
   }
