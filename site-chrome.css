@@ -428,6 +428,26 @@ body:not([data-step="plans"]) .eland-site-footer--pricing {
   }
 }
 
+@media (max-width: 440px) {
+  #eland-onboarding-desktop-1123:has(> .eland-hero:not([hidden])) > .eland-header:has(> .eland-site-nav--welcome) {
+    padding-inline: 14px;
+  }
+
+  #eland-onboarding-desktop-1123:has(> .eland-hero:not([hidden])) .eland-logo {
+    flex-shrink: 0;
+  }
+
+  .eland-site-nav--welcome {
+    gap: 4px;
+  }
+
+  .eland-site-nav--welcome a {
+    justify-content: center;
+    min-width: 44px;
+    padding-inline: 5px;
+  }
+}
+
 @media (max-width: 360px) {
   .eland-site-footer__contact ul {
     grid-template-columns: minmax(0, 1fr) max-content;
@@ -439,5 +459,15 @@ body:not([data-step="plans"]) .eland-site-footer--pricing {
 
   .eland-site-nav a {
     padding-inline: 5px;
+  }
+}
+
+@media (max-width: 380px) {
+  #eland-onboarding-desktop-1123:has(> .eland-hero:not([hidden])) > .eland-header:has(> .eland-site-nav--welcome) {
+    padding-inline: 10px 8px;
+  }
+
+  .eland-site-nav--welcome a {
+    padding-inline: 1px;
   }
 }
