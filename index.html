@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; form-action 'none'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; form-action 'none'; base-uri 'none'">
 <title>ELand · Hành trình học tiếng Anh</title>
 <style>
   body { margin: 0; }
@@ -15,6 +15,7 @@
   }
 </style>
 <link rel="stylesheet" href="./site-chrome.css">
+<link rel="stylesheet" href="./onboarding.css">
 </head>
 <body>
 <style>
@@ -480,54 +481,11 @@
     text-underline-offset: 3px;
   }
   #eland-onboarding-desktop-1123 .eland-link:hover { text-decoration: underline; }
-  #eland-onboarding-desktop-1123 .eland-header .eland-route-switch {
-    flex: 0 0 auto;
-    margin-left: auto;
-    padding-inline: 12px;
-    border-radius: 12px;
-    color: #62558a;
-    font-size: 14px;
-  }
-  #eland-onboarding-desktop-1123 .eland-header .eland-route-switch:hover { background: #f2f0ff; }
   #eland-onboarding-desktop-1123 .eland-content {
     display: grid;
     min-height: 510px;
     place-items: center;
     padding: 38px clamp(17px, 5vw, 56px);
-  }
-  #eland-onboarding-desktop-1123 .eland-survey {
-    --eland-purple: #5038bc;
-    --eland-purple-deep: #4632a1;
-    display: grid;
-    place-items: start center;
-    padding: clamp(18px, 4.8svh, 46px) clamp(16px, 5vw, 44px) 34px;
-    background: linear-gradient(180deg, #faf8ff 3%, #f1ebfc 100%);
-  }
-  #eland-onboarding-desktop-1123 .eland-survey-layout {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr);
-    width: min(100%, 548px);
-    gap: clamp(14px, 2.2svh, 22px);
-  }
-  #eland-onboarding-desktop-1123 .eland-survey-art {
-    position: relative;
-    isolation: isolate;
-    display: grid;
-    place-items: center;
-    justify-self: center;
-    width: clamp(78px, 11svh, 90px);
-  }
-  #eland-onboarding-desktop-1123 .eland-survey-art::before {
-    position: absolute;
-    z-index: -1;
-    inset: 19% -9% 0;
-    border-radius: 50%;
-    background: radial-gradient(ellipse, #eae4fa 26%, #eae4fa00 73%);
-    content: "";
-  }
-  #eland-onboarding-desktop-1123 .eland-survey-art .eland-wolf {
-    width: 100%;
-    height: auto;
   }
   #eland-onboarding-desktop-1123 .eland-panel {
     width: min(100%, 630px);
@@ -547,179 +505,6 @@
   #eland-onboarding-desktop-1123 .eland-panel .eland-muted {
     margin-top: 8px;
     color: var(--eland-muted);
-  }
-  #eland-onboarding-desktop-1123 .eland-survey .eland-panel {
-    width: 100%;
-    padding: 0;
-    border: 0;
-    background: transparent;
-    box-shadow: none;
-  }
-  #eland-onboarding-desktop-1123 .eland-survey .eland-panel h1 {
-    font-size: clamp(19px, 4.6vw, 32px);
-    text-align: center;
-    text-wrap: balance;
-  }
-  #eland-onboarding-desktop-1123 .eland-survey-top {
-    display: grid;
-    grid-template-columns: 44px minmax(0, 1fr) 44px;
-    align-items: center;
-  }
-  #eland-onboarding-desktop-1123 .eland-survey-back {
-    display: grid;
-    place-items: center;
-    width: 44px;
-    height: 44px;
-    padding: 0;
-    border: 1px solid #ded4f3;
-    border-radius: 12px;
-    background: #fff;
-    color: var(--eland-purple);
-    font-size: 22px;
-    font-weight: 800;
-    line-height: 1;
-    cursor: pointer;
-  }
-  #eland-onboarding-desktop-1123 .eland-progress {
-    display: block;
-    width: 100%;
-    height: 8px;
-    margin-top: 10px;
-    appearance: none;
-    border: 0;
-    border-radius: 999px;
-    overflow: hidden;
-    background: #eae4fa;
-  }
-  #eland-onboarding-desktop-1123 .eland-progress::-webkit-progress-bar { background: #eae4fa; }
-  #eland-onboarding-desktop-1123 .eland-progress::-webkit-progress-value {
-    border-radius: 999px;
-    background: var(--eland-purple);
-  }
-  #eland-onboarding-desktop-1123 .eland-progress::-moz-progress-bar {
-    border-radius: 999px;
-    background: var(--eland-purple);
-  }
-  #eland-onboarding-desktop-1123 .eland-answers {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr);
-    gap: clamp(8px, 1.2svh, 11px);
-    margin-top: clamp(16px, 2.4svh, 22px);
-  }
-  #eland-onboarding-desktop-1123 .eland-answer {
-    display: grid;
-    grid-template-columns: auto minmax(0, 1fr);
-    align-items: center;
-    gap: 12px;
-    min-height: clamp(50px, 7svh, 62px);
-    padding: 8px 14px;
-    border: 1px solid #d9d2ef;
-    border-radius: 14px;
-    background: #fff;
-    color: var(--eland-ink);
-    box-shadow: 0 2px 0 #e5def4;
-    font-weight: 800;
-    line-height: 1.35;
-    text-align: left;
-    cursor: pointer;
-  }
-  #eland-onboarding-desktop-1123 .eland-answer-icon {
-    display: block;
-    width: var(--eland-card-art-width, 60px);
-    aspect-ratio: 5 / 4;
-    flex: none;
-    border-radius: 10px;
-    background: #f3edff url('./assets/eland-survey-wolf-cards-v4.webp') no-repeat;
-    background-size: 400% 300%;
-    background-position: var(--eland-card-x, 0%) var(--eland-card-y, 0%);
-  }
-  #eland-onboarding-desktop-1123 .eland-answer[data-answer="1"] { --eland-card-x: 33.333333%; }
-  #eland-onboarding-desktop-1123 .eland-answer[data-answer="2"] { --eland-card-x: 66.666667%; }
-  #eland-onboarding-desktop-1123 .eland-answer[data-answer="3"] { --eland-card-x: 100%; }
-  #eland-onboarding-desktop-1123 [data-pane="survey-2"] { --eland-card-y: 50%; }
-  #eland-onboarding-desktop-1123 [data-pane="survey-3"] { --eland-card-y: 100%; }
-  @media (max-width: 359px) {
-    #eland-onboarding-desktop-1123 .eland-survey-top {
-      grid-template-columns: 44px minmax(0, 1fr);
-    }
-    #eland-onboarding-desktop-1123 .eland-survey .eland-panel h1 {
-      padding-inline: 4px 14px;
-      font-size: 17px;
-    }
-    #eland-onboarding-desktop-1123 .eland-answer { --eland-card-art-width: 55px; padding-block: 4px; }
-  }
-  @media (hover: hover) {
-    #eland-onboarding-desktop-1123 .eland-survey-back:hover,
-    #eland-onboarding-desktop-1123 .eland-answer:hover {
-      border-color: #b4a5e1;
-      background: #f5f1ff;
-    }
-  }
-  #eland-onboarding-desktop-1123 .eland-answer[aria-pressed="true"] {
-    border-color: var(--eland-purple);
-    background: #eae4fa;
-    color: var(--eland-purple-deep);
-    box-shadow: 0 0 0 1px var(--eland-purple);
-  }
-  @media (min-width: 360px) and (max-width: 519px) and (min-height: 700px) {
-    #eland-onboarding-desktop-1123 .eland-survey .eland-panel h1 { font-size: 21px; }
-    #eland-onboarding-desktop-1123 .eland-answer {
-      min-height: 68px;
-      font-size: 17px;
-    }
-    #eland-onboarding-desktop-1123 .eland-answer { --eland-card-art-width: 70px; }
-    #eland-onboarding-desktop-1123 .eland-survey-art { width: 104px; }
-  }
-  @media (min-width: 900px) {
-    #eland-onboarding-desktop-1123 .eland-survey {
-      place-items: stretch center;
-      padding: 0 32px;
-      background:
-        radial-gradient(ellipse at 12% 16%, #eee4fc 0%, transparent 54%),
-        radial-gradient(ellipse at 94% 88%, #e5d7fa 0%, transparent 50%),
-        #ede5fa;
-    }
-    #eland-onboarding-desktop-1123 .eland-survey-layout {
-      width: min(100%, 1088px);
-      align-content: start;
-      justify-items: center;
-      gap: clamp(24px, 3.7svh, 34px);
-      padding: clamp(30px, 5.9svh, 56px) 34px 42px;
-      border-inline: 1px solid #e7dff4;
-      background: linear-gradient(180deg, #fff 0%, #fdfaff 100%);
-    }
-    #eland-onboarding-desktop-1123 .eland-survey-layout > :first-child {
-      width: min(100%, 624px);
-    }
-    #eland-onboarding-desktop-1123 .eland-survey .eland-panel h1 {
-      font-size: clamp(32px, 2vw, 38px);
-    }
-    #eland-onboarding-desktop-1123 .eland-survey-top {
-      grid-template-columns: 48px minmax(0, 1fr) 48px;
-    }
-    #eland-onboarding-desktop-1123 .eland-survey-back {
-      width: 48px;
-      height: 48px;
-    }
-    #eland-onboarding-desktop-1123 .eland-progress {
-      height: 10px;
-      margin-top: 15px;
-    }
-    #eland-onboarding-desktop-1123 .eland-answers {
-      gap: 14px;
-      margin-top: 26px;
-    }
-    #eland-onboarding-desktop-1123 .eland-answer {
-      min-height: 80px;
-      gap: 19px;
-      padding: 11px 20px;
-      border-radius: 16px;
-      font-size: 20px;
-    }
-    #eland-onboarding-desktop-1123 .eland-answer { --eland-card-art-width: 80px; }
-    #eland-onboarding-desktop-1123 .eland-survey-art {
-      width: clamp(108px, 14svh, 124px);
-    }
   }
   #eland-onboarding-desktop-1123 .eland-form {
     display: grid;
@@ -1086,7 +871,30 @@
       <a href="./pricing/index.html#chon-goi">Gói học</a>
       <a href="#lien-he">Liên hệ</a>
     </nav>
-    <button type="button" class="eland-link eland-route-switch" data-route-switch hidden>Về trang đầu</button>
+
+    <div class="ob-zalo" data-zalo hidden>
+      <button type="button" class="ob-zalo-trigger" data-zalo-toggle aria-expanded="false" aria-controls="ob-zalo-panel" aria-label="Nhóm Zalo">
+        <img src="./assets/zalo.svg" alt="" width="30" height="30">
+        <span class="ob-zalo-label">Nhóm Zalo</span><span class="ob-zalo-tick" data-zalo-tick hidden aria-label="Đã mở lời mời tham gia">✓</span>
+      </button>
+      <aside class="ob-zalo-panel" id="ob-zalo-panel" data-zalo-panel aria-labelledby="ob-zalo-title" hidden>
+        <button type="button" class="ob-close" data-zalo-close aria-label="Đóng thẻ nhóm Zalo">×</button>
+        <div class="ob-zalo-group">
+          <img src="./assets/zalo-group-avatar.webp" alt="" width="52" height="52">
+          <h2 id="ob-zalo-title">ELand - Giúp Con Luyện Tiếng Anh Miễn Phí</h2>
+        </div>
+        <ul>
+          <li>Chia sẻ tài liệu tiếng Anh mới nhất</li>
+          <li>Dành riêng cho con lớp 1-9</li>
+          <li>Cùng con duy trì học mỗi ngày</li>
+        </ul>
+        <a class="ob-zalo-join" data-zalo-join target="_blank" rel="noopener noreferrer">Tham gia nhóm</a>
+      </aside>
+    </div>
+    <div class="ob-nudge" data-zalo-nudge role="status" hidden>
+      <img src="./assets/zalo.svg" width="25" height="25" alt="">
+      <span></span>
+    </div>
   </header>
 
   <section class="eland-hero" data-pane="welcome" data-motion-paused aria-labelledby="eland-desktop-welcome">
@@ -1108,9 +916,9 @@
     </div>
     <div class="eland-hero-layout">
       <div>
-        <h1 class="eland-hero-title" id="eland-desktop-welcome"><span class="eland-hero-title-lead">Chinh Phục Tiếng Anh,</span> <span class="eland-hero-title-emphasis">Tự Tin Nghe Nói</span> <span class="eland-hero-title-tail">qua từng chuyến phiêu lưu</span></h1>
+        <h1 class="eland-hero-title" id="eland-desktop-welcome"><span class="eland-hero-title-lead">Chinh Phục Tiếng Anh,</span> <span class="eland-hero-title-emphasis">Tự Tin Nghe Nói</span> <span class="eland-hero-title-tail">dành cho con lớp 1-2-3-4-5-6-7-8-9</span></h1>
         <div class="eland-hero-actions">
-          <button type="button" class="eland-button" data-show="survey-1" data-focus>Bắt đầu ngay</button>
+          <button type="button" class="eland-button" data-show="role_select" data-welcome-continue>Học thử miễn phí</button>
           <button type="button" class="eland-button eland-secondary" data-show="login">Đã có tài khoản</button>
         </div>
       </div>
@@ -1138,62 +946,78 @@
     </div>
   </section>
 
-  <div class="eland-survey" hidden>
-    <div class="eland-survey-layout">
-      <div>
-        <section data-pane="survey-1" hidden aria-labelledby="eland-desktop-q1">
-          <div class="eland-panel">
-            <div class="eland-survey-top">
-              <button type="button" class="eland-survey-back" data-back="welcome" aria-label="Quay lại màn chào"><span aria-hidden="true">←</span></button>
-              <h1 id="eland-desktop-q1">Bé đang học lớp mấy nhỉ?</h1>
-            </div>
-            <progress class="eland-progress" value="1" max="3" aria-label="Tiến độ khảo sát" aria-valuetext="Câu 1 trên 3"></progress>
-            <div class="eland-answers">
-              <button type="button" class="eland-answer" data-answer="0" aria-pressed="false" data-focus><span class="eland-answer-icon" aria-hidden="true"></span><span>Lớp 1–3</span></button>
-              <button type="button" class="eland-answer" data-answer="1" aria-pressed="false"><span class="eland-answer-icon" aria-hidden="true"></span><span>Lớp 4–5</span></button>
-              <button type="button" class="eland-answer" data-answer="2" aria-pressed="false"><span class="eland-answer-icon" aria-hidden="true"></span><span>Lớp 6–7</span></button>
-              <button type="button" class="eland-answer" data-answer="3" aria-pressed="false"><span class="eland-answer-icon" aria-hidden="true"></span><span>Lớp 8–9</span></button>
-            </div>
-          </div>
-        </section>
 
-        <section data-pane="survey-2" hidden aria-labelledby="eland-desktop-q2">
-          <div class="eland-panel">
-            <div class="eland-survey-top">
-              <button type="button" class="eland-survey-back" data-back="survey-1" aria-label="Quay lại câu 1"><span aria-hidden="true">←</span></button>
-              <h1 id="eland-desktop-q2">Bé muốn giỏi gì hơn nhỉ?</h1>
-            </div>
-            <progress class="eland-progress" value="2" max="3" aria-label="Tiến độ khảo sát" aria-valuetext="Câu 2 trên 3"></progress>
-            <div class="eland-answers">
-              <button type="button" class="eland-answer" data-answer="0" aria-pressed="false" data-focus><span class="eland-answer-icon" aria-hidden="true"></span><span>Nghe hiểu</span></button>
-              <button type="button" class="eland-answer" data-answer="1" aria-pressed="false"><span class="eland-answer-icon" aria-hidden="true"></span><span>Nói tự tin</span></button>
-              <button type="button" class="eland-answer" data-answer="2" aria-pressed="false"><span class="eland-answer-icon" aria-hidden="true"></span><span>Nhớ nhiều từ</span></button>
-              <button type="button" class="eland-answer" data-answer="3" aria-pressed="false"><span class="eland-answer-icon" aria-hidden="true"></span><span>Chuẩn bị cho bài kiểm tra</span></button>
-            </div>
-          </div>
-        </section>
+  <div class="ob-stage" hidden>
+    <section class="ob-flow ob-role" data-pane="role_select" aria-labelledby="ob-role-title" hidden>
+      <div class="ob-heading">
+        <button type="button" class="ob-back" data-back="welcome" aria-label="Quay lại màn chào">←</button>
+        <h1 id="ob-role-title">Ai đang cầm máy nè?</h1>
+      </div>
+      <button type="button" class="ob-role-card" data-role="parent">
+        <img src="./assets/role-parent.webp" alt="" width="174" height="136">
+        <span>Ba mẹ</span>
+      </button>
+      <button type="button" class="ob-role-card ob-role-child" data-role="child">
+        <img src="./assets/role-child.webp" alt="" width="174" height="136">
+        <span>Bé</span>
+      </button>
+    </section>
 
-        <section data-pane="survey-3" hidden aria-labelledby="eland-desktop-q3">
-          <div class="eland-panel">
-            <div class="eland-survey-top">
-              <button type="button" class="eland-survey-back" data-back="survey-2" aria-label="Quay lại câu 2"><span aria-hidden="true">←</span></button>
-              <h1 id="eland-desktop-q3">Bé học bao lâu mỗi ngày?</h1>
-            </div>
-            <progress class="eland-progress" value="3" max="3" aria-label="Tiến độ khảo sát" aria-valuetext="Câu 3 trên 3"></progress>
-            <div class="eland-answers">
-              <button type="button" class="eland-answer" data-answer="0" aria-pressed="false" data-focus><span class="eland-answer-icon" aria-hidden="true"></span><span>Khoảng 10 phút</span></button>
-              <button type="button" class="eland-answer" data-answer="1" aria-pressed="false"><span class="eland-answer-icon" aria-hidden="true"></span><span>Khoảng 20 phút</span></button>
-              <button type="button" class="eland-answer" data-answer="2" aria-pressed="false"><span class="eland-answer-icon" aria-hidden="true"></span><span>30 phút trở lên</span></button>
-              <button type="button" class="eland-answer" data-answer="3" aria-pressed="false"><span class="eland-answer-icon" aria-hidden="true"></span><span>Tùy ngày</span></button>
-            </div>
-          </div>
-        </section>
+    <section class="ob-parent" data-pane="parent_path" aria-labelledby="ob-parent-title" hidden>
+      <div class="ob-parent-intro">
+        <button type="button" class="ob-back" data-back="role_select" aria-label="Quay lại màn chọn vai">←</button>
+        <img src="./assets/eland-welcome-pose-07.webp" alt="" width="190" height="225">
+        <h1 id="ob-parent-title">Chào mừng ba mẹ đến với ELand!</h1>
+        <p>Con luyện nghe – nói tiếng Anh qua những chuyến phiêu lưu kì thú, với phương pháp <strong>REDS độc quyền</strong> giúp con cải thiện giao tiếp chỉ với 10 phút mỗi ngày.</p>
       </div>
-      <div class="eland-survey-art" aria-hidden="true">
-        <img class="eland-wolf" src="./assets/eland-welcome-pose-07.webp" alt="" width="760" height="900">
+      <div class="ob-parent-routes">
+        <h2 id="ob-routes-title">Chọn lộ trình phù hợp với con:</h2>
+        <div class="ob-route-grid" aria-labelledby="ob-routes-title" role="group" data-route-grid></div>
+        <p class="ob-hint">Chưa chắc? Chọn theo lớp của con, ba mẹ đổi được sau.</p>
+        <div class="ob-parent-footer">
+          <p class="ob-validation" data-route-validation role="status" hidden>Ba mẹ chọn lộ trình cho con trước nhé</p>
+          <button type="button" class="ob-pill ob-waiting" data-parent-cta>Học miễn phí ngay →</button>
+        </div>
       </div>
-    </div>
+    </section>
+
+    <section class="ob-flow ob-child-welcome" data-pane="child_welcome" aria-labelledby="ob-child-welcome-title" hidden>
+      <button type="button" class="ob-back" data-back="role_select" aria-label="Quay lại màn chọn vai">←</button>
+      <img class="ob-scene" src="./assets/child-welcome-scene.webp" alt="Sói vẫy tay trên cây cầu của Học viện Ánh Sao" width="420" height="287">
+      <h1 id="ob-child-welcome-title">Chào bé! Mình là Sói đây!</h1>
+      <p class="ob-speech">Học tiếng Anh với mình vui như chơi game! Vượt qua các vùng đất, gặp bạn mới, mở rương quà. Học xong bé sẽ hết sợ tiếng Anh và tự tin "chém" với cả lớp luôn!</p>
+      <ul class="ob-badges">
+        <li><img src="./assets/badge-map.webp" alt="" width="22" height="22"> Vượt bản đồ</li>
+        <li><img src="./assets/badge-gift.webp" alt="" width="22" height="22"> Mở quà</li>
+        <li><img src="./assets/badge-voice.webp" alt="" width="22" height="22"> Lồng tiếng nhân vật</li>
+      </ul>
+      <button type="button" class="ob-pill" data-show="survey_grade" data-child-welcome-continue>Khám phá vùng đất phù hợp →</button>
+    </section>
+
+    <section class="ob-flow ob-grade" data-pane="survey_grade" aria-labelledby="ob-grade-title" hidden>
+      <div class="ob-heading">
+        <button type="button" class="ob-back" data-back="child_welcome" aria-label="Quay lại màn chào bé">←</button>
+        <h1 id="ob-grade-title">Bé đang học lớp mấy?</h1>
+      </div>
+      <div class="ob-grade-list" data-child-routes></div>
+      <div class="ob-grade-speech">
+        <img src="./assets/eland-welcome-pose-07.webp" alt="" width="114" height="135">
+        <p class="ob-speech">Chọn lớp để mình dẫn bé tới đúng vùng đất nhé!</p>
+      </div>
+    </section>
   </div>
+
+  <dialog class="ob-detail" aria-labelledby="ob-detail-title" data-route-dialog>
+    <div class="ob-grab" aria-hidden="true"></div>
+    <form method="dialog">
+      <button type="submit" class="ob-close" aria-label="Đóng chi tiết lộ trình">×</button>
+    </form>
+    <img class="ob-detail-cover" alt="" width="524" height="120">
+    <h2 id="ob-detail-title"></h2>
+    <p class="ob-level"></p>
+    <dl class="ob-detail-list"></dl>
+    <button type="button" class="ob-pill" data-detail-choose>Chọn lộ trình này</button>
+  </dialog>
 
   <section class="eland-auth-stage" data-pane="login" hidden aria-labelledby="eland-desktop-login">
     <div class="eland-auth-layout">
@@ -1320,12 +1144,11 @@
   </div>
 </footer>
 
+<script src="./onboarding.js"></script>
 <script>
   (() => {
     const root = document.getElementById('eland-onboarding-desktop-1123');
-    const survey = root.querySelector('.eland-survey');
     const panes = new Map(Array.from(root.querySelectorAll('[data-pane]'), pane => [pane.dataset.pane, pane]));
-    const questions = ['survey-1', 'survey-2', 'survey-3'];
     const login = root.querySelector('[data-form="login"]');
     const signup = root.querySelector('[data-form="signup"]');
     const confirmation = signup.querySelector('[data-confirm]');
@@ -1335,7 +1158,6 @@
     const successDialog = root.querySelector('#eland-signup-success-dialog');
     const continueButton = successDialog.querySelector('[data-success-continue]');
     const signupBack = root.querySelector('[data-signup-back]');
-    const routeSwitch = root.querySelector('[data-route-switch]');
     // The map keys follow the four grade groups shown in question 1.
     const maps = {
       'pre-a1': '06d-map-noi-cau-20-unit.html',
@@ -1343,52 +1165,23 @@
       'pre-a2': '08-map-prea2-vuong-quoc-pha-le-20-unit.html',
       a2: '09-map-a2-thanh-pho-phieu-luu-30-unit.html'
     };
-    const gradeMapKeys = Object.keys(maps);
     const params = new URLSearchParams(window.location.search);
     const sourceMap = params.get('map');
     const source = params.get('from');
     const fromGuest = Object.hasOwn(maps, sourceMap) && ['guest-profile', 'guest-map'].includes(source);
-    const defaultMap = new URL('./maps/' + maps[gradeMapKeys[0]], window.location.href);
-    const requestedPane = params.get('start') === 'survey' ? questions[0] : 'welcome';
+    const defaultMap = new URL('./maps/' + maps['pre-a1'], window.location.href);
+    const requestedPane = params.get('start') === 'survey' ? 'role_select' : 'welcome';
     const initialPane = fromGuest ? 'signup' : requestedPane;
-    const answersKey = 'eland:onboarding-answers-v2';
-    const previousAnswersKey = 'eland:onboarding-answers-v1';
     const historyKey = 'elandOnboarding';
     const buyerPhoneKey = 'eland:preview-buyer-phone';
     let current;
     let verifiedSignupPhone = '';
-    let answers = Array(questions.length).fill(null);
+    const onboarding = createELandOnboarding(root, openMap, params);
 
-    const validChoice = value => Number.isInteger(value) && value >= 0 && value < 4;
-
-    function loadAnswers() {
-      try {
-        const stored = sessionStorage.getItem(answersKey);
-        const migrating = stored === null;
-        const saved = JSON.parse(migrating ? sessionStorage.getItem(previousAnswersKey) : stored);
-        if (!Array.isArray(saved)) return;
-        // The old first answer measured confidence, not grade.
-        answers = questions.map((_, index) =>
-          (!migrating || index > 0) && validChoice(saved[index]) ? saved[index] : null
-        );
-        if (migrating) sessionStorage.setItem(answersKey, JSON.stringify(answers));
-      } catch {
-        // Keep the in-memory choices if session storage is unavailable.
-      }
-    }
-
-    function choose(index, choice) {
-      answers[index] = choice;
-      try {
-        sessionStorage.setItem(answersKey, JSON.stringify(answers));
-      } catch {
-        // The current page can still show and change choices.
-      }
-    }
-
-    function mapUrl(flow, mapKey = fromGuest ? sourceMap : gradeMapKeys[0]) {
+    function mapUrl(flow, mapKey = fromGuest ? sourceMap : 'pre-a1') {
       const url = new URL(maps[mapKey], defaultMap);
       url.searchParams.set('flow', flow);
+      if (flow === 'parent' || flow === 'child') url.searchParams.set('first', '1');
       if (fromGuest && params.get('view') === 'overview') url.hash = 'toan-canh';
       return url;
     }
@@ -1415,10 +1208,6 @@
     }
 
     function render(entry, focus = true) {
-      if (answers[0] === null && questions.indexOf(entry.pane) > 0) {
-        entry = { ...entry, pane: questions[0] };
-        storeEntry(entry, true);
-      }
       const name = entry.pane;
       const previous = current?.pane;
       if (previous === 'login' && name !== 'login') clearPasswords(login);
@@ -1434,19 +1223,7 @@
       const pane = panes.get(showingSuccess ? 'signup' : name);
       if (successDialog.open && !showingSuccess) successDialog.close();
       for (const screen of panes.values()) screen.hidden = screen !== pane;
-      survey.hidden = !survey.contains(pane);
-
-      const index = questions.indexOf(name);
-      routeSwitch.hidden = index < 1 && (name !== 'signup' || fromGuest);
-      let selected;
-      if (index >= 0) {
-        const choice = answers[index];
-        for (const option of pane.querySelectorAll('[data-answer]')) {
-          const pressed = Number(option.dataset.answer) === choice;
-          option.setAttribute('aria-pressed', String(pressed));
-          if (pressed) selected = option;
-        }
-      }
+      onboarding.render(name);
 
       if (showingSuccess) {
         if (!successDialog.open) successDialog.showModal();
@@ -1455,7 +1232,7 @@
         const heading = pane.querySelector('h1');
         heading.tabIndex = -1;
         window.scrollTo(0, 0);
-        (selected || heading).focus({ preventScroll: true });
+        heading.focus({ preventScroll: true });
       }
     }
 
@@ -1470,7 +1247,7 @@
 
     function storeEntry(entry, replace) {
       let url;
-      if (entry.pane === 'welcome' && initialPane === questions[0]) {
+      if (entry.pane === 'welcome' && initialPane === 'role_select') {
         url = new URL(window.location.href);
         url.searchParams.delete('start');
       }
@@ -1515,26 +1292,12 @@
       window.location.assign(mapUrl(flow, mapKey).href);
     }
 
-    function advanceSurvey(index) {
-      if (answers[index] === null) return;
-      if (index === questions.length - 1) {
-        openMap('survey', gradeMapKeys[answers[0]]);
-      } else {
-        goTo(questions[index + 1]);
-      }
-    }
-
     root.addEventListener('click', event => {
       if (successDialog.open) return;
       const button = event.target.closest('button');
       if (!button) return;
-      const index = questions.indexOf(current.pane);
-      if (index >= 0 && button.hasAttribute('data-answer')) {
-        choose(index, Number(button.dataset.answer));
-        advanceSurvey(index);
-      } else if (button === routeSwitch) {
-        goTo('welcome');
-      } else if (button.dataset.back) {
+      if (onboarding.handleButton(button, goTo)) return;
+      if (button.dataset.back) {
         if (fromGuest && button === signupBack) returnToGuestSource();
         else goBack(button.dataset.back);
       } else if (button.dataset.show) {
@@ -1588,19 +1351,16 @@
     }
 
     window.addEventListener('popstate', event => {
-      loadAnswers();
       render(readEntry(event.state));
     });
     window.addEventListener('pageshow', event => {
       if (!event.persisted) return;
-      loadAnswers();
-      render(readEntry(history.state), questions.includes(current.pane));
+      render(readEntry(history.state), false);
     });
     window.addEventListener('pagehide', () => {
       clearPasswords(login);
       clearPasswords(signup);
     });
-    loadAnswers();
     const firstEntry = readEntry(history.state);
     storeEntry(firstEntry, true);
     render(firstEntry, firstEntry.pane !== 'welcome');
