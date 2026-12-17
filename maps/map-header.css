@@ -295,15 +295,6 @@ body .stage {
 }
 .account-menu .account-menu-report svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 1.7; }
 
-/* Rương điểm danh nổi góc phải dưới */
-.map-attendance-dock {
-  position: fixed; right: 18px; bottom: calc(18px + env(safe-area-inset-bottom)); z-index: 12;
-  display: block; padding: 6px 4px 2px; border-radius: 16px;
-  background: #fffcf2e6; box-shadow: 0 6px 22px #2a1c4a40;
-}
-.map-attendance-dock > .map-attendance-trigger { margin: 0; width: 72px; height: 64px; flex-basis: 72px; }
-.entry-first-visit .map-attendance-dock { display: none; }
-
 /* Chú thích khi rê chuột (chỉ máy tính) */
 @media (hover: hover) and (pointer: fine) {
   .map-header-tidy [data-tip] { position: relative; }
@@ -319,15 +310,10 @@ body .stage {
   .map-header-tidy .entry-zalo-trigger[data-tip]::after { left: auto; right: 0; transform: translateY(-4px); }
   .map-header-tidy #account-open[data-tip]:hover::after,
   .map-header-tidy .entry-zalo-trigger[data-tip]:hover::after { transform: none; }
-  .map-header-tidy .map-attendance-trigger[data-tip]::after {
-    top: auto; bottom: calc(100% + 12px); left: auto; right: 0; transform: translateY(4px);
-  }
-  .map-header-tidy .map-attendance-trigger[data-tip]:hover::after { transform: none; }
   .map-header-tidy #account-open[aria-expanded="true"]::after { display: none; }
 }
 @media (max-width: 760px) {
   .map-header-tidy .banner-start, .map-header-tidy .map-header-actions { gap: 6px; }
   .map-header-tidy .entry-save-trigger { width: 44px; min-height: 44px; padding: 0; justify-content: center; }
   .map-header-tidy .entry-save-trigger span { display: none; }
-  .map-attendance-dock { right: 12px; bottom: calc(84px + env(safe-area-inset-bottom)); }
 }

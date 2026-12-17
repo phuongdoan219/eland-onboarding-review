@@ -1,6 +1,6 @@
 // Gom thanh trên cùng của bản đồ cho gọn (PO duyệt 17/12):
-// trái: logo, Xem toàn bộ hành trình, Lưu lộ trình; phải: Gói học, Zalo (chỉ icon), Bạn nhỏ.
-// Báo sự cố nằm trong menu Bạn nhỏ. Rương Điểm danh nổi ở góc phải dưới màn hình.
+// trái: logo, Xem toàn bộ hành trình, Lưu lộ trình; phải: Điểm danh, Gói học, Zalo (chỉ icon), Bạn nhỏ.
+// Báo sự cố nằm trong menu Bạn nhỏ. Rương Điểm danh giữ trên thanh, trước Gói học.
 // Máy tính: rê chuột vào nút thì hiện chú thích ngắn bên dưới (data-tip). Điện thoại không hiện.
 (() => {
   const tips = {
@@ -34,14 +34,6 @@
         menu.hidden = true;
         document.getElementById('account-open')?.setAttribute('aria-expanded', 'false');
       });
-    }
-
-    const chest = actions.querySelector('.map-attendance-trigger');
-    if (chest) {
-      const dock = document.createElement('div');
-      dock.className = 'map-header-actions map-attendance-dock';
-      dock.append(chest);
-      document.body.append(dock);
     }
 
     for (const [selector, text] of Object.entries(tips)) {
