@@ -275,16 +275,45 @@ body .stage {
 
 /* Thanh trên gọn (map-header-tidy.js) */
 .map-header-tidy .topbar { justify-content: space-between; }
+.map-header-tidy .banner-start { gap: 12px; }
 .map-header-tidy .map-header-actions { gap: 10px; }
-.map-header-tidy .map-header-actions .entry-map-tools { display: flex; gap: 8px; margin: 0; }
+.map-header-tidy .entry-save-trigger {
+  display: inline-flex; align-items: center; gap: 7px; min-height: 42px; padding: 0 14px;
+  border: 1px solid #ded5f5; border-radius: 12px; background: #fff; color: #5038bc;
+  font: 800 14px Nunito, "Segoe UI", sans-serif; white-space: nowrap; cursor: pointer;
+}
+.map-header-tidy .entry-save-trigger svg { width: 16px; height: 16px; }
+.map-header-tidy .entry-zalo-trigger {
+  display: inline-grid; place-items: center; width: 44px; height: 44px; padding: 0;
+  border: 1px solid #dbe8ff; border-radius: 12px; background: #fff; cursor: pointer;
+}
+.map-header-tidy .entry-zalo-trigger img { border-radius: 50%; }
+.map-header-tidy .entry-zalo-label { display: none; }
 .account-menu .account-menu-report {
   display: flex; align-items: center; gap: 8px;
   min-height: 0; padding: 11px 13px; color: var(--eland-purple, #5038bc);
 }
 .account-menu .account-menu-report svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 1.7; }
+
+/* Chú thích khi rê chuột (chỉ máy tính) */
+@media (hover: hover) and (pointer: fine) {
+  .map-header-tidy [data-tip] { position: relative; }
+  .map-header-tidy [data-tip]::after {
+    content: attr(data-tip); position: absolute; z-index: 30; top: calc(100% + 8px); left: 50%;
+    transform: translate(-50%, -4px); width: max-content; max-width: 230px; padding: 7px 10px;
+    border-radius: 9px; background: #2b1f4a; color: #fff; font: 700 12px/1.35 Nunito, "Segoe UI", sans-serif;
+    text-align: center; white-space: normal; pointer-events: none; opacity: 0; transition: opacity .15s, transform .15s;
+  }
+  .map-header-tidy [data-tip]:hover::after,
+  .map-header-tidy [data-tip]:focus-visible::after { opacity: 1; transform: translate(-50%, 0); }
+  .map-header-tidy #account-open[data-tip]::after,
+  .map-header-tidy .entry-zalo-trigger[data-tip]::after { left: auto; right: 0; transform: translateY(-4px); }
+  .map-header-tidy #account-open[data-tip]:hover::after,
+  .map-header-tidy .entry-zalo-trigger[data-tip]:hover::after { transform: none; }
+  .map-header-tidy #account-open[aria-expanded="true"]::after { display: none; }
+}
 @media (max-width: 760px) {
-  .map-header-tidy .map-header-actions { gap: 6px; }
-  .map-header-tidy .map-header-actions .entry-map-tools { gap: 6px; }
-  .map-header-tidy .entry-save-trigger { width: 44px; padding: 0; }
+  .map-header-tidy .banner-start, .map-header-tidy .map-header-actions { gap: 6px; }
+  .map-header-tidy .entry-save-trigger { width: 44px; min-height: 44px; padding: 0; justify-content: center; }
   .map-header-tidy .entry-save-trigger span { display: none; }
 }
