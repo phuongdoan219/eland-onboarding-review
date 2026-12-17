@@ -106,15 +106,19 @@ table .actions { white-space: nowrap; }
 .step-button { border: 0; background: none; padding: 0; text-align: left; }
 .step-button .hint { margin-right: 6px; }
 .step-description { margin-left: 6px; }
+[data-star-step] .step-description { display: block; margin-left: 33px; }
 .step-actions { display: flex; align-items: center; gap: 7px; font-size: 12px; white-space: nowrap; }
 .step-actions button { padding: 0; border: 0; background: none; }
 .drag-handle { color: #6366f1; cursor: grab; font-size: 15px; }
-.insert { display: flex; align-items: center; gap: 8px; margin: 3px 0; }
-.insert::before,.insert::after { content: ""; height: 1px; background: #e0e7ff; flex: 1; }
-.insert button { padding: 0 4px; min-height: 22px; font-size: 12px; font-weight: 500; }
+.step-list li + li { margin-top: 8px; }
+.gift-icon { position: relative; display: inline-block; width: 13px; height: 9px; margin-right: 5px; border: 1px solid #4f46e5; border-radius: 2px; background: linear-gradient(90deg, #e0e7ff 43%, #4f46e5 43% 57%, #e0e7ff 57%); }
+.gift-icon::before { content: ""; position: absolute; width: 15px; height: 3px; left: -2px; top: -3px; border: 1px solid #4f46e5; border-radius: 2px; background: #e0e7ff; }
+.gift-icon::after { content: ""; position: absolute; width: 7px; height: 4px; left: 2px; top: -7px; border: 1px solid #4f46e5; border-radius: 5px 5px 0 0; }
 .editor-controls { display: grid; gap: 8px; padding-top: 8px; font-size: 12px; }
 .editor-controls label { display: inline-flex; align-items: center; gap: 4px; }
 .editor-controls .button { width: 100%; }
+.add-step-actions { gap: 8px; }
+.add-step-actions .button { white-space: normal; padding-inline: 8px; }
 .editor-pane { min-width: 0; padding: 16px 0 0 20px; border-left: 1px solid #f3f4f6; }
 .editor-pane.empty { display: grid; place-items: center; text-align: center; border-left-color: transparent; padding: 0; font-size: 14px; }
 .editor-pane .field input,.editor-pane .field select { min-height: 30px; padding: 4px 8px; border-radius: 4px; border-color: var(--border); }
@@ -149,10 +153,20 @@ dialog::backdrop { background: #0008; }
 .rate-input { display: flex; align-items: center; gap: 6px; }
 .rate-input input { text-align: right; }
 .rate-error { color: var(--danger); font-size: 13px; }
+.star-fields,.bag-group { margin: 0; padding: 10px 12px 12px; border: 1px solid var(--border); border-radius: 6px; min-width: 0; }
+.star-fields legend,.bag-group legend { padding: 0 5px; font-size: 14px; font-weight: 600; }
+.star-fields p { margin-top: 6px; }
+.editor-pane .field input[aria-invalid="true"] { border-color: var(--danger); background: #fef2f2; }
+.bag-items { display: grid; gap: 8px; }
+.bag-options { display: grid; grid-template-columns: repeat(auto-fit,minmax(150px,1fr)); gap: 8px; }
+.bag-choice { display: flex; align-items: center; gap: 6px; font-size: 13px; }
+.bag-choice small { display: block; font-size: 11px; }
+.bag-choice .item-thumb { width: 30px; height: 30px; flex: none; }
 #toast { position: fixed; z-index: 5; bottom: 24px; right: 24px; border: 1px solid #c7d2fe; border-radius: 8px; padding: 10px 16px; background: #eef2ff; color: #3730a3; box-shadow: 0 4px 12px #0002; font-size: 14px; }
 #preview-dialog { width: 400px; }
 .preview-head { display: flex; justify-content: space-between; gap: 8px; }
 .preview-close { align-self: start; padding: 2px 9px; font-size: 16px; }
+.preview-mode { margin: 0 auto 12px; max-width: 322px; }
 .phone { position: relative; max-width: 322px; height: min(610px,calc(100dvh - 152px)); min-height: 450px; margin: auto; overflow: hidden; border: 8px solid #17172a; border-radius: 30px; background: radial-gradient(at 45% 30%,#faecfa,#d3bce5 72%); color: #34234e; }
 .student-header,.student-card { margin: 12px; padding: 12px; background: #fff9ff; border-radius: 15px; }
 .student-header { font-size: 12px; color: #563a92; }
@@ -175,6 +189,7 @@ dialog::backdrop { background: #0008; }
 @keyframes shake { 25% { transform: rotate(8deg); } 75% { transform: rotate(-8deg); } }
 .prize-label { background: white; border: 1px solid #e6cffb; border-radius: 10px; padding: 4px 8px; font-size: 14px; }
 .preview-caption { text-align: center; margin-top: 10px; }
+#preview-dialog:has(.preview-mode) .phone { height: clamp(350px, calc(100dvh - 220px), 610px); min-height: 0; }
 @media (prefers-reduced-motion: reduce) { .shake { animation: none; } }
 @media (max-width: 1050px) {
   aside { width: 200px; flex-basis: 200px; }

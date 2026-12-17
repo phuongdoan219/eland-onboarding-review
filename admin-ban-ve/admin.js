@@ -8,14 +8,24 @@ const toast = document.querySelector('#toast');
 const itemTypes = { nguyen_lieu: 'Nguyên liệu', skin: 'Skin', tui_mu: 'Túi mù' };
 const skinTypes = ['Thường', 'Di sản', 'Chủ đề', 'Dị bản', 'Khởi đầu (quà Bài 1, code sẵn)'];
 const maps = ['Học viện Ánh Sao', 'Rừng Thì Thầm', 'Sa mạc', 'Thành phố biển', 'Mọi map'];
+const mapLabels = { 'Sa mạc': 'Sa mạc Cát Đỏ', 'Thành phố biển': 'Thành phố Trên Sóng' };
+const lessonMap = maps[0];
 const poses = {
   chao: 'Chào', cho: 'Chờ', dung: 'Đúng', sai: 'Sai', 'xong-bai': 'Xong bài', thumb: 'Ảnh tủ đồ',
 };
 const bagStages = { dong: 'Đóng', lac: 'Lắc', mo: 'Mở' };
 const rates = {
-  nguyen_lieu_1_sao: '⭐', nguyen_lieu_2_sao: '⭐⭐', nguyen_lieu_3_sao: '⭐⭐⭐',
+  nguyen_lieu_1_sao: 'Nguyên liệu ⭐',
+  nguyen_lieu_2_sao: 'Nguyên liệu ⭐⭐',
+  nguyen_lieu_3_sao: 'Nguyên liệu ⭐⭐⭐ (đồ riêng của map)',
   skin_chu_de: 'Skin chủ đề', skin_di_ban: 'Skin dị bản',
 };
+const starModes = {
+  first: { label: 'Lần đầu học', preview: 'Lần đầu', minimum: 1, defaultValue: 2 },
+  review: { label: 'Ôn lại cả bài', preview: 'Ôn lại cả bài', minimum: 0, defaultValue: 1 },
+  mistakes: { label: 'Ôn câu sai', preview: 'Ôn câu sai', minimum: 0, defaultValue: 1 },
+};
+const mistakesHint = 'Chỉ thưởng khi bước ngay trước màn này có câu được ôn.';
 const sections = [
   ['', [['🏠', 'Tổng quan', 'tong-quan']]],
   ['Nội dung', [
@@ -50,6 +60,7 @@ let previewTimer;
 let selectedStep = '';
 let draggedStep = '';
 let rewardDraft;
+let nextRewardId = 1;
 let filter = { type: '', map: '', query: '', page: 1, size: 20 };
 let currentScreen;
 
@@ -61,6 +72,9 @@ const option = (value, title, selected) =>
   `<option value="${escapeHtml(value)}"${value === selected ? ' selected' : ''}>${escapeHtml(title)}</option>`;
 const pill = (label, color = '') => `<span class="pill ${color}">${escapeHtml(label)}</span>`;
 const selectOptions = (values, selected) => values.map((value) => option(value, value, selected)).join('');
+const mapLabel = (map) => mapLabels[map] || map;
+const mapOptions = (values, selected, prefix = '') => values
+  .map((map) => option(prefix + map, mapLabel(map), selected)).join('');
 const decimal = new Intl.NumberFormat('vi-VN', { maximumFractionDigits: 2 });
 
 function notify(text = 'Bản vẽ — không lưu') {
@@ -115,7 +129,7 @@ function renderLibrary() {
     <div class="filters">
       <label>Lọc theo loại<select id="filter-type" aria-label="Lọc theo loại">${option('', 'Tất cả loại', filter.type)}
         ${Object.entries(itemTypes).map(([key, name]) => option(key, name, filter.type)).join('')}</select></label>
-      <label>Lọc theo map<select id="filter-map" aria-label="Lọc theo map">${option('', 'Tất cả map', filter.map)}${selectOptions(maps, filter.map)}</select></label>
+      <label>Lọc theo map<select id="filter-map" aria-label="Lọc theo map">${option('', 'Tất cả map', filter.map)}${mapOptions(maps, filter.map)}</select></label>
       <label class="search">Tìm kiếm<input id="filter-query" type="search" placeholder="Tìm theo tên hoặc mã…" value="${escapeHtml(filter.query)}"></label>
     </div>
     <div class="table-wrap">
@@ -169,7 +183,7 @@ function renderItemRows() {
     return `<tr><td>${thumb ? `<img class="item-thumb" src="${escapeHtml(thumb)}" alt="">` :
       '<span class="item-thumb item-placeholder" aria-label="Chưa có ảnh">—</span>'}</td>
       <td class="code">${escapeHtml(item.ma)}</td><td>${escapeHtml(item.ten || 'Chưa đặt tên')}</td>
-      <td>${itemTypes[item.loai]}</td><td>${escapeHtml(kind)}</td><td>${escapeHtml(itemMap(item))}</td>
+      <td>${itemTypes[item.loai]}</td><td>${escapeHtml(kind)}</td><td>${escapeHtml(mapLabel(itemMap(item)))}</td>
       <td>${pill(status, color)}</td><td>${usageState(item, color === 'green')}</td>
       <td class="actions"><a href="#thu-vien-item/${encodeURIComponent(item.ma)}" aria-label="Sửa ${escapeHtml(item.ma)}">Sửa</a></td></tr>`;
   }).join('') || '<tr><td colspan="9" class="muted">Không tìm thấy item.</td></tr>';
@@ -203,7 +217,7 @@ function materialFields(item) {
       ${selectField('Hạng', 'hang', [1, 2, 3].map((rank) => option(rank, '⭐'.repeat(rank), item.hang)).join(''))}
       ${selectField('Nhóm', 'nhom', selectOptions(groups, item.nhom))}
     </div>
-    ${selectField('Dùng ở', 'dung_o', selectOptions(['Mọi map', ...maps.slice(0,-1).map((map) => `Chỉ ${map}`)], item.dung_o))}
+    ${selectField('Dùng ở', 'dung_o', option('Mọi map', 'Mọi map', item.dung_o) + mapOptions(maps.slice(0,-1), item.dung_o, 'Chỉ '))}
     ${area('Mô tả icon', 'mo_ta_icon', item.mo_ta_icon)}
     ${upload('Ảnh icon', 'icon', item.anh)}
     ${item.ghi_chu_anh ? `<p class="hint">${escapeHtml(item.ghi_chu_anh)}</p>` : ''}`;
@@ -223,7 +237,7 @@ function skinFields(item) {
   const [status, color] = imageState(item);
   return `<div class="form-grid cols-3">
     ${field('Mã', 'ma', item.ma, 'readonly')}
-    ${selectField('Map', 'map', selectOptions(maps, item.map))}
+    ${selectField('Map', 'map', mapOptions(maps, item.map))}
     ${selectField('Loại skin', 'loai_skin', selectOptions(skinTypes, item.loai_skin))}
   </div>
   ${field('Tên', 'ten', item.ten, 'placeholder="Chưa đặt tên"')}
@@ -381,27 +395,25 @@ function renderEditor(mode = '') {
         <div class="editor-controls">
           <div class="spread"><label><input type="checkbox" id="select-steps">Chọn tất cả</label>
             <button type="button" class="button small tint" disabled>⧉ Sao chép đã chọn</button></div>
-          <button type="button" class="button primary" disabled>+ Thêm thành phần</button>
+          <div class="form-grid cols-2 add-step-actions">
+            <button type="button" class="button primary" disabled>+ Thêm thành phần</button>
+            <button type="button" class="button primary" id="add-reward">+ Thêm màn tặng thưởng</button>
+          </div>
           <button type="button" class="button" disabled>⎘ Dán thành phần (khay trống)</button>
         </div>
       </section><section id="editor-pane" class="editor-pane" aria-label="Chi tiết bước"></section></div>
     </section>`;
   const list = screen.querySelector('#step-list');
+  screen.querySelector('#add-reward').onclick = () => openReward();
   list.onclick = (event) => {
     const button = event.target.closest('button');
     if (!button) return;
-    if (button.hasAttribute('data-insert')) {
-      const position = Number(button.dataset.insert);
-      const previous = steps[position - 1];
-      openReward(`Thêm màn tặng thưởng`, previous ? `Sau bước ${position} · ${previous.title}` : '', 'stars');
-      return;
-    }
     const row = button.closest('[data-step]');
     if (!row) return;
     const index = steps.findIndex((step) => step.id === row.dataset.step);
     if (button.hasAttribute('data-edit')) {
       const step = steps[index];
-      if (step.reward) openReward('Sửa màn tặng thưởng', `Bước ${index + 1} · ${step.title}`, 'bag', 'tui-thuong', step.id);
+      if (step.reward) openReward(step);
       else {
         selectedStep = step.id;
         renderOrdinaryStep(step);
@@ -448,22 +460,19 @@ function renderEditor(mode = '') {
     list.querySelectorAll('input[type=checkbox]').forEach((checkbox) => { checkbox.checked = event.target.checked; });
 
   renderEmptyEditor();
-  const rewardIndex = steps.findIndex(({ reward }) => reward);
-  if (mode === 'tui-mu' && rewardIndex >= 0) {
-    openReward('Sửa màn tặng thưởng', `Bước ${rewardIndex + 1} · Túi mù thường`, 'bag', 'tui-thuong', 'reward');
-  } else if (mode === 'ngoi-sao') {
-    openReward('Thêm màn tặng thưởng', `Sau bước ${steps.length} · ${steps.at(-1).title}`, 'stars');
-  }
+  const bagStep = steps.find(({ reward, config }) => reward && (!config || config.kind === 'bag'));
+  if (mode === 'tui-mu' && bagStep) openReward(bagStep);
+  else if (mode === 'ngoi-sao') openReward();
 }
 function renderStepList() {
   const list = screen.querySelector('#step-list');
   const checked = new Set([...list.querySelectorAll('input:checked')].map((box) => box.value));
   list.innerHTML = steps.map((step, index) => `<li>
-    <div class="step${step.id === selectedStep ? ' active' : ''}" data-step="${step.id}">
+    <div class="step${step.id === selectedStep ? ' active' : ''}" data-step="${step.id}"${step.config?.kind === 'stars' ? ' data-star-step' : ''}>
       <div class="step-main"><input type="checkbox" value="${step.id}" aria-label="Chọn thành phần ${index + 1}"
         ${checked.has(step.id) ? 'checked' : ''}>
         <button class="step-button" type="button" data-edit aria-label="Sửa ${step.type} · ${step.title}">
-          <span class="hint">${index + 1}</span>${step.reward ? '<span aria-hidden="true">🎁 </span>' : ''}
+          <span class="hint">${index + 1}</span>${step.reward ? '<span class="gift-icon" aria-hidden="true"></span>' : ''}
           <strong>${step.type}</strong><span class="hint step-description">${step.title}</span>
         </button>
       </div>
@@ -475,17 +484,12 @@ function renderStepList() {
         <button type="button" class="danger" data-delete aria-label="Xóa ${step.type} · ${step.title}" ${step.reward ? '' : 'disabled'}>Xóa</button>
       </div>
     </div>
-    <div class="insert"><button type="button" class="text-button" data-insert="${index + 1}"
-      aria-label="+ Thêm màn tặng thưởng sau bước ${index + 1}">+ Thêm màn tặng thưởng</button></div>
   </li>`).join('');
 }
 function moveStep(from, to) {
   if (from === to || from < 0 || to < 0 || to >= steps.length) return;
   steps.splice(to, 0, ...steps.splice(from, 1));
   renderStepList();
-  const position = steps.findIndex(({ id }) => id === selectedStep);
-  const positionText = screen.querySelector('#reward-position');
-  if (positionText && position >= 0) positionText.textContent = `Bước ${position + 1} · ${steps[position].title}`;
 }
 function renderEmptyEditor() {
   selectedStep = '';
@@ -508,15 +512,24 @@ function renderOrdinaryStep(step) {
   pane.querySelector('#close-step').onclick = renderEmptyEditor;
 }
 
-function openReward(heading, position, kind, bag = 'tui-thuong', stepId = '') {
-  selectedStep = stepId;
-  rewardDraft = { kind, bag, stars: 2, rates: { ...defaults[bag] } };
+function openReward(step) {
+  selectedStep = step?.id || '';
+  const bag = 'tui-thuong';
+  rewardDraft = step?.config ? structuredClone(step.config) : {
+    kind: step ? 'bag' : 'stars',
+    bag,
+    map: lessonMap,
+    stars: Object.fromEntries(Object.entries(starModes).map(([key, mode]) => [key, mode.defaultValue])),
+    rates: { ...defaults[bag] },
+    items: defaultBagItems(lessonMap),
+  };
   const pane = screen.querySelector('#editor-pane');
   pane.classList.remove('empty');
   pane.innerHTML = `<form id="reward-form" class="stack">
-    <div class="spread"><div><h3>${heading}</h3><p class="hint" id="reward-position">${escapeHtml(position)}</p></div>
+    <div class="spread"><div><h3>${step ? 'Sửa' : 'Thêm'} màn tặng thưởng</h3>
+      <p class="hint">Lesson 1 · Khám phá · ${lessonMap}</p></div>
       ${pill('Có quyền biên tập','green')}</div>
-    ${selectField('Loại thưởng','loai_thuong',option('stars','Ngôi sao',kind)+option('bag','Túi mù',kind))}
+    ${selectField('Loại thưởng','loai_thuong',option('stars','Ngôi sao',rewardDraft.kind)+option('bag','Túi mù',rewardDraft.kind))}
     <div id="reward-fields" class="stack"></div>
     <div class="form-footer"><button type="button" id="cancel-reward" class="button">Hủy</button>
       <button type="button" id="show-preview" class="button tint">Xem trước</button>
@@ -534,7 +547,15 @@ function openReward(heading, position, kind, bag = 'tui-thuong', stepId = '') {
   form.querySelector('#show-preview').onclick = () => showPreview(rewardDraft);
   form.onsubmit = (event) => {
     event.preventDefault();
-    if (!form.querySelector('#save-reward').disabled) notify();
+    if (form.querySelector('#save-reward').disabled) return;
+    const config = structuredClone(rewardDraft);
+    const { first, review, mistakes } = config.stars;
+    const title = config.kind === 'stars' ? `${first} sao · ôn lại ${review} · ôn câu sai ${mistakes}` : lookup(config.bag).ten;
+    if (step) Object.assign(step, { title, config });
+    else steps.push({ id: `reward-${nextRewardId++}`, type: 'Màn tặng thưởng', title, config, reward: true });
+    if (location.hash.includes('/')) location.hash = 'bien-tap';
+    else renderEmptyEditor();
+    notify();
   };
   renderRewardFields(form);
   renderStepList();
@@ -545,13 +566,32 @@ function renderRewardFields(form) {
   const save = form.querySelector('#save-reward');
   const preview = form.querySelector('#show-preview');
   if (rewardDraft.kind === 'stars') {
-    fields.innerHTML = field('Số ngôi sao', 'so_sao', rewardDraft.stars, 'min="1" step="1" required', 'number');
+    fields.innerHTML = `<fieldset class="star-fields" aria-describedby="star-note">
+      <legend>Số ngôi sao</legend>
+      <div class="form-grid cols-3">
+        ${Object.entries(starModes).map(([key, mode]) => field(mode.label, key, rewardDraft.stars[key],
+          `min="${mode.minimum}" step="1" required aria-describedby="star-error${key === 'mistakes' ? ' mistakes-note' : ''}"`, 'number')).join('')}
+      </div>
+      <p class="hint" id="star-note">Sao không phụ thuộc đúng/sai.</p>
+      <p class="hint" id="mistakes-note">Ôn câu sai · ${mistakesHint}</p>
+      <p class="rate-error" id="star-error" role="status" hidden></p>
+    </fieldset>`;
+    const inputs = Object.keys(starModes).map((key) => form.elements[key]);
     const validateStars = () => {
-      const input = form.elements.so_sao;
-      save.disabled = preview.disabled = !input.validity.valid;
-      rewardDraft.stars = input.value;
+      const first = form.elements.first.valueAsNumber;
+      const excessive = inputs.slice(1).filter((input) => input.valueAsNumber >= first);
+      const validNumbers = inputs.every((input) => input.validity.valid);
+      const error = form.querySelector('#star-error');
+      for (const input of inputs) {
+        rewardDraft.stars[input.name] = input.validity.valid ? input.valueAsNumber : input.value;
+        input.setAttribute('aria-invalid', String(!input.validity.valid || excessive.includes(input)));
+      }
+      error.textContent = excessive.length ? 'Số sao khi ôn lại phải ít hơn lần đầu'
+        : 'Nhập số nguyên. Lần đầu ít nhất 1 sao, khi ôn có thể nhập 0.';
+      error.hidden = validNumbers && excessive.length === 0;
+      save.disabled = preview.disabled = !error.hidden;
     };
-    form.elements.so_sao.oninput = validateStars;
+    inputs.forEach((input) => { input.oninput = validateStars; });
     validateStars();
     return;
   }
@@ -559,15 +599,29 @@ function renderRewardFields(form) {
   const bags = library.filter((item) => item.loai === 'tui_mu');
   fields.innerHTML = `${selectField('Loại túi', 'loai_tui', bags.map((item) =>
     option(item.ma, item.ten.replace(/^Túi mù (.)/, (_, letter) => letter.toUpperCase()), rewardDraft.bag)).join(''))}
+    <p class="hint">Ôn lại không nhận túi</p>
     <section class="form-section"><h3>Tỉ lệ theo hạng</h3>
       <div class="table-wrap"><table class="rate-table" aria-label="Tỉ lệ theo hạng"><thead><tr><th>Hạng</th><th>Tỉ lệ</th></tr></thead>
       <tbody>${Object.entries(rates).map(([key, label]) => `<tr>
-        <td id="label-${key}">${label}</td><td><div class="rate-input">
+        <td><span id="label-${key}">${label}</span><p class="hint">${rateHint(key, rewardDraft.map)}</p></td><td><div class="rate-input">
         <input type="number" name="${key}" value="${escapeHtml(rewardDraft.rates[key])}" min="0" max="100" step="0.01"
           required aria-labelledby="label-${key}" aria-describedby="rate-error"><span>%</span></div></td></tr>`).join('')}</tbody>
       <tfoot><tr><td><strong>Tổng</strong></td><td><strong id="rate-total" aria-live="polite"></strong></td></tr></tfoot>
       </table></div><p class="rate-error" id="rate-error" role="status" hidden></p>
+      <p class="hint">Skin thường và di sản không ra từ túi mù: bé đan từ nguyên liệu hoặc đổi Ngọc Sao (theo sheet).</p>
+    </section>
+    <section class="form-section">
+      <h3>Món có thể ra</h3>
+      ${selectField('Map', 'reward_map', mapOptions(maps.slice(0, -1), rewardDraft.map))}
+      <div class="bag-items">${renderBagItems(rewardDraft)}</div>
+      <p class="rate-error" id="items-error" role="status" hidden></p>
     </section>`;
+  form.elements.reward_map.onchange = (event) => {
+    rewardDraft.map = event.target.value;
+    rewardDraft.items = defaultBagItems(rewardDraft.map);
+    renderRewardFields(form);
+    form.elements.reward_map.focus();
+  };
   form.elements.loai_tui.onchange = (event) => {
     rewardDraft.bag = event.target.value;
     rewardDraft.rates = { ...defaults[rewardDraft.bag] };
@@ -589,11 +643,70 @@ function renderRewardFields(form) {
     total.classList.toggle('danger', !valid);
     error.hidden = valid;
     error.textContent = validFields ? 'Tổng tỉ lệ phải bằng 100%.' : 'Nhập từng tỉ lệ từ 0 đến 100%, tối đa 2 chữ số thập phân.';
-    save.disabled = !valid;
+    const emptyGroups = inputs.filter((input) => input.valueAsNumber > 0 && !rewardDraft.items[input.name].length);
+    const itemsError = form.querySelector('#items-error');
+    itemsError.hidden = !emptyGroups.length;
+    itemsError.textContent = emptyGroups.map((input) => `${rates[input.name]}: chọn ít nhất một món.`).join(' ');
+    save.disabled = !valid || emptyGroups.length > 0;
     preview.disabled = false;
   };
+  for (const box of form.querySelectorAll('[data-bag-group]')) {
+    box.onchange = () => {
+      const group = box.dataset.bagGroup;
+      const selected = rewardDraft.items[group];
+      rewardDraft.items[group] = box.checked ? [...selected, box.value] : selected.filter((id) => id !== box.value);
+      validateRates();
+    };
+  }
   inputs.forEach((input) => { input.oninput = validateRates; });
   validateRates();
+}
+
+function bagItems(group, map) {
+  const rank = ['nguyen_lieu_1_sao', 'nguyen_lieu_2_sao', 'nguyen_lieu_3_sao'].indexOf(group) + 1;
+  if (rank) {
+    const materials = library.filter((item) => item.hang === rank);
+    if (rank < 3) return materials.filter((item) => itemMap(item) === 'Mọi map');
+    return materials.sort((a, b) => Number(itemMap(b) === map) - Number(itemMap(a) === map));
+  }
+  return library.filter((item) => group === 'skin_chu_de'
+    ? item.loai_skin === 'Chủ đề' && itemMap(item) === map
+    : item.loai_skin === 'Dị bản' && maps.indexOf(itemMap(item)) <= maps.indexOf(map));
+}
+
+function defaultBagItems(map) {
+  return Object.fromEntries(Object.keys(rates).map((group) => [
+    group,
+    bagItems(group, map).filter((item) => imageState(item)[1] === 'green'
+      && (item.hang !== 3 || itemMap(item) === map)).map((item) => item.ma),
+  ]));
+}
+
+function rateHint(group, map) {
+  if (group === 'skin_chu_de') return 'trúng thẳng';
+  if (group === 'skin_di_ban') return 'chỉ ra từ túi';
+  const names = bagItems(group, map).filter((item) => item.hang !== 3 || itemMap(item) === map)
+    .map((item) => item.ten).join(', ');
+  return escapeHtml(names) + (group === 'nguyen_lieu_2_sao' ? ' (Ngọc Sao 1/5 số lần)' : '');
+}
+
+function renderBagItems(draft) {
+  return Object.entries(rates).map(([group, label]) => `<fieldset class="bag-group">
+    <legend>${label}</legend>
+    <div class="bag-options">
+      ${bagItems(group, draft.map).map((item) => {
+        const incomplete = imageState(item)[1] !== 'green';
+        const otherMap = item.hang === 3 && itemMap(item) !== draft.map;
+        const source = item.tu_the?.thumb || item.anh_goc || item.anh;
+        return `<label class="bag-choice${incomplete || otherMap ? ' muted' : ''}">
+          <input type="checkbox" data-bag-group="${group}" value="${item.ma}"
+            ${draft.items[group].includes(item.ma) ? 'checked' : ''} ${incomplete ? 'disabled' : ''}>
+          ${source ? `<img class="item-thumb" src="${escapeHtml(source)}" alt="">` :
+            '<span class="item-thumb item-placeholder">—</span>'}
+          <span>${escapeHtml(item.ten || item.ma)}
+            ${incomplete ? '<small>Chưa đủ ảnh</small>' : otherMap ? `<small>${escapeHtml(mapLabel(itemMap(item)))}</small>` : ''}</span></label>`;
+      }).join('')}
+    </div></fieldset>`).join('');
 }
 
 function studentHeader(stars) {
@@ -611,15 +724,28 @@ function showPreview(draft) {
   previewDialog.onclose = () => clearTimeout(previewTimer);
   const phone = previewDialog.querySelector('.phone');
   if (draft.kind === 'stars') {
-    const stars = Number(draft.stars);
-    phone.innerHTML = `${studentHeader(stars)}<div class="student-card">
-      <img src="${wolf.tu_the.dung}" alt=""><h3>Em nhận được</h3>
-      <div class="star-award">+${stars} sao</div>
-      <button type="button" class="student-button purple">Tiếp tục</button></div>`;
-    phone.querySelector('button').onclick = () => previewDialog.close();
+    phone.insertAdjacentHTML('beforebegin', `<label class="field preview-mode">Lượt học
+      <select aria-label="Lượt học">${Object.entries(starModes).map(([key, mode]) => option(key, mode.preview, 'first')).join('')}</select>
+    </label>`);
+    const mode = previewDialog.querySelector('select');
+    const renderStars = () => {
+      const stars = Number(draft.stars[mode.value]);
+      phone.innerHTML = `${studentHeader(stars)}<div class="student-card">
+        <img src="${wolf.tu_the.dung}" alt=""><h3>Em nhận được</h3>
+        <div class="star-award" aria-live="polite">+${stars} sao</div>
+        <button type="button" class="student-button purple">Tiếp tục</button></div>`;
+      phone.querySelector('button').onclick = () => previewDialog.close();
+      previewDialog.querySelector('.preview-caption').textContent = mode.value === 'mistakes'
+        ? mistakesHint : 'Bản vẽ màn học sinh';
+    };
+    mode.onchange = renderStars;
+    renderStars();
   } else {
     const bag = lookup(draft.bag);
-    const prize = lookup(draft.bag === 'tui-vang' ? 'C06' : 'C01');
+    const eligible = Object.entries(draft.items).flatMap(([group, items]) => Number(draft.rates[group]) > 0 ? items : []);
+    const preferred = draft.bag === 'tui-vang' ? 'C06' : 'C01';
+    const prize = lookup(eligible.includes(preferred) ? preferred : eligible[0]) || lookup(preferred);
+    const prizeImage = prize.tu_the?.thumb || prize.anh;
     phone.innerHTML = `${studentHeader(30)}
       <div class="student-card"><img src="${wolf.tu_the.cho}" alt=""><h3>Phần thưởng</h3></div>
       <div class="phone-shade"><section class="student-bag" aria-label="${escapeHtml(bag.ten)}"></section></div>`;
@@ -628,9 +754,9 @@ function showPreview(draft) {
       card.innerHTML = `<h3>${escapeHtml(bag.ten)}</h3>
         <div class="bag-art ${stage === 'mo' ? 'open' : ''}">
           <img src="${bag.anh[stage]}" alt="" class="${stage === 'lac' ? 'shake' : ''}">
-          ${stage === 'mo' ? `<img class="prize-icon" src="${prize.anh}" alt="">` : ''}</div>
+          ${stage === 'mo' ? `<img class="prize-icon" src="${prizeImage}" alt="">` : ''}</div>
         ${stage === 'mo' ? `<div class="prize-label"><strong>${escapeHtml(prize.ten)}</strong>
-          <div>${'⭐'.repeat(prize.hang)}</div></div>` : ''}
+          <div>${prize.hang ? '⭐'.repeat(prize.hang) : escapeHtml(prize.loai_skin)}</div></div>` : ''}
         <button type="button" class="student-button" ${stage === 'lac' ? 'disabled' : ''}>
           ${({dong:'Mở túi',lac:'Đang mở…',mo:'Cất vào tủ đồ'})[stage]}</button>`;
       card.querySelector('button').onclick = () => {
