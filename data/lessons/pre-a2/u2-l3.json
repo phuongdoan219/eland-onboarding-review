@@ -77,7 +77,8 @@
             "text": "Diễn tả hoạt động không thực hiện thường xuyên"
           }
         ]
-      ]
+      ],
+      "skill": "vocabulary"
     },
     {
       "index": 2,
@@ -101,7 +102,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 2,
@@ -119,7 +121,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 3,
@@ -137,7 +140,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 4,
@@ -155,7 +159,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 5,
@@ -173,7 +178,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 6,
@@ -191,7 +197,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 7,
@@ -209,7 +216,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         }
       ]
     },
@@ -243,7 +251,8 @@
             "art"
           ],
           "transcript": "My favourite subject is art because I love drawing.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 2,
@@ -268,7 +277,8 @@
             "history"
           ],
           "transcript": "We learn about the past in history lessons.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 3,
@@ -296,7 +306,8 @@
             "timetable"
           ],
           "transcript": "I check my timetable to see which lessons I have today.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 4,
@@ -324,7 +335,8 @@
             "test"
           ],
           "transcript": "Our English test is next Monday, so I need to study.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 5,
@@ -351,7 +363,8 @@
             "notebook"
           ],
           "transcript": "I always bring a notebook to write down important information.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 6,
@@ -378,7 +391,8 @@
             "mark"
           ],
           "transcript": "The teacher gives us a mark for our science project.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 7,
@@ -404,7 +418,8 @@
             "student"
           ],
           "transcript": "Every student in our class wears a school uniform.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         }
       ]
     },
@@ -440,7 +455,8 @@
             "study"
           ],
           "transcript": "What subjects do you study at school?",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 2,
@@ -466,7 +482,8 @@
             "maths"
           ],
           "transcript": "My sister studies maths every Saturday morning.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 3,
@@ -496,7 +513,8 @@
             "study"
           ],
           "transcript": "Does your brother study science on Mondays?",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 4,
@@ -523,7 +541,8 @@
             "history"
           ],
           "transcript": "We don't have history on Fridays.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 5,
@@ -551,7 +570,8 @@
             "homework"
           ],
           "transcript": "I usually do my homework before dinner.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 6,
@@ -587,7 +607,8 @@
             "study"
           ],
           "transcript": "My classmates use their textbooks to study for the geography exam.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 7,
@@ -621,7 +642,8 @@
             "start"
           ],
           "transcript": "What time does your English lesson start on Tuesdays?",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         }
       ]
     }

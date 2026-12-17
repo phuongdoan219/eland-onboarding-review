@@ -154,6 +154,7 @@ body{background:#b48458}.stage{background:#b48458}.world{width:1px;height:1px;ov
 <link rel="stylesheet" href="./map-unit-adventure.css">
 <link rel="stylesheet" href="./map-entry.css">
 <link rel="stylesheet" href="./rewards.css">
+<link rel="stylesheet" href="./profile.css">
 <link rel="icon" href="../assets/f38871835347383c43292fa0.png">
 <script defer src="./map-unit-adventure.js"></script>
 </head>
@@ -162,6 +163,8 @@ body{background:#b48458}.stage{background:#b48458}.world{width:1px;height:1px;ov
 <script src="./map-actions.js"></script>
 <script src="../journey.js"></script>
 <script src="./rewards.js"></script>
+<script src="../learning-progress.js"></script>
+<script src="./profile.js"></script>
 <script src="./map-entry.js"></script>
 <svg class="icons" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
 <symbol id="star" viewBox="0 0 24 24"><path d="m12 2 2.5 6.8 7.3.3-5.7 4.6 1.9 7.1-6-4-6 4 1.9-7.1L2.2 9.1l7.3-.3Z"/></symbol>
@@ -484,10 +487,14 @@ body{background:#b48458}.stage{background:#b48458}.world{width:1px;height:1px;ov
       return '<span class="unit-lesson-status"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span>';
     };
     const rows=names.map((name,i)=>{const n=i+1,done=n<=learned,available=done||n===learned+1,status=rowStatus(n,done,available);return `<button type="button" class="unit-lesson${done?' is-complete':''}" data-lesson="${n}" aria-pressed="${n===selected}" aria-label="Bài ${n}: ${name}, ${done?'đã hoàn thành':available?'đang học':'chưa đến bài này'}" ${available?'':'disabled'} ${!done&&available?'aria-current="step"':''}><span class="unit-lesson-number">${n}</span><span class="unit-lesson-copy"><span class="unit-lesson-label">Bài ${n}</span><span class="unit-lesson-name">${name}</span></span>${status}</button>`;}).join('');
-    openDialog('unit-lessons',u.title,`UNIT ${u.id}`,`<p class="unit-lessons-intro">Hoàn thành 4 bài theo thứ tự để mở Unit tiếp theo.</p><div class="unit-lesson-list" role="group" aria-label="Chọn bài học">${rows}</div><button id="unit-lesson-action" type="button" class="primary"></button><p id="unit-lesson-feedback" role="status" aria-live="polite"></p>`);
-    const choose=n=>{selected=n;for(const row of $$('.unit-lesson'))row.setAttribute('aria-pressed',String(Number(row.dataset.lesson)===n));$('#unit-lesson-action').textContent=n<=learned?'Ôn lại':'Học tiếp';$('#unit-lesson-feedback').textContent='';};
+    openDialog('unit-lessons',u.title,`UNIT ${u.id}`,`<p class="unit-lessons-intro">Hoàn thành 4 bài theo thứ tự để mở Unit tiếp theo.</p><div class="unit-lesson-list" role="group" aria-label="Chọn bài học">${rows}</div><button id="unit-lesson-action" type="button" class="primary"></button><button id="unit-review-incorrect" type="button" class="unit-review-incorrect" hidden>Ôn câu sai</button><p id="unit-lesson-feedback" role="status" aria-live="polite"></p>`);
+    const choose=n=>{selected=n;for(const row of $$('.unit-lesson'))row.setAttribute('aria-pressed',String(Number(row.dataset.lesson)===n));$('#unit-lesson-action').textContent=n<=learned?'Ôn lại':'Học tiếp';$('#unit-review-incorrect').hidden=n>learned||!window.ELandLearning.canReview({map:mapKey,unit:u.id,lesson:n});$('#unit-lesson-feedback').textContent='';};
     choose(selected);
     for(const row of $$('.unit-lesson'))row.addEventListener('click',()=>{if(!row.disabled&&!row.hasAttribute('disabled'))choose(Number(row.dataset.lesson));});
+    $('#unit-review-incorrect').addEventListener('click',()=>{
+      const payload=state.launch(u.id);if(!payload||selected>learned)return;
+      window.dispatchEvent(new CustomEvent('wonderland:open-lesson',{cancelable:true,detail:{...payload,lessonNumber:selected,practice:'incorrect',mode:'review'}}));
+    });
     $('#unit-lesson-action').addEventListener('click',()=>{
       const payload=state.launch(u.id);if(!payload||selected>learned+1)return;
       const detail={...payload,lessonNumber:selected,lessonName:names[selected-1],mode:selected<=learned?'review':'continue'};

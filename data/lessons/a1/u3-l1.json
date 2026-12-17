@@ -366,7 +366,8 @@
           ],
           "answer": [
             0
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 2,
@@ -393,7 +394,8 @@
           ],
           "answer": [
             1
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 3,
@@ -420,7 +422,8 @@
           ],
           "answer": [
             0
-          ]
+          ],
+          "skill": "listening"
         }
       ]
     },
@@ -541,7 +544,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "vocabulary"
         },
         {
           "number": 2,
@@ -565,7 +569,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "vocabulary"
         },
         {
           "number": 3,
@@ -589,7 +594,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "vocabulary"
         },
         {
           "number": 4,
@@ -613,7 +619,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "vocabulary"
         },
         {
           "number": 5,
@@ -637,7 +644,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "vocabulary"
         }
       ]
     },
@@ -764,7 +772,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "vocabulary"
         },
         {
           "number": 2,
@@ -794,7 +803,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "vocabulary"
         },
         {
           "number": 3,
@@ -824,7 +834,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "vocabulary"
         },
         {
           "number": 4,
@@ -854,7 +865,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "vocabulary"
         },
         {
           "number": 5,
@@ -884,7 +896,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "vocabulary"
         }
       ]
     },
@@ -918,7 +931,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "vocabulary"
         },
         {
           "number": 2,
@@ -943,7 +957,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "vocabulary"
         },
         {
           "number": 3,
@@ -968,7 +983,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "vocabulary"
         },
         {
           "number": 4,
@@ -993,7 +1009,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "vocabulary"
         },
         {
           "number": 5,
@@ -1018,7 +1035,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "vocabulary"
         }
       ]
     }

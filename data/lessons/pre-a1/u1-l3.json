@@ -54,7 +54,8 @@
             "text": "I'm Noah."
           }
         ]
-      ]
+      ],
+      "skill": "vocabulary"
     },
     {
       "index": 2,
@@ -81,7 +82,8 @@
             "Hello!"
           ],
           "transcript": "Hello! I'm Ben.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 2,
@@ -102,7 +104,8 @@
             "name"
           ],
           "transcript": "My name is Lily.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 3,
@@ -121,7 +124,8 @@
             "happy."
           ],
           "transcript": "I'm happy.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 4,
@@ -141,7 +145,8 @@
             "friend."
           ],
           "transcript": "You're my friend.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 5,
@@ -161,7 +166,8 @@
             "name?"
           ],
           "transcript": "What's your name?",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         }
       ]
     },
@@ -189,7 +195,8 @@
             "I'm"
           ],
           "transcript": "I'm Ben.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 2,
@@ -209,7 +216,8 @@
             "What's"
           ],
           "transcript": "What's your name?",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 3,
@@ -230,7 +238,8 @@
             "name"
           ],
           "transcript": "My name is Lily.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 4,
@@ -250,7 +259,8 @@
             "I'm"
           ],
           "transcript": "Hello! I'm Noah.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 5,
@@ -270,7 +280,8 @@
             "I'm"
           ],
           "transcript": "Hi, I'm Ethan.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         }
       ]
     },
@@ -297,7 +308,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 2,
@@ -315,7 +327,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 3,
@@ -333,7 +346,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 4,
@@ -351,7 +365,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 5,
@@ -369,7 +384,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         }
       ]
     }

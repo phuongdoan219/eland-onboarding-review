@@ -33,7 +33,8 @@
           ],
           "answer": [
             1
-          ]
+          ],
+          "skill": "vocabulary"
         }
       ]
     },
@@ -206,7 +207,8 @@
           ],
           "answer": [
             1
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 2,
@@ -228,7 +230,8 @@
           ],
           "answer": [
             2
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 3,
@@ -250,7 +253,8 @@
           ],
           "answer": [
             1
-          ]
+          ],
+          "skill": "listening"
         }
       ]
     },
@@ -286,7 +290,8 @@
             "in",
             "September."
           ],
-          "transcript": "My birthday is in September."
+          "transcript": "My birthday is in September.",
+          "skill": "grammar"
         },
         {
           "number": 2,
@@ -303,7 +308,8 @@
             "lesson",
             "start?"
           ],
-          "transcript": "What time does your English lesson start?"
+          "transcript": "What time does your English lesson start?",
+          "skill": "grammar"
         },
         {
           "number": 3,
@@ -321,7 +327,8 @@
             "May",
             "tenth."
           ],
-          "transcript": "We have a school trip on May tenth."
+          "transcript": "We have a school trip on May tenth.",
+          "skill": "grammar"
         },
         {
           "number": 4,
@@ -338,7 +345,8 @@
             "six",
             "thirty."
           ],
-          "transcript": "My brother gets up at six thirty."
+          "transcript": "My brother gets up at six thirty.",
+          "skill": "grammar"
         },
         {
           "number": 5,
@@ -354,7 +362,8 @@
             "maths",
             "test?"
           ],
-          "transcript": "When is your next maths test?"
+          "transcript": "When is your next maths test?",
+          "skill": "grammar"
         },
         {
           "number": 6,
@@ -370,7 +379,8 @@
             "in",
             "June."
           ],
-          "transcript": "Our summer holiday starts in June."
+          "transcript": "Our summer holiday starts in June.",
+          "skill": "grammar"
         },
         {
           "number": 7,
@@ -387,7 +397,8 @@
             "December",
             "twenty-first."
           ],
-          "transcript": "The school concert is on December twenty-first."
+          "transcript": "The school concert is on December twenty-first.",
+          "skill": "grammar"
         }
       ]
     },
@@ -417,7 +428,8 @@
           ],
           "answer": [
             1
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 2,
@@ -439,7 +451,8 @@
           ],
           "answer": [
             3
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 3,
@@ -461,7 +474,8 @@
           ],
           "answer": [
             0
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 4,
@@ -483,7 +497,8 @@
           ],
           "answer": [
             2
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 5,
@@ -505,7 +520,8 @@
           ],
           "answer": [
             1
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 6,
@@ -527,7 +543,8 @@
           ],
           "answer": [
             3
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 7,
@@ -549,7 +566,8 @@
           ],
           "answer": [
             3
-          ]
+          ],
+          "skill": "grammar"
         }
       ]
     },
@@ -575,7 +593,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 2,
@@ -592,7 +611,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 3,
@@ -609,7 +629,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 4,
@@ -626,7 +647,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 5,
@@ -643,7 +665,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 6,
@@ -660,7 +683,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 7,
@@ -677,7 +701,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "grammar"
         }
       ]
     }

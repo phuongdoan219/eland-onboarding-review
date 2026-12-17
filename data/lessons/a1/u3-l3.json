@@ -77,7 +77,8 @@
             "text": "dùng để nói về những việc làm bạn nữ/bạn nam thường làm hàng ngày"
           }
         ]
-      ]
+      ],
+      "skill": "vocabulary"
     },
     {
       "index": 2,
@@ -106,7 +107,8 @@
             "wake"
           ],
           "transcript": "I wake up in the morning.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 2,
@@ -128,7 +130,8 @@
             "gets"
           ],
           "transcript": "She gets dressed every morning.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 3,
@@ -154,7 +157,8 @@
             "toothbrush"
           ],
           "transcript": "My brother uses a toothbrush to clean his teeth.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 4,
@@ -176,7 +180,8 @@
             "milk"
           ],
           "transcript": "He drinks milk for breakfast.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 5,
@@ -199,7 +204,8 @@
             "water."
           ],
           "transcript": "She washes her face with water.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 6,
@@ -222,7 +228,8 @@
             "breakfast"
           ],
           "transcript": "He eats breakfast in the morning.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 7,
@@ -246,7 +253,8 @@
             "towel"
           ],
           "transcript": "She uses a towel after her shower.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         }
       ]
     },
@@ -278,7 +286,8 @@
             "up."
           ],
           "transcript": "He wakes up.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 2,
@@ -301,7 +310,8 @@
             "dressed."
           ],
           "transcript": "She gets dressed.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 3,
@@ -327,7 +337,8 @@
             "face."
           ],
           "transcript": "He washes his face.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 4,
@@ -350,7 +361,8 @@
             "milk."
           ],
           "transcript": "She drinks milk.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 5,
@@ -373,7 +385,8 @@
             "breakfast."
           ],
           "transcript": "He eats breakfast.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         }
       ]
     },
@@ -400,7 +413,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 2,
@@ -418,7 +432,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 3,
@@ -436,7 +451,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 4,
@@ -454,7 +470,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 5,
@@ -472,7 +489,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         }
       ]
     }

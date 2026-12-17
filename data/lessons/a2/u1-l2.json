@@ -33,7 +33,8 @@
           ],
           "answer": [
             1
-          ]
+          ],
+          "skill": "vocabulary"
         }
       ]
     },
@@ -221,7 +222,8 @@
           ],
           "answer": [
             1
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 2,
@@ -243,7 +245,8 @@
           ],
           "answer": [
             0
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 3,
@@ -265,7 +268,8 @@
           ],
           "answer": [
             2
-          ]
+          ],
+          "skill": "listening"
         }
       ]
     },
@@ -305,7 +309,8 @@
             "sees",
             "us."
           ],
-          "transcript": "My neighbour always says hello when she sees us."
+          "transcript": "My neighbour always says hello when she sees us.",
+          "skill": "grammar"
         },
         {
           "number": 2,
@@ -323,7 +328,8 @@
             "the",
             "building."
           ],
-          "transcript": "The brave firefighter is running into the building."
+          "transcript": "The brave firefighter is running into the building.",
+          "skill": "grammar"
         },
         {
           "number": 3,
@@ -339,7 +345,8 @@
             "to",
             "everyone."
           ],
-          "transcript": "Anna is usually polite to everyone."
+          "transcript": "Anna is usually polite to everyone.",
+          "skill": "grammar"
         },
         {
           "number": 4,
@@ -356,7 +363,8 @@
             "every",
             "Saturday."
           ],
-          "transcript": "My teenage brother plays football every Saturday."
+          "transcript": "My teenage brother plays football every Saturday.",
+          "skill": "grammar"
         },
         {
           "number": 5,
@@ -376,7 +384,8 @@
             "right",
             "now."
           ],
-          "transcript": "My worried sister is studying for her exam right now."
+          "transcript": "My worried sister is studying for her exam right now.",
+          "skill": "grammar"
         },
         {
           "number": 6,
@@ -395,7 +404,8 @@
             "their",
             "shopping."
           ],
-          "transcript": "Jack often helps his poor neighbours with their shopping."
+          "transcript": "Jack often helps his poor neighbours with their shopping.",
+          "skill": "grammar"
         },
         {
           "number": 7,
@@ -411,7 +421,8 @@
             "sister",
             "crying?"
           ],
-          "transcript": "Why is your little sister crying?"
+          "transcript": "Why is your little sister crying?",
+          "skill": "grammar"
         }
       ]
     },
@@ -441,7 +452,8 @@
           ],
           "answer": [
             2
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 2,
@@ -463,7 +475,8 @@
           ],
           "answer": [
             0
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 3,
@@ -485,7 +498,8 @@
           ],
           "answer": [
             3
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 4,
@@ -507,7 +521,8 @@
           ],
           "answer": [
             1
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 5,
@@ -529,7 +544,8 @@
           ],
           "answer": [
             2
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 6,
@@ -551,7 +567,8 @@
           ],
           "answer": [
             0
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 7,
@@ -573,7 +590,8 @@
           ],
           "answer": [
             3
-          ]
+          ],
+          "skill": "grammar"
         }
       ]
     },
@@ -603,7 +621,8 @@
           ],
           "answer": [
             2
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 2,
@@ -625,7 +644,8 @@
           ],
           "answer": [
             0
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 3,
@@ -647,7 +667,8 @@
           ],
           "answer": [
             1
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 4,
@@ -669,7 +690,8 @@
           ],
           "answer": [
             2
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 5,
@@ -691,7 +713,8 @@
           ],
           "answer": [
             0
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 6,
@@ -713,7 +736,8 @@
           ],
           "answer": [
             1
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 7,
@@ -735,7 +759,8 @@
           ],
           "answer": [
             2
-          ]
+          ],
+          "skill": "grammar"
         }
       ]
     }

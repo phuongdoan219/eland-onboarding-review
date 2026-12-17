@@ -77,7 +77,8 @@
             "text": "Yes, S + do/does./No, S + don't/doesn't."
           }
         ]
-      ]
+      ],
+      "skill": "vocabulary"
     },
     {
       "index": 2,
@@ -92,7 +93,8 @@
           },
           "points": 1,
           "transcript": "I study maths, science and English at school.",
-          "prompt": "I study maths, science and English at school."
+          "prompt": "I study maths, science and English at school.",
+          "skill": "speaking"
         },
         {
           "number": 2,
@@ -101,7 +103,8 @@
           },
           "points": 1,
           "transcript": "My favourite subject is art because I love drawing.",
-          "prompt": "My favourite subject is art because I love drawing."
+          "prompt": "My favourite subject is art because I love drawing.",
+          "skill": "speaking"
         },
         {
           "number": 3,
@@ -110,7 +113,8 @@
           },
           "points": 1,
           "transcript": "We don't have history on Fridays.",
-          "prompt": "We don't have history on Fridays."
+          "prompt": "We don't have history on Fridays.",
+          "skill": "speaking"
         },
         {
           "number": 4,
@@ -119,7 +123,8 @@
           },
           "points": 1,
           "transcript": "What subjects does your best friend study on Mondays?",
-          "prompt": "What subjects does your best friend study on Mondays?"
+          "prompt": "What subjects does your best friend study on Mondays?",
+          "skill": "speaking"
         },
         {
           "number": 5,
@@ -128,7 +133,8 @@
           },
           "points": 1,
           "transcript": "I always check my timetable before school because I don't want to forget my textbooks.",
-          "prompt": "I always check my timetable before school because I don't want to forget my textbooks."
+          "prompt": "I always check my timetable before school because I don't want to forget my textbooks.",
+          "skill": "speaking"
         },
         {
           "number": 6,
@@ -137,7 +143,8 @@
           },
           "points": 1,
           "transcript": "My brother enjoys geography, but he doesn't like maths because he finds it difficult.",
-          "prompt": "My brother enjoys geography, but he doesn't like maths because he finds it difficult."
+          "prompt": "My brother enjoys geography, but he doesn't like maths because he finds it difficult.",
+          "skill": "speaking"
         },
         {
           "number": 7,
@@ -146,7 +153,8 @@
           },
           "points": 1,
           "transcript": "Our science teacher gives us interesting projects, and we often work together to prepare for our exams.",
-          "prompt": "Our science teacher gives us interesting projects, and we often work together to prepare for our exams."
+          "prompt": "Our science teacher gives us interesting projects, and we often work together to prepare for our exams.",
+          "skill": "speaking"
         }
       ]
     },
@@ -167,7 +175,8 @@
           },
           "points": 1,
           "transcript": "It is Monday morning. The five students are checking their timetable.",
-          "prompt": "It is Monday morning. The five students are checking their timetable."
+          "prompt": "It is Monday morning. The five students are checking their timetable.",
+          "skill": "speaking"
         },
         {
           "number": 2,
@@ -177,7 +186,8 @@
           },
           "points": 1,
           "transcript": "What subjects do we study today? Maths, science and history. And geography!",
-          "prompt": "What subjects do we study today? Maths, science and history. And geography!"
+          "prompt": "What subjects do we study today? Maths, science and history. And geography!",
+          "skill": "speaking"
         },
         {
           "number": 3,
@@ -187,7 +197,8 @@
           },
           "points": 1,
           "transcript": "Do we have art today? Yes, we do.",
-          "prompt": "Do we have art today? Yes, we do."
+          "prompt": "Do we have art today? Yes, we do.",
+          "skill": "speaking"
         },
         {
           "number": 4,
@@ -197,7 +208,8 @@
           },
           "points": 1,
           "transcript": "Lucas, what subjects do you study?",
-          "prompt": "Lucas, what subjects do you study?"
+          "prompt": "Lucas, what subjects do you study?",
+          "skill": "speaking"
         },
         {
           "number": 5,
@@ -207,7 +219,8 @@
           },
           "points": 1,
           "transcript": "I study maths, science and PE. Do you like science? Yes, I do.",
-          "prompt": "I study maths, science and PE. Do you like science? Yes, I do."
+          "prompt": "I study maths, science and PE. Do you like science? Yes, I do.",
+          "skill": "speaking"
         },
         {
           "number": 6,
@@ -217,7 +230,8 @@
           },
           "points": 1,
           "transcript": "Ryan, does he like history? No, he doesn’t. He likes PE! Everyone laughs.",
-          "prompt": "Ryan, does he like history? No, he doesn’t. He likes PE! Everyone laughs."
+          "prompt": "Ryan, does he like history? No, he doesn’t. He likes PE! Everyone laughs.",
+          "skill": "speaking"
         }
       ]
     }

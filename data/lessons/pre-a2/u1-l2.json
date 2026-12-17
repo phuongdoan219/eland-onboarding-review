@@ -33,7 +33,8 @@
           ],
           "answer": [
             1
-          ]
+          ],
+          "skill": "vocabulary"
         }
       ]
     },
@@ -221,7 +222,8 @@
           ],
           "answer": [
             1
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 2,
@@ -243,7 +245,8 @@
           ],
           "answer": [
             0
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 3,
@@ -265,7 +268,8 @@
           ],
           "answer": [
             2
-          ]
+          ],
+          "skill": "listening"
         }
       ]
     },
@@ -302,7 +306,8 @@
             "from",
             "Japan."
           ],
-          "transcript": "My new friend is from Japan."
+          "transcript": "My new friend is from Japan.",
+          "skill": "grammar"
         },
         {
           "number": 2,
@@ -317,7 +322,8 @@
             "classmates",
             "from?"
           ],
-          "transcript": "Where are your classmates from?"
+          "transcript": "Where are your classmates from?",
+          "skill": "grammar"
         },
         {
           "number": 3,
@@ -333,7 +339,8 @@
             "is",
             "French."
           ],
-          "transcript": "Anna isn't Italian. She is French."
+          "transcript": "Anna isn't Italian. She is French.",
+          "skill": "grammar"
         },
         {
           "number": 4,
@@ -350,7 +357,8 @@
             "English",
             "teacher?"
           ],
-          "transcript": "What nationality is your new English teacher?"
+          "transcript": "What nationality is your new English teacher?",
+          "skill": "grammar"
         },
         {
           "number": 5,
@@ -370,7 +378,8 @@
             "from",
             "Vietnam."
           ],
-          "transcript": "My cousins are from Korea, but I am from Vietnam."
+          "transcript": "My cousins are from Korea, but I am from Vietnam.",
+          "skill": "grammar"
         },
         {
           "number": 6,
@@ -387,7 +396,8 @@
             "from",
             "China."
           ],
-          "transcript": "I'm not from Thailand. I'm from China."
+          "transcript": "I'm not from Thailand. I'm from China.",
+          "skill": "grammar"
         },
         {
           "number": 7,
@@ -401,7 +411,8 @@
             "is",
             "he?"
           ],
-          "transcript": "What nationality is he?"
+          "transcript": "What nationality is he?",
+          "skill": "grammar"
         }
       ]
     },
@@ -439,7 +450,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 2,
@@ -469,7 +481,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 3,
@@ -499,7 +512,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 4,
@@ -529,7 +543,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 5,
@@ -559,7 +574,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 6,
@@ -589,7 +605,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 7,
@@ -619,7 +636,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "grammar"
         }
       ]
     },
@@ -645,7 +663,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 2,
@@ -662,7 +681,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 3,
@@ -679,7 +699,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 4,
@@ -696,7 +717,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 5,
@@ -713,7 +735,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 6,
@@ -730,7 +753,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 7,
@@ -747,7 +771,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "grammar"
         }
       ]
     }

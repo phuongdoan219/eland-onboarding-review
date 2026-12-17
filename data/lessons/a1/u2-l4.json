@@ -77,7 +77,8 @@
             "text": "dùng để mhận diện một người trong nhóm"
           }
         ]
-      ]
+      ],
+      "skill": "vocabulary"
     },
     {
       "index": 2,
@@ -94,7 +95,8 @@
           "points": 1.25,
           "transcript": "She is young and pretty.",
           "hint": "She is young and pretty.",
-          "prompt": "She is young and pretty."
+          "prompt": "She is young and pretty.",
+          "skill": "speaking"
         },
         {
           "number": 2,
@@ -104,7 +106,8 @@
           "points": 1.25,
           "transcript": "He has got short, curly hair.",
           "hint": "He has got short, curly hair.",
-          "prompt": "He has got short, curly hair."
+          "prompt": "He has got short, curly hair.",
+          "skill": "speaking"
         },
         {
           "number": 3,
@@ -114,7 +117,8 @@
           "points": 1.25,
           "transcript": "My brother is clever but naughty.",
           "hint": "My brother is clever but naughty.",
-          "prompt": "My brother is clever but naughty."
+          "prompt": "My brother is clever but naughty.",
+          "skill": "speaking"
         },
         {
           "number": 4,
@@ -124,7 +128,8 @@
           "points": 1.25,
           "transcript": "The girl has got straight, blond hair.",
           "hint": "The girl has got straight, blond hair.",
-          "prompt": "The girl has got straight, blond hair."
+          "prompt": "The girl has got straight, blond hair.",
+          "skill": "speaking"
         },
         {
           "number": 5,
@@ -134,7 +139,8 @@
           "points": 1.25,
           "transcript": "My grandpa has got a moustache and glasses, but he looks young.",
           "hint": "My grandpa has got a moustache and glasses, but he looks young.",
-          "prompt": "My grandpa has got a moustache and glasses, but he looks young."
+          "prompt": "My grandpa has got a moustache and glasses, but he looks young.",
+          "skill": "speaking"
         }
       ]
     },
@@ -156,7 +162,8 @@
           },
           "points": 1,
           "transcript": "Let’s take some photos! Great! This is going to be fun!",
-          "prompt": "Let’s take some photos! Great! This is going to be fun!"
+          "prompt": "Let’s take some photos! Great! This is going to be fun!",
+          "skill": "speaking"
         },
         {
           "number": 2,
@@ -166,7 +173,8 @@
           },
           "points": 1,
           "transcript": "Who’s the girl who has got long, straight hair? That’s Sophie.",
-          "prompt": "Who’s the girl who has got long, straight hair? That’s Sophie."
+          "prompt": "Who’s the girl who has got long, straight hair? That’s Sophie.",
+          "skill": "speaking"
         },
         {
           "number": 3,
@@ -176,7 +184,8 @@
           },
           "points": 1,
           "transcript": "And Chloe has got short brown hair. She has got a happy face and a lovely smile. Thank you!",
-          "prompt": "And Chloe has got short brown hair. She has got a happy face and a lovely smile. Thank you!"
+          "prompt": "And Chloe has got short brown hair. She has got a happy face and a lovely smile. Thank you!",
+          "skill": "speaking"
         },
         {
           "number": 4,
@@ -186,7 +195,8 @@
           },
           "points": 1,
           "transcript": "Oliver is tall and thin. He has got brown hair. Ben has got black hair and glasses.",
-          "prompt": "Oliver is tall and thin. He has got brown hair. Ben has got black hair and glasses."
+          "prompt": "Oliver is tall and thin. He has got brown hair. Ben has got black hair and glasses.",
+          "skill": "speaking"
         },
         {
           "number": 5,
@@ -196,7 +206,8 @@
           },
           "points": 1,
           "transcript": "I’ve got two eyes, one nose and one mouth!",
-          "prompt": "I’ve got two eyes, one nose and one mouth!"
+          "prompt": "I’ve got two eyes, one nose and one mouth!",
+          "skill": "speaking"
         }
       ]
     }

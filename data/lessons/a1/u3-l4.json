@@ -77,7 +77,8 @@
             "text": "Cô ấy tắm vào buổi sáng."
           }
         ]
-      ]
+      ],
+      "skill": "vocabulary"
     },
     {
       "index": 2,
@@ -94,7 +95,8 @@
           "points": 1.25,
           "transcript": "I wake up at six every morning.",
           "hint": "I wake up at six every morning.",
-          "prompt": "I wake up at six every morning."
+          "prompt": "I wake up at six every morning.",
+          "skill": "speaking"
         },
         {
           "number": 2,
@@ -104,7 +106,8 @@
           "points": 1.25,
           "transcript": "My sister gets up and gets dressed.",
           "hint": "My sister gets up and gets dressed.",
-          "prompt": "My sister gets up and gets dressed."
+          "prompt": "My sister gets up and gets dressed.",
+          "skill": "speaking"
         },
         {
           "number": 3,
@@ -114,7 +117,8 @@
           "points": 1.25,
           "transcript": "He washes his face with water.",
           "hint": "He washes his face with water.",
-          "prompt": "He washes his face with water."
+          "prompt": "He washes his face with water.",
+          "skill": "speaking"
         },
         {
           "number": 4,
@@ -124,7 +128,8 @@
           "points": 1.25,
           "transcript": "She eats breakfast and drinks milk.",
           "hint": "She eats breakfast and drinks milk.",
-          "prompt": "She eats breakfast and drinks milk."
+          "prompt": "She eats breakfast and drinks milk.",
+          "skill": "speaking"
         },
         {
           "number": 5,
@@ -134,7 +139,8 @@
           "points": 1,
           "transcript": "After he gets up, my brother takes a shower and puts on his clothes.",
           "hint": "After he gets up, my brother takes a shower and puts on his clothes.",
-          "prompt": "After he gets up, my brother takes a shower and puts on his clothes."
+          "prompt": "After he gets up, my brother takes a shower and puts on his clothes.",
+          "skill": "speaking"
         }
       ]
     },
@@ -156,7 +162,8 @@
           },
           "points": 1.25,
           "transcript": "Good morning! Morning, Oliver! Mason, wake up!",
-          "prompt": "Good morning! Morning, Oliver! Mason, wake up!"
+          "prompt": "Good morning! Morning, Oliver! Mason, wake up!",
+          "skill": "speaking"
         },
         {
           "number": 2,
@@ -166,7 +173,8 @@
           },
           "points": 1.25,
           "transcript": "My toothbrush and toothpaste!.",
-          "prompt": "My toothbrush and toothpaste!."
+          "prompt": "My toothbrush and toothpaste!.",
+          "skill": "speaking"
         },
         {
           "number": 3,
@@ -176,7 +184,8 @@
           },
           "points": 1.25,
           "transcript": "The shower is great! My turn!",
-          "prompt": "The shower is great! My turn!"
+          "prompt": "The shower is great! My turn!",
+          "skill": "speaking"
         },
         {
           "number": 4,
@@ -186,7 +195,8 @@
           },
           "points": 1.25,
           "transcript": "My clothes are ready. We’re almost ready!",
-          "prompt": "My clothes are ready. We’re almost ready!"
+          "prompt": "My clothes are ready. We’re almost ready!",
+          "skill": "speaking"
         },
         {
           "number": 5,
@@ -196,7 +206,8 @@
           },
           "points": 1.25,
           "transcript": "I drink milk in the morning. I drink water.",
-          "prompt": "I drink milk in the morning. I drink water."
+          "prompt": "I drink milk in the morning. I drink water.",
+          "skill": "speaking"
         }
       ]
     }

@@ -77,7 +77,8 @@
             "text": "He is Korean."
           }
         ]
-      ]
+      ],
+      "skill": "vocabulary"
     },
     {
       "index": 2,
@@ -106,7 +107,8 @@
             "Vietnam."
           ],
           "transcript": "My new friend is from Vietnam.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 2,
@@ -131,7 +133,8 @@
             "Italian,"
           ],
           "transcript": "Anna is Italian, but she lives in China.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 3,
@@ -154,7 +157,8 @@
             "France?"
           ],
           "transcript": "Is your English teacher from France?",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 4,
@@ -176,7 +180,8 @@
             "Japanese."
           ],
           "transcript": "My brother's friend is Japanese.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 5,
@@ -197,7 +202,8 @@
             "nationality"
           ],
           "transcript": "Their nationality is Korean.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 6,
@@ -220,7 +226,8 @@
             "Spanish."
           ],
           "transcript": "My cousin isn't French. She's Spanish.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 7,
@@ -246,7 +253,8 @@
             "Thailand?"
           ],
           "transcript": "Where is your sister from? Is she from Thailand?",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         }
       ]
     },
@@ -283,7 +291,8 @@
             "England,"
           ],
           "transcript": "My cousin is from England, but she lives in Vietnam.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 2,
@@ -311,7 +320,8 @@
             "friends"
           ],
           "transcript": "My two friends are from different countries.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 3,
@@ -340,7 +350,8 @@
             "France."
           ],
           "transcript": "Our teacher isn't from France. She's from Italy.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 4,
@@ -367,7 +378,8 @@
             "Korea."
           ],
           "transcript": "My best friend is from Korea.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 5,
@@ -394,7 +406,8 @@
             "students"
           ],
           "transcript": "There are many English-speaking students in our class.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 6,
@@ -419,7 +432,8 @@
             "nationality"
           ],
           "transcript": "What nationality is your new classmate?",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 7,
@@ -445,7 +459,8 @@
             "Japan,"
           ],
           "transcript": "My brother is from Japan, not Korean.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         }
       ]
     },
@@ -488,7 +503,8 @@
             "English."
           ],
           "transcript": "My name is Lucy, and I'm from England. I'm English.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 2,
@@ -525,7 +541,8 @@
             "Chinese."
           ],
           "transcript": "Anna isn't from Korea. She's from China, and she's Chinese.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 3,
@@ -561,7 +578,8 @@
             "friend?"
           ],
           "transcript": "What nationality is your new friend? – She's Chinese.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 4,
@@ -601,7 +619,8 @@
             "but"
           ],
           "transcript": "My parents are from Spain, but my sister and I live in France.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 5,
@@ -639,7 +658,8 @@
             "French"
           ],
           "transcript": "Is your new English teacher French ? – No, he's Italian.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 6,
@@ -683,7 +703,8 @@
             "Japanese."
           ],
           "transcript": "We have two new students. One is Thai, and the other is Japanese.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 7,
@@ -727,7 +748,8 @@
             "nationality"
           ],
           "transcript": "Where are you from, and what's your nationality ? – I'm from Vietnam.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         }
       ]
     }

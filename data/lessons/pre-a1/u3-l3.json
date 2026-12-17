@@ -77,7 +77,8 @@
             "text": "Nó có màu xám."
           }
         ]
-      ]
+      ],
+      "skill": "vocabulary"
     },
     {
       "index": 2,
@@ -103,7 +104,8 @@
             "purple"
           ],
           "transcript": "It's purple .",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 2,
@@ -125,7 +127,8 @@
             "brown"
           ],
           "transcript": "My bag is brown .",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 3,
@@ -146,7 +149,8 @@
             "small"
           ],
           "transcript": "It's a small ball.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 4,
@@ -168,7 +172,8 @@
             "short"
           ],
           "transcript": "The pencil is short .",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 5,
@@ -190,7 +195,8 @@
             "dirty"
           ],
           "transcript": "My shirt is dirty .",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 6,
@@ -211,7 +217,8 @@
             "new"
           ],
           "transcript": "It's a new toy.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 7,
@@ -233,7 +240,8 @@
             "beautiful"
           ],
           "transcript": "The flower is beautiful .",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         }
       ]
     },
@@ -268,7 +276,8 @@
             "red"
           ],
           "transcript": "It's big and red .",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 2,
@@ -296,7 +305,8 @@
             "bag"
           ],
           "transcript": "It's a small blue bag .",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 3,
@@ -323,7 +333,8 @@
             "brown"
           ],
           "transcript": "It's old and brown .",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 4,
@@ -351,7 +362,8 @@
             "shirt"
           ],
           "transcript": "It's a clean white shirt .",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 5,
@@ -377,7 +389,8 @@
             "yellow"
           ],
           "transcript": "It's long and yellow .",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 6,
@@ -404,7 +417,8 @@
             "shoe"
           ],
           "transcript": "It's a dirty grey shoe .",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 7,
@@ -430,7 +444,8 @@
             "pink"
           ],
           "transcript": "It's beautiful and pink .",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         }
       ]
     },
@@ -457,7 +472,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 2,
@@ -476,7 +492,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 3,
@@ -494,7 +511,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 4,
@@ -512,7 +530,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 5,
@@ -530,7 +549,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 6,
@@ -548,7 +568,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 7,
@@ -566,7 +587,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         }
       ]
     }

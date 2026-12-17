@@ -33,7 +33,8 @@
           ],
           "answer": [
             1
-          ]
+          ],
+          "skill": "vocabulary"
         }
       ]
     },
@@ -406,7 +407,8 @@
           ],
           "answer": [
             1
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 2,
@@ -428,7 +430,8 @@
           ],
           "answer": [
             2
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 3,
@@ -450,7 +453,8 @@
           ],
           "answer": [
             0
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 4,
@@ -472,7 +476,8 @@
           ],
           "answer": [
             3
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 5,
@@ -494,7 +499,8 @@
           ],
           "answer": [
             1
-          ]
+          ],
+          "skill": "listening"
         }
       ]
     },
@@ -529,7 +535,8 @@
             "is",
             "pretty."
           ],
-          "transcript": "She is pretty."
+          "transcript": "She is pretty.",
+          "skill": "grammar"
         },
         {
           "number": 2,
@@ -543,7 +550,8 @@
             "got",
             "glasses."
           ],
-          "transcript": "She has got glasses."
+          "transcript": "She has got glasses.",
+          "skill": "grammar"
         },
         {
           "number": 3,
@@ -557,7 +565,8 @@
             "is",
             "clever."
           ],
-          "transcript": "The boy is clever."
+          "transcript": "The boy is clever.",
+          "skill": "grammar"
         },
         {
           "number": 4,
@@ -573,7 +582,8 @@
             "blond",
             "hair."
           ],
-          "transcript": "The girl has got blond hair."
+          "transcript": "The girl has got blond hair.",
+          "skill": "grammar"
         },
         {
           "number": 5,
@@ -592,7 +602,8 @@
             "curly",
             "hair."
           ],
-          "transcript": "She is the girl who has got curly hair."
+          "transcript": "She is the girl who has got curly hair.",
+          "skill": "grammar"
         }
       ]
     },
@@ -618,7 +629,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 2,
@@ -635,7 +647,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 3,
@@ -652,7 +665,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 4,
@@ -669,7 +683,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 5,
@@ -686,7 +701,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "grammar"
         }
       ]
     }

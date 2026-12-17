@@ -77,7 +77,8 @@
             "text": "She is Chinese."
           }
         ]
-      ]
+      ],
+      "skill": "vocabulary"
     },
     {
       "index": 2,
@@ -92,7 +93,8 @@
           },
           "points": 1,
           "transcript": "I'm from Vietnam. I'm Vietnamese.",
-          "prompt": "I'm from Vietnam. I'm Vietnamese."
+          "prompt": "I'm from Vietnam. I'm Vietnamese.",
+          "skill": "speaking"
         },
         {
           "number": 2,
@@ -101,7 +103,8 @@
           },
           "points": 1,
           "transcript": "My best friend is from Japan. She's Japanese.",
-          "prompt": "My best friend is from Japan. She's Japanese."
+          "prompt": "My best friend is from Japan. She's Japanese.",
+          "skill": "speaking"
         },
         {
           "number": 3,
@@ -110,7 +113,8 @@
           },
           "points": 1,
           "transcript": "He isn't Chinese. He's Korean.",
-          "prompt": "He isn't Chinese. He's Korean."
+          "prompt": "He isn't Chinese. He's Korean.",
+          "skill": "speaking"
         },
         {
           "number": 4,
@@ -119,7 +123,8 @@
           },
           "points": 1,
           "transcript": "Where are you from? I'm from Thailand.",
-          "prompt": "Where are you from? I'm from Thailand."
+          "prompt": "Where are you from? I'm from Thailand.",
+          "skill": "speaking"
         },
         {
           "number": 5,
@@ -128,7 +133,8 @@
           },
           "points": 1,
           "transcript": "My sister is from France, but she lives in England now.",
-          "prompt": "My sister is from France, but she lives in England now."
+          "prompt": "My sister is from France, but she lives in England now.",
+          "skill": "speaking"
         },
         {
           "number": 6,
@@ -137,7 +143,8 @@
           },
           "points": 1,
           "transcript": "What nationality is your new classmate? She's Italian, but she's living in Spain.",
-          "prompt": "What nationality is your new classmate? She's Italian, but she's living in Spain."
+          "prompt": "What nationality is your new classmate? She's Italian, but she's living in Spain.",
+          "skill": "speaking"
         },
         {
           "number": 7,
@@ -146,7 +153,8 @@
           },
           "points": 1,
           "transcript": "Our class has students from different countries. Some are Vietnamese, and others are Japanese or Korean.",
-          "prompt": "Our class has students from different countries. Some are Vietnamese, and others are Japanese or Korean."
+          "prompt": "Our class has students from different countries. Some are Vietnamese, and others are Japanese or Korean.",
+          "skill": "speaking"
         }
       ]
     },
@@ -167,7 +175,8 @@
           },
           "points": 1,
           "transcript": "Today is International Day at school. The classroom is full of flags.",
-          "prompt": "Today is International Day at school. The classroom is full of flags."
+          "prompt": "Today is International Day at school. The classroom is full of flags.",
+          "skill": "speaking"
         },
         {
           "number": 2,
@@ -177,7 +186,8 @@
           },
           "points": 1,
           "transcript": "Wow! There are so many countries! Look! Vietnam, Thailand and Japan.",
-          "prompt": "Wow! There are so many countries! Look! Vietnam, Thailand and Japan."
+          "prompt": "Wow! There are so many countries! Look! Vietnam, Thailand and Japan.",
+          "skill": "speaking"
         },
         {
           "number": 3,
@@ -187,7 +197,8 @@
           },
           "points": 1,
           "transcript": "And I can see China and Korea too!",
-          "prompt": "And I can see China and Korea too!"
+          "prompt": "And I can see China and Korea too!",
+          "skill": "speaking"
         },
         {
           "number": 4,
@@ -197,7 +208,8 @@
           },
           "points": 1,
           "transcript": "The friends are playing a country and nationality game. Japan — Japanese. China — Chinese.",
-          "prompt": "The friends are playing a country and nationality game. Japan — Japanese. China — Chinese."
+          "prompt": "The friends are playing a country and nationality game. Japan — Japanese. China — Chinese.",
+          "skill": "speaking"
         },
         {
           "number": 5,
@@ -207,7 +219,8 @@
           },
           "points": 1,
           "transcript": "Korea — Korean. Thailand — Thai. Vietnam — Vietnamese! Great! What about the next cards?",
-          "prompt": "Korea — Korean. Thailand — Thai. Vietnam — Vietnamese! Great! What about the next cards?"
+          "prompt": "Korea — Korean. Thailand — Thai. Vietnam — Vietnamese! Great! What about the next cards?",
+          "skill": "speaking"
         }
       ]
     }

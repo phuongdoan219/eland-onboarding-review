@@ -77,7 +77,8 @@
             "text": "dùng để nói ai có gì hoặc gia đình có ai"
           }
         ]
-      ]
+      ],
+      "skill": "vocabulary"
     },
     {
       "index": 2,
@@ -102,7 +103,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 2,
@@ -120,7 +122,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 3,
@@ -138,7 +141,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 4,
@@ -156,7 +160,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 5,
@@ -174,7 +179,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         }
       ]
     },
@@ -201,7 +207,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 2,
@@ -219,7 +226,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 3,
@@ -237,7 +245,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 4,
@@ -255,7 +264,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 5,
@@ -273,7 +283,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         }
       ]
     },
@@ -306,7 +317,8 @@
             "is"
           ],
           "transcript": "This is my aunt Anna.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 2,
@@ -331,7 +343,8 @@
             "has"
           ],
           "transcript": "He has got a brown beard.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 3,
@@ -353,7 +366,8 @@
             "aunt’s"
           ],
           "transcript": "Is he your aunt’s son?",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 4,
@@ -376,7 +390,8 @@
             "is"
           ],
           "transcript": "She is my cousin.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 5,
@@ -399,7 +414,8 @@
             "granddaughter."
           ],
           "transcript": "Leo is Grandma and Grandpa’s granddaughter.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         }
       ]
     }

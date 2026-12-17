@@ -311,7 +311,8 @@
           ],
           "answer": [
             2
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 2,
@@ -333,7 +334,8 @@
           ],
           "answer": [
             2
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 3,
@@ -355,7 +357,8 @@
           ],
           "answer": [
             0
-          ]
+          ],
+          "skill": "listening"
         }
       ]
     },
@@ -472,7 +475,8 @@
           ],
           "answer": [
             1
-          ]
+          ],
+          "skill": "vocabulary"
         },
         {
           "number": 2,
@@ -492,7 +496,8 @@
           ],
           "answer": [
             0
-          ]
+          ],
+          "skill": "vocabulary"
         },
         {
           "number": 3,
@@ -512,7 +517,8 @@
           ],
           "answer": [
             1
-          ]
+          ],
+          "skill": "vocabulary"
         },
         {
           "number": 4,
@@ -532,7 +538,8 @@
           ],
           "answer": [
             0
-          ]
+          ],
+          "skill": "vocabulary"
         },
         {
           "number": 5,
@@ -552,7 +559,8 @@
           ],
           "answer": [
             1
-          ]
+          ],
+          "skill": "vocabulary"
         }
       ]
     },
@@ -675,7 +683,8 @@
           ],
           "answer": [
             1
-          ]
+          ],
+          "skill": "vocabulary"
         },
         {
           "number": 2,
@@ -701,7 +710,8 @@
           ],
           "answer": [
             3
-          ]
+          ],
+          "skill": "vocabulary"
         },
         {
           "number": 3,
@@ -727,7 +737,8 @@
           ],
           "answer": [
             0
-          ]
+          ],
+          "skill": "vocabulary"
         },
         {
           "number": 4,
@@ -753,7 +764,8 @@
           ],
           "answer": [
             2
-          ]
+          ],
+          "skill": "vocabulary"
         },
         {
           "number": 5,
@@ -779,7 +791,8 @@
           ],
           "answer": [
             1
-          ]
+          ],
+          "skill": "vocabulary"
         }
       ]
     },
@@ -810,7 +823,8 @@
           ],
           "answer": [
             1
-          ]
+          ],
+          "skill": "vocabulary"
         },
         {
           "number": 2,
@@ -832,7 +846,8 @@
           ],
           "answer": [
             3
-          ]
+          ],
+          "skill": "vocabulary"
         },
         {
           "number": 3,
@@ -854,7 +869,8 @@
           ],
           "answer": [
             0
-          ]
+          ],
+          "skill": "vocabulary"
         },
         {
           "number": 4,
@@ -876,7 +892,8 @@
           ],
           "answer": [
             2
-          ]
+          ],
+          "skill": "vocabulary"
         },
         {
           "number": 5,
@@ -898,7 +915,8 @@
           ],
           "answer": [
             2
-          ]
+          ],
+          "skill": "vocabulary"
         },
         {
           "number": 6,
@@ -920,7 +938,8 @@
           ],
           "answer": [
             2
-          ]
+          ],
+          "skill": "vocabulary"
         },
         {
           "number": 7,
@@ -942,7 +961,8 @@
           ],
           "answer": [
             0
-          ]
+          ],
+          "skill": "vocabulary"
         }
       ]
     }

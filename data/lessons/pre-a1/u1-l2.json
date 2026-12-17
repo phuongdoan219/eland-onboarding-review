@@ -39,7 +39,8 @@
           ],
           "answer": [
             0
-          ]
+          ],
+          "skill": "vocabulary"
         },
         {
           "number": 2,
@@ -61,7 +62,8 @@
           ],
           "answer": [
             2
-          ]
+          ],
+          "skill": "vocabulary"
         },
         {
           "number": 3,
@@ -83,7 +85,8 @@
           ],
           "answer": [
             1
-          ]
+          ],
+          "skill": "vocabulary"
         },
         {
           "number": 4,
@@ -105,7 +108,8 @@
           ],
           "answer": [
             3
-          ]
+          ],
+          "skill": "vocabulary"
         },
         {
           "number": 5,
@@ -127,7 +131,8 @@
           ],
           "answer": [
             2
-          ]
+          ],
+          "skill": "vocabulary"
         }
       ]
     },
@@ -455,7 +460,8 @@
           ],
           "answer": [
             1
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 2,
@@ -482,7 +488,8 @@
           ],
           "answer": [
             2
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 3,
@@ -509,7 +516,8 @@
           ],
           "answer": [
             0
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 4,
@@ -536,7 +544,8 @@
           ],
           "answer": [
             3
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 5,
@@ -563,7 +572,8 @@
           ],
           "answer": [
             1
-          ]
+          ],
+          "skill": "listening"
         }
       ]
     },
@@ -597,7 +607,8 @@
             "Hello,",
             "Bob!"
           ],
-          "transcript": "Hello, Bob!"
+          "transcript": "Hello, Bob!",
+          "skill": "grammar"
         },
         {
           "number": 2,
@@ -609,7 +620,8 @@
             "I'm",
             "Ben."
           ],
-          "transcript": "I'm Ben."
+          "transcript": "I'm Ben.",
+          "skill": "grammar"
         },
         {
           "number": 3,
@@ -622,7 +634,8 @@
             "your",
             "name?"
           ],
-          "transcript": "What's your name?"
+          "transcript": "What's your name?",
+          "skill": "grammar"
         },
         {
           "number": 4,
@@ -636,7 +649,8 @@
             "is",
             "Lily."
           ],
-          "transcript": "My name is Lily."
+          "transcript": "My name is Lily.",
+          "skill": "grammar"
         },
         {
           "number": 5,
@@ -649,7 +663,8 @@
             "I'm",
             "Emma."
           ],
-          "transcript": "Hello, I'm Emma."
+          "transcript": "Hello, I'm Emma.",
+          "skill": "grammar"
         }
       ]
     },
@@ -675,7 +690,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 2,
@@ -692,7 +708,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 3,
@@ -709,7 +726,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 4,
@@ -726,7 +744,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 5,
@@ -743,7 +762,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "grammar"
         }
       ]
     }

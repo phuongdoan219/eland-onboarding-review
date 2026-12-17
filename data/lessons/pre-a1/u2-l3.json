@@ -54,7 +54,8 @@
             "text": "I'm seven years old."
           }
         ]
-      ]
+      ],
+      "skill": "vocabulary"
     },
     {
       "index": 2,
@@ -83,7 +84,8 @@
             "eight"
           ],
           "transcript": "I am eight years old.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 2,
@@ -105,7 +107,8 @@
             "thirteen"
           ],
           "transcript": "Are you thirteen years old?",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 3,
@@ -127,7 +130,8 @@
             "fifteen"
           ],
           "transcript": "Ben is fifteen years old.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 4,
@@ -149,7 +153,8 @@
             "seventeen."
           ],
           "transcript": "I'm not sixteen. I'm seventeen.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 5,
@@ -172,7 +177,8 @@
             "nineteen"
           ],
           "transcript": "My brother is nineteen years old.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         }
       ]
     },
@@ -207,7 +213,8 @@
             "seven"
           ],
           "transcript": "Hello! My name is Ben. I'm seven years old.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 2,
@@ -229,7 +236,8 @@
             "ten"
           ],
           "transcript": "Look! I have ten balloons.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 3,
@@ -253,7 +261,8 @@
             "eight"
           ],
           "transcript": "How old are you? I'm eight .",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 4,
@@ -278,7 +287,8 @@
             "twelve"
           ],
           "transcript": "There are twelve number cards on the table.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 5,
@@ -303,7 +313,8 @@
             "fourteen"
           ],
           "transcript": "Are you fourteen years old? Yes, I am.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         }
       ]
     },
@@ -330,7 +341,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 2,
@@ -348,7 +360,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 3,
@@ -366,7 +379,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 4,
@@ -384,7 +398,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 5,
@@ -402,7 +417,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         }
       ]
     }

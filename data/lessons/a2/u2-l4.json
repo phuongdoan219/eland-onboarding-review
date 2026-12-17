@@ -77,7 +77,8 @@
             "text": "quyết định làm gì"
           }
         ]
-      ]
+      ],
+      "skill": "vocabulary"
     },
     {
       "index": 2,
@@ -92,7 +93,8 @@
           },
           "points": 1,
           "transcript": "I enjoy learning new languages at school.",
-          "prompt": "I enjoy learning new languages at school."
+          "prompt": "I enjoy learning new languages at school.",
+          "skill": "speaking"
         },
         {
           "number": 2,
@@ -101,7 +103,8 @@
           },
           "points": 1,
           "transcript": "My sister wants to study biology at university.",
-          "prompt": "My sister wants to study biology at university."
+          "prompt": "My sister wants to study biology at university.",
+          "skill": "speaking"
         },
         {
           "number": 3,
@@ -110,7 +113,8 @@
           },
           "points": 1,
           "transcript": "We finished doing our revision before the exam.",
-          "prompt": "We finished doing our revision before the exam."
+          "prompt": "We finished doing our revision before the exam.",
+          "skill": "speaking"
         },
         {
           "number": 4,
@@ -119,7 +123,8 @@
           },
           "points": 1,
           "transcript": "Tom decided to join a chemistry course this term.",
-          "prompt": "Tom decided to join a chemistry course this term."
+          "prompt": "Tom decided to join a chemistry course this term.",
+          "skill": "speaking"
         },
         {
           "number": 5,
@@ -128,7 +133,8 @@
           },
           "points": 1,
           "transcript": "I enjoy taking notes during physics lessons because they help me remember important information.",
-          "prompt": "I enjoy taking notes during physics lessons because they help me remember important information."
+          "prompt": "I enjoy taking notes during physics lessons because they help me remember important information.",
+          "skill": "speaking"
         },
         {
           "number": 6,
@@ -137,7 +143,8 @@
           },
           "points": 1,
           "transcript": "My brother failed his maths exam last term, so he decided to do more revision and ask his teacher for help.",
-          "prompt": "My brother failed his maths exam last term, so he decided to do more revision and ask his teacher for help."
+          "prompt": "My brother failed his maths exam last term, so he decided to do more revision and ask his teacher for help.",
+          "skill": "speaking"
         },
         {
           "number": 7,
@@ -146,7 +153,8 @@
           },
           "points": 1,
           "transcript": "After finishing our group project, we wanted to check the results, but our teacher asked us to wait until the next lesson.",
-          "prompt": "After finishing our group project, we wanted to check the results, but our teacher asked us to wait until the next lesson."
+          "prompt": "After finishing our group project, we wanted to check the results, but our teacher asked us to wait until the next lesson.",
+          "skill": "speaking"
         }
       ]
     },
@@ -167,7 +175,8 @@
           },
           "points": 1,
           "transcript": "The five friends are studying for an important exam. I enjoy studying biology.",
-          "prompt": "The five friends are studying for an important exam. I enjoy studying biology."
+          "prompt": "The five friends are studying for an important exam. I enjoy studying biology.",
+          "skill": "speaking"
         },
         {
           "number": 2,
@@ -177,7 +186,8 @@
           },
           "points": 1,
           "transcript": "I prefer chemistry. Physics is difficult for me.",
-          "prompt": "I prefer chemistry. Physics is difficult for me."
+          "prompt": "I prefer chemistry. Physics is difficult for me.",
+          "skill": "speaking"
         },
         {
           "number": 3,
@@ -187,7 +197,8 @@
           },
           "points": 1,
           "transcript": "Don’t worry. We can practise together.",
-          "prompt": "Don’t worry. We can practise together."
+          "prompt": "Don’t worry. We can practise together.",
+          "skill": "speaking"
         },
         {
           "number": 4,
@@ -197,7 +208,8 @@
           },
           "points": 1,
           "transcript": "I want to study a language course at university. I want to study chemistry at college.",
-          "prompt": "I want to study a language course at university. I want to study chemistry at college."
+          "prompt": "I want to study a language course at university. I want to study chemistry at college.",
+          "skill": "speaking"
         },
         {
           "number": 5,
@@ -207,7 +219,8 @@
           },
           "points": 1,
           "transcript": "And I want to study biology.They have different plans, but they all want to learn.",
-          "prompt": "And I want to study biology.They have different plans, but they all want to learn."
+          "prompt": "And I want to study biology.They have different plans, but they all want to learn.",
+          "skill": "speaking"
         },
         {
           "number": 6,
@@ -217,7 +230,8 @@
           },
           "points": 1,
           "transcript": "Let’s start our revision. Good idea. I finished writing my notes.",
-          "prompt": "Let’s start our revision. Good idea. I finished writing my notes."
+          "prompt": "Let’s start our revision. Good idea. I finished writing my notes.",
+          "skill": "speaking"
         },
         {
           "number": 7,
@@ -227,7 +241,8 @@
           },
           "points": 1,
           "transcript": "I enjoy making notes. It helps me remember. The instruction says: finish three tasks.",
-          "prompt": "I enjoy making notes. It helps me remember. The instruction says: finish three tasks."
+          "prompt": "I enjoy making notes. It helps me remember. The instruction says: finish three tasks.",
+          "skill": "speaking"
         }
       ]
     }

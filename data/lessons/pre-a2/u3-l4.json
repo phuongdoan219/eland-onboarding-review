@@ -77,7 +77,8 @@
             "text": "Dùng để đọc ngày tháng trong năm"
           }
         ]
-      ]
+      ],
+      "skill": "vocabulary"
     },
     {
       "index": 2,
@@ -92,7 +93,8 @@
           },
           "points": 1,
           "transcript": "My birthday is in October.",
-          "prompt": "My birthday is in October."
+          "prompt": "My birthday is in October.",
+          "skill": "speaking"
         },
         {
           "number": 2,
@@ -101,7 +103,8 @@
           },
           "points": 1,
           "transcript": "I usually get up at seven o'clock.",
-          "prompt": "I usually get up at seven o'clock."
+          "prompt": "I usually get up at seven o'clock.",
+          "skill": "speaking"
         },
         {
           "number": 3,
@@ -110,7 +113,8 @@
           },
           "points": 1,
           "transcript": "What time does your English lesson start?",
-          "prompt": "What time does your English lesson start?"
+          "prompt": "What time does your English lesson start?",
+          "skill": "speaking"
         },
         {
           "number": 4,
@@ -119,7 +123,8 @@
           },
           "points": 1,
           "transcript": "Our school trip is on March fifteenth.",
-          "prompt": "Our school trip is on March fifteenth."
+          "prompt": "Our school trip is on March fifteenth.",
+          "skill": "speaking"
         },
         {
           "number": 5,
@@ -128,7 +133,8 @@
           },
           "points": 1,
           "transcript": "I love spring because the weather is warm, and I can play outside with my friends.",
-          "prompt": "I love spring because the weather is warm, and I can play outside with my friends."
+          "prompt": "I love spring because the weather is warm, and I can play outside with my friends.",
+          "skill": "speaking"
         },
         {
           "number": 6,
@@ -137,7 +143,8 @@
           },
           "points": 1,
           "transcript": "My brother always gets up early, but I sometimes get up late at the weekend.",
-          "prompt": "My brother always gets up early, but I sometimes get up late at the weekend."
+          "prompt": "My brother always gets up early, but I sometimes get up late at the weekend.",
+          "skill": "speaking"
         },
         {
           "number": 7,
@@ -146,7 +153,8 @@
           },
           "points": 1,
           "transcript": "Our English exam is on November twenty-second, so I study for thirty minutes every evening.",
-          "prompt": "Our English exam is on November twenty-second, so I study for thirty minutes every evening."
+          "prompt": "Our English exam is on November twenty-second, so I study for thirty minutes every evening.",
+          "skill": "speaking"
         }
       ]
     },
@@ -167,7 +175,8 @@
           },
           "points": 1,
           "transcript": "The five friends are making plans for the year. January, February, March… April and May!",
-          "prompt": "The five friends are making plans for the year. January, February, March… April and May!"
+          "prompt": "The five friends are making plans for the year. January, February, March… April and May!",
+          "skill": "speaking"
         },
         {
           "number": 2,
@@ -177,7 +186,8 @@
           },
           "points": 1,
           "transcript": "Then June, July and August. September, October, November and December!",
-          "prompt": "Then June, July and August. September, October, November and December!"
+          "prompt": "Then June, July and August. September, October, November and December!",
+          "skill": "speaking"
         },
         {
           "number": 3,
@@ -187,7 +197,8 @@
           },
           "points": 1,
           "transcript": "The friends look at pictures of the four seasons. Spring is nice. I like summer.",
-          "prompt": "The friends look at pictures of the four seasons. Spring is nice. I like summer."
+          "prompt": "The friends look at pictures of the four seasons. Spring is nice. I like summer.",
+          "skill": "speaking"
         },
         {
           "number": 4,
@@ -197,7 +208,8 @@
           },
           "points": 1,
           "transcript": "Autumn is cool. And winter is cold.",
-          "prompt": "Autumn is cool. And winter is cold."
+          "prompt": "Autumn is cool. And winter is cold.",
+          "skill": "speaking"
         },
         {
           "number": 5,
@@ -207,7 +219,8 @@
           },
           "points": 1,
           "transcript": "There are twelve months and four seasons.",
-          "prompt": "There are twelve months and four seasons."
+          "prompt": "There are twelve months and four seasons.",
+          "skill": "speaking"
         }
       ]
     }

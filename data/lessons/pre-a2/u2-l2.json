@@ -33,7 +33,8 @@
           ],
           "answer": [
             3
-          ]
+          ],
+          "skill": "vocabulary"
         }
       ]
     },
@@ -266,7 +267,8 @@
           ],
           "answer": [
             0
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 2,
@@ -288,7 +290,8 @@
           ],
           "answer": [
             1
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 3,
@@ -310,7 +313,8 @@
           ],
           "answer": [
             2
-          ]
+          ],
+          "skill": "listening"
         }
       ]
     },
@@ -348,7 +352,8 @@
             "at",
             "school?"
           ],
-          "transcript": "What subjects do you study at school?"
+          "transcript": "What subjects do you study at school?",
+          "skill": "grammar"
         },
         {
           "number": 2,
@@ -365,7 +370,8 @@
             "on",
             "Mondays."
           ],
-          "transcript": "I study maths and science on Mondays."
+          "transcript": "I study maths and science on Mondays.",
+          "skill": "grammar"
         },
         {
           "number": 3,
@@ -380,7 +386,8 @@
             "like",
             "history?"
           ],
-          "transcript": "Does your sister like history?"
+          "transcript": "Does your sister like history?",
+          "skill": "grammar"
         },
         {
           "number": 4,
@@ -396,7 +403,8 @@
             "on",
             "Fridays."
           ],
-          "transcript": "We don't have PE on Fridays."
+          "transcript": "We don't have PE on Fridays.",
+          "skill": "grammar"
         },
         {
           "number": 5,
@@ -413,7 +421,8 @@
             "after",
             "dinner"
           ],
-          "transcript": "My brother does his homework after dinner"
+          "transcript": "My brother does his homework after dinner",
+          "skill": "grammar"
         },
         {
           "number": 6,
@@ -431,7 +440,8 @@
             "English",
             "lessons?"
           ],
-          "transcript": "Do the students use dictionaries in English lessons?"
+          "transcript": "Do the students use dictionaries in English lessons?",
+          "skill": "grammar"
         },
         {
           "number": 7,
@@ -448,7 +458,8 @@
             "lesson",
             "start?"
           ],
-          "transcript": "What time does your science lesson start?"
+          "transcript": "What time does your science lesson start?",
+          "skill": "grammar"
         }
       ]
     },
@@ -478,7 +489,8 @@
           ],
           "answer": [
             1
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 2,
@@ -500,7 +512,8 @@
           ],
           "answer": [
             0
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 3,
@@ -522,7 +535,8 @@
           ],
           "answer": [
             2
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 4,
@@ -544,7 +558,8 @@
           ],
           "answer": [
             3
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 5,
@@ -566,7 +581,8 @@
           ],
           "answer": [
             0
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 6,
@@ -588,7 +604,8 @@
           ],
           "answer": [
             1
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 7,
@@ -610,7 +627,8 @@
           ],
           "answer": [
             2
-          ]
+          ],
+          "skill": "grammar"
         }
       ]
     },
@@ -636,7 +654,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 2,
@@ -653,7 +672,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 3,
@@ -670,7 +690,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 4,
@@ -687,7 +708,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 5,
@@ -704,7 +726,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 6,
@@ -721,7 +744,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 7,
@@ -738,7 +762,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "grammar"
         }
       ]
     }

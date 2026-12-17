@@ -77,7 +77,8 @@
             "text": "dùng để chỉ sự sở hữu"
           }
         ]
-      ]
+      ],
+      "skill": "vocabulary"
     },
     {
       "index": 2,
@@ -94,7 +95,8 @@
           "points": 1.25,
           "transcript": "This is my family.",
           "hint": "This is my family.",
-          "prompt": "This is my family."
+          "prompt": "This is my family.",
+          "skill": "speaking"
         },
         {
           "number": 2,
@@ -104,7 +106,8 @@
           "points": 1.25,
           "transcript": "My dad has got a black beard.",
           "hint": "My dad has got a black beard.",
-          "prompt": "My dad has got a black beard."
+          "prompt": "My dad has got a black beard.",
+          "skill": "speaking"
         },
         {
           "number": 3,
@@ -114,7 +117,8 @@
           "points": 1.25,
           "transcript": "She is my aunt Anna.",
           "hint": "My dad has got a black beard.",
-          "prompt": "She is my aunt Anna."
+          "prompt": "She is my aunt Anna.",
+          "skill": "speaking"
         },
         {
           "number": 4,
@@ -124,7 +128,8 @@
           "points": 1.25,
           "transcript": "My brother and sister are happy.",
           "hint": "My dad has got a black beard.",
-          "prompt": "My brother and sister are happy."
+          "prompt": "My brother and sister are happy.",
+          "skill": "speaking"
         },
         {
           "number": 5,
@@ -134,7 +139,8 @@
           "points": 1.25,
           "transcript": "My uncle has got a brown beard, and he is very funny.",
           "hint": "My uncle has got a brown beard, and he is very funny.",
-          "prompt": "My uncle has got a brown beard, and he is very funny."
+          "prompt": "My uncle has got a brown beard, and he is very funny.",
+          "skill": "speaking"
         }
       ]
     },
@@ -156,7 +162,8 @@
           },
           "points": 1.25,
           "transcript": "Hi, everyone! Hi, Oliver! Hello! Come in!",
-          "prompt": "Hi, everyone! Hi, Oliver! Hello! Come in!"
+          "prompt": "Hi, everyone! Hi, Oliver! Hello! Come in!",
+          "skill": "speaking"
         },
         {
           "number": 2,
@@ -166,7 +173,8 @@
           },
           "points": 1.25,
           "transcript": "This is my mum, and this is my dad.",
-          "prompt": "This is my mum, and this is my dad."
+          "prompt": "This is my mum, and this is my dad.",
+          "skill": "speaking"
         },
         {
           "number": 3,
@@ -176,7 +184,8 @@
           },
           "points": 1.25,
           "transcript": "Hello! Hello, children!",
-          "prompt": "Hello! Hello, children!"
+          "prompt": "Hello! Hello, children!",
+          "skill": "speaking"
         },
         {
           "number": 4,
@@ -186,7 +195,8 @@
           },
           "points": 1.25,
           "transcript": "Your dad has got a beard! Yes. He has got a black beard.",
-          "prompt": "Your dad has got a beard! Yes. He has got a black beard."
+          "prompt": "Your dad has got a beard! Yes. He has got a black beard.",
+          "skill": "speaking"
         },
         {
           "number": 5,
@@ -196,7 +206,8 @@
           },
           "points": 1.25,
           "transcript": "Are they your parents? Yes, they are.",
-          "prompt": "Are they your parents? Yes, they are."
+          "prompt": "Are they your parents? Yes, they are.",
+          "skill": "speaking"
         }
       ]
     }

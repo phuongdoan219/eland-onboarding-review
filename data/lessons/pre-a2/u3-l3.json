@@ -77,7 +77,8 @@
             "text": "S + V(s/es) + on/in + thời gian."
           }
         ]
-      ]
+      ],
+      "skill": "vocabulary"
     },
     {
       "index": 2,
@@ -101,7 +102,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 2,
@@ -119,7 +121,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 3,
@@ -137,7 +140,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 4,
@@ -155,7 +159,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 5,
@@ -173,7 +178,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 6,
@@ -191,7 +197,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 7,
@@ -209,7 +216,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         }
       ]
     },
@@ -239,7 +247,8 @@
             "in"
           ],
           "transcript": "My birthday is in March.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 2,
@@ -263,7 +272,8 @@
             "on"
           ],
           "transcript": "Our school trip is on May fifth.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 3,
@@ -286,7 +296,8 @@
             "at"
           ],
           "transcript": "The lesson starts at eight o'clock.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 4,
@@ -307,7 +318,8 @@
             "When"
           ],
           "transcript": "When is your birthday?",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 5,
@@ -330,7 +342,8 @@
             "What"
           ],
           "transcript": "What time does your bus leave?",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 6,
@@ -366,7 +379,8 @@
             "early"
           ],
           "transcript": "My brother always arrives early for school. His lessons start at eight, but he gets there at seven thirty.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 7,
@@ -395,7 +409,8 @@
             "late"
           ],
           "transcript": "Jane is late for class today. The lesson started ten minutes ago.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         }
       ]
     },
@@ -430,7 +445,8 @@
             "twelfth."
           ],
           "transcript": "My birthday is on April twelfth.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 2,
@@ -462,7 +478,8 @@
             "spring."
           ],
           "transcript": "We usually have a picnic in spring.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 3,
@@ -490,7 +507,8 @@
             "does"
           ],
           "transcript": "What time does your English lesson start?",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 4,
@@ -520,7 +538,8 @@
             "twenty-third."
           ],
           "transcript": "Our school trip is on June twenty-third.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 5,
@@ -554,7 +573,8 @@
             "forty-five"
           ],
           "transcript": "My sister gets up at six forty-five every morning.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 6,
@@ -587,7 +607,8 @@
             "early"
           ],
           "transcript": "We always leave home early because we don't want to be late.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 7,
@@ -630,7 +651,8 @@
             "o'clock,"
           ],
           "transcript": "Our school day starts at eight o'clock, and it finishes at half past three.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         }
       ]
     }

@@ -57,6 +57,7 @@
     topbar.append(tools);
     const [saveTrigger, zaloTrigger] = tools.querySelectorAll('button');
     window.ELandRewards.mountWardrobe(tools);
+    window.ELandProfile.mount(tools, key);
 
     const savedUrl = journey.savedRouteUrl(key);
     journey.write('eland:grade', route.grade);
@@ -251,12 +252,13 @@
     }
 
     let launching = false;
-    function launchLesson(source, unit = 1, lessonNumber = 1) {
+    function launchLesson(source, unit = 1, lessonNumber = 1, practice) {
       if (launching) return;
       launching = true;
       if (source) track('web_map_unit1_click', { source });
       const lesson = new URL('./bai-1.html', location.href);
       lesson.search = new URLSearchParams({ map: key, unit, lesson: lessonNumber, flow });
+      if (practice === 'incorrect') lesson.searchParams.set('practice', practice);
       if (params.get('zalo_test') === '1') lesson.searchParams.set('zalo_test', '1');
       const current = new URL(location.href);
       current.searchParams.delete('first');
@@ -267,10 +269,10 @@
     }
 
     window.addEventListener('wonderland:open-lesson', event => {
-      const { unitId, lessonNumber } = event.detail;
+      const { unitId, lessonNumber, practice } = event.detail;
       if (event.defaultPrevented || !journey.knownLesson(key, unitId, lessonNumber)) return;
       event.preventDefault();
-      launchLesson(null, unitId, lessonNumber);
+      launchLesson(null, unitId, lessonNumber, practice);
     });
 
     if (firstVisit) {

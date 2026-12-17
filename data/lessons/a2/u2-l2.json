@@ -33,7 +33,8 @@
           ],
           "answer": [
             1
-          ]
+          ],
+          "skill": "vocabulary"
         }
       ]
     },
@@ -212,7 +213,8 @@
           ],
           "answer": [
             0
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 2,
@@ -234,7 +236,8 @@
           ],
           "answer": [
             1
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 3,
@@ -256,7 +259,8 @@
           ],
           "answer": [
             1
-          ]
+          ],
+          "skill": "listening"
         }
       ]
     },
@@ -294,7 +298,8 @@
             "at",
             "school."
           ],
-          "transcript": "I enjoy learning new languages at school."
+          "transcript": "I enjoy learning new languages at school.",
+          "skill": "grammar"
         },
         {
           "number": 2,
@@ -312,7 +317,8 @@
             "at",
             "university."
           ],
-          "transcript": "My sister wants to study biology at university."
+          "transcript": "My sister wants to study biology at university.",
+          "skill": "grammar"
         },
         {
           "number": 3,
@@ -329,7 +335,8 @@
             "before",
             "dinner."
           ],
-          "transcript": "Tom finished doing his revision before dinner."
+          "transcript": "Tom finished doing his revision before dinner.",
+          "skill": "grammar"
         },
         {
           "number": 4,
@@ -346,7 +353,8 @@
             "chemistry",
             "course."
           ],
-          "transcript": "We decided to join a chemistry course."
+          "transcript": "We decided to join a chemistry course.",
+          "skill": "grammar"
         },
         {
           "number": 5,
@@ -364,7 +372,8 @@
             "difficult",
             "tasks."
           ],
-          "transcript": "The pupils enjoy working together on difficult tasks."
+          "transcript": "The pupils enjoy working together on difficult tasks.",
+          "skill": "grammar"
         },
         {
           "number": 6,
@@ -383,7 +392,8 @@
             "this",
             "term."
           ],
-          "transcript": "Anna wants to improve her English level this term."
+          "transcript": "Anna wants to improve her English level this term.",
+          "skill": "grammar"
         },
         {
           "number": 7,
@@ -403,7 +413,8 @@
             "a",
             "break."
           ],
-          "transcript": "After finishing her notes, Lucy decided to take a break."
+          "transcript": "After finishing her notes, Lucy decided to take a break.",
+          "skill": "grammar"
         }
       ]
     },
@@ -433,7 +444,8 @@
           ],
           "answer": [
             0
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 2,
@@ -455,7 +467,8 @@
           ],
           "answer": [
             2
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 3,
@@ -477,7 +490,8 @@
           ],
           "answer": [
             1
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 4,
@@ -499,7 +513,8 @@
           ],
           "answer": [
             3
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 5,
@@ -521,7 +536,8 @@
           ],
           "answer": [
             0
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 6,
@@ -543,7 +559,8 @@
           ],
           "answer": [
             2
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 7,
@@ -565,7 +582,8 @@
           ],
           "answer": [
             1
-          ]
+          ],
+          "skill": "grammar"
         }
       ]
     },
@@ -591,7 +609,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 2,
@@ -608,7 +627,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 3,
@@ -625,7 +645,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 4,
@@ -642,7 +663,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 5,
@@ -659,7 +681,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "grammar"
         }
       ]
     }

@@ -33,7 +33,8 @@
           ],
           "answer": [
             2
-          ]
+          ],
+          "skill": "vocabulary"
         }
       ]
     },
@@ -233,7 +234,8 @@
           ],
           "answer": [
             2
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 2,
@@ -255,7 +257,8 @@
           ],
           "answer": [
             0
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 3,
@@ -277,7 +280,8 @@
           ],
           "answer": [
             1
-          ]
+          ],
+          "skill": "listening"
         }
       ]
     },
@@ -310,7 +314,8 @@
             "It's",
             "red."
           ],
-          "transcript": "It's red."
+          "transcript": "It's red.",
+          "skill": "grammar"
         },
         {
           "number": 2,
@@ -322,7 +327,8 @@
             "It's",
             "big."
           ],
-          "transcript": "It's big."
+          "transcript": "It's big.",
+          "skill": "grammar"
         },
         {
           "number": 3,
@@ -335,7 +341,8 @@
             "not",
             "blue."
           ],
-          "transcript": "It's not blue."
+          "transcript": "It's not blue.",
+          "skill": "grammar"
         },
         {
           "number": 4,
@@ -348,7 +355,8 @@
             "it",
             "green?"
           ],
-          "transcript": "Is it green?"
+          "transcript": "Is it green?",
+          "skill": "grammar"
         },
         {
           "number": 5,
@@ -362,7 +370,8 @@
             "and",
             "yellow."
           ],
-          "transcript": "It's small and yellow."
+          "transcript": "It's small and yellow.",
+          "skill": "grammar"
         },
         {
           "number": 6,
@@ -376,7 +385,8 @@
             "new",
             "bag."
           ],
-          "transcript": "It's a new bag."
+          "transcript": "It's a new bag.",
+          "skill": "grammar"
         },
         {
           "number": 7,
@@ -389,7 +399,8 @@
             "it",
             "dirty?"
           ],
-          "transcript": "Is it dirty?"
+          "transcript": "Is it dirty?",
+          "skill": "grammar"
         }
       ]
     },
@@ -425,7 +436,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 2,
@@ -453,7 +465,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 3,
@@ -481,7 +494,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 4,
@@ -509,7 +523,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 5,
@@ -537,7 +552,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 6,
@@ -565,7 +581,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 7,
@@ -593,7 +610,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "grammar"
         }
       ]
     },
@@ -627,7 +645,8 @@
           ],
           "answer": [
             2
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 2,
@@ -653,7 +672,8 @@
           ],
           "answer": [
             1
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 3,
@@ -679,7 +699,8 @@
           ],
           "answer": [
             0
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 4,
@@ -705,7 +726,8 @@
           ],
           "answer": [
             3
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 5,
@@ -736,7 +758,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 6,
@@ -767,7 +790,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 7,
@@ -798,7 +822,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "grammar"
         }
       ]
     }

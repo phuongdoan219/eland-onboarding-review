@@ -77,7 +77,8 @@
             "text": "Diễn tả hành động đang xảy ra tại thời điểm nói"
           }
         ]
-      ]
+      ],
+      "skill": "vocabulary"
     },
     {
       "index": 2,
@@ -111,7 +112,8 @@
             "friendly"
           ],
           "transcript": "My new neighbour is very friendly and always smiles at everyone.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 2,
@@ -143,7 +145,8 @@
             "brave"
           ],
           "transcript": "Although Tom is only thirteen, he is very brave and isn't afraid to help others.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 3,
@@ -172,7 +175,8 @@
             "unhappy"
           ],
           "transcript": "Lucy feels unhappy because her best friend is moving to another city.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 4,
@@ -198,7 +202,8 @@
             "interested"
           ],
           "transcript": "My sister is interested in learning about different cultures.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 5,
@@ -227,7 +232,8 @@
             "worried"
           ],
           "transcript": "The little boy is very worried because he cannot find his mother.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 6,
@@ -256,7 +262,8 @@
             "rich,"
           ],
           "transcript": "My grandparents aren't rich, but they have enough money to live comfortably.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 7,
@@ -284,7 +291,8 @@
             "alone"
           ],
           "transcript": "Mr. Brown lives alone because his children work in other cities.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         }
       ]
     },
@@ -325,7 +333,8 @@
             "kind."
           ],
           "transcript": "My new neighbour is very kind. She often brings us homemade cakes.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 2,
@@ -359,7 +368,8 @@
             "child"
           ],
           "transcript": "Look! The brave teenager is helping a child across the road.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 3,
@@ -392,7 +402,8 @@
             "married"
           ],
           "transcript": "Mr and Mrs. Brown are happily married and have two lovely children.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 4,
@@ -425,7 +436,8 @@
             "upset"
           ],
           "transcript": "My younger brother is feeling upset because he lost his favourite toy.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 5,
@@ -459,7 +471,8 @@
             "politely"
           ],
           "transcript": "Emma always speaks politely to her grandparents, even when she disagrees with them.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 6,
@@ -489,7 +502,8 @@
             "strong."
           ],
           "transcript": "Although my grandfather is old, he is still strong.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 7,
@@ -522,7 +536,8 @@
             "excitedly"
           ],
           "transcript": "My classmates are talking excitedly about the school trip at the moment.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         }
       ]
     },
@@ -548,7 +563,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 2,
@@ -566,7 +582,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 3,
@@ -584,7 +601,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 4,
@@ -602,7 +620,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 5,
@@ -620,7 +639,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 6,
@@ -638,7 +658,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 7,
@@ -656,7 +677,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         }
       ]
     }

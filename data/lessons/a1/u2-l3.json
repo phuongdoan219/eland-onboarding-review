@@ -77,7 +77,8 @@
             "text": "dùng để nói người đó có gì"
           }
         ]
-      ]
+      ],
+      "skill": "vocabulary"
     },
     {
       "index": 2,
@@ -107,7 +108,8 @@
             "curly"
           ],
           "transcript": "She has got curly hair.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 2,
@@ -131,7 +133,8 @@
             "moustache."
           ],
           "transcript": "My grandfather has got a moustache.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 3,
@@ -159,7 +162,8 @@
             "clever."
           ],
           "transcript": "The boy is very clever. He can do difficult puzzles.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 4,
@@ -182,7 +186,8 @@
             "blond"
           ],
           "transcript": "She has got blond hair.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 5,
@@ -211,7 +216,8 @@
             "naughty."
           ],
           "transcript": "My little brother is naughty. He never sits still in class.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         }
       ]
     },
@@ -248,7 +254,8 @@
             "hair."
           ],
           "transcript": "She has got long curly hair.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 2,
@@ -274,7 +281,8 @@
             "glasses."
           ],
           "transcript": "He has got glasses.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 3,
@@ -301,7 +309,8 @@
             "happy."
           ],
           "transcript": "She is young and happy.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 4,
@@ -328,7 +337,8 @@
             "hair."
           ],
           "transcript": "She's got straight blond hair.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 5,
@@ -354,7 +364,8 @@
             "sad."
           ],
           "transcript": "He is very sad.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         }
       ]
     },
@@ -381,7 +392,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 2,
@@ -399,7 +411,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 3,
@@ -417,7 +430,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 4,
@@ -435,7 +449,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 5,
@@ -453,7 +468,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         }
       ]
     }

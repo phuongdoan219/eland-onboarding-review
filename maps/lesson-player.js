@@ -52,7 +52,6 @@
     const root=document.querySelector('[data-study]');
     if(!root||!root.hidden)return;
     root.hidden=false;
-    const key='eland:lesson-play:v1:'+fields.map+':'+fields.unit+':'+fields.lesson;
     let lesson;
     try {
       root.innerHTML='<p class="study-empty" role="status">Đang tải bài học…</p>';
@@ -70,24 +69,51 @@
     document.querySelector('.lesson-header').hidden=true;
     root.style.setProperty('--study-landscape', 'url("../assets/'+landscapes[fields.map]+'")');
     const rewards = window.ELandRewards;
+    const learning = window.ELandLearning;
     const wolf = (pose, css) => picture('../assets/'+journey.mascot(pose), '', css);
-    const maxScore = lesson.steps.reduce((total,item) => total + (pairTypes.has(item.type)
-      ? Number(Boolean(item.pairs?.length))
-      : (item.questions ?? []).reduce((sum,q) => sum + (realAnswer(q) &&
-        [choices,typed,spoken,orderedTypes].some(types=>types.has(item.type)) ? q.points||1 : 0),0)),0);
-    let saved;
-    try{saved=JSON.parse(journey.read(key));}catch{}
+    const definitions = {};
+    lesson.steps.forEach((item, cursor) => {
+      if (pairTypes.has(item.type) && item.pairs?.length) {
+        definitions[cursor+':0'] = { skill: item.skill, raw: 1 };
+      } else if ([choices,typed,spoken,orderedTypes].some(types=>types.has(item.type))) {
+        item.questions?.forEach((q,index) => {
+          if (realAnswer(q)) definitions[cursor+':'+index] = { skill: q.skill, raw: q.points || 1 };
+        });
+      }
+    });
+    const maxScore = Object.values(definitions).reduce((sum,q)=>sum+q.raw,0);
+    const initial = learning.history(fields);
+    const practice = new URLSearchParams(location.search).get('practice') === 'incorrect';
+    const currentTargets = Object.keys(definitions).filter(id=>initial.questions[id] &&
+      initial.questions[id].latest<initial.questions[id].max);
+    const fullKey='eland:lesson-play:v1:'+fields.map+':'+fields.unit+':'+fields.lesson;
+    const practiceKey=fullKey+':incorrect';
+    const savedPractice=practice ? readRun(practiceKey) : null;
+    const targets=practice ? (savedPractice?.run?.targets || currentTargets).filter(id=>Object.hasOwn(definitions,id)) : [];
+    const key=targets.length ? practiceKey : fullKey;
+    const saved=targets.length ? savedPractice : readRun(fullKey);
+    const run=saved?.run || {
+      id: crypto.randomUUID(), targets,
+      mastered: Object.keys(definitions).every(id=>initial.questions[id]?.latest===initial.questions[id]?.max && initial.questions[id])
+    };
+    run.targets=targets;
+    const answers=saved?.answers || {};
+    let finishing=false;
+    let recorded=Promise.resolve();
     const within=(value,max)=>Math.max(0,Math.min(Number.isInteger(value)?value:0,max));
     let cursor=within(saved?.cursor,lesson.steps.length-1);
     let maxSeen=within(Math.max(cursor,saved?.maxSeen||0),lesson.steps.length-1);
     let index=within(saved?.index,count(lesson.steps[cursor])-1);
+    let targetIndex=within(saved?.targetIndex,targets.length-1);
+    if(targets.length)[cursor,index]=targets[targetIndex].split(':').map(Number);
     let scores=saved?.scores && typeof saved.scores==='object'?saved.scores:{};
     let picks=[], matched=new Set(), checked=false, pairBusy=false;
     let generation=0, micPending=false, recorder, stream, recording;
     const step=()=>lesson.steps[cursor];
     const question=()=>step().questions?.[index]??{};
     const query=selector=>root.querySelector(selector);
-    const persist=()=>journey.write(key,JSON.stringify({cursor,maxSeen,index,scores}));
+    const persist=()=>journey.write(key,JSON.stringify({cursor,maxSeen,index,scores,run,answers,targetIndex}));
+    function readRun(slot){try{return JSON.parse(journey.read(slot));}catch{return null;}}
     function realAnswer(q) { return !q.missing?.some(x=>['answer','options','interaction','pairs'].includes(x.field)); }
     function count(item){
       return item.type==='vocabulary_board'?Math.max(1,Math.ceil((item.cards?.length??0)/5)):Math.max(1,item.questions?.length??0);
@@ -107,12 +133,20 @@
       root.querySelectorAll('audio,video').forEach(el=>el.pause());
       picks=[]; matched=new Set(); checked=false; pairBusy=false;
     }
-    function finish(){
+    async function finish(){
+      if(finishing)return;
+      finishing=true;
+      query('[data-next]').disabled=true;
+      await recorded;
+      const ep=await learning.finish(fields,run,definitions,answers);
       const score=Math.round(Object.values(scores).reduce((a,b)=>a+Number(b||0),0)*100)/100;
-      const percent=maxScore?Math.min(100,score/maxScore*100):0;
+      const denominator=targets.length?targets.reduce((sum,id)=>sum+definitions[id].raw,0):maxScore;
+      const percent=denominator?Math.min(100,score/denominator*100):0;
       const stars=percent>=100?3:percent>=75?2:percent>=50?1:0;
-      journey.completeLesson(fields.map,fields.unit,fields.lesson);
-      journey.saveLessonStars(fields.map,fields.unit,fields.lesson,stars);
+      if(!targets.length){
+        journey.completeLesson(fields.map,fields.unit,fields.lesson);
+        journey.saveLessonStars(fields.map,fields.unit,fields.lesson,stars);
+      }
       journey.track('web_lesson_complete',{...fields,score});
       journey.write(key,'');
       root.dataset.screen='lesson_complete';
@@ -120,15 +154,21 @@
       const nextLesson = fields.lesson===4 ? 1 : fields.lesson+1;
       const hasNext=journey.knownLesson(fields.map,nextUnit,nextLesson);
       const nextUrl=new URL(location.href);
+      nextUrl.searchParams.delete('practice');
       nextUrl.searchParams.set('unit',nextUnit);
       nextUrl.searchParams.set('lesson',nextLesson);
+      const reviewUrl=new URL(location.href);
+      reviewUrl.searchParams.set('practice','incorrect');
+      const canCorrect=learning.canReview(fields);
       root.innerHTML=`<section class="study-empty study-completion">
         <div class="study-completion-counter"><span class="reward-counter" data-star-count><span aria-hidden="true">★</span><b></b></span></div>
-        ${wolf('xong-bai','study-celebrate')}<h1>Hoàn thành bài học!</h1><p>${esc(lesson.unitTitle)} · ${esc(lesson.title)}</p>
+        ${wolf('xong-bai','study-celebrate')}<h1>${targets.length?'Hoàn thành ôn tập!':'Hoàn thành bài học!'}</h1><p>${esc(lesson.unitTitle)} · ${esc(lesson.title)}</p>
         <strong class="study-percent">${new Intl.NumberFormat('vi-VN',{maximumFractionDigits:1}).format(percent)}% đúng</strong>
-        <div class="study-stars" aria-label="${stars} trên 3 sao">${[1,2,3].map(n=>`<span aria-hidden="true" class="${n<=stars?'earned':''}">★</span>`).join('')}</div>
+        ${ep?`<p class="study-ep-earned">+${ep} EP</p>`:''}
+        ${!targets.length?`<div class="study-stars" aria-label="${stars} trên 3 sao">${[1,2,3].map(n=>`<span aria-hidden="true" class="${n<=stars?'earned':''}">★</span>`).join('')}</div>`:''}
         <div class="study-result-actions">${hasNext?`<a class="study-primary" data-track="lesson_next" href="${esc(nextUrl.href)}">Học bài tiếp</a>`:''}
-        <a class="${hasNext?'study-secondary':'study-primary'}" data-track="lesson_complete_back_map" href="${esc(mapUrl.href)}">Về bản đồ</a></div></section>`;
+        <a class="${hasNext?'study-secondary':'study-primary'}" data-track="lesson_complete_back_map" href="${esc(mapUrl.href)}">Về bản đồ</a>
+        ${canCorrect?`<a class="study-secondary" data-track="lesson_review_incorrect" href="${esc(reviewUrl.href)}">Ôn câu sai</a>`:''}</div></section>`;
       query('[data-track=lesson_next]')?.addEventListener('click',()=>journey.track('lesson_next',{...fields,next_unit:nextUnit,next_lesson:nextLesson}));
       if (journey.read(journey.zaloJoinedKey) !== '1') {
         const result = query('.study-empty');
@@ -162,9 +202,17 @@
       }
       query('a').focus();
       rewards.refreshCounters();
-      rewards.grantLesson(fields);
+      if(!targets.length)rewards.grantLesson(fields);
     }
     function next(){
+      if(finishing)return;
+      if(targets.length){
+        clear();
+        if(targetIndex+1===targets.length){finish();return;}
+        [cursor,index]=targets[++targetIndex].split(':').map(Number);
+        render();
+        return;
+      }
       const completedStep = assessable() && index+1===count(step()) ? step().index : null;
       clear();
       if(index+1<count(step()))index++;
@@ -234,10 +282,10 @@
       const item=step();
       const dots=lesson.steps.map((s,i)=>'<button data-stage="'+i+'" '+(i>maxSeen?'disabled ':'')+
         (i===cursor?'aria-current="step" ':'')+'aria-label="'+esc(s.title)+'"></button>').join('');
-      const progress=100*(cursor+index/count(item))/lesson.steps.length;
+      const progress=100*(targets.length ? targetIndex/targets.length : (cursor+index/count(item))/lesson.steps.length);
       root.innerHTML=`<header class="study-header"><a href="${esc(mapUrl.href)}" data-study-exit aria-label="Thoát bài học">×</a>
         <div class="study-header-meta"><p>${esc(journey.routes[fields.map].area)} · Unit ${fields.unit} · Bài ${fields.lesson}</p><span class="reward-counter" data-star-count><span aria-hidden="true">★</span><b></b></span></div>
-        <nav aria-label="Các mốc của bài học"><span>${esc(item.title)}</span><div class="study-progress" style="--progress:${progress}%"><progress max="100" value="${progress}" aria-label="Tiến độ bài học"></progress>${wolf('cho','study-progress-wolf')}</div><div class="study-dots">${dots}</div></nav></header>
+        <nav aria-label="Các mốc của bài học"><span>${targets.length?'Ôn câu sai · '+(targetIndex+1)+'/'+targets.length:esc(item.title)}</span><div class="study-progress" style="--progress:${progress}%"><progress max="100" value="${progress}" aria-label="Tiến độ bài học"></progress>${wolf('cho','study-progress-wolf')}</div>${targets.length?'':`<div class="study-dots">${dots}</div>`}</nav></header>
         <section class="study-stage ${item.type==='video'?'study-wide':''}">${renderPrompt()}</section>
         <footer class="study-footer"><div><div class="study-feedback-copy"><img data-feedback-wolf alt="" hidden><p data-feedback role="status"></p></div><div class="study-footer-actions">
         <button class="study-secondary" data-retry hidden>Làm lại</button><button class="study-primary" data-next ${assessable()?'disabled':''}>${assessable()?'Kiểm tra':item.type==='video'?'Luyện tập':'Tiếp tục'}</button></div></div></footer>
@@ -267,7 +315,12 @@
       else if(orderedTypes.has(t))correct=same(picks.map(i=>bank()[i]),q.answer);
       const sim=spoken.has(t);
       const name=cursor+':'+index;
-      scores[name]=Math.max(Number(scores[name])||0,(q.points||1)*(sim?.8:Number(correct)));
+      const ratio=sim ? .8 : Number(correct), definition=definitions[name];
+      scores[name]=Math.max(Number(scores[name])||0,(q.points||1)*ratio);
+      if(definition){
+        answers[name]=ratio;
+        recorded=Promise.resolve(learning.submit(fields,name,definition.skill,definition.raw*25/maxScore,ratio));
+      }
       persist();
       checked=true;
       const result=correct?'correct':'wrong', messages=cheers[result];

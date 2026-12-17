@@ -77,7 +77,8 @@
             "text": "Diễn tả hành động đang xảy ra tại thời điểm nói"
           }
         ]
-      ]
+      ],
+      "skill": "vocabulary"
     },
     {
       "index": 2,
@@ -92,7 +93,8 @@
           },
           "points": 1,
           "transcript": "My new neighbour is very friendly and kind.",
-          "prompt": "My new neighbour is very friendly and kind."
+          "prompt": "My new neighbour is very friendly and kind.",
+          "skill": "speaking"
         },
         {
           "number": 2,
@@ -101,7 +103,8 @@
           },
           "points": 1,
           "transcript": "My brother is brave and strong, but he is sometimes naughty.",
-          "prompt": "My brother is brave and strong, but he is sometimes naughty."
+          "prompt": "My brother is brave and strong, but he is sometimes naughty.",
+          "skill": "speaking"
         },
         {
           "number": 3,
@@ -110,7 +113,8 @@
           },
           "points": 1,
           "transcript": "Emma usually feels happy, but today she is feeling upset.",
-          "prompt": "Emma usually feels happy, but today she is feeling upset."
+          "prompt": "Emma usually feels happy, but today she is feeling upset.",
+          "skill": "speaking"
         },
         {
           "number": 4,
@@ -119,7 +123,8 @@
           },
           "points": 1,
           "transcript": "The teenager is worried because he has an important exam tomorrow.",
-          "prompt": "The teenager is worried because he has an important exam tomorrow."
+          "prompt": "The teenager is worried because he has an important exam tomorrow.",
+          "skill": "speaking"
         },
         {
           "number": 5,
@@ -128,7 +133,8 @@
           },
           "points": 1,
           "transcript": "Our neighbour usually lives alone, but she is staying with her married daughter this week.",
-          "prompt": "Our neighbour usually lives alone, but she is staying with her married daughter this week."
+          "prompt": "Our neighbour usually lives alone, but she is staying with her married daughter this week.",
+          "skill": "speaking"
         },
         {
           "number": 6,
@@ -137,7 +143,8 @@
           },
           "points": 1,
           "transcript": "Although Jack comes from a rich family, he is always polite and enjoys helping poor people.",
-          "prompt": "Although Jack comes from a rich family, he is always polite and enjoys helping poor people."
+          "prompt": "Although Jack comes from a rich family, he is always polite and enjoys helping poor people.",
+          "skill": "speaking"
         },
         {
           "number": 7,
@@ -146,7 +153,8 @@
           },
           "points": 1,
           "transcript": "My sister is usually quiet and pleasant, but right now she is talking excitedly about her new school.",
-          "prompt": "My sister is usually quiet and pleasant, but right now she is talking excitedly about her new school."
+          "prompt": "My sister is usually quiet and pleasant, but right now she is talking excitedly about her new school.",
+          "skill": "speaking"
         }
       ]
     },
@@ -167,7 +175,8 @@
           },
           "points": 1,
           "transcript": "It is a pleasant Saturday afternoon. The five friends often meet here at the weekend.",
-          "prompt": "It is a pleasant Saturday afternoon. The five friends often meet here at the weekend."
+          "prompt": "It is a pleasant Saturday afternoon. The five friends often meet here at the weekend.",
+          "skill": "speaking"
         },
         {
           "number": 2,
@@ -177,7 +186,8 @@
           },
           "points": 1,
           "transcript": "I love this street. Everyone is so friendly.",
-          "prompt": "I love this street. Everyone is so friendly."
+          "prompt": "I love this street. Everyone is so friendly.",
+          "skill": "speaking"
         },
         {
           "number": 3,
@@ -187,7 +197,8 @@
           },
           "points": 1,
           "transcript": "Yes. Our neighbours are always kind and polite.",
-          "prompt": "Yes. Our neighbours are always kind and polite."
+          "prompt": "Yes. Our neighbours are always kind and polite.",
+          "skill": "speaking"
         },
         {
           "number": 4,
@@ -197,7 +208,8 @@
           },
           "points": 1,
           "transcript": "Look! Someone is moving into the house next door.",
-          "prompt": "Look! Someone is moving into the house next door."
+          "prompt": "Look! Someone is moving into the house next door.",
+          "skill": "speaking"
         },
         {
           "number": 5,
@@ -207,7 +219,8 @@
           },
           "points": 1,
           "transcript": "The friends turn towards the house.",
-          "prompt": "The friends turn towards the house."
+          "prompt": "The friends turn towards the house.",
+          "skill": "speaking"
         },
         {
           "number": 6,
@@ -217,7 +230,8 @@
           },
           "points": 1,
           "transcript": "A new neighbour is moving in today. She looks worried.",
-          "prompt": "A new neighbour is moving in today. She looks worried."
+          "prompt": "A new neighbour is moving in today. She looks worried.",
+          "skill": "speaking"
         },
         {
           "number": 7,
@@ -227,7 +241,8 @@
           },
           "points": 1,
           "transcript": "And she is carrying a very heavy box!. Let’s help her.",
-          "prompt": "And she is carrying a very heavy box!. Let’s help her."
+          "prompt": "And she is carrying a very heavy box!. Let’s help her.",
+          "skill": "speaking"
         }
       ]
     }

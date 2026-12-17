@@ -34,7 +34,8 @@
           ],
           "answer": [
             1
-          ]
+          ],
+          "skill": "vocabulary"
         },
         {
           "number": 2,
@@ -56,7 +57,8 @@
           ],
           "answer": [
             2
-          ]
+          ],
+          "skill": "vocabulary"
         },
         {
           "number": 3,
@@ -78,7 +80,8 @@
           ],
           "answer": [
             2
-          ]
+          ],
+          "skill": "vocabulary"
         },
         {
           "number": 4,
@@ -100,7 +103,8 @@
           ],
           "answer": [
             1
-          ]
+          ],
+          "skill": "vocabulary"
         },
         {
           "number": 5,
@@ -122,7 +126,8 @@
           ],
           "answer": [
             0
-          ]
+          ],
+          "skill": "vocabulary"
         }
       ]
     },
@@ -359,7 +364,8 @@
           ],
           "answer": [
             0
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 2,
@@ -381,7 +387,8 @@
           ],
           "answer": [
             1
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 3,
@@ -403,7 +410,8 @@
           ],
           "answer": [
             3
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 4,
@@ -425,7 +433,8 @@
           ],
           "answer": [
             0
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 5,
@@ -447,7 +456,8 @@
           ],
           "answer": [
             0
-          ]
+          ],
+          "skill": "listening"
         }
       ]
     },
@@ -483,7 +493,8 @@
             "aunt",
             "Anna."
           ],
-          "transcript": "This is my aunt Anna."
+          "transcript": "This is my aunt Anna.",
+          "skill": "grammar"
         },
         {
           "number": 2,
@@ -500,7 +511,8 @@
             "black",
             "beard."
           ],
-          "transcript": "Your dad has got a black beard."
+          "transcript": "Your dad has got a black beard.",
+          "skill": "grammar"
         },
         {
           "number": 3,
@@ -515,7 +527,8 @@
             "aunt's",
             "son?"
           ],
-          "transcript": "Is he your aunt's son?"
+          "transcript": "Is he your aunt's son?",
+          "skill": "grammar"
         },
         {
           "number": 4,
@@ -530,7 +543,8 @@
             "Anna's",
             "son."
           ],
-          "transcript": "Leo is Aunt Anna's son."
+          "transcript": "Leo is Aunt Anna's son.",
+          "skill": "grammar"
         },
         {
           "number": 5,
@@ -547,7 +561,8 @@
             "big",
             "family!"
           ],
-          "transcript": "Ben, you have got a big family!"
+          "transcript": "Ben, you have got a big family!",
+          "skill": "grammar"
         }
       ]
     },
@@ -577,7 +592,8 @@
           ],
           "answer": [
             0
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 2,
@@ -599,7 +615,8 @@
           ],
           "answer": [
             0
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 3,
@@ -621,7 +638,8 @@
           ],
           "answer": [
             1
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 4,
@@ -643,7 +661,8 @@
           ],
           "answer": [
             2
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 5,
@@ -665,7 +684,8 @@
           ],
           "answer": [
             1
-          ]
+          ],
+          "skill": "grammar"
         }
       ]
     }

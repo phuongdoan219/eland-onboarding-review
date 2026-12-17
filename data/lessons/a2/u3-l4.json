@@ -77,7 +77,8 @@
             "text": "Dùng để diễn tả một hoạt động có đặc điểm nổi bật nhất trong nhóm."
           }
         ]
-      ]
+      ],
+      "skill": "vocabulary"
     },
     {
       "index": 2,
@@ -92,7 +93,8 @@
           },
           "points": 1,
           "transcript": "I enjoy yoga because it helps me relax.",
-          "prompt": "I enjoy yoga because it helps me relax."
+          "prompt": "I enjoy yoga because it helps me relax.",
+          "skill": "speaking"
         },
         {
           "number": 2,
@@ -101,7 +103,8 @@
           },
           "points": 1,
           "transcript": "My brother thinks skateboarding is more exciting than golf.",
-          "prompt": "My brother thinks skateboarding is more exciting than golf."
+          "prompt": "My brother thinks skateboarding is more exciting than golf.",
+          "skill": "speaking"
         },
         {
           "number": 3,
@@ -110,7 +113,8 @@
           },
           "points": 1,
           "transcript": "For me, skiing is the most exciting winter sport.",
-          "prompt": "For me, skiing is the most exciting winter sport."
+          "prompt": "For me, skiing is the most exciting winter sport.",
+          "skill": "speaking"
         },
         {
           "number": 4,
@@ -119,7 +123,8 @@
           },
           "points": 1,
           "transcript": "Which do you prefer, the art club or the reading club?",
-          "prompt": "Which do you prefer, the art club or the reading club?"
+          "prompt": "Which do you prefer, the art club or the reading club?",
+          "skill": "speaking"
         },
         {
           "number": 5,
@@ -128,7 +133,8 @@
           },
           "points": 1,
           "transcript": "I think ballet is more difficult than yoga because you need to practise many different dance moves.",
-          "prompt": "I think ballet is more difficult than yoga because you need to practise many different dance moves."
+          "prompt": "I think ballet is more difficult than yoga because you need to practise many different dance moves.",
+          "skill": "speaking"
         },
         {
           "number": 6,
@@ -137,7 +143,8 @@
           },
           "points": 1,
           "transcript": "My friends love outdoor sports, but I prefer the reading club because it is quieter and more relaxing.",
-          "prompt": "My friends love outdoor sports, but I prefer the reading club because it is quieter and more relaxing."
+          "prompt": "My friends love outdoor sports, but I prefer the reading club because it is quieter and more relaxing.",
+          "skill": "speaking"
         },
         {
           "number": 7,
@@ -146,7 +153,8 @@
           },
           "points": 1,
           "transcript": "We tried several activities at school, and I decided to join the cookery club because it was the most interesting choice for me.",
-          "prompt": "We tried several activities at school, and I decided to join the cookery club because it was the most interesting choice for me."
+          "prompt": "We tried several activities at school, and I decided to join the cookery club because it was the most interesting choice for me.",
+          "skill": "speaking"
         }
       ]
     },
@@ -167,7 +175,8 @@
           },
           "points": 1,
           "transcript": "Today is Activity Day. The five friends want to choose something fun.",
-          "prompt": "Today is Activity Day. The five friends want to choose something fun."
+          "prompt": "Today is Activity Day. The five friends want to choose something fun.",
+          "skill": "speaking"
         },
         {
           "number": 2,
@@ -177,7 +186,8 @@
           },
           "points": 1,
           "transcript": "Look! Golf, cricket and skiing! And diving and windsurfing!",
-          "prompt": "Look! Golf, cricket and skiing! And diving and windsurfing!"
+          "prompt": "Look! Golf, cricket and skiing! And diving and windsurfing!",
+          "skill": "speaking"
         },
         {
           "number": 3,
@@ -187,7 +197,8 @@
           },
           "points": 1,
           "transcript": "There are so many activities!",
-          "prompt": "There are so many activities!"
+          "prompt": "There are so many activities!",
+          "skill": "speaking"
         },
         {
           "number": 4,
@@ -197,7 +208,8 @@
           },
           "points": 1,
           "transcript": "I like skateboarding. Yoga is easier than skateboarding.",
-          "prompt": "I like skateboarding. Yoga is easier than skateboarding."
+          "prompt": "I like skateboarding. Yoga is easier than skateboarding.",
+          "skill": "speaking"
         },
         {
           "number": 5,
@@ -207,7 +219,8 @@
           },
           "points": 1,
           "transcript": "Judo is more exciting than yoga. What about karate?",
-          "prompt": "Judo is more exciting than yoga. What about karate?"
+          "prompt": "Judo is more exciting than yoga. What about karate?",
+          "skill": "speaking"
         },
         {
           "number": 6,
@@ -217,7 +230,8 @@
           },
           "points": 1,
           "transcript": "For me, karate is the most exciting!",
-          "prompt": "For me, karate is the most exciting!"
+          "prompt": "For me, karate is the most exciting!",
+          "skill": "speaking"
         }
       ]
     }

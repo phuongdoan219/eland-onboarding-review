@@ -77,7 +77,8 @@
             "text": "hoàn thành việc gì"
           }
         ]
-      ]
+      ],
+      "skill": "vocabulary"
     },
     {
       "index": 2,
@@ -109,7 +110,8 @@
             "biology"
           ],
           "transcript": "We learn about plants and animals in biology lessons.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 2,
@@ -137,7 +139,8 @@
             "instructions"
           ],
           "transcript": "Our teacher gives us clear instructions before we start each task.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 3,
@@ -165,7 +168,8 @@
             "notes"
           ],
           "transcript": "I always take notes during science lessons to remember important information.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 4,
@@ -195,7 +199,8 @@
             "beginner"
           ],
           "transcript": "Tom is a beginner at playing the guitar. He started learning last week.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 5,
@@ -224,7 +229,8 @@
             "results"
           ],
           "transcript": "Students usually receive their exam results a few days after the test.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 6,
@@ -252,7 +258,8 @@
             "university"
           ],
           "transcript": "My sister wants to study at a university after finishing school.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 7,
@@ -278,7 +285,8 @@
             "break"
           ],
           "transcript": "We have a short break between our morning lessons.",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         }
       ]
     },
@@ -317,7 +325,8 @@
             "languages"
           ],
           "transcript": "I enjoy learning new languages at school .",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 2,
@@ -349,7 +358,8 @@
             "chemistry"
           ],
           "transcript": "My sister wants to study chemistry next year .",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 3,
@@ -381,7 +391,8 @@
             "revision"
           ],
           "transcript": "We finished doing our revision before going home .",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 4,
@@ -418,7 +429,8 @@
             "course"
           ],
           "transcript": "Tom decided to join a physics course after school .",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 5,
@@ -454,7 +466,8 @@
             "friends"
           ],
           "transcript": "The pupils enjoy talking to their friends during break time .",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 6,
@@ -491,7 +504,8 @@
             "level"
           ],
           "transcript": "Emma wants to improve her English level this term .",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         },
         {
           "number": 7,
@@ -531,7 +545,8 @@
             "break"
           ],
           "transcript": "After finishing their task, the students decided to take a short break .",
-          "distractors": []
+          "distractors": [],
+          "skill": "listening"
         }
       ]
     },
@@ -557,7 +572,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 2,
@@ -575,7 +591,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 3,
@@ -593,7 +610,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 4,
@@ -611,7 +629,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 5,
@@ -629,7 +648,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 6,
@@ -647,7 +667,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 7,
@@ -665,7 +686,8 @@
               "field": "transcript",
               "status": "thiếu"
             }
-          ]
+          ],
+          "skill": "listening"
         }
       ]
     }

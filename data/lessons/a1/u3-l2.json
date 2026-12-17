@@ -38,7 +38,8 @@
           ],
           "answer": [
             2
-          ]
+          ],
+          "skill": "vocabulary"
         },
         {
           "number": 2,
@@ -65,7 +66,8 @@
           ],
           "answer": [
             0
-          ]
+          ],
+          "skill": "vocabulary"
         },
         {
           "number": 3,
@@ -88,7 +90,8 @@
           ],
           "answer": [
             2
-          ]
+          ],
+          "skill": "vocabulary"
         },
         {
           "number": 4,
@@ -111,7 +114,8 @@
           ],
           "answer": [
             1
-          ]
+          ],
+          "skill": "vocabulary"
         },
         {
           "number": 5,
@@ -134,7 +138,8 @@
           ],
           "answer": [
             0
-          ]
+          ],
+          "skill": "vocabulary"
         }
       ]
     },
@@ -427,7 +432,8 @@
           ],
           "answer": [
             2
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 2,
@@ -449,7 +455,8 @@
           ],
           "answer": [
             1
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 3,
@@ -471,7 +478,8 @@
           ],
           "answer": [
             1
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 4,
@@ -493,7 +501,8 @@
           ],
           "answer": [
             3
-          ]
+          ],
+          "skill": "listening"
         },
         {
           "number": 5,
@@ -515,7 +524,8 @@
           ],
           "answer": [
             0
-          ]
+          ],
+          "skill": "listening"
         }
       ]
     },
@@ -554,7 +564,8 @@
             "the",
             "morning."
           ],
-          "transcript": "I wake up in the morning."
+          "transcript": "I wake up in the morning.",
+          "skill": "grammar"
         },
         {
           "number": 2,
@@ -568,7 +579,8 @@
             "gets",
             "up."
           ],
-          "transcript": "He gets up."
+          "transcript": "He gets up.",
+          "skill": "grammar"
         },
         {
           "number": 3,
@@ -582,7 +594,8 @@
             "gets",
             "dressed."
           ],
-          "transcript": "She gets dressed."
+          "transcript": "She gets dressed.",
+          "skill": "grammar"
         },
         {
           "number": 4,
@@ -597,7 +610,8 @@
             "his",
             "face."
           ],
-          "transcript": "He washes his face."
+          "transcript": "He washes his face.",
+          "skill": "grammar"
         },
         {
           "number": 5,
@@ -611,7 +625,8 @@
             "drinks",
             "milk."
           ],
-          "transcript": "She drinks milk."
+          "transcript": "She drinks milk.",
+          "skill": "grammar"
         }
       ]
     },
@@ -642,7 +657,8 @@
           ],
           "answer": [
             2
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 2,
@@ -664,7 +680,8 @@
           ],
           "answer": [
             0
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 3,
@@ -686,7 +703,8 @@
           ],
           "answer": [
             3
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 4,
@@ -708,7 +726,8 @@
           ],
           "answer": [
             1
-          ]
+          ],
+          "skill": "grammar"
         },
         {
           "number": 5,
@@ -730,7 +749,8 @@
           ],
           "answer": [
             2
-          ]
+          ],
+          "skill": "grammar"
         }
       ]
     }
