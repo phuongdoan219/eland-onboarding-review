@@ -966,56 +966,57 @@
     <section class="ob-parent" data-pane="parent_path" aria-labelledby="ob-parent-title" hidden>
       <div class="ob-parent-intro">
         <button type="button" class="ob-back" data-back="role_select" aria-label="Quay lại màn chọn vai">←</button>
-        <img src="./assets/eland-welcome-pose-07.webp" alt="" width="190" height="225">
-        <h1 id="ob-parent-title">Chào mừng ba mẹ đến với ELand!</h1>
+        <div class="ob-parent-heading">
+          <img src="./assets/eland-welcome-pose-07.webp" alt="" width="56" height="56">
+          <h1 id="ob-parent-title">Chào mừng ba mẹ đến với ELand!</h1>
+        </div>
         <p>Con luyện nghe – nói tiếng Anh qua những chuyến phiêu lưu kì thú, với phương pháp <strong>REDS độc quyền</strong> giúp con cải thiện giao tiếp chỉ với 10 phút mỗi ngày.</p>
       </div>
       <div class="ob-parent-routes">
         <h2 id="ob-routes-title">Chọn lộ trình phù hợp với con:</h2>
         <div class="ob-route-grid" aria-labelledby="ob-routes-title" role="group" data-route-grid></div>
-        <p class="ob-hint">Chưa chắc? Chọn theo lớp của con, ba mẹ đổi được sau.</p>
-        <div class="ob-parent-footer">
-          <p class="ob-validation" data-route-validation role="status" hidden>Ba mẹ chọn lộ trình cho con trước nhé</p>
-          <button type="button" class="ob-pill ob-waiting" data-parent-cta>Học miễn phí ngay →</button>
-        </div>
+        <button type="button" class="ob-route-detail-open" data-open-route aria-haspopup="dialog">Chi tiết từng lộ trình ›</button>
+      </div>
+      <div class="ob-parent-footer">
+        <button type="button" class="ob-pill" data-parent-cta>Học miễn phí ngay →</button>
       </div>
     </section>
 
-    <section class="ob-flow ob-child-welcome" data-pane="child_welcome" aria-labelledby="ob-child-welcome-title" hidden>
+    <section class="ob-child-intro" data-pane="child_intro" aria-labelledby="ob-child-intro-title" hidden>
       <button type="button" class="ob-back" data-back="role_select" aria-label="Quay lại màn chọn vai">←</button>
-      <img class="ob-scene" src="./assets/child-welcome-scene.webp" alt="Sói vẫy tay trên cây cầu của Học viện Ánh Sao" width="420" height="287">
-      <h1 id="ob-child-welcome-title">Chào bé! Mình là Sói đây!</h1>
-      <p class="ob-speech">Học tiếng Anh với mình vui như chơi game! Vượt qua các vùng đất, gặp bạn mới, mở rương quà. Học xong bé sẽ hết sợ tiếng Anh và tự tin "chém" với cả lớp luôn!</p>
-      <ul class="ob-badges">
-        <li><img src="./assets/badge-map.webp" alt="" width="22" height="22"> Vượt bản đồ</li>
-        <li><img src="./assets/badge-gift.webp" alt="" width="22" height="22"> Mở quà</li>
-        <li><img src="./assets/badge-voice.webp" alt="" width="22" height="22"> Lồng tiếng nhân vật</li>
-      </ul>
-      <button type="button" class="ob-pill" data-show="survey_grade" data-child-welcome-continue>Khám phá vùng đất phù hợp →</button>
+      <img class="ob-story-wolf" src="./assets/eland-welcome-pose-03.webp" alt="" width="360" height="360">
+      <div class="ob-story-footer">
+        <div class="ob-speech ob-story-speech">
+          <h1 id="ob-child-intro-title">Sói</h1>
+          <p>Mình là Sói! 4 chiếc chuông thần bị ru ngủ mất rồi!</p>
+        </div>
+        <button type="button" class="ob-game-button" data-show="child_grade" data-child-intro-continue>Mình sẽ giúp!</button>
+      </div>
     </section>
 
-    <section class="ob-flow ob-grade" data-pane="survey_grade" aria-labelledby="ob-grade-title" hidden>
-      <div class="ob-heading">
-        <button type="button" class="ob-back" data-back="child_welcome" aria-label="Quay lại màn chào bé">←</button>
-        <h1 id="ob-grade-title">Bé đang học lớp mấy?</h1>
-      </div>
-      <div class="ob-grade-list" data-child-routes></div>
+    <section class="ob-grade" data-pane="child_grade" aria-labelledby="ob-grade-title" hidden>
+      <button type="button" class="ob-back" data-back="child_intro" aria-label="Quay lại màn Gặp Sói">←</button>
       <div class="ob-grade-speech">
-        <img src="./assets/eland-welcome-pose-07.webp" alt="" width="114" height="135">
-        <p class="ob-speech">Chọn lớp để mình dẫn bé tới đúng vùng đất nhé!</p>
+        <img src="./assets/eland-welcome-pose-07.webp" alt="" width="96" height="96">
+        <p class="ob-speech">Chỉ có thần chú tiếng Anh mới đánh thức chuông dậy được. Tham gia hành trình học thần chú cùng mình nhé!</p>
       </div>
+      <h1 id="ob-grade-title">Bạn học lớp mấy?</h1>
+      <div class="ob-grade-list" data-child-routes></div>
     </section>
   </div>
 
-  <dialog class="ob-detail" aria-labelledby="ob-detail-title" data-route-dialog>
+  <dialog class="ob-detail" aria-label="Chi tiết từng lộ trình" data-route-dialog>
     <div class="ob-grab" aria-hidden="true"></div>
     <form method="dialog">
       <button type="submit" class="ob-close" aria-label="Đóng chi tiết lộ trình">×</button>
     </form>
-    <img class="ob-detail-cover" alt="" width="524" height="120">
-    <h2 id="ob-detail-title"></h2>
-    <p class="ob-level"></p>
-    <dl class="ob-detail-list"></dl>
+    <div class="ob-detail-tabs" role="tablist" aria-label="Lớp" data-detail-tabs></div>
+    <div id="ob-detail-panel" role="tabpanel" tabindex="0">
+      <img class="ob-detail-cover" alt="" width="524" height="120">
+      <h2></h2>
+      <p class="ob-level"></p>
+      <dl class="ob-detail-list"></dl>
+    </div>
     <button type="button" class="ob-pill" data-detail-choose>Chọn lộ trình này</button>
   </dialog>
 
@@ -1240,8 +1241,12 @@
       const entry = state?.[historyKey];
       // Ignore history entries from the retired map survey editor.
       if (entry && !Object.hasOwn(entry, 'gradeAtEntry') &&
-          (panes.has(entry.pane) || entry.pane === 'signup-success') &&
-          Number.isInteger(entry.depth) && entry.depth >= 0) return entry;
+          Number.isInteger(entry.depth) && entry.depth >= 0) {
+        const renamedPanes = new Map([['child_welcome', 'child_intro'], ['survey_grade', 'child_grade']]);
+        const pane = renamedPanes.get(entry.pane) ?? entry.pane;
+        const previous = renamedPanes.get(entry.previous) ?? entry.previous;
+        if (panes.has(pane) || pane === 'signup-success') return { ...entry, pane, previous };
+      }
       return { pane: initialPane, previous: null, depth: 0 };
     }
 

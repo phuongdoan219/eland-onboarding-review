@@ -4,7 +4,8 @@ const ZALO_GROUP_URL = 'https://zalo.me/g/ELAND_PLACEHOLDER';
 const ROLE_KEY = 'eland:onboarding-role';
 const PARENT_SELECTION_KEY = 'eland:parent-path';
 const ZALO_JOINED_KEY = 'eland:zalo-joined';
-const ONBOARDING_PANES = new Set(['role_select', 'parent_path', 'child_welcome', 'survey_grade']);
+const CHILD_PANES = new Set(['child_intro', 'child_grade']);
+const ONBOARDING_PANES = new Set(['role_select', 'parent_path', ...CHILD_PANES]);
 const DETAIL_LABELS = [
   ['Từ vựng', 'tu-vung'], ['Ngữ pháp', 'ngu-phap'], ['Nghe', 'nghe'],
   ['Nói', 'noi'], ['Thành quả', 'thanh-qua']
@@ -17,7 +18,6 @@ const ROUTES = [
     "grade": "Lớp 1–3",
     "level": "Pre A1",
     "area": "Học viện Ánh Sao",
-    "childArea": "Học viện Ánh Sao",
     "description": "Con mới làm quen tiếng Anh",
     "details": [
       "~400 từ quen thuộc: chào hỏi, số 1–20, màu sắc, đồ dùng học tập, đồ chơi, cơ thể, gia đình, quần áo, nhà cửa, đồ ăn, con vật, phương tiện, thể thao",
@@ -33,7 +33,6 @@ const ROUTES = [
     "grade": "Lớp 4–5",
     "level": "A1",
     "area": "Rừng Thì Thầm",
-    "childArea": "Rừng Thì Thầm",
     "description": "Con đã biết từ, cần nói thành câu",
     "details": [
       "~400 từ: gia đình, ngoại hình, sinh hoạt hằng ngày, ngày trong tuần, nhà và thị trấn, sức khỏe, đồ ăn, con vật, thời tiết, chuyến đi",
@@ -48,8 +47,7 @@ const ROUTES = [
     "group": "6-7",
     "grade": "Lớp 6–7",
     "level": "Pre A2",
-    "area": "Vương quốc Núi Pha Lê",
-    "childArea": "Núi Pha Lê",
+    "area": "Sa mạc Cát Đỏ",
     "description": "Con đọc hiểu được, cần tự tin nghe nói",
     "details": [
       "~400 từ: quốc gia, môn học, ngày tháng, việc nhà, sở thích, thể thao, âm nhạc, nấu ăn, mua sắm, chỉ đường, du lịch, công nghệ, sức khỏe",
@@ -64,8 +62,7 @@ const ROUTES = [
     "group": "8-9",
     "grade": "Lớp 8–9",
     "level": "A2",
-    "area": "Thành phố Phiêu Lưu",
-    "childArea": "Thành phố Phiêu Lưu",
+    "area": "Thành phố Trên Sóng",
     "description": "Con cần giao tiếp tự nhiên hơn",
     "details": [
       "~400 từ: cảm xúc, tính cách, hoạt động, dịch vụ trong thành phố, du lịch, nghề nghiệp, động vật, ẩm thực, tiền bạc, phim – sách, tương lai, sức khỏe",
@@ -103,8 +100,9 @@ function createELandOnboarding(root, openMap, params) {
   const grid = stage.querySelector('[data-route-grid]');
   const childRoutes = stage.querySelector('[data-child-routes]');
   const parentCta = stage.querySelector('[data-parent-cta]');
-  const validation = stage.querySelector('[data-route-validation]');
   const dialog = root.querySelector('[data-route-dialog]');
+  const tabs = dialog.querySelector('[data-detail-tabs]');
+  const detailPanel = dialog.querySelector('[role="tabpanel"]');
   const zalo = root.querySelector('[data-zalo]');
   const zaloTrigger = zalo.querySelector('[data-zalo-toggle]');
   const zaloPanel = zalo.querySelector('[data-zalo-panel]');
@@ -116,7 +114,7 @@ function createELandOnboarding(root, openMap, params) {
   let screen;
   let role = readOnboardingStorage('localStorage', ROLE_KEY);
   const savedSelection = readOnboardingStorage('sessionStorage', PARENT_SELECTION_KEY);
-  let selected = ROUTES.find(route => route.key === savedSelection);
+  let selected = ROUTES.find(route => route.key === savedSelection) ?? ROUTES[0];
   let detailRoute;
   let joined = readOnboardingStorage('localStorage', ZALO_JOINED_KEY) === '1';
   let nudgeCount = 0;
@@ -124,24 +122,25 @@ function createELandOnboarding(root, openMap, params) {
 
   zaloJoin.href = ZALO_GROUP_URL;
   grid.innerHTML = ROUTES.map(route => `
-    <div class="ob-route">
-      <button type="button" class="ob-route-choice" data-select-route="${route.key}" aria-pressed="false">
-        <img src="./assets/route-${route.key}-thumb.webp" alt="" width="60" height="61">
-        <span class="ob-route-copy">
-          <strong class="ob-route-grade">${route.grade}</strong>
-          <span class="ob-route-level">${route.level} · ${route.area}</span>
-          <span class="ob-route-description">${route.description}</span>
-        </span>
-        <span class="ob-radio" aria-hidden="true"></span>
-      </button>
-      <button type="button" class="ob-route-detail-open" data-open-route="${route.key}" aria-label="Xem chi tiết ${route.area}">Xem chi tiết ›</button>
-    </div>`).join('');
+    <button type="button" class="ob-route-choice" data-select-route="${route.key}" aria-pressed="false">
+      <img src="./assets/route-${route.key}-cover.webp" alt="" width="64" height="48">
+      <span class="ob-route-copy">
+        <strong class="ob-route-grade">${route.grade}</strong>
+        <span class="ob-route-description">${route.description}</span>
+      </span>
+      <span class="ob-route-check" aria-hidden="true">✓</span>
+    </button>`).join('');
 
   childRoutes.innerHTML = ROUTES.map(route => `
     <button type="button" class="ob-grade-card" data-child-route="${route.key}">
-      <img src="./assets/route-${route.key}-thumb.webp" alt="" width="74" height="58">
-      <span><strong>${route.grade}</strong><span>${route.childArea}</span></span>
+      <img src="./assets/route-${route.key}-cover.webp" alt="" width="74" height="58">
+      <span><strong>${route.grade}</strong><span>${route.area}</span></span>
     </button>`).join('');
+
+  tabs.innerHTML = ROUTES.map(route => `
+    <button type="button" role="tab" id="ob-tab-${route.key}" data-detail-tab="${route.key}"
+      aria-selected="false" aria-controls="ob-detail-panel" tabindex="-1">${route.grade}</button>`).join('');
+  const tabButtons = Array.from(tabs.querySelectorAll('[role="tab"]'));
 
   function track(name, fields = {}) {
     const knownRole = role === 'parent' || role === 'child' ? { role } : {};
@@ -170,7 +169,7 @@ function createELandOnboarding(root, openMap, params) {
 
   function remind() {
     if (zalo.hidden || dialog.open || !zaloPanel.hidden || document.hidden || joined) return;
-    nudge.querySelector('span').textContent = screen === 'child_welcome' || screen === 'survey_grade'
+    nudge.querySelector('span').textContent = CHILD_PANES.has(screen)
       ? 'Nhờ ba mẹ vào nhóm Zalo để giữ hành trình nhé!'
       : 'Vào nhóm Zalo để được nhắc con học mỗi tối nhé!';
     nudge.hidden = false;
@@ -227,24 +226,28 @@ function createELandOnboarding(root, openMap, params) {
 
   function updateSelection() {
     for (const button of grid.querySelectorAll('[data-select-route]')) {
-      button.setAttribute('aria-pressed', String(button.dataset.selectRoute === selected?.key));
+      button.setAttribute('aria-pressed', String(button.dataset.selectRoute === selected.key));
     }
-    parentCta.classList.toggle('ob-waiting', !selected);
   }
 
   function selectRoute(route) {
     selected = route;
     writeOnboardingStorage('sessionStorage', PARENT_SELECTION_KEY, route.key);
-    validation.hidden = true;
     updateSelection();
   }
 
-  function showDetails(route) {
-    closeNudge();
-    closeZalo();
+  function renderDetail(route) {
     detailRoute = route;
+    for (const tab of tabButtons) {
+      const active = tab.dataset.detailTab === route.key;
+      tab.setAttribute('aria-selected', String(active));
+      tab.tabIndex = active ? 0 : -1;
+    }
+    detailPanel.setAttribute('aria-labelledby', 'ob-tab-' + route.key);
     dialog.dataset.area = route.key;
-    dialog.querySelector('.ob-detail-cover').src = './assets/route-' + route.key + '-cover.webp';
+    const cover = detailPanel.querySelector('.ob-detail-cover');
+    cover.src = './assets/route-' + route.key + '-cover.webp';
+    cover.alt = route.area;
     dialog.querySelector('h2').textContent = route.area;
     dialog.querySelector('.ob-level').textContent = route.level + ' · ' + route.grade;
     dialog.querySelector('dl').innerHTML = route.details.map((copy, index) => {
@@ -255,9 +258,39 @@ function createELandOnboarding(root, openMap, params) {
           <dd>${formatRouteDetail(copy)}</dd>
         </div>`;
     }).join('');
-    dialog.showModal();
-    track('web_parent_path_detail_open', { grade_group: route.group });
   }
+
+  function showDetails() {
+    closeNudge();
+    closeZalo();
+    renderDetail(selected);
+    dialog.showModal();
+    tabs.querySelector('[aria-selected="true"]').focus();
+    track('web_parent_path_detail_open', { grade_group: selected.group });
+  }
+
+  function activateDetailTab(tab) {
+    const route = ROUTES.find(item => item.key === tab.dataset.detailTab);
+    if (route !== detailRoute) {
+      renderDetail(route);
+      track('web_parent_path_detail_tab', { grade_group: route.group });
+    }
+    tab.focus();
+  }
+
+  tabs.addEventListener('keydown', event => {
+    const index = tabButtons.indexOf(event.target);
+    const last = tabButtons.length - 1;
+    const destinations = {
+      ArrowLeft: index === 0 ? last : index - 1,
+      ArrowRight: index === last ? 0 : index + 1,
+      Home: 0,
+      End: last
+    };
+    if (index < 0 || !Object.hasOwn(destinations, event.key)) return;
+    event.preventDefault();
+    activateDetailTab(tabButtons[destinations[event.key]]);
+  });
 
   dialog.addEventListener('click', event => {
     if (event.target !== dialog) return;
@@ -276,21 +309,24 @@ function createELandOnboarding(root, openMap, params) {
   function handleButton(button, goTo) {
     if (button.hasAttribute('data-welcome-continue')) {
       track('web_onboarding_welcome_continue', { cta_text: button.textContent.trim() });
-    } else if (button.hasAttribute('data-child-welcome-continue')) {
-      track('web_child_welcome_cta_click');
+    } else if (button.hasAttribute('data-child-intro-continue')) {
+      track('web_child_intro_continue');
     } else if (button.dataset.role) {
       role = button.dataset.role;
       writeOnboardingStorage('localStorage', ROLE_KEY, role);
       track('web_onboarding_role_select', { screen_id: 'role_select' });
-      goTo(role === 'parent' ? 'parent_path' : 'child_welcome');
+      goTo(role === 'parent' ? 'parent_path' : 'child_intro');
       return true;
     } else if (button.dataset.selectRoute) {
       const route = ROUTES.find(item => item.key === button.dataset.selectRoute);
       selectRoute(route);
       track('web_parent_path_select', { grade_group: route.group });
       return true;
-    } else if (button.dataset.openRoute) {
-      showDetails(ROUTES.find(item => item.key === button.dataset.openRoute));
+    } else if (button.hasAttribute('data-open-route')) {
+      showDetails();
+      return true;
+    } else if (button.dataset.detailTab) {
+      activateDetailTab(button);
       return true;
     } else if (button.hasAttribute('data-detail-choose')) {
       selectRoute(detailRoute);
@@ -299,22 +335,15 @@ function createELandOnboarding(root, openMap, params) {
       grid.querySelector('[data-select-route="' + detailRoute.key + '"]').focus();
       return true;
     } else if (button === parentCta) {
-      track('web_parent_cta_click', { grade_group: selected?.group ?? null, has_selection: Boolean(selected) });
-      if (selected) {
-        launchMap(selected);
-      } else {
-        validation.hidden = false;
-        if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-          grid.animate([{ transform: 'translateX(0)' }, { transform: 'translateX(-4px)' },
-            { transform: 'translateX(4px)' }, { transform: 'translateX(0)' }], { duration: 260 });
-        }
-      }
+      track('web_parent_cta_click', { grade_group: selected.group, has_selection: true });
+      launchMap(selected);
       return true;
     } else if (button.dataset.childRoute) {
       const route = ROUTES.find(item => item.key === button.dataset.childRoute);
-      const fields = { screen_id: 'survey_grade', grade_group: route.group };
-      track('web_onboarding_answer_select', fields);
-      track('web_onboarding_complete', fields);
+      track('web_child_grade_select', { grade_group: route.group });
+      const surveyFields = { screen_id: 'survey_grade', grade_group: route.group };
+      track('web_onboarding_answer_select', surveyFields);
+      track('web_onboarding_complete', surveyFields);
       launchMap(route);
       return true;
     }
@@ -327,7 +356,6 @@ function createELandOnboarding(root, openMap, params) {
       if (dialog.open) dialog.close();
       closeZalo();
       closeNudge();
-      validation.hidden = true;
     }
     screen = name;
     const inFlow = ONBOARDING_PANES.has(name);
@@ -338,13 +366,12 @@ function createELandOnboarding(root, openMap, params) {
     if (name === 'parent_path') {
       role = 'parent';
       updateSelection();
-    } else if (name === 'child_welcome' || name === 'survey_grade') {
+    } else if (CHILD_PANES.has(name)) {
       role = 'child';
     }
 
     if (name === previous) return;
-    if (name === 'child_welcome') track('web_child_welcome_view');
-    else if (inFlow) track('web_onboarding_screen_view', { screen_id: name });
+    if (inFlow) track('web_onboarding_screen_view', { screen_id: name });
     if (!zalo.hidden) trackZalo('web_zalo_widget_view');
   }
 
