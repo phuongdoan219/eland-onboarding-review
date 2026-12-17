@@ -458,3 +458,53 @@
 @media (max-width: 460px) and (max-height: 780px) {
   .ob-detail-cover { height: 98px; }
 }
+
+/* Màn hình máy tính lớn: phóng to nội dung onboarding, bớt khoảng trống (PO 17/12) */
+@media (min-width: 1200px) and (min-height: 800px) {
+  .ob-stage { width: min(100%, 1320px); }
+  .ob-role:not([hidden]) {
+    display: grid;
+    align-content: center;
+    width: min(100% - 38px, 780px);
+    min-height: calc(100dvh - 76px);
+    padding-block: 24px 60px;
+  }
+  .ob-heading { margin-bottom: 32px; }
+  .ob-heading h1 { font-size: 42px; }
+  .ob-role-card { height: 196px; margin-bottom: 24px; padding-inline: 34px; }
+  .ob-role-card img { width: 230px; height: 176px; }
+  .ob-role-card span { font-size: 36px; }
+
+  .ob-parent:not([hidden]), .ob-grade:not([hidden]) { display: grid; align-content: center; }
+  .ob-parent, .ob-grade { width: min(100%, 1220px); padding: 36px 32px 48px; }
+  .ob-parent-heading { gap: 14px; }
+  .ob-parent-heading img { width: 76px; height: 76px; }
+  .ob-parent-heading h1 { font-size: clamp(38px, 2.9vw, 48px); }
+  #eland-onboarding-desktop-1123 .ob-parent-intro > p { width: min(100%, 860px); margin: 14px auto 34px; font-size: 21px; }
+  .ob-parent-routes h2 { margin-bottom: 18px; font-size: 24px; }
+  .ob-route-grid, .ob-grade-list { gap: 22px; }
+  .ob-route-choice, .ob-grade-card { gap: 14px; padding: 10px 10px 18px; border-radius: 20px; }
+  .ob-route-choice img, .ob-grade-card img { height: clamp(150px, 21vh, 210px); border-radius: 13px; }
+  .ob-route-copy { gap: 6px; padding-inline: 4px; }
+  .ob-route-grade { font-size: 25px; }
+  .ob-route-description { font-size: 16px; }
+  .ob-route-check { top: 20px; right: 20px; width: 30px; height: 30px; font-size: 16px; }
+  #eland-onboarding-desktop-1123 .ob-route-detail-open { margin: 14px 0 10px; font-size: 18px; }
+  .ob-parent-footer { width: min(100%, 460px); }
+  #eland-onboarding-desktop-1123 .ob-pill { min-height: 64px; font-size: 21px; }
+
+  .ob-story-footer { width: min(100%, 780px); gap: 16px; }
+  .ob-speech { padding: 16px 22px; font-size: 22px; }
+  .ob-story-speech { padding-top: 26px; }
+  .ob-story-speech h1 { font-size: 18px; }
+  #eland-onboarding-desktop-1123 .ob-game-button { min-height: 66px; font-size: 24px; }
+
+  .ob-grade h1 { font-size: 42px; }
+  .ob-grade-card strong { font-size: 25px; }
+  .ob-grade-card span span { font-size: 16px; }
+  .ob-grade-speech img { width: 120px; height: 120px; }
+  .ob-grade-speech .ob-speech { max-width: 560px; }
+}
+
+/* Tiêu đề được focus bằng code (chuyển màn) không hiện khung đen */
+.ob-stage h1[tabindex="-1"]:focus { outline: none; }
