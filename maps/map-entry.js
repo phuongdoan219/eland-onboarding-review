@@ -150,12 +150,12 @@
     });
 
     let launching = false;
-    function launchLesson(source) {
+    function launchLesson(source, unit = 1, lessonNumber = 1) {
       if (launching) return;
       launching = true;
       if (source) track('web_map_unit1_click', { source });
       const lesson = new URL('./bai-1.html', location.href);
-      lesson.search = new URLSearchParams({ map: key, flow });
+      lesson.search = new URLSearchParams({ map: key, unit, lesson: lessonNumber, flow });
       const current = new URL(location.href);
       current.searchParams.delete('first');
       current.searchParams.delete('saved');
@@ -165,9 +165,10 @@
     }
 
     window.addEventListener('wonderland:open-lesson', event => {
-      if (event.defaultPrevented || event.detail.unitId !== 1 || event.detail.lessonNumber !== 1) return;
+      const { unitId, lessonNumber } = event.detail;
+      if (event.defaultPrevented || !journey.knownLesson(key, unitId, lessonNumber)) return;
       event.preventDefault();
-      launchLesson();
+      launchLesson(null, unitId, lessonNumber);
     });
 
     if (firstVisit) {

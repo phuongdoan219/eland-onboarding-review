@@ -358,7 +358,9 @@ body{background:#b48458}.stage{background:#b48458}.world{width:1px;height:1px;ov
   const {createModel,createState,makeCamera,clamp}=window.WonderlandModel;
   const model=createModel(),stage=$('#stage'),world=$('#world'),storageKey='eland-prea2-map-20-unit-v1';
   let saved={};try{const value=JSON.parse(localStorage.getItem(storageKey)||'{}');if(value&&typeof value==='object')saved=value;}catch{}
-  const state=createState(saved),rect=stage.getBoundingClientRect(),camera=makeCamera(rect.width,rect.height,model.bounds);
+  const journey=window.ELandJourney,mapKey='pre-a2';
+  const completed=journey.completedUnits(mapKey,Number(saved.completed)||0);
+  const state=createState({...saved,completed}),rect=stage.getBoundingClientRect(),camera=makeCamera(rect.width,rect.height,model.bounds);
   let zone=Math.floor((state.active-1)/4),overview=false,suppressUntil=0,toastTimer,restoreFocus=null,firstVisit=false;
   const pointers=new Map();let gesture=null;
   const icon=id=>`<svg aria-hidden="true"><use href="#${id}"/></svg>`;
@@ -386,7 +388,7 @@ body{background:#b48458}.stage{background:#b48458}.world{width:1px;height:1px;ov
     const pin=document.createElement('button');pin.type='button';pin.className='pin';pin.dataset.unit=u.id;$('#pins').append(pin);
   });
   const pinNodes=$$('.pin'),badgeNodes=$$('.zone-badge');
-  const learnedLessons=u=>state.status(u.id)==='done'?4:0;
+  const learnedLessons=u=>state.status(u.id)==='done'?4:journey.learnedLessons(mapKey,u.id);
   function updateContent(){
     for(const pin of pinNodes){
       const u=unit(pin.dataset.unit),status=state.status(u.id);pin.className=`pin ${status}${state.selected===u.id?' selected':''}`;
@@ -470,7 +472,7 @@ body{background:#b48458}.stage{background:#b48458}.world{width:1px;height:1px;ov
   window.ELandMapActions.bind(openDialog);
   function showUnitLessons(id=state.selected){
     const u=unit(id);if(state.status(u.id)==='locked')return;
-    const names=['Word Explorer','Grammar Quest','Listening Lab','Speaking Studio'];
+    const names=journey.knownLesson(mapKey,u.id,1)?journey.lessonTitles:['Word Explorer','Grammar Quest','Listening Lab','Speaking Studio'];
     const learned=learnedLessons(u);let selected=Math.min(4,learned+1);if(learned===4)selected=1;
     const rows=names.map((name,i)=>{const n=i+1,done=n<=learned,available=done||n===learned+1;return `<button type="button" class="unit-lesson${done?' is-complete':''}" data-lesson="${n}" aria-pressed="${n===selected}" aria-label="Bài ${n}: ${name}, ${done?'đã hoàn thành':available?'đang học':'chưa đến bài này'}" ${available?'':'disabled'} ${!done&&available?'aria-current="step"':''}><span class="unit-lesson-number">${n}</span><span class="unit-lesson-copy"><span class="unit-lesson-label">Bài ${n}</span><span class="unit-lesson-name">${name}</span></span>${done?'<span class="unit-lesson-check" aria-hidden="true">'+icon('check')+'</span>':''}</button>`;}).join('');
     openDialog('unit-lessons',u.title,`UNIT ${u.id}`,`<p class="unit-lessons-intro">Hoàn thành 4 bài theo thứ tự để mở Unit tiếp theo.</p><div class="unit-lesson-list" role="group" aria-label="Chọn bài học">${rows}</div><button id="unit-lesson-action" type="button" class="primary"></button><p id="unit-lesson-feedback" role="status" aria-live="polite"></p>`);

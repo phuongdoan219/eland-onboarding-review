@@ -12,11 +12,13 @@
   const route = journey.routes[map];
   const flow = params.get('flow');
   const role = ['parent', 'child'].includes(flow) ? flow : null;
-  const fields = { role, grade: route.grade, map, unit: 1, lesson: 1 };
+  const unit = Number(params.get('unit') ?? 1);
+  const lesson = Number(params.get('lesson') ?? 1);
+  const fields = { role, grade: route.grade, map, unit, lesson };
   const mapUrl = new URL('./' + route.file, location.href);
   mapUrl.search = new URLSearchParams({ flow: role ?? (flow === 'signup' ? 'signup' : 'survey'), resume: '1' });
   document.querySelector('.lesson-exit').href = mapUrl.href;
-  document.querySelector('.lesson-kicker').textContent = route.area + ' · Unit 1';
+  document.querySelector('.lesson-kicker').textContent = route.area + ' · Unit ' + unit;
   const gift = document.querySelector('.lesson-gift');
   const stage = gift.querySelector('[data-gift-stage]');
   const box = gift.querySelector('.gift-box-trigger');
@@ -28,8 +30,14 @@
 
   function begin() {
     companion.hidden = false;
-    start.hidden = false;
-    start.focus();
+    if (journey.knownLesson(map, unit, lesson)) {
+      document.querySelector('.lesson-area').hidden = true;
+      window.ELandLessonPlayer.mount({ journey, fields, mapUrl });
+    } else {
+      start.hidden = false;
+      start.textContent = 'Bài học chưa có trong bản xem trước này.';
+      start.focus();
+    }
   }
 
   function openGift() {
@@ -72,7 +80,7 @@
 
   journey.write('eland:map-visited', '1');
   journey.track('web_lesson_start', fields);
-  if (journey.hasBasicSkin()) {
+  if (journey.hasBasicSkin() || unit !== 1 || lesson !== 1) {
     begin();
   } else {
     gift.showModal();

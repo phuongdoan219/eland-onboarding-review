@@ -8,6 +8,33 @@
     a2: { file: '09-map-a2-thanh-pho-phieu-luu-30-unit.html', grade: '8-9', label: 'Lớp 8–9', area: 'Thành phố Trên Sóng' }
   };
   const basicSkin = 'soi-mac-dinh';
+  const previewUnits = 1;
+  const lessonTitles = ['Khám phá', 'Giải mã', 'Rèn luyện', 'Tỏa sáng'];
+
+  function lessonKey(map, unit, lesson) {
+    return 'eland:lesson:v1:' + map + ':' + unit + ':' + lesson;
+  }
+
+  function knownLesson(map, unit, lesson) {
+    return Object.hasOwn(routes, map) && Number.isInteger(unit) && unit >= 1 && unit <= previewUnits &&
+      Number.isInteger(lesson) && lesson >= 1 && lesson <= lessonTitles.length;
+  }
+
+  function learnedLessons(map, unit) {
+    let count = 0;
+    while (count < lessonTitles.length && read(lessonKey(map, unit, count + 1)) === '1') count++;
+    return count;
+  }
+
+  function completedUnits(map, previous = 0) {
+    let count = previous;
+    while (count < previewUnits && learnedLessons(map, count + 1) === lessonTitles.length) count++;
+    return count;
+  }
+
+  function completeLesson(map, unit, lesson) {
+    if (knownLesson(map, unit, lesson)) write(lessonKey(map, unit, lesson), '1');
+  }
 
   function read(key) {
     for (const store of ['localStorage', 'sessionStorage']) {
@@ -62,6 +89,7 @@
 
   window.ELandJourney = {
     routes, basicSkin, read, write, hasBasicSkin, claimBasicSkin, mascot, track,
+    knownLesson, learnedLessons, completedUnits, completeLesson, lessonTitles,
     zaloGroupUrl: 'https://zalo.me/g/ELAND_PLACEHOLDER'
   };
 })();
