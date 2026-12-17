@@ -102,8 +102,13 @@
     write('eland:skin', basicSkin);
   }
 
+  // Bộ tư thế của trang phục (REQ-030): assets/skins/<mã>/<tư thế>@2x.webp
+  const skinPoses = ['chao', 'cho', 'dung', 'sai', 'xong-bai', 'thumb'];
+  const welcomeToSkinPose = { '01': 'chao', '03': 'chao', '04': 'cho', '05': 'cho', '07': 'chao' };
   function mascot(pose) {
-    return hasBasicSkin() ? 'soi-mac-dinh.webp' : 'eland-welcome-pose-' + pose + '.webp';
+    if (!hasBasicSkin()) return /^\d+$/.test(pose) ? 'eland-welcome-pose-' + pose + '.webp' : 'eland-welcome-pose-07.webp';
+    const name = skinPoses.includes(pose) ? pose : (welcomeToSkinPose[pose] || 'chao');
+    return 'skins/' + basicSkin + '/' + name + '@2x.webp';
   }
 
   function track(name, fields = {}) {

@@ -57,7 +57,9 @@
       return;
     }
     document.querySelector('.lesson-header').hidden=true;
+    const pose=name=>{if(journey.hasBasicSkin())companion.src='../assets/'+journey.mascot(name);};
     companion.hidden=!journey.hasBasicSkin();
+    pose('cho');
     document.body.append(companion);
     let saved;
     try{saved=JSON.parse(journey.read(key));}catch{}
@@ -97,6 +99,7 @@
       journey.track('web_lesson_complete',{...fields,score});
       journey.write(key,'');
       root.dataset.screen='lesson_complete';
+      pose('xong-bai');
       root.innerHTML='<section class="study-empty"><h1>Hoàn thành bài học!</h1><p>'+esc(lesson.unitTitle)+' · '+esc(lesson.title)+'</p><p>Điểm luyện tập <strong>'+score+'</strong></p><a class="study-primary" data-track="lesson_complete_back_map" href="'+esc(mapUrl.href)+'">Về bản đồ</a></section>';
       if (journey.read(journey.zaloJoinedKey) !== '1') {
         const result = query('.study-empty');
@@ -173,7 +176,7 @@
       if(!item.questions?.length||!realAnswer(q))return '<h1>'+esc(item.title)+'</h1><p>Thiếu dữ liệu để kiểm tra bước này.</p>';
       if(spoken.has(t)){
         return '<div class="study-speech"><h1>'+headings[t]+'</h1><p>Bấm mic để ghi âm và nghe lại.</p>'+
-          (t==='dubbing'?video(item.media?.video,{start:q.media?.start,end:q.media?.end},item.media?.poster):picture('../assets/soi-mac-dinh.webp','Sói đồng hành','study-speech-wolf'))+
+          (t==='dubbing'?video(item.media?.video,{start:q.media?.start,end:q.media?.end},item.media?.poster):picture('../assets/'+journey.mascot('chao'),'Sói đồng hành','study-speech-wolf'))+
           '<p class="study-speech-line">'+esc(q.prompt)+'</p>'+(q.translation?'<p>'+esc(q.translation)+'</p>':'')+modelAudio(q)+
           '<button class="study-subtle" data-record>Bắt đầu nói</button><div role="status" data-recording></div></div>';
       }
@@ -192,6 +195,7 @@
         modelAudio(q)+task+'<div class="study-review" data-review-video hidden></div></div>';
     }
     function render(){
+      pose('cho');
       const item=step();
       const dots=lesson.steps.map((s,i)=>'<button data-stage="'+i+'" '+(i>maxSeen?'disabled ':'')+
         (i===cursor?'aria-current="step" ':'')+'aria-label="'+esc(s.title)+'"></button>').join('');
@@ -227,6 +231,7 @@
       checked=true;
       query('[data-feedback]').textContent=sim?'Đã ghi âm · Điểm mô phỏng 80%':correct?'Đúng rồi! Giỏi lắm!':'Chưa đúng rồi! Em có thể thử lại hoặc tiếp tục.';
       query('.study-footer').dataset.result=correct?'correct':'wrong';
+      pose(sim||correct?'dung':'sai');
       query('[data-retry]').hidden=correct;
       query('[data-next]').textContent='Tiếp tục';
       root.querySelectorAll('[data-choice],[data-token],[data-slot],[data-pair],[data-answer],[data-record]').forEach(el=>el.disabled=true);
