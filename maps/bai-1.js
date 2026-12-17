@@ -17,7 +17,12 @@
   mapUrl.search = new URLSearchParams({ flow: role ?? (flow === 'signup' ? 'signup' : 'survey'), resume: '1' });
   document.querySelector('.lesson-exit').href = mapUrl.href;
   document.querySelector('.lesson-kicker').textContent = route.area + ' · Unit 1';
-  const gift = document.querySelector('.entry-gift-dialog');
+  const gift = document.querySelector('.lesson-gift');
+  const stage = gift.querySelector('[data-gift-stage]');
+  const box = gift.querySelector('.gift-box-trigger');
+  const openButton = gift.querySelector('.gift-open');
+  const claimButton = gift.querySelector('.gift-claim');
+  const outfit = gift.querySelector('.gift-outfit');
   const start = document.querySelector('.lesson-started');
   const companion = document.querySelector('.lesson-companion');
 
@@ -25,6 +30,44 @@
     companion.hidden = false;
     start.hidden = false;
     start.focus();
+  }
+
+  function openGift() {
+    if (stage.dataset.giftStage !== 'closed') return;
+    stage.dataset.giftStage = 'open';
+    gift.querySelector('#gift-heading').textContent = 'Bộ trang phục cơ bản';
+    gift.querySelector('.gift-instruction').textContent = 'Mặc vào và cùng phiêu lưu nào!';
+    gift.querySelector('.gift-kicker').hidden = false;
+    gift.querySelector('.gift-reveal').hidden = false;
+    box.hidden = true;
+    openButton.hidden = true;
+    claimButton.hidden = false;
+    claimButton.focus();
+  }
+
+  async function claimGift() {
+    if (stage.dataset.giftStage !== 'open') return;
+    stage.dataset.giftStage = 'claimed';
+    claimButton.disabled = true;
+    if (!journey.hasBasicSkin()) {
+      journey.claimBasicSkin();
+      journey.track('web_lesson_gift_claim', { ...fields, item_id: journey.basicSkin });
+    }
+    companion.hidden = false;
+
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      const source = outfit.getBoundingClientRect();
+      const target = companion.getBoundingClientRect();
+      const dx = target.x + target.width / 2 - source.x - source.width / 2;
+      const dy = target.y + target.height / 2 - source.y - source.height / 2;
+      const animation = outfit.animate([
+        { transform: 'translate(0, 0) scale(1)' },
+        { transform: 'translate(' + dx + 'px, ' + dy + 'px) scale(' + target.width / source.width + ')' }
+      ], { duration: 440, easing: 'cubic-bezier(.24,.69,.3,1)', fill: 'forwards' });
+      await animation.finished.catch(() => {});
+    }
+    gift.close();
+    begin();
   }
 
   journey.write('eland:map-visited', '1');
@@ -38,14 +81,9 @@
       event.preventDefault();
       location.replace(mapUrl.href);
     });
-    gift.querySelector('button').addEventListener('click', () => {
-      if (!journey.hasBasicSkin()) {
-        journey.claimBasicSkin();
-        journey.track('web_lesson_gift_claim', { ...fields, item_id: journey.basicSkin });
-      }
-      gift.close();
-      begin();
-    });
+    box.addEventListener('click', openGift);
+    openButton.addEventListener('click', openGift);
+    claimButton.addEventListener('click', claimGift);
   }
 
   window.addEventListener('pageshow', event => {

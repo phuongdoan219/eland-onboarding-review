@@ -20,14 +20,30 @@
     <p class="lesson-started" tabindex="-1" hidden>Bài 1 bắt đầu…</p>
     <img class="lesson-companion" src="../assets/soi-mac-dinh.webp" alt="Sói đồng hành" width="144" height="144" hidden>
   </main>
-  <dialog class="entry-dialog entry-gift-dialog" aria-labelledby="gift-heading">
-    <div class="entry-gift-art">
-      <img class="entry-gift-box" src="../assets/gift-box-open.webp" alt="" width="244" height="195">
-      <img class="entry-gift-wolf" src="../assets/soi-mac-dinh.webp" alt="Sói mặc Bộ trang phục cơ bản" width="240" height="240">
+  <dialog class="lesson-gift" aria-labelledby="gift-heading">
+    <div class="lesson-gift-stage" data-gift-stage="closed">
+      <div class="gift-rays" aria-hidden="true"></div>
+      <div class="gift-flash" aria-hidden="true"></div>
+      <div class="gift-confetti" aria-hidden="true"></div>
+      <div class="lesson-gift-content">
+        <header>
+          <p class="gift-kicker" hidden>Trang phục đầu tiên</p>
+          <h2 id="gift-heading">Sói có quà cho bạn!</h2>
+        </header>
+        <div class="gift-scene">
+          <button type="button" class="gift-box-trigger" aria-label="Mở hộp quà">
+            <img src="../assets/gift-box-closed.webp" alt="" width="276" height="276">
+          </button>
+          <div class="gift-reveal" hidden>
+            <img class="gift-box-revealed" src="../assets/gift-box-open-empty.webp" alt="" width="284" height="250">
+            <img class="gift-outfit" src="../assets/soi-mac-dinh.webp" alt="Sói mặc Bộ trang phục cơ bản" width="273" height="273">
+          </div>
+        </div>
+        <p class="gift-instruction">Chạm vào hộp để mở</p>
+        <button type="button" class="entry-game gift-open" autofocus>Mở quà</button>
+        <button type="button" class="entry-game gift-claim" hidden>Mặc ngay!</button>
+      </div>
     </div>
-    <h2 id="gift-heading">Quà chào mừng!</h2>
-    <p>Sói tặng bạn Bộ trang phục cơ bản. Mặc vào và cùng phiêu lưu nào!</p>
-    <button type="button" class="entry-game" autofocus>Mặc thử và vào học</button>
   </dialog>
 </body>
 </html>
