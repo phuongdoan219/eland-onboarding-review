@@ -14,7 +14,19 @@
   };
   const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
   const picture = (src, alt='', cls='') => src ? '<img class="'+cls+'" src="'+esc(src)+'" alt="'+esc(alt)+'">' : '';
-  const audio = src => src ? '<audio controls preload="none" src="'+esc(src)+'"></audio>' : '';
+  const audio = src => src ? `<div class="study-sound">
+    <audio preload="none" src="${esc(src)}" hidden></audio><button type="button" data-play aria-label="Phát âm thanh">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path class="study-play" d="M8 4v16l13-8z"/><path class="study-pause" d="M7 4h4v16H7zm6 0h4v16h-4z"/></svg></button>
+    <input type="range" min="0" max="100" value="0" aria-label="Vị trí phát âm thanh" disabled>
+    <small role="status"></small></div>` : '';
+  const landscapes = {
+    'pre-a1': '53a536a0b2a67ec3d0e72b78.webp', a1: 'e32733e9835a882c723b1754.webp',
+    'pre-a2': '4f7bb001ff9a37bd1c8ba484.webp', a2: '3d5e0489490917a5e85b07ec.webp'
+  };
+  const cheers = {
+    correct: ['Giỏi lắm!', 'Chính xác!', 'Tuyệt vời!', 'Làm tốt lắm!'],
+    wrong: ['Gần đúng rồi!', 'Thử lại nhé!', 'Cố thêm chút nữa!', 'Sói cổ vũ bạn!']
+  };
   const normalize = text => String(text ?? '').normalize('NFKC').toLowerCase().replace(/[’‘]/g,"'").replace(/[.,!?;:]+$/g,'').replace(/\s+/g,' ').trim();
   const same = (a,b) => a.length===b.length && a.every((x,i)=>normalize(x)===normalize(b[i]));
   const shuffle = (items,seed) => items.map((item,i)=>[item,(i*747796405+seed*271837493)>>>0]).sort((a,b)=>a[1]-b[1]).map(e=>e[0]);
@@ -40,7 +52,6 @@
     const root=document.querySelector('[data-study]');
     if(!root||!root.hidden)return;
     root.hidden=false;
-    const companion=document.querySelector('.lesson-companion');
     const key='eland:lesson-play:v1:'+fields.map+':'+fields.unit+':'+fields.lesson;
     let lesson;
     try {
@@ -57,8 +68,12 @@
       return;
     }
     document.querySelector('.lesson-header').hidden=true;
-    companion.hidden=!journey.hasBasicSkin();
-    document.body.append(companion);
+    root.style.setProperty('--study-landscape', 'url("../assets/'+landscapes[fields.map]+'")');
+    const wolf = (pose, css) => picture('../assets/'+journey.mascot(pose), '', css);
+    const maxScore = lesson.steps.reduce((total,item) => total + (pairTypes.has(item.type)
+      ? Number(Boolean(item.pairs?.length))
+      : (item.questions ?? []).reduce((sum,q) => sum + (realAnswer(q) &&
+        [choices,typed,spoken,orderedTypes].some(types=>types.has(item.type)) ? q.points||1 : 0),0)),0);
     let saved;
     try{saved=JSON.parse(journey.read(key));}catch{}
     const within=(value,max)=>Math.max(0,Math.min(Number.isInteger(value)?value:0,max));
@@ -72,7 +87,7 @@
     const question=()=>step().questions?.[index]??{};
     const query=selector=>root.querySelector(selector);
     const persist=()=>journey.write(key,JSON.stringify({cursor,maxSeen,index,scores}));
-    const realAnswer=q=>!q.missing?.some(x=>['answer','options','interaction','pairs'].includes(x.field));
+    function realAnswer(q) { return !q.missing?.some(x=>['answer','options','interaction','pairs'].includes(x.field)); }
     function count(item){
       return item.type==='vocabulary_board'?Math.max(1,Math.ceil((item.cards?.length??0)/5)):Math.max(1,item.questions?.length??0);
     }
@@ -93,11 +108,26 @@
     }
     function finish(){
       const score=Math.round(Object.values(scores).reduce((a,b)=>a+Number(b||0),0)*100)/100;
+      const percent=maxScore?Math.min(100,score/maxScore*100):0;
+      const stars=percent>=100?3:percent>=75?2:percent>=50?1:0;
       journey.completeLesson(fields.map,fields.unit,fields.lesson);
+      journey.saveLessonStars(fields.map,fields.unit,fields.lesson,stars);
       journey.track('web_lesson_complete',{...fields,score});
       journey.write(key,'');
       root.dataset.screen='lesson_complete';
-      root.innerHTML='<section class="study-empty"><h1>Hoàn thành bài học!</h1><p>'+esc(lesson.unitTitle)+' · '+esc(lesson.title)+'</p><p>Điểm luyện tập <strong>'+score+'</strong></p><a class="study-primary" data-track="lesson_complete_back_map" href="'+esc(mapUrl.href)+'">Về bản đồ</a></section>';
+      const nextUnit = fields.lesson===4 ? fields.unit+1 : fields.unit;
+      const nextLesson = fields.lesson===4 ? 1 : fields.lesson+1;
+      const hasNext=journey.knownLesson(fields.map,nextUnit,nextLesson);
+      const nextUrl=new URL(location.href);
+      nextUrl.searchParams.set('unit',nextUnit);
+      nextUrl.searchParams.set('lesson',nextLesson);
+      root.innerHTML=`<section class="study-empty study-completion">
+        ${wolf('08','study-celebrate')}<h1>Hoàn thành bài học!</h1><p>${esc(lesson.unitTitle)} · ${esc(lesson.title)}</p>
+        <strong class="study-percent">${new Intl.NumberFormat('vi-VN',{maximumFractionDigits:1}).format(percent)}% đúng</strong>
+        <div class="study-stars" aria-label="${stars} trên 3 sao">${[1,2,3].map(n=>`<span aria-hidden="true" class="${n<=stars?'earned':''}">★</span>`).join('')}</div>
+        <div class="study-result-actions">${hasNext?`<a class="study-primary" data-track="lesson_next" href="${esc(nextUrl.href)}">Học bài tiếp</a>`:''}
+        <a class="${hasNext?'study-secondary':'study-primary'}" data-track="lesson_complete_back_map" href="${esc(mapUrl.href)}">Về bản đồ</a></div></section>`;
+      query('[data-track=lesson_next]')?.addEventListener('click',()=>journey.track('lesson_next',{...fields,next_unit:nextUnit,next_lesson:nextLesson}));
       if (journey.read(journey.zaloJoinedKey) !== '1') {
         const result = query('.study-empty');
         result.insertAdjacentHTML('beforeend', `
@@ -173,7 +203,7 @@
       if(!item.questions?.length||!realAnswer(q))return '<h1>'+esc(item.title)+'</h1><p>Thiếu dữ liệu để kiểm tra bước này.</p>';
       if(spoken.has(t)){
         return '<div class="study-speech"><h1>'+headings[t]+'</h1><p>Bấm mic để ghi âm và nghe lại.</p>'+
-          (t==='dubbing'?video(item.media?.video,{start:q.media?.start,end:q.media?.end},item.media?.poster):picture('../assets/soi-mac-dinh.webp','Sói đồng hành','study-speech-wolf'))+
+          (t==='dubbing'?video(item.media?.video,{start:q.media?.start,end:q.media?.end},item.media?.poster):wolf('03','study-speech-wolf'))+
           '<p class="study-speech-line">'+esc(q.prompt)+'</p>'+(q.translation?'<p>'+esc(q.translation)+'</p>':'')+modelAudio(q)+
           '<button class="study-subtle" data-record>Bắt đầu nói</button><div role="status" data-recording></div></div>';
       }
@@ -195,13 +225,17 @@
       const item=step();
       const dots=lesson.steps.map((s,i)=>'<button data-stage="'+i+'" '+(i>maxSeen?'disabled ':'')+
         (i===cursor?'aria-current="step" ':'')+'aria-label="'+esc(s.title)+'"></button>').join('');
-      root.innerHTML=`<header class="study-header"><a href="${esc(mapUrl.href)}" aria-label="Rời bài học">×</a><p>Unit ${fields.unit} · Lesson ${fields.lesson}</p>
-        <nav aria-label="Các mốc của bài học"><span>${esc(item.title)}</span><div class="study-progress"><progress max="100" value="${100*(cursor+index/count(item))/lesson.steps.length}" aria-label="Tiến độ bài học"></progress><div class="study-dots">${dots}</div></div></nav></header>
+      const progress=100*(cursor+index/count(item))/lesson.steps.length;
+      root.innerHTML=`<header class="study-header"><a href="${esc(mapUrl.href)}" data-study-exit aria-label="Thoát bài học">×</a><p>${esc(journey.routes[fields.map].area)} · Unit ${fields.unit} · Bài ${fields.lesson}</p>
+        <nav aria-label="Các mốc của bài học"><span>${esc(item.title)}</span><div class="study-progress" style="--progress:${progress}%"><progress max="100" value="${progress}" aria-label="Tiến độ bài học"></progress>${wolf('03','study-progress-wolf')}</div><div class="study-dots">${dots}</div></nav></header>
         <section class="study-stage ${item.type==='video'?'study-wide':''}">${renderPrompt()}</section>
-        <footer class="study-footer"><div><p data-feedback role="status"></p><div>
+        <footer class="study-footer"><div><div class="study-feedback-copy"><img data-feedback-wolf alt="" hidden><p data-feedback role="status"></p></div><div class="study-footer-actions">
         <button class="study-secondary" data-retry hidden>Làm lại</button><button class="study-primary" data-next ${assessable()?'disabled':''}>${assessable()?'Kiểm tra':item.type==='video'?'Luyện tập':'Tiếp tục'}</button></div></div></footer>
+        <dialog class="study-help study-exit" aria-labelledby="study-exit-title"><h2 id="study-exit-title">Thoát bài?</h2>
+        <p>Tiến độ bài này sẽ chưa được lưu.</p><div class="study-result-actions"><button type="button" class="study-secondary" data-track="lesson_exit_cancel" autofocus>Ở lại</button><a class="study-primary" data-track="lesson_exit_confirm" href="${esc(mapUrl.href)}">Thoát</a></div></dialog>
         <dialog class="study-help"><form method="dialog"><button aria-label="Đóng">×</button></form><h2>Hướng dẫn</h2><p>${esc(item.instructions||question().hint||'Hãy hoàn thành phần luyện tập.')}</p></dialog>`;
       persist();
+      query('.study-exit').addEventListener('cancel',()=>journey.track('lesson_exit_cancel',fields));
       journey.track('web_lesson_step_view',{...fields,step:item.index,type:item.type,question:index+1});
     }
     function updateCheck(){
@@ -225,8 +259,12 @@
       scores[name]=Math.max(Number(scores[name])||0,(q.points||1)*(sim?.8:Number(correct)));
       persist();
       checked=true;
-      query('[data-feedback]').textContent=sim?'Đã ghi âm · Điểm mô phỏng 80%':correct?'Đúng rồi! Giỏi lắm!':'Chưa đúng rồi! Em có thể thử lại hoặc tiếp tục.';
-      query('.study-footer').dataset.result=correct?'correct':'wrong';
+      const result=correct?'correct':'wrong', messages=cheers[result];
+      query('[data-feedback]').textContent=sim?'Đã ghi âm · Điểm mô phỏng 80%':messages[Math.floor(Math.random()*messages.length)];
+      const feedbackWolf=query('[data-feedback-wolf]');
+      feedbackWolf.src='../assets/'+journey.mascot(correct?'08':'05');
+      feedbackWolf.hidden=false;
+      query('.study-footer').dataset.result=result;
       query('[data-retry]').hidden=correct;
       query('[data-next]').textContent='Tiếp tục';
       root.querySelectorAll('[data-choice],[data-token],[data-slot],[data-pair],[data-answer],[data-record]').forEach(el=>el.disabled=true);
@@ -276,11 +314,41 @@
         setTimeout(()=>{if(version!==generation)return;reveal(query('[data-pair="'+a+'"]'),false);reveal(button,false);pairBusy=false;},600);
       }
     }
-    root.addEventListener('input',e=>{if(e.target.matches('[data-answer]'))updateCheck();});
+    root.addEventListener('input',e=>{
+      if(e.target.matches('[data-answer]'))updateCheck();
+      if(e.target.matches('.study-sound input')) {
+        const player=e.target.closest('.study-sound').querySelector('audio');
+        if(Number.isFinite(player.duration))player.currentTime=player.duration*Number(e.target.value)/100;
+      }
+    });
+    for(const event of ['play','pause','ended','loadedmetadata','timeupdate','error']) {
+      root.addEventListener(event,e=>{
+        if(!e.target.matches('audio'))return;
+        const player=e.target, panel=player.closest('.study-sound');
+        const slider=panel.querySelector('input');
+        panel.classList.toggle('is-playing',!player.paused);
+        panel.querySelector('button').setAttribute('aria-label',player.paused?'Phát âm thanh':'Tạm dừng âm thanh');
+        slider.disabled=!Number.isFinite(player.duration)||player.duration<=0;
+        if(!slider.disabled)slider.value=100*player.currentTime/player.duration;
+        if(event==='error')panel.querySelector('small').textContent='Không tải được âm thanh.';
+      },true);
+    }
     root.addEventListener('click',e=>{
+      const link=e.target.closest('a');
+      if(link?.matches('[data-study-exit]')){e.preventDefault();query('.study-exit').showModal();}
+      if(link?.matches('[data-track=lesson_exit_confirm]')){journey.track('lesson_exit_confirm',fields);journey.write(key,'');}
       const b=e.target.closest('button');if(!b)return;
       const d=b.dataset,q=question();
-      if(d.stage!==undefined){clear();cursor=Number(d.stage);index=0;render();}
+      if(d.track==='lesson_exit_cancel'){journey.track('lesson_exit_cancel',fields);query('.study-exit').close();}
+      else if(d.play!==undefined){
+        const panel=b.closest('.study-sound'), player=panel.querySelector('audio');
+        if(player.paused){
+          root.querySelectorAll('audio').forEach(other=>{if(other!==player)other.pause();});
+          panel.querySelector('small').textContent='';
+          player.play().catch(()=>{panel.querySelector('small').textContent='Không phát được âm thanh.';});
+        }else player.pause();
+      }
+      else if(d.stage!==undefined){clear();cursor=Number(d.stage);index=0;render();}
       else if(d.next!==undefined){if(!assessable()||checked)next();else check();}
       else if(d.retry!==undefined){clear();render();}
       else if(d.choice!==undefined){

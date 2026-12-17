@@ -447,3 +447,18 @@
 @media (min-width: 651px) {
   .entry-save-dialog { position: fixed; inset: 82px 22px auto auto; margin: 0; width: min(380px, calc(100% - 40px)); }
 }
+
+body:has(#stage) { font-family: Nunito, system-ui, sans-serif; }
+body:has(#stage) :is(button, input, select) { font-family: inherit; }
+.dialog.unit-lessons { width: min(500px,100%); background: linear-gradient(165deg,#fcf9ff,#efe5ff); border: 2px solid #e4d7ff; }
+.unit-lessons .unit-lesson-list { gap: 10px; }
+.unit-lessons .unit-lesson { min-height: 62px; background: white; border: 2px solid #e5d9f5; border-bottom: 4px solid #d7c7ef; border-radius: 15px; padding: 8px 12px; }
+.unit-lessons .unit-lesson.is-complete { background: #e6f8ed; border-color: #badeca; }
+.unit-lessons .unit-lesson[aria-current] { background: #fff1c1; border-color: #efc55d; }
+.unit-lessons .unit-lesson:disabled { opacity: .7; background: #f1edf6; }
+.unit-lessons .unit-lesson-number { width: 38px; height: 38px; border-radius: 12px; }
+.unit-lessons .unit-lesson-name { font-size: 16px; }
+.unit-lessons .unit-lesson-status { display: flex; align-items: center; gap: 4px; margin-left: auto; color: #676075; font-size: 13px; }
+.unit-lessons .unit-lesson-status svg { width: 18px; height: 18px; stroke: currentColor; fill: none; stroke-width: 2; }
+.unit-lessons .unit-lesson-stars { color: #925c06; white-space: nowrap; }
+.unit-lessons #unit-lesson-action { min-height: 51px; background: #6942c7; box-shadow: 0 4px #42268d; font-size: 17px; }

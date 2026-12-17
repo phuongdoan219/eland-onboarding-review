@@ -60,6 +60,14 @@
     if (knownLesson(map, unit, lesson)) write(lessonKey(map, unit, lesson), '1');
   }
 
+  function lessonStars(map, unit, lesson) {
+    return Number(read(lessonKey(map, unit, lesson) + ':stars')) || 0;
+  }
+
+  function saveLessonStars(map, unit, lesson, stars) {
+    write(lessonKey(map, unit, lesson) + ':stars', String(Math.max(stars, lessonStars(map, unit, lesson))));
+  }
+
   function read(key) {
     for (const store of ['localStorage', 'sessionStorage']) {
       try {
@@ -115,7 +123,7 @@
 
   window.ELandJourney = {
     routes, basicSkin, read, write, hasBasicSkin, claimBasicSkin, mascot, track,
-    knownLesson, learnedLessons, completedUnits, completeLesson, lessonTitles,
+    knownLesson, learnedLessons, completedUnits, completeLesson, lessonTitles, lessonStars, saveLessonStars,
     zaloGroupUrl, zaloJoinedKey, copiedMessage, savedRouteUrl, joinZalo
   };
 })();

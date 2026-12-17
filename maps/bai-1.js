@@ -39,6 +39,7 @@
   }
 
   function begin() {
+    companion.src = '../assets/' + journey.mascot('03');
     companion.hidden = false;
     if (journey.knownLesson(map, unit, lesson)) {
       lessonArea.hidden = true;
