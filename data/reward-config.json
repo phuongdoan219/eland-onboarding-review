@@ -1,0 +1,25 @@
+{
+  "man_tang_thuong": [
+    { "map": "*", "unit": "*", "lesson": "*", "sau_buoc": "bai_tap", "loai": "sao", "so_luong": 2 },
+    { "map": "*", "unit": "*", "lesson": 4, "sau_buoc": "xong_bai", "loai": "tui_mu", "item_id": "tui-vang" }
+  ],
+  "xac_suat": {
+    "tui-thuong": [
+      { "item_id": "vai", "trong_so": 45 },
+      { "item_id": "len", "trong_so": 40 },
+      { "item_id": "ngoc-sao", "trong_so": 12 },
+      { "item_id": "1-t1", "trong_so": 2 },
+      { "item_id": "1-t2", "trong_so": 1 }
+    ],
+    "tui-vang": [
+      { "item_id": "1-t1", "trong_so": 8 },
+      { "item_id": "1-t2", "trong_so": 6 },
+      { "item_id": "1-d1", "trong_so": 3 },
+      { "item_id": "1-d2", "trong_so": 2 },
+      { "item_id": "1-h", "trong_so": 1 },
+      { "item_id": "ngoc-sao", "trong_so": 42 },
+      { "item_id": "vai", "trong_so": 20 },
+      { "item_id": "len", "trong_so": 18 }
+    ]
+  }
+}

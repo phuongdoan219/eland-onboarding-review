@@ -1380,9 +1380,10 @@
     const button = hero.querySelector('[data-welcome-greeting]');
     const toggle = hero.querySelector('[data-welcome-motion-toggle]');
     const wolf = button.querySelector('.eland-wolf');
-    if (window.ELandJourney.hasBasicSkin()) wolf.src = './assets/soi-mac-dinh.webp';
+    wolf.dataset.journeyMascot = 'chao';
+    window.ELandJourney.itemsReady.then(() => { wolf.src = './assets/' + window.ELandJourney.mascot('chao'); });
     window.addEventListener('pageshow', event => {
-      if (event.persisted && window.ELandJourney.hasBasicSkin() && !wolf.src.endsWith('/soi-mac-dinh.webp')) location.reload();
+      if (event.persisted && window.ELandJourney.equippedSkin()) location.reload();
     });
     const poseContainer = button.querySelector('.eland-wolf-poses');
     const star = button.querySelector('.eland-greeting-star');

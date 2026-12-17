@@ -38,8 +38,9 @@
     start.focus();
   }
 
-  function begin() {
-    companion.src = '../assets/' + journey.mascot('03');
+  async function begin() {
+    await journey.itemsReady;
+    companion.src = '../assets/' + journey.mascot('cho');
     companion.hidden = false;
     if (journey.knownLesson(map, unit, lesson)) {
       lessonArea.hidden = true;

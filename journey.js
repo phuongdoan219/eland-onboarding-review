@@ -32,6 +32,13 @@
   }
 
   const basicSkin = 'soi-mac-dinh';
+  const rewardKey = 'eland:rewards:v1';
+  const staticRoot = new URL('./', document.currentScript.src);
+  const items = new Map();
+  const itemsReady = fetch(new URL('data/item-library.json', staticRoot))
+    .then(response => response.ok ? response.json() : [])
+    .then(library => { for (const item of library) items.set(item.id, item); })
+    .catch(() => {});
   const previewUnits = 3;
   const lessonTitles = ['Khám phá', 'Giải mã', 'Rèn luyện', 'Tỏa sáng'];
 
@@ -100,6 +107,18 @@
     }
   }
 
+  function rewardLedger() {
+    try { return JSON.parse(read(rewardKey)) || {}; } catch { return {}; }
+  }
+
+  function inventory() {
+    const counts = Object.fromEntries(wardrobe().map(id => [id, 1]));
+    for (const reward of Object.values(rewardLedger())) {
+      if (reward.claimed && reward.item) counts[reward.item] = (counts[reward.item] || 0) + 1;
+    }
+    return counts;
+  }
+
   function hasBasicSkin() {
     return wardrobe().includes(basicSkin);
   }
@@ -110,9 +129,43 @@
     write('eland:skin', basicSkin);
   }
 
-  function mascot(pose) {
-    return hasBasicSkin() ? 'soi-mac-dinh.webp' : 'eland-welcome-pose-' + pose + '.webp';
+  function equippedSkin() {
+    const id = read('eland:skin');
+    if (id && inventory()[id] && items.get(id)?.loai === 'skin') return id;
+    return hasBasicSkin() ? basicSkin : null;
   }
+
+  function equipSkin(id) {
+    if (!inventory()[id] || items.get(id)?.loai !== 'skin') return;
+    write('eland:skin', id);
+    window.dispatchEvent(new Event('eland:skin-change'));
+  }
+
+  const nakedPoses = { chao: '07', cho: '03', dung: '08', sai: '05', 'xong-bai': '08', thumb: '03' };
+  const animationPoses = { '01': 'chao', '03': 'cho', '04': 'cho', '05': 'sai', '07': 'chao', '08': 'dung' };
+  function mascot(tuThe) {
+    const pose = animationPoses[tuThe] || tuThe;
+    const id = equippedSkin();
+    const asset = items.get(id)?.tu_the?.[pose];
+    if (asset) {
+      const large = devicePixelRatio > 1 || innerWidth > 700;
+      return (large && pose !== 'thumb' ? asset.replace('.webp', '@2x.webp') : asset).replace(/^assets\//, '');
+    }
+    if (id === basicSkin) return 'soi-mac-dinh.webp';
+    return 'eland-welcome-pose-' + (animationPoses[tuThe] ? tuThe : nakedPoses[pose] || '03') + '.webp';
+  }
+
+  function refreshMascots() {
+    document.querySelectorAll('[data-journey-mascot]').forEach(image => {
+      image.src = new URL('assets/' + mascot(image.dataset.journeyMascot), staticRoot).href;
+    });
+  }
+  document.addEventListener('DOMContentLoaded', () => itemsReady.then(refreshMascots));
+  window.addEventListener('eland:skin-change', refreshMascots);
+  window.addEventListener('pageshow', refreshMascots);
+  window.addEventListener('storage', event => {
+    if (event.key === 'eland:skin' || event.key === rewardKey) refreshMascots();
+  });
 
   function track(name, fields = {}) {
     window.gtag?.('event', name, fields);
@@ -123,6 +176,7 @@
 
   window.ELandJourney = {
     routes, basicSkin, read, write, hasBasicSkin, claimBasicSkin, mascot, track,
+    items, itemsReady, rewardKey, rewardLedger, inventory, equippedSkin, equipSkin,
     knownLesson, learnedLessons, completedUnits, completeLesson, lessonTitles, lessonStars, saveLessonStars,
     zaloGroupUrl, zaloJoinedKey, copiedMessage, savedRouteUrl, joinZalo
   };

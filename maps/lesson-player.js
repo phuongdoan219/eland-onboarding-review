@@ -69,6 +69,7 @@
     }
     document.querySelector('.lesson-header').hidden=true;
     root.style.setProperty('--study-landscape', 'url("../assets/'+landscapes[fields.map]+'")');
+    const rewards = window.ELandRewards;
     const wolf = (pose, css) => picture('../assets/'+journey.mascot(pose), '', css);
     const maxScore = lesson.steps.reduce((total,item) => total + (pairTypes.has(item.type)
       ? Number(Boolean(item.pairs?.length))
@@ -122,7 +123,8 @@
       nextUrl.searchParams.set('unit',nextUnit);
       nextUrl.searchParams.set('lesson',nextLesson);
       root.innerHTML=`<section class="study-empty study-completion">
-        ${wolf('08','study-celebrate')}<h1>Hoàn thành bài học!</h1><p>${esc(lesson.unitTitle)} · ${esc(lesson.title)}</p>
+        <div class="study-completion-counter"><span class="reward-counter" data-star-count><span aria-hidden="true">★</span><b></b></span></div>
+        ${wolf('xong-bai','study-celebrate')}<h1>Hoàn thành bài học!</h1><p>${esc(lesson.unitTitle)} · ${esc(lesson.title)}</p>
         <strong class="study-percent">${new Intl.NumberFormat('vi-VN',{maximumFractionDigits:1}).format(percent)}% đúng</strong>
         <div class="study-stars" aria-label="${stars} trên 3 sao">${[1,2,3].map(n=>`<span aria-hidden="true" class="${n<=stars?'earned':''}">★</span>`).join('')}</div>
         <div class="study-result-actions">${hasNext?`<a class="study-primary" data-track="lesson_next" href="${esc(nextUrl.href)}">Học bài tiếp</a>`:''}
@@ -159,13 +161,20 @@
         window.addEventListener('pageshow', syncInvite);
       }
       query('a').focus();
+      rewards.refreshCounters();
+      rewards.grantLesson(fields);
     }
     function next(){
+      const completedStep = assessable() && index+1===count(step()) ? step().index : null;
       clear();
       if(index+1<count(step()))index++;
       else if(cursor+1<lesson.steps.length){cursor++;index=0;maxSeen=Math.max(maxSeen,cursor);}
-      else{finish();return;}
+      else{
+        if(completedStep!==null)rewards.grantStep(fields,completedStep);
+        finish();return;
+      }
       render();
+      if(completedStep!==null)rewards.grantStep(fields,completedStep);
     }
     function modelAudio(q){
       return q.media?.audio?'<div class="study-audio">'+audio(q.media.audio)+'</div>':
@@ -203,7 +212,7 @@
       if(!item.questions?.length||!realAnswer(q))return '<h1>'+esc(item.title)+'</h1><p>Thiếu dữ liệu để kiểm tra bước này.</p>';
       if(spoken.has(t)){
         return '<div class="study-speech"><h1>'+headings[t]+'</h1><p>Bấm mic để ghi âm và nghe lại.</p>'+
-          (t==='dubbing'?video(item.media?.video,{start:q.media?.start,end:q.media?.end},item.media?.poster):wolf('03','study-speech-wolf'))+
+          (t==='dubbing'?video(item.media?.video,{start:q.media?.start,end:q.media?.end},item.media?.poster):wolf('cho','study-speech-wolf'))+
           '<p class="study-speech-line">'+esc(q.prompt)+'</p>'+(q.translation?'<p>'+esc(q.translation)+'</p>':'')+modelAudio(q)+
           '<button class="study-subtle" data-record>Bắt đầu nói</button><div role="status" data-recording></div></div>';
       }
@@ -226,8 +235,9 @@
       const dots=lesson.steps.map((s,i)=>'<button data-stage="'+i+'" '+(i>maxSeen?'disabled ':'')+
         (i===cursor?'aria-current="step" ':'')+'aria-label="'+esc(s.title)+'"></button>').join('');
       const progress=100*(cursor+index/count(item))/lesson.steps.length;
-      root.innerHTML=`<header class="study-header"><a href="${esc(mapUrl.href)}" data-study-exit aria-label="Thoát bài học">×</a><p>${esc(journey.routes[fields.map].area)} · Unit ${fields.unit} · Bài ${fields.lesson}</p>
-        <nav aria-label="Các mốc của bài học"><span>${esc(item.title)}</span><div class="study-progress" style="--progress:${progress}%"><progress max="100" value="${progress}" aria-label="Tiến độ bài học"></progress>${wolf('03','study-progress-wolf')}</div><div class="study-dots">${dots}</div></nav></header>
+      root.innerHTML=`<header class="study-header"><a href="${esc(mapUrl.href)}" data-study-exit aria-label="Thoát bài học">×</a>
+        <div class="study-header-meta"><p>${esc(journey.routes[fields.map].area)} · Unit ${fields.unit} · Bài ${fields.lesson}</p><span class="reward-counter" data-star-count><span aria-hidden="true">★</span><b></b></span></div>
+        <nav aria-label="Các mốc của bài học"><span>${esc(item.title)}</span><div class="study-progress" style="--progress:${progress}%"><progress max="100" value="${progress}" aria-label="Tiến độ bài học"></progress>${wolf('cho','study-progress-wolf')}</div><div class="study-dots">${dots}</div></nav></header>
         <section class="study-stage ${item.type==='video'?'study-wide':''}">${renderPrompt()}</section>
         <footer class="study-footer"><div><div class="study-feedback-copy"><img data-feedback-wolf alt="" hidden><p data-feedback role="status"></p></div><div class="study-footer-actions">
         <button class="study-secondary" data-retry hidden>Làm lại</button><button class="study-primary" data-next ${assessable()?'disabled':''}>${assessable()?'Kiểm tra':item.type==='video'?'Luyện tập':'Tiếp tục'}</button></div></div></footer>
@@ -235,6 +245,7 @@
         <p>Tiến độ bài này sẽ chưa được lưu.</p><div class="study-result-actions"><button type="button" class="study-secondary" data-track="lesson_exit_cancel" autofocus>Ở lại</button><a class="study-primary" data-track="lesson_exit_confirm" href="${esc(mapUrl.href)}">Thoát</a></div></dialog>
         <dialog class="study-help"><form method="dialog"><button aria-label="Đóng">×</button></form><h2>Hướng dẫn</h2><p>${esc(item.instructions||question().hint||'Hãy hoàn thành phần luyện tập.')}</p></dialog>`;
       persist();
+      rewards.refreshCounters();
       query('.study-exit').addEventListener('cancel',()=>journey.track('lesson_exit_cancel',fields));
       journey.track('web_lesson_step_view',{...fields,step:item.index,type:item.type,question:index+1});
     }
@@ -262,7 +273,7 @@
       const result=correct?'correct':'wrong', messages=cheers[result];
       query('[data-feedback]').textContent=sim?'Đã ghi âm · Điểm mô phỏng 80%':messages[Math.floor(Math.random()*messages.length)];
       const feedbackWolf=query('[data-feedback-wolf]');
-      feedbackWolf.src='../assets/'+journey.mascot(correct?'08':'05');
+      feedbackWolf.src='../assets/'+journey.mascot(correct?'dung':'sai');
       feedbackWolf.hidden=false;
       query('.study-footer').dataset.result=result;
       query('[data-retry]').hidden=correct;
@@ -374,6 +385,7 @@
     });
     window.addEventListener('pagehide',clear);
     render();
+    rewards.showPending();
   }
   window.ELandLessonPlayer={mount};
 })();

@@ -56,6 +56,7 @@
       </button>`;
     topbar.append(tools);
     const [saveTrigger, zaloTrigger] = tools.querySelectorAll('button');
+    window.ELandRewards.mountWardrobe(tools);
 
     const savedUrl = journey.savedRouteUrl(key);
     journey.write('eland:grade', route.grade);
@@ -282,7 +283,7 @@
       pin.setAttribute('aria-label', 'Unit 1, có quà, vào bài 1');
       stage.insertAdjacentHTML('beforeend', `
         <div class="entry-wolf-guide ui">
-          <img src="../assets/${journey.mascot('03')}" alt="" width="180" height="180">
+          <img src="../assets/${journey.mascot('chao')}" data-journey-mascot="chao" alt="" width="180" height="180">
           <div class="entry-speech">
             <strong>Sói</strong>
             <p>Chuông ${route.area} đang ngủ ở đây. Vào bài đầu tiên, mình có quà cho bạn!</p>
@@ -299,11 +300,13 @@
         event.stopPropagation();
         launchLesson(event.target.closest('[data-unit="1"]') ? 'unit' : 'bottom_button');
       }, { capture: true });
+    } else {
+      stage.insertAdjacentHTML('beforeend', `<img class="reward-map-wolf" src="../assets/${journey.mascot('chao')}" data-journey-mascot="chao" alt="Sói đồng hành" width="81" height="81">`);
     }
 
     if (fromSavedLink) {
       const welcome = makeDialog('entry-return-dialog', 'map_return', 'Chào mừng bạn quay lại!', `
-        <img src="../assets/${journey.mascot('07')}" alt="" width="144" height="144">
+        <img src="../assets/${journey.mascot('chao')}" data-journey-mascot="chao" alt="" width="144" height="144">
         <h2>Chào mừng bạn quay lại!</h2>
         <p>Bản đồ ${route.area} của bạn đã sẵn sàng.</p>
         <form method="dialog"><button class="entry-game" data-track="return_continue" autofocus>Vào phiêu lưu</button></form>`);

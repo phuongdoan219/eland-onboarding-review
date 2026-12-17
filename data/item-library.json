@@ -1,0 +1,137 @@
+[
+  {
+    "id": "soi-mac-dinh",
+    "ten": "Người Đưa Tin Gió Bạc",
+    "loai": "skin",
+    "do_hiem": "Khởi đầu",
+    "anh": "assets/rewards/soi-mac-dinh/thumb.webp",
+    "tu_the": {
+      "chao": "assets/rewards/soi-mac-dinh/chao.webp",
+      "cho": "assets/rewards/soi-mac-dinh/cho.webp",
+      "dung": "assets/rewards/soi-mac-dinh/dung.webp",
+      "sai": "assets/rewards/soi-mac-dinh/sai.webp",
+      "xong-bai": "assets/rewards/soi-mac-dinh/xong-bai.webp",
+      "thumb": "assets/rewards/soi-mac-dinh/thumb.webp"
+    }
+  },
+  {
+    "id": "1-t1",
+    "ten": "Trễ giờ khai giảng",
+    "loai": "skin",
+    "do_hiem": "Thường",
+    "anh": "assets/rewards/1-t1/thumb.webp",
+    "tu_the": {
+      "chao": "assets/rewards/1-t1/chao.webp",
+      "cho": "assets/rewards/1-t1/cho.webp",
+      "dung": "assets/rewards/1-t1/dung.webp",
+      "sai": "assets/rewards/1-t1/sai.webp",
+      "xong-bai": "assets/rewards/1-t1/xong-bai.webp",
+      "thumb": "assets/rewards/1-t1/thumb.webp"
+    }
+  },
+  {
+    "id": "1-t2",
+    "ten": "Áo Ấm Mẹ Mua",
+    "loai": "skin",
+    "do_hiem": "Thường",
+    "anh": "assets/rewards/1-t2/thumb.webp",
+    "tu_the": {
+      "chao": "assets/rewards/1-t2/chao.webp",
+      "cho": "assets/rewards/1-t2/cho.webp",
+      "dung": "assets/rewards/1-t2/dung.webp",
+      "sai": "assets/rewards/1-t2/sai.webp",
+      "xong-bai": "assets/rewards/1-t2/xong-bai.webp",
+      "thumb": "assets/rewards/1-t2/thumb.webp"
+    }
+  },
+  {
+    "id": "1-d1",
+    "ten": "Người Chép Câu Gọi Chuông",
+    "loai": "skin",
+    "do_hiem": "Di sản",
+    "anh": "assets/rewards/1-d1/thumb.webp",
+    "tu_the": {
+      "chao": "assets/rewards/1-d1/chao.webp",
+      "cho": "assets/rewards/1-d1/cho.webp",
+      "dung": "assets/rewards/1-d1/dung.webp",
+      "sai": "assets/rewards/1-d1/sai.webp",
+      "xong-bai": "assets/rewards/1-d1/xong-bai.webp",
+      "thumb": "assets/rewards/1-d1/thumb.webp"
+    }
+  },
+  {
+    "id": "1-d2",
+    "ten": "Kỵ Sĩ Mây Đêm Rằm",
+    "loai": "skin",
+    "do_hiem": "Di sản",
+    "anh": "assets/rewards/1-d2/thumb.webp",
+    "tu_the": {
+      "chao": "assets/rewards/1-d2/chao.webp",
+      "cho": "assets/rewards/1-d2/cho.webp",
+      "dung": "assets/rewards/1-d2/dung.webp",
+      "sai": "assets/rewards/1-d2/sai.webp",
+      "xong-bai": "assets/rewards/1-d2/xong-bai.webp",
+      "thumb": "assets/rewards/1-d2/thumb.webp"
+    }
+  },
+  {
+    "id": "1-h",
+    "ten": "Nhà Du Hành Đài Thiên Văn",
+    "loai": "skin",
+    "do_hiem": "Chủ đề",
+    "anh": "assets/rewards/1-h/thumb.webp",
+    "tu_the": {
+      "chao": "assets/rewards/1-h/chao.webp",
+      "cho": "assets/rewards/1-h/cho.webp",
+      "dung": "assets/rewards/1-h/dung.webp",
+      "sai": "assets/rewards/1-h/sai.webp",
+      "xong-bai": "assets/rewards/1-h/xong-bai.webp",
+      "thumb": "assets/rewards/1-h/thumb.webp"
+    }
+  },
+  {
+    "id": "vai",
+    "ten": "Vải",
+    "loai": "nguyen_lieu",
+    "do_hiem": "Thường",
+    "anh": "assets/rewards/vai/thumb.webp"
+  },
+  {
+    "id": "len",
+    "ten": "Len",
+    "loai": "nguyen_lieu",
+    "do_hiem": "Thường",
+    "anh": "assets/rewards/len/thumb.webp"
+  },
+  {
+    "id": "ngoc-sao",
+    "ten": "Ngọc Sao",
+    "loai": "nguyen_lieu",
+    "do_hiem": "Hiếm",
+    "anh": "assets/rewards/ngoc-sao/thumb.webp"
+  },
+  {
+    "id": "tui-thuong",
+    "ten": "Túi mù thường",
+    "loai": "tui_mu",
+    "do_hiem": "Thường",
+    "anh": "assets/rewards/tui-thuong/dong.webp",
+    "trang_thai": {
+      "dong": "assets/rewards/tui-thuong/dong.webp",
+      "lac": "assets/rewards/tui-thuong/lac.webp",
+      "mo": "assets/rewards/tui-thuong/mo.webp"
+    }
+  },
+  {
+    "id": "tui-vang",
+    "ten": "Túi mù vàng",
+    "loai": "tui_mu",
+    "do_hiem": "Hiếm",
+    "anh": "assets/rewards/tui-vang/dong.webp",
+    "trang_thai": {
+      "dong": "assets/rewards/tui-vang/dong.webp",
+      "lac": "assets/rewards/tui-vang/lac.webp",
+      "mo": "assets/rewards/tui-vang/mo.webp"
+    }
+  }
+]
