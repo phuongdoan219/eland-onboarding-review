@@ -1,0 +1,48 @@
+{
+  "_nguon": "Sheet ELand - Cốt truyện và phần thưởng, tab Thư viện item, mục 3 'Túi mù và tỉ lệ ra' và mục 5 'Luật'. Đây là cấu hình mặc định để admin nhập; admin vẫn sửa được từng màn tặng thưởng.",
+  "lich_tui_mu": [
+    {
+      "tui": "tui-thuong",
+      "khi": "Xong lesson 1, 2, 3 của mỗi Unit"
+    },
+    {
+      "tui": "tui-vang",
+      "khi": "Xong lesson 4 (xong Unit)"
+    }
+  ],
+  "so_tui_moi_map": {
+    "tui-thuong": 60,
+    "tui-vang": 20,
+    "ghi_chu": "Mỗi map 80 túi (theo sheet)"
+  },
+  "ti_le_theo_hang": {
+    "tui-thuong": {
+      "nguyen_lieu_1_sao": 60.0,
+      "nguyen_lieu_2_sao": 30.0,
+      "nguyen_lieu_3_sao": 9.7,
+      "skin_chu_de": 0.1,
+      "skin_di_ban": 0.2,
+      "tong": 100.0
+    },
+    "tui-vang": {
+      "nguyen_lieu_1_sao": 0.0,
+      "nguyen_lieu_2_sao": 70.0,
+      "nguyen_lieu_3_sao": 29.0,
+      "skin_chu_de": 0.4,
+      "skin_di_ban": 0.6,
+      "tong": 100.0
+    }
+  },
+  "luat_rut": [
+    "Trong hạng ⭐⭐, Ngọc Sao chiếm 1/5 số lần ra.",
+    "Trong hạng ⭐ và ⭐⭐⭐, túi ưu tiên loại nguyên liệu bé đang thiếu nhất.",
+    "Nguyên liệu ⭐⭐⭐ là đồ riêng của map: chỉ ra ở map tương ứng.",
+    "Skin dị bản: chỉ ra từ túi mù, chỉ ra dị bản bé chưa có, của map đang học hoặc các map đã qua.",
+    "Kết quả rút do server quyết định, ghi sổ trước khi chạy hoạt ảnh; mỗi túi phát 1 lần cho mỗi học sinh."
+  ],
+  "luat_khac_trong_sheet": [
+    "Ngọc Sao dùng chung mọi map, đổi được skin thường và di sản của mọi map, kể cả map đã qua (cột 'Đổi Ngọc Sao'). Skin chủ đề không đổi được.",
+    "Skin thường/di sản/chủ đề có 'Công thức đan' từ nguyên liệu (cột 'Công thức đan')."
+  ],
+  "khi_khong_con_di_ban": "Bé đã có hết dị bản được phép ra: phần tỉ lệ dị bản chuyển sang hạng ⭐⭐⭐ (đề xuất, PO xác nhận)."
+}

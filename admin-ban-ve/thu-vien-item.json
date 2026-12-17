@@ -1,0 +1,792 @@
+{
+  "_nguon": "Sheet ELand - Cốt truyện và phần thưởng, tab Thư viện item (https://docs.google.com/spreadsheets/d/1rkPS7G37NaO2jWGetD2WbotPegOhz4S7GbuPgty58og/edit?gid=1700000010). Bản CSV nguyên văn: nguon/sheet-thu-vien-item.csv",
+  "items": [
+    {
+      "ma": "C01",
+      "ten": "Vải",
+      "loai": "nguyen_lieu",
+      "hang": 1,
+      "nhom": "Sợi",
+      "dung_o": "Mọi map",
+      "mo_ta_icon": "Cuộn vải gấp",
+      "anh": "tai-nguyen/nguyen-lieu/C01.webp"
+    },
+    {
+      "ma": "C02",
+      "ten": "Len",
+      "loai": "nguyen_lieu",
+      "hang": 1,
+      "nhom": "Sợi",
+      "dung_o": "Mọi map",
+      "mo_ta_icon": "Cuộn len có que đan",
+      "anh": "tai-nguyen/nguyen-lieu/C02.webp"
+    },
+    {
+      "ma": "C03",
+      "ten": "Gỗ",
+      "loai": "nguyen_lieu",
+      "hang": 1,
+      "nhom": "Tự nhiên",
+      "dung_o": "Mọi map",
+      "mo_ta_icon": "Khúc gỗ nhỏ",
+      "anh": "tai-nguyen/nguyen-lieu/C03.webp"
+    },
+    {
+      "ma": "C04",
+      "ten": "Cao Su",
+      "loai": "nguyen_lieu",
+      "hang": 1,
+      "nhom": "Tự nhiên",
+      "dung_o": "Mọi map",
+      "mo_ta_icon": "Tấm cao su đen có vân như đế dép",
+      "anh": "tai-nguyen/nguyen-lieu/C04.webp"
+    },
+    {
+      "ma": "C05",
+      "ten": "Lông Vũ",
+      "loai": "nguyen_lieu",
+      "hang": 1,
+      "nhom": "Tự nhiên",
+      "dung_o": "Mọi map",
+      "mo_ta_icon": "Chiếc lông vũ trắng",
+      "anh": "tai-nguyen/nguyen-lieu/C05.webp"
+    },
+    {
+      "ma": "C06",
+      "ten": "Đồng",
+      "loai": "nguyen_lieu",
+      "hang": 2,
+      "nhom": "Kim loại",
+      "dung_o": "Mọi map",
+      "mo_ta_icon": "Thỏi đồng ánh cam",
+      "anh": "tai-nguyen/nguyen-lieu/C06.webp"
+    },
+    {
+      "ma": "C07",
+      "ten": "Bạc",
+      "loai": "nguyen_lieu",
+      "hang": 2,
+      "nhom": "Kim loại",
+      "dung_o": "Mọi map",
+      "mo_ta_icon": "Thỏi bạc sáng",
+      "anh": "tai-nguyen/nguyen-lieu/C07.webp"
+    },
+    {
+      "ma": "C08",
+      "ten": "Da",
+      "loai": "nguyen_lieu",
+      "hang": 2,
+      "nhom": "Chất liệu bền",
+      "dung_o": "Mọi map",
+      "mo_ta_icon": "Tấm da nâu cuộn dây",
+      "anh": "tai-nguyen/nguyen-lieu/C08.webp"
+    },
+    {
+      "ma": "C09",
+      "ten": "Thủy Tinh",
+      "loai": "nguyen_lieu",
+      "hang": 2,
+      "nhom": "Chất liệu bền",
+      "dung_o": "Mọi map",
+      "mo_ta_icon": "Viên thủy tinh trong suốt",
+      "anh": "tai-nguyen/nguyen-lieu/C09.webp"
+    },
+    {
+      "ma": "C10",
+      "ten": "Ngọc Sao",
+      "loai": "nguyen_lieu",
+      "hang": 2,
+      "nhom": "Quý, dùng để đổi",
+      "dung_o": "Mọi map",
+      "mo_ta_icon": "Viên ngọc hình sao xanh lam phát sáng",
+      "anh": "tai-nguyen/nguyen-lieu/C10.webp"
+    },
+    {
+      "ma": "A1",
+      "ten": "Đá Sao Băng",
+      "loai": "nguyen_lieu",
+      "hang": 3,
+      "nhom": "Đồ riêng",
+      "dung_o": "Chỉ Học viện Ánh Sao",
+      "mo_ta_icon": "Viên đá có vệt sáng, dùng mài mực",
+      "anh": "tai-nguyen/nguyen-lieu/A1.webp"
+    },
+    {
+      "ma": "A2",
+      "ten": "Đèn Lồng Giấy",
+      "loai": "nguyen_lieu",
+      "hang": 3,
+      "nhom": "Đồ riêng",
+      "dung_o": "Chỉ Học viện Ánh Sao",
+      "mo_ta_icon": "Đèn lồng giấy nhỏ",
+      "anh": "tai-nguyen/nguyen-lieu/A2.webp"
+    },
+    {
+      "ma": "R1",
+      "ten": "Cành Lộc Non",
+      "loai": "nguyen_lieu",
+      "hang": 3,
+      "nhom": "Đồ riêng",
+      "dung_o": "Chỉ Rừng Thì Thầm",
+      "mo_ta_icon": "Cành lộc non xanh có chồi (cần vẽ lại icon)",
+      "anh": "tai-nguyen/nguyen-lieu/R1.webp",
+      "ghi_chu_anh": "Ảnh hiện tại là icon cũ (tên cũ), cần vẽ lại theo tên mới"
+    },
+    {
+      "ma": "R2",
+      "ten": "Sợi Mây Tre",
+      "loai": "nguyen_lieu",
+      "hang": 3,
+      "nhom": "Đồ riêng",
+      "dung_o": "Chỉ Rừng Thì Thầm",
+      "mo_ta_icon": "Bó sợi mây",
+      "anh": "tai-nguyen/nguyen-lieu/R2.webp"
+    },
+    {
+      "ma": "S1",
+      "ten": "Ống Sáo Diều",
+      "loai": "nguyen_lieu",
+      "hang": 3,
+      "nhom": "Đồ riêng",
+      "dung_o": "Chỉ Sa mạc",
+      "mo_ta_icon": "Ống sáo tre gắn diều (cần vẽ lại icon)",
+      "anh": "tai-nguyen/nguyen-lieu/S1.webp",
+      "ghi_chu_anh": "Ảnh hiện tại là icon cũ (tên cũ), cần vẽ lại theo tên mới"
+    },
+    {
+      "ma": "S2",
+      "ten": "Chỉ Ngũ Sắc",
+      "loai": "nguyen_lieu",
+      "hang": 3,
+      "nhom": "Đồ riêng",
+      "dung_o": "Chỉ Sa mạc",
+      "mo_ta_icon": "Cuộn chỉ ngũ sắc 5 màu (cần vẽ lại icon)",
+      "anh": "tai-nguyen/nguyen-lieu/S2.webp",
+      "ghi_chu_anh": "Ảnh hiện tại là icon cũ (tên cũ), cần vẽ lại theo tên mới"
+    },
+    {
+      "ma": "B1",
+      "ten": "Đèn Hoa Đăng",
+      "loai": "nguyen_lieu",
+      "hang": 3,
+      "nhom": "Đồ riêng",
+      "dung_o": "Chỉ Thành phố biển",
+      "mo_ta_icon": "Đèn hoa đăng giấy hình hoa sen có nến (cần vẽ lại icon)",
+      "anh": "tai-nguyen/nguyen-lieu/B1.webp",
+      "ghi_chu_anh": "Ảnh hiện tại là icon cũ (tên cũ), cần vẽ lại theo tên mới"
+    },
+    {
+      "ma": "B2",
+      "ten": "Dây Thừng Tàu",
+      "loai": "nguyen_lieu",
+      "hang": 3,
+      "nhom": "Đồ riêng",
+      "dung_o": "Chỉ Thành phố biển",
+      "mo_ta_icon": "Cuộn thừng xoắn",
+      "anh": "tai-nguyen/nguyen-lieu/B2.webp"
+    },
+    {
+      "ma": "soi-mac-dinh",
+      "ten": "Người Đưa Tin Gió Bạc",
+      "loai": "skin",
+      "loai_skin": "Khởi đầu (quà Bài 1, code sẵn)",
+      "map": "Mọi map",
+      "tu_the": {
+        "chao": "tai-nguyen/skin/soi-mac-dinh/chao.webp",
+        "cho": "tai-nguyen/skin/soi-mac-dinh/cho.webp",
+        "dung": "tai-nguyen/skin/soi-mac-dinh/dung.webp",
+        "sai": "tai-nguyen/skin/soi-mac-dinh/sai.webp",
+        "xong-bai": "tai-nguyen/skin/soi-mac-dinh/xong-bai.webp",
+        "thumb": "tai-nguyen/skin/soi-mac-dinh/thumb.webp"
+      },
+      "trang_thai_anh": "Đủ 6 tư thế"
+    },
+    {
+      "ma": "1-T1",
+      "ten": "Trễ giờ khai giảng",
+      "loai": "skin",
+      "loai_skin": "Thường",
+      "map": "Học viện Ánh Sao",
+      "trang_phuc": "Sơ mi trắng, quần dài xanh đen, giày bata. Mũ nửa đầu vàng viền chàm gắn chong chóng tre cánh sao. Sói bị nhấc bổng, cặp tuột vai, tờ vở bay ra và cuộn bản đồ sao lộ khỏi cặp.",
+      "bieu_cam": "Hốt hoảng vì trễ giờ. Mắt mở to, miệng ngậm bánh mì, một tay giữ vành mũ, tay kia níu quai cặp.",
+      "cong_thuc_dan": {
+        "C01": 4,
+        "C02": 3
+      },
+      "doi_ngoc_sao": 20,
+      "anh_goc": "tai-nguyen/skin/1-T1/goc.webp",
+      "tu_the": {
+        "chao": "tai-nguyen/skin/1-T1/chao.webp",
+        "cho": "tai-nguyen/skin/1-T1/cho.webp",
+        "dung": "tai-nguyen/skin/1-T1/dung.webp",
+        "sai": "tai-nguyen/skin/1-T1/sai.webp",
+        "xong-bai": "tai-nguyen/skin/1-T1/xong-bai.webp",
+        "thumb": "tai-nguyen/skin/1-T1/thumb.webp"
+      },
+      "trang_thai_anh": "Đủ 6 tư thế",
+      "cong_thuc_dan_goc": "4 Vải + 3 Len"
+    },
+    {
+      "ma": "1-T2",
+      "ten": "Áo Ấm Mẹ Mua",
+      "loai": "skin",
+      "loai_skin": "Thường",
+      "map": "Học viện Ánh Sao",
+      "trang_phuc": "Áo phao tím hồng phồng như khinh khí cầu, các ô chần lấp lánh sao. Khăn len tím kem thêu chòm sao, găng len và bốt lót lông. Hơi thở thành sao băng giá, neo sao treo dưới chân.",
+      "bieu_cam": "Cau có pha ngạc nhiên. Mắt mở to nhìn xuống qua lớp khăn, tay chân quơ khi áo phao nhấc Sói lên.",
+      "cong_thuc_dan": {
+        "C05": 3,
+        "C02": 2,
+        "C01": 2
+      },
+      "doi_ngoc_sao": 20,
+      "anh_goc": "tai-nguyen/skin/1-T2/goc.webp",
+      "tu_the": {
+        "chao": "tai-nguyen/skin/1-T2/chao.webp",
+        "cho": "tai-nguyen/skin/1-T2/cho.webp",
+        "dung": "tai-nguyen/skin/1-T2/dung.webp",
+        "sai": "tai-nguyen/skin/1-T2/sai.webp",
+        "xong-bai": "tai-nguyen/skin/1-T2/xong-bai.webp",
+        "thumb": "tai-nguyen/skin/1-T2/thumb.webp"
+      },
+      "trang_thai_anh": "Đủ 6 tư thế",
+      "cong_thuc_dan_goc": "3 Lông Vũ + 2 Len + 2 Vải"
+    },
+    {
+      "ma": "1-D1",
+      "ten": "Người Chép Câu Gọi Chuông",
+      "loai": "skin",
+      "loai_skin": "Di sản",
+      "map": "Học viện Ánh Sao",
+      "trang_phuc": "Áo the đen lót đỏ, khăn xếp, quần trắng, tai nghe, giày đen đỏ, giáp vai đồng và nghiên mực đá. Trên mây chàm, Sói kéo bút đồng trên giấy điều. Chuông nhỏ rung ở đầu cán, sao vàng tím bật từ nét bút.",
+      "bieu_cam": "Tập trung cao độ. Mày nhíu, mắt mở to nhìn ngòi bút, lưỡi hơi thè. Hai tay giữ bút, người nghiêng theo nét viết.",
+      "cong_thuc_dan": {
+        "C01": 3,
+        "C02": 1,
+        "C05": 1,
+        "C07": 2,
+        "C06": 1,
+        "A1": 3
+      },
+      "doi_ngoc_sao": 50,
+      "anh_goc": "tai-nguyen/skin/1-D1/goc.webp",
+      "tu_the": {
+        "chao": "tai-nguyen/skin/1-D1/chao.webp",
+        "cho": "tai-nguyen/skin/1-D1/cho.webp",
+        "dung": "tai-nguyen/skin/1-D1/dung.webp",
+        "sai": "tai-nguyen/skin/1-D1/sai.webp",
+        "xong-bai": "tai-nguyen/skin/1-D1/xong-bai.webp",
+        "thumb": "tai-nguyen/skin/1-D1/thumb.webp"
+      },
+      "trang_thai_anh": "Đủ 6 tư thế",
+      "cong_thuc_dan_goc": "3 Vải + 1 Len + 1 Lông Vũ + 2 Bạc + 1 Đồng + 3 Đá Sao Băng"
+    },
+    {
+      "ma": "1-D2",
+      "ten": "Kỵ Sĩ Đêm Rằm",
+      "loai": "skin",
+      "loai_skin": "Di sản",
+      "map": "Học viện Ánh Sao",
+      "trang_phuc": "Áo cổ phục xanh chàm viền vàng, thêu thỏ và sen, giáp vai đồng, tai nghe và sneaker. Sói ngồi trên mây tím trước trăng rằm. Đèn ông sao cơ khí chở hộp bánh, thỏ máy ngồi ăn bánh, đèn cá chép treo dưới mây.",
+      "bieu_cam": "Khoái chí như chủ tiệc Trung thu. Mắt sáng, cười tươi, ngồi vắt chân và nâng ly trà sữa mời trăng.",
+      "cong_thuc_dan": {
+        "C01": 2,
+        "C03": 2,
+        "C02": 1,
+        "C06": 1,
+        "C09": 2,
+        "A2": 3
+      },
+      "doi_ngoc_sao": 50,
+      "anh_goc": "tai-nguyen/skin/1-D2/goc.webp",
+      "tu_the": {
+        "chao": "tai-nguyen/skin/1-D2/chao.webp",
+        "cho": "tai-nguyen/skin/1-D2/cho.webp",
+        "dung": "tai-nguyen/skin/1-D2/dung.webp",
+        "sai": "tai-nguyen/skin/1-D2/sai.webp",
+        "xong-bai": "tai-nguyen/skin/1-D2/xong-bai.webp",
+        "thumb": "tai-nguyen/skin/1-D2/thumb.webp"
+      },
+      "trang_thai_anh": "Đủ 6 tư thế",
+      "cong_thuc_dan_goc": "2 Vải + 2 Gỗ + 1 Len + 1 Đồng + 2 Thủy Tinh + 3 Đèn Lồng Giấy"
+    },
+    {
+      "ma": "1-H",
+      "ten": "Nhà Du Hành Đài Thiên Văn",
+      "loai": "skin",
+      "loai_skin": "Chủ đề",
+      "map": "Học viện Ánh Sao",
+      "trang_phuc": "Áo tím thêu chòm sao vàng, mũ kính bong bóng, giáp đồng, tai nghe và giày trắng đế vàng sáng. Kính thiên văn đeo chéo, cú máy đậu bên vai. Sói ngồi trên quả cầu vòng đồng lõi tím.",
+      "bieu_cam": "Háo hức như bạn nhỏ vừa thấy sao mới. Mắt mở to, miệng cười, một tay bám vòng cầu, tay kia chỉ ngôi sao.",
+      "cong_thuc_dan": {
+        "C01": 2,
+        "C02": 2,
+        "C03": 2,
+        "C04": 2,
+        "C05": 2,
+        "C06": 2,
+        "C07": 2,
+        "C08": 2,
+        "C09": 2,
+        "A1": 3,
+        "A2": 3,
+        "C10": 30
+      },
+      "doi_ngoc_sao": null,
+      "anh_goc": "tai-nguyen/skin/1-H/goc.webp",
+      "tu_the": {
+        "chao": "tai-nguyen/skin/1-H/chao.webp",
+        "cho": "tai-nguyen/skin/1-H/cho.webp",
+        "dung": "tai-nguyen/skin/1-H/dung.webp",
+        "sai": "tai-nguyen/skin/1-H/sai.webp",
+        "xong-bai": "tai-nguyen/skin/1-H/xong-bai.webp",
+        "thumb": "tai-nguyen/skin/1-H/thumb.webp"
+      },
+      "trang_thai_anh": "Đủ 6 tư thế",
+      "cong_thuc_dan_goc": "2 mỗi loại C01–C09 + 3 Đá Sao Băng + 3 Đèn Lồng Giấy + 30 Ngọc Sao"
+    },
+    {
+      "ma": "2-T1",
+      "ten": "Ong Đốt Đầu Bự",
+      "loai": "skin",
+      "loai_skin": "Thường",
+      "map": "Rừng Thì Thầm",
+      "trang_phuc": "Mũ lưới lấy mật lật ra sau gáy, áo gi lê xanh, quần lửng, ủng cao su xanh. Đầu phồng to gấp đôi: 1 con ong đang đốt chóp tai, 3 cục u nhỏ, 2 miếng băng cá nhân. Ôm tảng sáp mật phát sáng vàng, đàn ong mặt giận đuôi sáng xanh ngọc bay quanh.",
+      "bieu_cam": "Đau nhưng sĩ. Cười gồng nhe răng, mắt mở to, một giọt mồ hôi, hai tay vẫn ôm khư khư tảng mật.",
+      "cong_thuc_dan": {
+        "C01": 4,
+        "C04": 2,
+        "C03": 1
+      },
+      "doi_ngoc_sao": 20,
+      "anh_goc": "tai-nguyen/skin/2-T1/goc.webp",
+      "trang_thai_anh": "Mới có ảnh gốc, CHƯA có 6 tư thế",
+      "cong_thuc_dan_goc": "4 Vải + 2 Cao Su + 1 Gỗ"
+    },
+    {
+      "ma": "2-T2",
+      "ten": "Bắt Ve Sầu Hè",
+      "loai": "skin",
+      "loai_skin": "Thường",
+      "map": "Rừng Thì Thầm",
+      "trang_phuc": "Áo thun xanh lá, quần soóc kaki, dép tổ ong, khăn tím. Vợt lưới cán tre dài, lọ thủy tinh nắp đục lỗ đeo bên hông. Con ve đậu ngay trên mũi, kêu thành vòng sóng xanh ngọc.",
+      "bieu_cam": "Ngớ người vì chụp hụt. Lé mắt nhìn con ve trên mũi, miệng há \"Ơ...!\", vợt còn đang vung ra sau.",
+      "cong_thuc_dan": {
+        "C04": 4,
+        "C01": 2,
+        "C02": 1
+      },
+      "doi_ngoc_sao": 20,
+      "anh_goc": "tai-nguyen/skin/2-T2/goc.webp",
+      "trang_thai_anh": "Mới có ảnh gốc, CHƯA có 6 tư thế",
+      "cong_thuc_dan_goc": "4 Cao Su + 2 Vải + 1 Len"
+    },
+    {
+      "ma": "2-D1",
+      "ten": "Hái Lộc Giao Thừa",
+      "loai": "skin",
+      "loai_skin": "Di sản",
+      "map": "Rừng Thì Thầm",
+      "trang_phuc": "Áo dài đỏ thêu mai vàng cắt thành áo choàng, khăn đóng đỏ, tai nghe, sneaker đỏ trắng, túi đeo chéo đầy lì xì. Giáp vai đồng hình hoa mai, đèn lồng drone, gậy tự sướng đang quay. Lướt trên cành mai bay, tay giơ cành lộc non phát sáng xanh ngọc.",
+      "bieu_cam": "Khoái chí khoe lộc. Nháy mắt với camera, cười toe, đứng tấn trên cành mai.",
+      "cong_thuc_dan": {
+        "C01": 3,
+        "C03": 1,
+        "C02": 1,
+        "C08": 2,
+        "C07": 1,
+        "R1": 3
+      },
+      "doi_ngoc_sao": 50,
+      "anh_goc": "tai-nguyen/skin/2-D1/goc.webp",
+      "trang_thai_anh": "Mới có ảnh gốc, CHƯA có 6 tư thế",
+      "cong_thuc_dan_goc": "3 Vải + 1 Gỗ + 1 Len + 2 Da + 1 Bạc + 3 Cành Lộc Non"
+    },
+    {
+      "ma": "2-D2",
+      "ten": "Đánh Đu Hội Xuân",
+      "loai": "skin",
+      "loai_skin": "Di sản",
+      "map": "Rừng Thì Thầm",
+      "trang_phuc": "Áo tứ thân hồng đào và xanh lá cách điệu, thắt lưng bao xanh non, khăn vấn hoa mai, tai nghe, sneaker. Tay cầm quạt nan xòe, đu tre buộc xích đồng có bánh răng, chú khướu robot đứng cùng sàn đu. Cánh đào và lá xanh ngọc bay theo đường cung.",
+      "bieu_cam": "Sung sướng tột độ. Cười to, mắt sáng, đu vút lên đỉnh cung, khăn tím bay ngược.",
+      "cong_thuc_dan": {
+        "C01": 3,
+        "C03": 1,
+        "C02": 1,
+        "C07": 2,
+        "C06": 1,
+        "R2": 3
+      },
+      "doi_ngoc_sao": 50,
+      "anh_goc": "tai-nguyen/skin/2-D2/goc.webp",
+      "trang_thai_anh": "Mới có ảnh gốc, CHƯA có 6 tư thế",
+      "cong_thuc_dan_goc": "3 Vải + 1 Gỗ + 1 Len + 2 Bạc + 1 Đồng + 3 Sợi Mây Tre"
+    },
+    {
+      "ma": "2-H",
+      "ten": "Kỵ Sĩ Đom Đóm",
+      "loai": "skin",
+      "loai_skin": "Chủ đề",
+      "map": "Rừng Thì Thầm",
+      "trang_phuc": "Mũ phi công da có kính bay đồng thau, áo choàng xanh rêu thêu lá vàng, giáp vai đồng hình chiếc lá, khăn tím. Cưỡi đom đóm khổng lồ bụng phát sáng xanh ngọc, yên da, dây cương bện mây, vệt sáng như sao chổi phía sau.",
+      "bieu_cam": "Hào hứng dẫn đường. Nhoài người về phía trước, tay chỉ hướng bay, cười tươi.",
+      "cong_thuc_dan": {
+        "C01": 2,
+        "C02": 2,
+        "C03": 2,
+        "C04": 2,
+        "C05": 2,
+        "C06": 2,
+        "C07": 2,
+        "C08": 2,
+        "C09": 2,
+        "R1": 3,
+        "R2": 3,
+        "C10": 30
+      },
+      "doi_ngoc_sao": null,
+      "anh_goc": "tai-nguyen/skin/2-H/goc.webp",
+      "trang_thai_anh": "Mới có ảnh gốc, CHƯA có 6 tư thế",
+      "cong_thuc_dan_goc": "2 mỗi loại C01–C09 + 3 Cành Lộc Non + 3 Sợi Mây Tre + 30 Ngọc Sao"
+    },
+    {
+      "ma": "3-T1",
+      "ten": "Quạt Mini Bão Cát",
+      "loai": "skin",
+      "loai_skin": "Thường",
+      "map": "Sa mạc",
+      "trang_phuc": "Đồng phục áo sơ mi trắng, quần soóc xanh than, cặp đỏ sau lưng, khăn tím bay ngược. Tay cầm quạt mini xanh bạc hà bật số mạnh nhất, gió thổi bẹt lông đầu và tai ra sau, cuốn cát vàng thành lốc nhỏ quanh chân, mũ tai bèo vàng cát bay mất.",
+      "bieu_cam": "Mát sướng tê người. Mắt nhắm híp, cười toe thè lưỡi, chẳng để ý mũ đã bay.",
+      "cong_thuc_dan": {
+        "C01": 4,
+        "C04": 1,
+        "C03": 2
+      },
+      "doi_ngoc_sao": 20,
+      "anh_goc": "tai-nguyen/skin/3-T1/goc.webp",
+      "trang_thai_anh": "Mới có ảnh gốc, CHƯA có 6 tư thế",
+      "cong_thuc_dan_goc": "4 Vải + 1 Cao Su + 2 Gỗ"
+    },
+    {
+      "ma": "3-T2",
+      "ten": "Tan Học Trưa Hè",
+      "loai": "skin",
+      "loai_skin": "Thường",
+      "map": "Sa mạc",
+      "trang_phuc": "Áo chống nắng vàng cát có mũ trùm và vạt che gáy bay, kính râm đẩy lên trán, khẩu trang vải, găng tay vải, quần soóc kaki, dép quai hậu, cặp cam sau lưng, khăn tím. Bình nước 2 lít đeo chéo, ống hút xanh ngọc vòng lên miệng. Hơi nóng bốc lên, hạt cát đỏ bay.",
+      "bieu_cam": "Nóng mà vẫn tỉnh bơ. Bước dài tan học giữa trưa, vừa đi vừa hút nước, mắt liếc ngang.",
+      "cong_thuc_dan": {
+        "C01": 3,
+        "C04": 2,
+        "C05": 2
+      },
+      "doi_ngoc_sao": 20,
+      "anh_goc": "tai-nguyen/skin/3-T2/goc.webp",
+      "trang_thai_anh": "Mới có ảnh gốc, CHƯA có 6 tư thế",
+      "cong_thuc_dan_goc": "3 Vải + 2 Cao Su + 2 Lông Vũ"
+    },
+    {
+      "ma": "3-D1",
+      "ten": "Thả Diều Sáo Đồi Cát",
+      "loai": "skin",
+      "loai_skin": "Di sản",
+      "map": "Sa mạc",
+      "trang_phuc": "Áo cánh nâu kiểu Việt cổ tròn, quần nâu xắn ống, đai dù lượn cam cát, kính chắn cát viền vàng kim, khăn tím. Treo dưới chiếc diều sáo khổng lồ khung tre giấy dó đỏ vàng có ba ống sáo tre, tay nắm thanh điều khiển; nốt nhạc ngọc lục bảo bay ra từ ống sáo, vệt cát vàng cuộn dưới chân.",
+      "bieu_cam": "Phấn khích bay lên. Một tay vẫy, miệng cười to như đang reo bay rồi.",
+      "cong_thuc_dan": {
+        "C01": 3,
+        "C03": 1,
+        "C04": 1,
+        "C08": 2,
+        "C09": 1,
+        "S1": 3
+      },
+      "doi_ngoc_sao": 50,
+      "anh_goc": "tai-nguyen/skin/3-D1/goc.webp",
+      "trang_thai_anh": "Mới có ảnh gốc, CHƯA có 6 tư thế",
+      "cong_thuc_dan_goc": "3 Vải + 1 Gỗ + 1 Cao Su + 2 Da + 1 Thủy Tinh + 3 Ống Sáo Diều"
+    },
+    {
+      "ma": "3-D2",
+      "ten": "Tết Đoan Ngọ Giờ Ngọ",
+      "loai": "skin",
+      "loai_skin": "Di sản",
+      "map": "Sa mạc",
+      "trang_phuc": "Áo phông đỏ son in quả vải, quần đùi thể thao vàng cát, mũ lưỡi trai đội ngược cài nhánh lá ngải, khăn tím. Năm sợi chỉ ngũ sắc buộc cổ tay phát sáng, bay vòng quanh người. Lướt cát trên nửa quả vải khổng lồ, tay giơ chùm vải đỏ, vệt cát vàng tung phía sau.",
+      "bieu_cam": "Tinh nghịch hớn hở. Dang tay giữ thăng bằng, cười toe như đang hô sâu bọ chạy hết.",
+      "cong_thuc_dan": {
+        "C02": 2,
+        "C01": 2,
+        "C03": 1,
+        "C08": 1,
+        "C07": 2,
+        "S2": 3
+      },
+      "doi_ngoc_sao": 50,
+      "anh_goc": "tai-nguyen/skin/3-D2/goc.webp",
+      "trang_thai_anh": "Mới có ảnh gốc, CHƯA có 6 tư thế",
+      "cong_thuc_dan_goc": "2 Len + 2 Vải + 1 Gỗ + 1 Da + 2 Bạc + 3 Chỉ Ngũ Sắc"
+    },
+    {
+      "ma": "3-H",
+      "ten": "Kỵ Sĩ Lạc Đà Pha Lê",
+      "loai": "skin",
+      "loai_skin": "Chủ đề",
+      "map": "Sa mạc",
+      "trang_phuc": "Khăn trùm đầu trắng ngà dài bay như áo choàng, giáp vai và đai ngực vàng kim khắc mặt trời, ngọc lục bảo giữa ngực, khăn tím. Cưỡi lạc đà con, bướu mọc cụm pha lê ngọc lục bảo phát sáng, yên đỏ thêu mặt trời. Tay giơ la bàn ngọc lục bảo, vệt cát vàng lấp lánh sau vó.",
+      "bieu_cam": "Tự tin dẫn đường. Ngồi thẳng lưng, giơ la bàn về phía trước, mỉm cười.",
+      "cong_thuc_dan": {
+        "C01": 2,
+        "C02": 2,
+        "C03": 2,
+        "C04": 2,
+        "C05": 2,
+        "C06": 2,
+        "C07": 2,
+        "C08": 2,
+        "C09": 2,
+        "S1": 3,
+        "S2": 3,
+        "C10": 30
+      },
+      "doi_ngoc_sao": null,
+      "anh_goc": "tai-nguyen/skin/3-H/goc.webp",
+      "trang_thai_anh": "Mới có ảnh gốc, CHƯA có 6 tư thế",
+      "cong_thuc_dan_goc": "2 mỗi loại C01–C09 + 3 Ống Sáo Diều + 3 Chỉ Ngũ Sắc + 30 Ngọc Sao"
+    },
+    {
+      "ma": "4-T1",
+      "ten": "Mũ Bạch Tuộc",
+      "loai": "skin",
+      "loai_skin": "Thường",
+      "map": "Thành phố biển",
+      "trang_phuc": "Mũ bạch tuộc bông đỏ cam có mặt cười, đã sống dậy: xúc tu ôm hai má, một xúc tu vẫy lên, mũ phun bong bóng. Áo phông sọc xanh trắng, quần bơi xanh biển, khăn tím, tay xách xô nhựa vàng có xẻng.",
+      "bieu_cam": "Ngạc nhiên mà thích mê. Mắt tròn xoe, miệng há cười, kiểu ơ cái mũ sống.",
+      "cong_thuc_dan": {
+        "C01": 4,
+        "C02": 2,
+        "C03": 1
+      },
+      "doi_ngoc_sao": 20,
+      "anh_goc": "tai-nguyen/skin/4-T1/goc.webp",
+      "trang_thai_anh": "Mới có ảnh gốc, CHƯA có 6 tư thế",
+      "cong_thuc_dan_goc": "4 Vải + 2 Len + 1 Gỗ"
+    },
+    {
+      "ma": "4-T2",
+      "ten": "Học Bơi Hè",
+      "loai": "skin",
+      "loai_skin": "Thường",
+      "map": "Thành phố biển",
+      "trang_phuc": "Mũ bơi vàng nắng chừa hai tai, kính bơi xanh ngọc, phao tay cam san hô, quần bơi xanh biển, khăn tím. Ôm phao xanh biển trước ngực, nước nhỏ giọt và bong bóng quanh người.",
+      "bieu_cam": "Nín thở trước cú nhảy đầu tiên. Má phồng căng, một mắt nhắm tịt, người khuỵu sẵn sàng.",
+      "cong_thuc_dan": {
+        "C04": 4,
+        "C01": 2,
+        "C05": 1
+      },
+      "doi_ngoc_sao": 20,
+      "anh_goc": "tai-nguyen/skin/4-T2/goc.webp",
+      "trang_thai_anh": "Mới có ảnh gốc, CHƯA có 6 tư thế",
+      "cong_thuc_dan_goc": "4 Cao Su + 2 Vải + 1 Lông Vũ"
+    },
+    {
+      "ma": "4-D1",
+      "ten": "Thả Đèn Hoa Đăng",
+      "loai": "skin",
+      "loai_skin": "Di sản",
+      "map": "Thành phố biển",
+      "trang_phuc": "Áo bà ba xanh biển thêu hoa sen vàng, quần trắng xắn ống, giày thể thao trắng viền xanh ngọc, khăn tím. Hai tay nâng đèn hoa sen hồng cam có nến; đứng trên mặt nước gợn sáng, đèn hoa đăng nhỏ trôi quanh chân và bay lơ lửng lên cùng bong bóng.",
+      "bieu_cam": "Dịu dàng ước nguyện. Mắt long lanh ánh đèn, mỉm cười nhẹ.",
+      "cong_thuc_dan": {
+        "C04": 2,
+        "C01": 2,
+        "C02": 1,
+        "C06": 2,
+        "C09": 1,
+        "B1": 3
+      },
+      "doi_ngoc_sao": 50,
+      "anh_goc": "tai-nguyen/skin/4-D1/goc.webp",
+      "trang_thai_anh": "Mới có ảnh gốc, CHƯA có 6 tư thế",
+      "cong_thuc_dan_goc": "2 Cao Su + 2 Vải + 1 Len + 2 Đồng + 1 Thủy Tinh + 3 Đèn Hoa Đăng"
+    },
+    {
+      "ma": "4-D2",
+      "ten": "Đua Thuyền Ngày Hội",
+      "loai": "skin",
+      "loai_skin": "Di sản",
+      "map": "Thành phố biển",
+      "trang_phuc": "Khăn đỏ buộc trán đuôi bay, áo ba lỗ đỏ, quần đùi vàng, áo phao cam có dải phản quang, khăn tím. Trống nhỏ đeo trước bụng, hai tay giơ cao dùi trống. Đứng trên mũi thuyền đua đầu rồng đỏ vàng, sóng bắn hai bên phát sáng xanh ngọc thành vảy rồng.",
+      "bieu_cam": "Hăng hái giữ nhịp. Miệng há to hô dô ta, lông mày nhíu quyết tâm.",
+      "cong_thuc_dan": {
+        "C01": 3,
+        "C03": 2,
+        "C08": 1,
+        "C06": 2,
+        "B2": 3
+      },
+      "doi_ngoc_sao": 50,
+      "anh_goc": "tai-nguyen/skin/4-D2/goc.webp",
+      "trang_thai_anh": "Mới có ảnh gốc, CHƯA có 6 tư thế",
+      "cong_thuc_dan_goc": "3 Vải + 2 Gỗ + 1 Da + 2 Đồng + 3 Dây Thừng Tàu"
+    },
+    {
+      "ma": "4-H",
+      "ten": "Tàu Ngầm Hải Đăng",
+      "loai": "skin",
+      "loai_skin": "Chủ đề",
+      "map": "Thành phố biển",
+      "trang_phuc": "Mũ thuyền trưởng trắng viền vàng, áo khoác navy cúc vàng cầu vai tua vàng, khăn tím, ống nhòm đồng. Ngồi trên tháp tàu ngầm mini hình cá voi bằng đồng thau và xanh biển, cửa sổ tròn; ngọn hải đăng sọc đỏ trắng trên nóc chiếu chùm sáng vàng; vạt nước và bong bóng phát sáng xanh ngọc quanh tàu.",
+      "bieu_cam": "Quyết đoán dẫn đường. Tay chỉ về phía trước, mỉm cười tự tin.",
+      "cong_thuc_dan": {
+        "C01": 2,
+        "C02": 2,
+        "C03": 2,
+        "C04": 2,
+        "C05": 2,
+        "C06": 2,
+        "C07": 2,
+        "C08": 2,
+        "C09": 2,
+        "B1": 3,
+        "B2": 3,
+        "C10": 30
+      },
+      "doi_ngoc_sao": null,
+      "anh_goc": "tai-nguyen/skin/4-H/goc.webp",
+      "trang_thai_anh": "Mới có ảnh gốc, CHƯA có 6 tư thế",
+      "cong_thuc_dan_goc": "2 mỗi loại C01–C09 + 3 Đèn Hoa Đăng + 3 Dây Thừng Tàu + 30 Ngọc Sao"
+    },
+    {
+      "ma": "1-X1",
+      "ten": null,
+      "loai": "skin",
+      "loai_skin": "Dị bản",
+      "map": "Học viện Ánh Sao",
+      "trang_phuc": null,
+      "bieu_cam": null,
+      "cong_thuc_dan": null,
+      "doi_ngoc_sao": null,
+      "trang_thai_anh": "Chưa có ảnh",
+      "chi_ra_tu_tui_mu": true
+    },
+    {
+      "ma": "1-X2",
+      "ten": null,
+      "loai": "skin",
+      "loai_skin": "Dị bản",
+      "map": "Học viện Ánh Sao",
+      "trang_phuc": null,
+      "bieu_cam": null,
+      "cong_thuc_dan": null,
+      "doi_ngoc_sao": null,
+      "trang_thai_anh": "Chưa có ảnh",
+      "chi_ra_tu_tui_mu": true
+    },
+    {
+      "ma": "2-X1",
+      "ten": null,
+      "loai": "skin",
+      "loai_skin": "Dị bản",
+      "map": "Rừng Thì Thầm",
+      "trang_phuc": null,
+      "bieu_cam": null,
+      "cong_thuc_dan": null,
+      "doi_ngoc_sao": null,
+      "trang_thai_anh": "Chưa có ảnh",
+      "chi_ra_tu_tui_mu": true
+    },
+    {
+      "ma": "2-X2",
+      "ten": null,
+      "loai": "skin",
+      "loai_skin": "Dị bản",
+      "map": "Rừng Thì Thầm",
+      "trang_phuc": null,
+      "bieu_cam": null,
+      "cong_thuc_dan": null,
+      "doi_ngoc_sao": null,
+      "trang_thai_anh": "Chưa có ảnh",
+      "chi_ra_tu_tui_mu": true
+    },
+    {
+      "ma": "3-X1",
+      "ten": null,
+      "loai": "skin",
+      "loai_skin": "Dị bản",
+      "map": "Sa mạc",
+      "trang_phuc": null,
+      "bieu_cam": null,
+      "cong_thuc_dan": null,
+      "doi_ngoc_sao": null,
+      "trang_thai_anh": "Chưa có ảnh",
+      "chi_ra_tu_tui_mu": true
+    },
+    {
+      "ma": "3-X2",
+      "ten": null,
+      "loai": "skin",
+      "loai_skin": "Dị bản",
+      "map": "Sa mạc",
+      "trang_phuc": null,
+      "bieu_cam": null,
+      "cong_thuc_dan": null,
+      "doi_ngoc_sao": null,
+      "trang_thai_anh": "Chưa có ảnh",
+      "chi_ra_tu_tui_mu": true
+    },
+    {
+      "ma": "4-X1",
+      "ten": null,
+      "loai": "skin",
+      "loai_skin": "Dị bản",
+      "map": "Thành phố biển",
+      "trang_phuc": null,
+      "bieu_cam": null,
+      "cong_thuc_dan": null,
+      "doi_ngoc_sao": null,
+      "trang_thai_anh": "Chưa có ảnh",
+      "chi_ra_tu_tui_mu": true
+    },
+    {
+      "ma": "4-X2",
+      "ten": null,
+      "loai": "skin",
+      "loai_skin": "Dị bản",
+      "map": "Thành phố biển",
+      "trang_phuc": null,
+      "bieu_cam": null,
+      "cong_thuc_dan": null,
+      "doi_ngoc_sao": null,
+      "trang_thai_anh": "Chưa có ảnh",
+      "chi_ra_tu_tui_mu": true
+    },
+    {
+      "ma": "tui-thuong",
+      "ten": "Túi mù thường",
+      "loai": "tui_mu",
+      "anh": {
+        "dong": "tai-nguyen/tui-mu/tui-thuong/dong.webp",
+        "lac": "tai-nguyen/tui-mu/tui-thuong/lac.webp",
+        "mo": "tai-nguyen/tui-mu/tui-thuong/mo.webp"
+      }
+    },
+    {
+      "ma": "tui-vang",
+      "ten": "Túi mù vàng",
+      "loai": "tui_mu",
+      "anh": {
+        "dong": "tai-nguyen/tui-mu/tui-vang/dong.webp",
+        "lac": "tai-nguyen/tui-mu/tui-vang/lac.webp",
+        "mo": "tai-nguyen/tui-mu/tui-vang/mo.webp"
+      }
+    }
+  ],
+  "_giai_thich": {
+    "cong_thuc_dan": "Số lượng nguyên liệu cần, theo mã (ví dụ C01 = Vải). cong_thuc_dan_goc là chữ nguyên văn trong sheet. Ngọc Sao là nguyên liệu C10.",
+    "doi_ngoc_sao": "Số Ngọc Sao để đổi thẳng skin. null = không đổi được (skin chủ đề, dị bản).",
+    "chi_ra_tu_tui_mu": "Skin dị bản: không đan, không đổi, chỉ ra từ túi mù."
+  }
+}

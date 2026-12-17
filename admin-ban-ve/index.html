@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' blob:; form-action 'none'; base-uri 'none'; object-src 'none'">
+  <title>English Adventure - Admin | Bản vẽ phần thưởng</title>
+  <link rel="stylesheet" href="admin.css">
+  <script src="admin.js" defer></script>
+</head>
+<body>
+  <div class="layout">
+    <aside id="sidebar"></aside>
+    <div class="workspace">
+      <header class="topbar">
+        <span>English Adventure - Admin</span>
+        <div class="account"><span class="avatar">QU</span><div>Quản trị hệ thống<small>Quản trị viên</small></div></div>
+      </header>
+      <main id="screen" tabindex="-1"></main>
+    </div>
+  </div>
+  <dialog id="item-dialog" aria-labelledby="item-title"></dialog>
+  <dialog id="preview-dialog" aria-labelledby="preview-title"></dialog>
+  <div id="toast" role="status" popover="manual"></div>
+</body>
+</html>
