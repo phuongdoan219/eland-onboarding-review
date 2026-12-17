@@ -8,7 +8,7 @@
     a2: { file: '09-map-a2-thanh-pho-phieu-luu-30-unit.html', grade: '8-9', label: 'Lớp 8–9', area: 'Thành phố Trên Sóng' }
   };
   const basicSkin = 'soi-mac-dinh';
-  const previewUnits = 1;
+  const previewUnits = 3;
   const lessonTitles = ['Khám phá', 'Giải mã', 'Rèn luyện', 'Tỏa sáng'];
 
   function lessonKey(map, unit, lesson) {

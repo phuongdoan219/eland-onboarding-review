@@ -5,7 +5,7 @@
   const typed = new Set(['listen_find_error', 'listen_write']);
   const spoken = new Set(['listen_repeat', 'dubbing']);
   const orderedTypes = new Set(['listen_arrange', 'listen_fill_blank']);
-  const pairTypes = new Set(['card_match', 'matching', 'listen_collocations']);
+  const pairTypes = new Set(['card_match', 'matching', 'listen_collocation']);
   const headings = {
     listen_choose: 'Listen and choose the correct answer', listen_choose_multi: 'Nghe rồi chọn tất cả các từ đúng',
     listen_arrange: 'Nghe và sắp xếp từ', listen_fill_blank: 'Nghe và điền vào chỗ trống',
@@ -130,8 +130,11 @@
           (item.missing?.length?'<p>Thiếu nội dung trong bản trích xuất.</p>':'')+'</article>';
       }
       if(pairTypes.has(t)&&item.pairs?.length){
-        return '<h1>Lật thẻ tìm cặp</h1><p data-pairs>0/'+item.pairs.length+' cặp</p><div class="study-pairs">'+deck().map(({card},i)=>
-          '<button data-pair="'+i+'" aria-label="Lật thẻ '+(i+1)+'" aria-pressed="false"><span aria-hidden="true">✦</span><span hidden>'+picture(card.image)+esc(card.text)+'</span></button>').join('')+'</div>';
+        const joining = t==='listen_collocation';
+        const heading = joining ? 'Nghe và nối cụm từ' : 'Lật thẻ tìm cặp';
+        const media = joining ? picture(item.media?.image, 'Hình minh họa', 'study-question-image') + modelAudio(item) : '';
+        return '<h1>'+heading+'</h1>'+media+'<p data-pairs>0/'+item.pairs.length+' cặp</p><div class="study-pairs">'+deck().map(({card},i)=>
+          '<button data-pair="'+i+'" '+(joining?'':'aria-label="Lật thẻ '+(i+1)+'" ')+'aria-pressed="false"><span aria-hidden="true" '+(joining?'hidden':'')+'>✦</span><span '+(joining?'':'hidden')+'>'+picture(card.image)+esc(card.text)+'</span></button>').join('')+'</div>';
       }
       if(!item.questions?.length||!realAnswer(q))return '<h1>'+esc(item.title)+'</h1><p>Thiếu dữ liệu để kiểm tra bước này.</p>';
       if(spoken.has(t)){
@@ -224,7 +227,7 @@
     }
     function flip(id,button){
       if(pairBusy||picks.includes(id)||matched.has(id))return;
-      const reveal=(node,on)=>{node.setAttribute('aria-pressed',on);node.firstElementChild.hidden=on;node.lastElementChild.hidden=!on;};
+      const reveal=(node,on)=>{node.setAttribute('aria-pressed',on);if(step().type!=='listen_collocation'){node.firstElementChild.hidden=on;node.lastElementChild.hidden=!on;}};
       reveal(button,true);picks.push(id);
       if(picks.length<2)return;
       const [a,b]=picks;
