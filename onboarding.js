@@ -306,6 +306,11 @@ function createELandOnboarding(root, openMap, params) {
     openMap(role, route.key);
   }
 
+  function launchParentMap(route, source) {
+    track('web_parent_cta_click', { grade_group: route.group, has_selection: true, source });
+    launchMap(route);
+  }
+
   function handleButton(button, goTo) {
     if (button.hasAttribute('data-welcome-continue')) {
       track('web_onboarding_welcome_continue', { cta_text: button.textContent.trim() });
@@ -331,12 +336,10 @@ function createELandOnboarding(root, openMap, params) {
     } else if (button.hasAttribute('data-detail-choose')) {
       selectRoute(detailRoute);
       track('web_parent_path_detail_choose', { grade_group: detailRoute.group });
-      dialog.close();
-      grid.querySelector('[data-select-route="' + detailRoute.key + '"]').focus();
+      launchParentMap(detailRoute, 'detail');
       return true;
     } else if (button === parentCta) {
-      track('web_parent_cta_click', { grade_group: selected.group, has_selection: true });
-      launchMap(selected);
+      launchParentMap(selected, 'main');
       return true;
     } else if (button.dataset.childRoute) {
       const route = ROUTES.find(item => item.key === button.dataset.childRoute);
