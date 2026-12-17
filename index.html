@@ -1380,10 +1380,7 @@
     const button = hero.querySelector('[data-welcome-greeting]');
     const toggle = hero.querySelector('[data-welcome-motion-toggle]');
     const wolf = button.querySelector('.eland-wolf');
-    if (window.ELandJourney.hasBasicSkin()) wolf.src = './assets/soi-mac-dinh.webp';
-    window.addEventListener('pageshow', event => {
-      if (event.persisted && window.ELandJourney.hasBasicSkin() && !wolf.src.endsWith('/soi-mac-dinh.webp')) location.reload();
-    });
+    // Trang chủ luôn chạy animation gốc của Sói; trang phục chỉ áp dụng khi có đủ bộ tư thế (REQ-030).
     const poseContainer = button.querySelector('.eland-wolf-poses');
     const star = button.querySelector('.eland-greeting-star');
     const butterfly = button.querySelector('.eland-welcome-butterfly');
@@ -1431,7 +1428,7 @@
         image.className = 'eland-wolf-pose';
         image.alt = '';
         image.draggable = false;
-        image.src = './assets/' + window.ELandJourney.mascot(id);
+        image.src = './assets/eland-welcome-pose-' + id + '.webp';
         await image.decode();
         return { id, image };
       });

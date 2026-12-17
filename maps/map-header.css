@@ -272,3 +272,19 @@ body .stage {
     margin-left: auto;
   }
 }
+
+/* Thanh trên gọn (map-header-tidy.js) */
+.map-header-tidy .topbar { justify-content: space-between; }
+.map-header-tidy .map-header-actions { gap: 10px; }
+.map-header-tidy .map-header-actions .entry-map-tools { display: flex; gap: 8px; margin: 0; }
+.account-menu .account-menu-report {
+  display: flex; align-items: center; gap: 8px;
+  min-height: 0; padding: 11px 13px; color: var(--eland-purple, #5038bc);
+}
+.account-menu .account-menu-report svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 1.7; }
+@media (max-width: 760px) {
+  .map-header-tidy .map-header-actions { gap: 6px; }
+  .map-header-tidy .map-header-actions .entry-map-tools { gap: 6px; }
+  .map-header-tidy .entry-save-trigger { width: 44px; padding: 0; }
+  .map-header-tidy .entry-save-trigger span { display: none; }
+}
