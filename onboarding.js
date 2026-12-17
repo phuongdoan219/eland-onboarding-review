@@ -1,6 +1,6 @@
 'use strict';
 
-const ZALO_GROUP_URL = 'https://zalo.me/g/ELAND_PLACEHOLDER';
+const ZALO_GROUP_URL = 'https://zalo.me/g/qagjrkrb1elgzmmihsdf';
 const ROLE_KEY = 'eland:onboarding-role';
 const PARENT_SELECTION_KEY = 'eland:parent-path';
 const ZALO_JOINED_KEY = 'eland:zalo-joined';
