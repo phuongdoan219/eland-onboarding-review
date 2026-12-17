@@ -1,0 +1,235 @@
+{
+  "map": "a2",
+  "unit": 1,
+  "lesson": 4,
+  "adminLessonId": 64,
+  "unitTitle": "People and Feelings",
+  "title": "Tỏa sáng",
+  "xp": 25,
+  "steps": [
+    {
+      "index": 1,
+      "type": "card_match",
+      "title": "Memory Boost",
+      "count": 8,
+      "pairs": [
+        [
+          {
+            "text": "alone"
+          },
+          {
+            "text": "cô đơn"
+          }
+        ],
+        [
+          {
+            "text": "unhappy"
+          },
+          {
+            "text": "không vui"
+          }
+        ],
+        [
+          {
+            "text": "worried"
+          },
+          {
+            "text": "lo lắng"
+          }
+        ],
+        [
+          {
+            "text": "upset"
+          },
+          {
+            "text": "buồn bã"
+          }
+        ],
+        [
+          {
+            "text": "excited"
+          },
+          {
+            "text": "hào hứng"
+          }
+        ],
+        [
+          {
+            "text": "interested"
+          },
+          {
+            "text": "thú vị"
+          }
+        ],
+        [
+          {
+            "text": "Hiện tại đơn"
+          },
+          {
+            "text": "Diễn tả thói quen hoặc hành động thường xuyên"
+          }
+        ],
+        [
+          {
+            "text": "Hiện tại tiếp diễn"
+          },
+          {
+            "text": "Diễn tả hành động đang xảy ra tại thời điểm nói"
+          }
+        ]
+      ]
+    },
+    {
+      "index": 2,
+      "type": "listen_repeat",
+      "title": "Listen & Repeat",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/ca07e6fc-0bd0-4b56-9602-8a5b3e6b1061-my-new-neighbour-is-very-friendly-and-kindmp3"
+          },
+          "points": 1,
+          "transcript": "My new neighbour is very friendly and kind.",
+          "prompt": "My new neighbour is very friendly and kind."
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/3672df3f-2d11-47f4-a3e8-25fa85120ec9-my-brother-is-brave-and-strong-but-he-is-sometimes-naughtymp3"
+          },
+          "points": 1,
+          "transcript": "My brother is brave and strong, but he is sometimes naughty.",
+          "prompt": "My brother is brave and strong, but he is sometimes naughty."
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/c581b803-7d3f-48e8-8aa5-6ea5c84aad17-emma-usually-feels-happy-but-today-she-is-feeling-upsetmp3"
+          },
+          "points": 1,
+          "transcript": "Emma usually feels happy, but today she is feeling upset.",
+          "prompt": "Emma usually feels happy, but today she is feeling upset."
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/fec871a1-edfe-4bb4-965a-511df1edafc7-the-teenager-is-worried-because-he-has-an-important-exam-tomorrowmp3"
+          },
+          "points": 1,
+          "transcript": "The teenager is worried because he has an important exam tomorrow.",
+          "prompt": "The teenager is worried because he has an important exam tomorrow."
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/98dd1882-6587-4703-8121-b965858eed79-our-neighbour-usually-lives-alone-but-she-is-staying-with-her-married-daughter-this-weekmp3"
+          },
+          "points": 1,
+          "transcript": "Our neighbour usually lives alone, but she is staying with her married daughter this week.",
+          "prompt": "Our neighbour usually lives alone, but she is staying with her married daughter this week."
+        },
+        {
+          "number": 6,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/44df75a2-c83c-477f-b176-e38c559a8036-although-jack-comes-from-a-rich-family-he-is-always-polite-and-enjoys-helping-poor-peoplemp3"
+          },
+          "points": 1,
+          "transcript": "Although Jack comes from a rich family, he is always polite and enjoys helping poor people.",
+          "prompt": "Although Jack comes from a rich family, he is always polite and enjoys helping poor people."
+        },
+        {
+          "number": 7,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/4815b8c0-da2c-48fe-bdc7-164b3dad96da-my-sister-is-usually-quiet-and-pleasant-but-right-now-she-is-talking-excitedly-about-her-new-schoolmp3"
+          },
+          "points": 1,
+          "transcript": "My sister is usually quiet and pleasant, but right now she is talking excitedly about her new school.",
+          "prompt": "My sister is usually quiet and pleasant, but right now she is talking excitedly about her new school."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "type": "dubbing",
+      "title": "Shadowing Challenge",
+      "count": 7,
+      "media": {
+        "video": "https://youtu.be/szSyKOEvtPI"
+      },
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "start": 0,
+            "end": 4.5
+          },
+          "points": 1,
+          "transcript": "It is a pleasant Saturday afternoon. The five friends often meet here at the weekend.",
+          "prompt": "It is a pleasant Saturday afternoon. The five friends often meet here at the weekend."
+        },
+        {
+          "number": 2,
+          "media": {
+            "start": 4.5,
+            "end": 6.4
+          },
+          "points": 1,
+          "transcript": "I love this street. Everyone is so friendly.",
+          "prompt": "I love this street. Everyone is so friendly."
+        },
+        {
+          "number": 3,
+          "media": {
+            "start": 6.4,
+            "end": 13.1
+          },
+          "points": 1,
+          "transcript": "Yes. Our neighbours are always kind and polite.",
+          "prompt": "Yes. Our neighbours are always kind and polite."
+        },
+        {
+          "number": 4,
+          "media": {
+            "start": 13.1,
+            "end": 15.4
+          },
+          "points": 1,
+          "transcript": "Look! Someone is moving into the house next door.",
+          "prompt": "Look! Someone is moving into the house next door."
+        },
+        {
+          "number": 5,
+          "media": {
+            "start": 15.4,
+            "end": 19.8
+          },
+          "points": 1,
+          "transcript": "The friends turn towards the house.",
+          "prompt": "The friends turn towards the house."
+        },
+        {
+          "number": 6,
+          "media": {
+            "start": 19.8,
+            "end": 21.8
+          },
+          "points": 1,
+          "transcript": "A new neighbour is moving in today. She looks worried.",
+          "prompt": "A new neighbour is moving in today. She looks worried."
+        },
+        {
+          "number": 7,
+          "media": {
+            "start": 21.8,
+            "end": 26.5
+          },
+          "points": 1,
+          "transcript": "And she is carrying a very heavy box!. Let’s help her.",
+          "prompt": "And she is carrying a very heavy box!. Let’s help her."
+        }
+      ]
+    }
+  ]
+}

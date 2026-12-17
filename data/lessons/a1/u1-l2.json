@@ -1,0 +1,673 @@
+{
+  "map": "a1",
+  "unit": 1,
+  "lesson": 2,
+  "adminLessonId": 42,
+  "unitTitle": "My Family and Me",
+  "title": "Giải mã",
+  "xp": 15,
+  "steps": [
+    {
+      "index": 1,
+      "type": "multiple_choice",
+      "title": "Memory Boost",
+      "instructions": "Học sinh đọc câu và chọn đáp án phù hợp để hoàn thiện câu.",
+      "count": 5,
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "What happens at the end of the video?",
+          "points": 1.25,
+          "options": [
+            {
+              "text": "Someone opens the window."
+            },
+            {
+              "text": "Someone rings the doorbell."
+            },
+            {
+              "text": "Someone turns on the TV."
+            },
+            {
+              "text": "Someone closes the door."
+            }
+          ],
+          "answer": [
+            1
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "What colour is Oliver’s dad’s beard?",
+          "points": 1.25,
+          "options": [
+            {
+              "text": "Brown"
+            },
+            {
+              "text": "White"
+            },
+            {
+              "text": "Black"
+            },
+            {
+              "text": "Grey"
+            }
+          ],
+          "answer": [
+            2
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "My grandma is a ___.",
+          "points": 1.25,
+          "options": [
+            {
+              "text": "man"
+            },
+            {
+              "text": "boy"
+            },
+            {
+              "text": "woman"
+            },
+            {
+              "text": "baby"
+            }
+          ],
+          "answer": [
+            2
+          ]
+        },
+        {
+          "number": 4,
+          "prompt": "I am a boy. I am my grandpa’s ___.",
+          "points": 1.25,
+          "options": [
+            {
+              "text": "uncle"
+            },
+            {
+              "text": "grandson"
+            },
+            {
+              "text": "dad"
+            },
+            {
+              "text": "granddaughter"
+            }
+          ],
+          "answer": [
+            1
+          ]
+        },
+        {
+          "number": 5,
+          "prompt": "There is one ___ in the room.",
+          "points": 1.25,
+          "options": [
+            {
+              "text": "person"
+            },
+            {
+              "text": "parents"
+            },
+            {
+              "text": "children"
+            },
+            {
+              "text": "grandparents"
+            }
+          ],
+          "answer": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "type": "video",
+      "title": "Watch What's Next",
+      "count": 1,
+      "media": {
+        "video": "https://youtu.be/tuhMFRewHFo"
+      },
+      "transcript": [
+        {
+          "line": 2,
+          "kind": "action",
+          "text": "Oliver opens the door. A woman is holding a baby. A man and a young girl are standing next to her."
+        },
+        {
+          "line": 3,
+          "kind": "line",
+          "text": "Oliver opens the door. More family members are here!"
+        },
+        {
+          "line": 4,
+          "kind": "line",
+          "text": "This is my aunt Anna."
+        },
+        {
+          "line": 5,
+          "kind": "line",
+          "text": "Hello!"
+        },
+        {
+          "line": 6,
+          "kind": "line",
+          "text": "And this is my uncle Jack."
+        },
+        {
+          "line": 7,
+          "kind": "line",
+          "text": "Hi, everyone!"
+        },
+        {
+          "line": 9,
+          "kind": "action",
+          "text": "Uncle Jack smiles. Chloe looks at his face."
+        },
+        {
+          "line": 10,
+          "kind": "line",
+          "text": "He has got a beard too!"
+        },
+        {
+          "line": 11,
+          "kind": "line",
+          "text": "Yes! My uncle has got a brown beard."
+        },
+        {
+          "line": 12,
+          "kind": "line",
+          "text": "Your dad has got a black beard, and your uncle has got a brown beard."
+        },
+        {
+          "line": 13,
+          "kind": "line",
+          "text": "That’s right!"
+        },
+        {
+          "line": 15,
+          "kind": "action",
+          "text": "Aunt Anna is holding the baby. Sophie and Chloe look at him."
+        },
+        {
+          "line": 16,
+          "kind": "line",
+          "text": "Who is the baby?"
+        },
+        {
+          "line": 17,
+          "kind": "line",
+          "text": "His name is Leo."
+        },
+        {
+          "line": 18,
+          "kind": "line",
+          "text": "Is he your aunt’s son?"
+        },
+        {
+          "line": 19,
+          "kind": "line",
+          "text": "Yes, he is."
+        },
+        {
+          "line": 20,
+          "kind": "line",
+          "text": "Leo is Aunt Anna’s son. He is a baby."
+        },
+        {
+          "line": 22,
+          "kind": "action",
+          "text": "The young girl walks over to the group. She smiles at Sophie."
+        },
+        {
+          "line": 23,
+          "kind": "line",
+          "text": "Hi! I’m Emma."
+        },
+        {
+          "line": 24,
+          "kind": "line",
+          "text": "Hi, Emma!"
+        },
+        {
+          "line": 25,
+          "kind": "line",
+          "text": "Who is Emma?"
+        },
+        {
+          "line": 26,
+          "kind": "line",
+          "text": "She is my cousin."
+        },
+        {
+          "line": 27,
+          "kind": "line",
+          "text": "Emma is Grandma and Grandpa’s granddaughter. Leo is their grandson."
+        },
+        {
+          "line": 28,
+          "kind": "line",
+          "text": "A granddaughter and a grandson!"
+        },
+        {
+          "line": 29,
+          "kind": "line",
+          "text": "Yes!"
+        },
+        {
+          "line": 31,
+          "kind": "action",
+          "text": "The whole family is now in the living room. The adults stand together while the children sit near Oliver and his friends."
+        },
+        {
+          "line": 32,
+          "kind": "line",
+          "text": "There are many people in Oliver’s family."
+        },
+        {
+          "line": 33,
+          "kind": "line",
+          "text": "Your mum, dad, aunt and uncle are grown-ups."
+        },
+        {
+          "line": 34,
+          "kind": "line",
+          "text": "Yes."
+        },
+        {
+          "line": 35,
+          "kind": "line",
+          "text": "And Tom, Lucy, Emma and Leo are children."
+        },
+        {
+          "line": 36,
+          "kind": "line",
+          "text": "That’s right!"
+        },
+        {
+          "line": 38,
+          "kind": "action",
+          "text": "Dad holds a camera. Everyone stands together for a family photo. Oliver stands with Ben, Mason, Sophie and Chloe."
+        },
+        {
+          "line": 39,
+          "kind": "line",
+          "text": "Everyone, smile!"
+        },
+        {
+          "line": 40,
+          "kind": "line",
+          "text": "Oliver, you have got a very big family!"
+        },
+        {
+          "line": 41,
+          "kind": "line",
+          "text": "Yes, and I love my family!"
+        },
+        {
+          "line": 42,
+          "kind": "line",
+          "text": "Every person in Oliver’s family is special."
+        },
+        {
+          "line": 43,
+          "kind": "line",
+          "text": "Cheese!"
+        },
+        {
+          "line": 44,
+          "kind": "line",
+          "text": "What a happy family!"
+        }
+      ],
+      "missing": [
+        {
+          "field": "transcript.time",
+          "status": "thiếu"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "type": "multiple_choice",
+      "title": "Quick Check",
+      "count": 5,
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Which word can we use with “is”?\n“This\nis\nmy aunt Anna.”",
+          "points": 1.25,
+          "options": [
+            {
+              "text": "This"
+            },
+            {
+              "text": "My"
+            },
+            {
+              "text": "You"
+            },
+            {
+              "text": "I"
+            }
+          ],
+          "answer": [
+            0
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "Choose the correct sentence.\n“My uncle\nhas got\na brown beard.\"",
+          "points": 1.25,
+          "options": [
+            {
+              "text": "He have got a brown beard."
+            },
+            {
+              "text": "He has got a brown beard."
+            },
+            {
+              "text": "He is got a brown beard."
+            },
+            {
+              "text": "He are got a brown beard."
+            }
+          ],
+          "answer": [
+            1
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "Who is Leo’s mum?\n“Leo is\nAunt Anna’s son\n.”",
+          "points": 1.25,
+          "options": [
+            {
+              "text": "Emma"
+            },
+            {
+              "text": "Sophie"
+            },
+            {
+              "text": "Lucy"
+            },
+            {
+              "text": "Aunt Anna"
+            }
+          ],
+          "answer": [
+            3
+          ]
+        },
+        {
+          "number": 4,
+          "prompt": "“Hi! I’m Emma.”\nI’m = ?",
+          "points": 1.25,
+          "options": [
+            {
+              "text": "I am"
+            },
+            {
+              "text": "I is"
+            },
+            {
+              "text": "I are"
+            },
+            {
+              "text": "I have"
+            }
+          ],
+          "answer": [
+            0
+          ]
+        },
+        {
+          "number": 5,
+          "prompt": "Choose the correct sentence.\n“Oliver,\nyou have got\na very big family!”",
+          "points": 1.25,
+          "options": [
+            {
+              "text": "You has got a big family."
+            },
+            {
+              "text": "You is got a big family."
+            },
+            {
+              "text": "You have got a big family."
+            },
+            {
+              "text": "You am got a big family."
+            }
+          ],
+          "answer": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "type": "grammar_board",
+      "title": "Grammar Box",
+      "count": 1,
+      "content": [],
+      "images": [
+        {
+          "src": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/1eec931f-f02e-4a22-92ac-15f3eff3a259-17b0526c-45c2-4727-83bf-08cafcbe40e0.png",
+          "alt": "17b0526c-45c2-4727-83bf-08cafcbe40e0.png"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "type": "listen_arrange",
+      "title": "Grammar Discovery",
+      "count": 5,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/dfc77ef5-f9fa-47dc-98af-0297c88a9874-this-is-my-aunt-annamp3"
+          },
+          "points": 1.25,
+          "answer": [
+            "This",
+            "is",
+            "my",
+            "aunt",
+            "Anna."
+          ],
+          "transcript": "This is my aunt Anna."
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/538cbf8c-c45c-4e7f-ba8e-15d992f4dc99-your-dad-has-got-a-black-beardmp3"
+          },
+          "points": 1.25,
+          "answer": [
+            "Your",
+            "dad",
+            "has",
+            "got",
+            "a",
+            "black",
+            "beard."
+          ],
+          "transcript": "Your dad has got a black beard."
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/304d9f4f-a82f-4460-a694-5b76df631510-is-he-your-aunt-s-son.mp3"
+          },
+          "points": 1.25,
+          "answer": [
+            "Is",
+            "he",
+            "your",
+            "aunt's",
+            "son?"
+          ],
+          "transcript": "Is he your aunt's son?"
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/ce27fa10-3e02-4aff-8d23-bf0e0df38af8-leo-is-aunt-anna-s-sonmp3"
+          },
+          "points": 1.25,
+          "answer": [
+            "Leo",
+            "is",
+            "Aunt",
+            "Anna's",
+            "son."
+          ],
+          "transcript": "Leo is Aunt Anna's son."
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/15fe691b-990f-40dd-9460-6524ba3b18d9-ben-you-have-got-a-big-family.mp3"
+          },
+          "points": 1.25,
+          "answer": [
+            "Ben,",
+            "you",
+            "have",
+            "got",
+            "a",
+            "big",
+            "family!"
+          ],
+          "transcript": "Ben, you have got a big family!"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "type": "multiple_choice",
+      "title": "Grammar Challenge",
+      "count": 5,
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Sam: \"_____ he your aunt’s son?\"\nBen: \"Yes, he is.\"",
+          "points": 1.25,
+          "options": [
+            {
+              "text": "Is"
+            },
+            {
+              "text": "Are"
+            },
+            {
+              "text": "Has"
+            },
+            {
+              "text": "Have"
+            }
+          ],
+          "answer": [
+            0
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "Mia: \"_____ is the baby?\"\nBen: \"His name is Leo.\"",
+          "points": 1.25,
+          "options": [
+            {
+              "text": "Who"
+            },
+            {
+              "text": "What"
+            },
+            {
+              "text": "When"
+            },
+            {
+              "text": "Where"
+            }
+          ],
+          "answer": [
+            0
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "Sam: \"He _____ got a beard too!\"\nBen: \"Yes! My uncle has got a brown beard.\"",
+          "points": 1.25,
+          "options": [
+            {
+              "text": "have"
+            },
+            {
+              "text": "has"
+            },
+            {
+              "text": "is"
+            },
+            {
+              "text": "are"
+            }
+          ],
+          "answer": [
+            1
+          ]
+        },
+        {
+          "number": 4,
+          "prompt": "Sam: \"Your mum, dad, aunt and uncle _____ grown-ups.\"\nBen: \"Yes.\"",
+          "points": 1.25,
+          "options": [
+            {
+              "text": "am"
+            },
+            {
+              "text": "is"
+            },
+            {
+              "text": "are"
+            },
+            {
+              "text": "has"
+            }
+          ],
+          "answer": [
+            2
+          ]
+        },
+        {
+          "number": 5,
+          "prompt": "Ben: \"Yes, and I _____ my family!\"",
+          "points": 1.25,
+          "options": [
+            {
+              "text": "has"
+            },
+            {
+              "text": "love"
+            },
+            {
+              "text": "is"
+            },
+            {
+              "text": "happy"
+            }
+          ],
+          "answer": [
+            1
+          ]
+        }
+      ]
+    }
+  ]
+}

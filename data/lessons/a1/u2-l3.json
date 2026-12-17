@@ -1,0 +1,461 @@
+{
+  "map": "a1",
+  "unit": 2,
+  "lesson": 3,
+  "adminLessonId": 47,
+  "unitTitle": "What Do They Look Like?",
+  "title": "Rèn luyện",
+  "xp": 20,
+  "steps": [
+    {
+      "index": 1,
+      "type": "card_match",
+      "title": "Memory Boost",
+      "count": 8,
+      "pairs": [
+        [
+          {
+            "text": "moustache"
+          },
+          {
+            "text": "râu mép"
+          }
+        ],
+        [
+          {
+            "text": "curly"
+          },
+          {
+            "text": "xoăn"
+          }
+        ],
+        [
+          {
+            "text": "straight"
+          },
+          {
+            "text": "thẳng"
+          }
+        ],
+        [
+          {
+            "text": "blond"
+          },
+          {
+            "text": "vàng hoe"
+          }
+        ],
+        [
+          {
+            "text": "clever"
+          },
+          {
+            "text": "thông minh"
+          }
+        ],
+        [
+          {
+            "text": "naughty"
+          },
+          {
+            "text": "nghịch ngợm"
+          }
+        ],
+        [
+          {
+            "text": "He/She is + adjective"
+          },
+          {
+            "text": "dùng để nói người đó như thế nào"
+          }
+        ],
+        [
+          {
+            "text": "He/She has got + noun"
+          },
+          {
+            "text": "dùng để nói người đó có gì"
+          }
+        ]
+      ]
+    },
+    {
+      "index": 2,
+      "type": "listen_fill_blank",
+      "title": "Listen & Catch",
+      "instructions": "Học sinh lắng nghe Audio và điền 1 từ còn thiếu để hoàn thiện câu.",
+      "count": 5,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/5db52b0d-47cf-4f23-8487-9a262c47f434-she-has-got-curly-hairmp3"
+          },
+          "points": 1.25,
+          "hint": "Từ còn thiếu đứng trước\nhair\nvà mô tả mái tóc xoăn.",
+          "blankIndices": [
+            3
+          ],
+          "words": [
+            "She",
+            "has",
+            "got",
+            "curly",
+            "hair."
+          ],
+          "answer": [
+            "curly"
+          ],
+          "transcript": "She has got curly hair.",
+          "distractors": []
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/40ffe8e3-41fa-4d9e-b5f8-2c623692da11-my-grandfather-has-got-a-moustachemp3"
+          },
+          "points": 1.25,
+          "hint": "Từ còn thiếu chỉ phần lông mọc phía trên môi của người đàn ông.",
+          "blankIndices": [
+            5
+          ],
+          "words": [
+            "My",
+            "grandfather",
+            "has",
+            "got",
+            "a",
+            "moustache."
+          ],
+          "answer": [
+            "moustache."
+          ],
+          "transcript": "My grandfather has got a moustache.",
+          "distractors": []
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/f50cd7ed-627e-4418-958f-46e90789159e-the-boy-is-very-clever.hecandodifficultpuzzlesmp3"
+          },
+          "points": 1.25,
+          "hint": "Từ còn thiếu mô tả một người thông minh, có thể giải được những câu đố khó.",
+          "blankIndices": [
+            4
+          ],
+          "words": [
+            "The",
+            "boy",
+            "is",
+            "very",
+            "clever.",
+            "He",
+            "can",
+            "do",
+            "difficult",
+            "puzzles."
+          ],
+          "answer": [
+            "clever."
+          ],
+          "transcript": "The boy is very clever. He can do difficult puzzles.",
+          "distractors": []
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/6204ccda-5374-46b3-a8d1-42982b0a4adf-she-has-got-blond-hairmp3"
+          },
+          "points": 1.25,
+          "hint": "Từ còn thiếu đứng trước\nhair\nvà chỉ màu tóc vàng.",
+          "blankIndices": [
+            3
+          ],
+          "words": [
+            "She",
+            "has",
+            "got",
+            "blond",
+            "hair."
+          ],
+          "answer": [
+            "blond"
+          ],
+          "transcript": "She has got blond hair.",
+          "distractors": []
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/a81aced8-615d-438d-89d8-9c66eb61d227-my-little-brother-is-naughty.heneversitsstillinclassmp3"
+          },
+          "points": 1.25,
+          "hint": "Từ còn thiếu mô tả một đứa trẻ tinh nghịch, không chịu ngồi yên trong lớp.",
+          "blankIndices": [
+            4
+          ],
+          "words": [
+            "My",
+            "little",
+            "brother",
+            "is",
+            "naughty.",
+            "He",
+            "never",
+            "sits",
+            "still",
+            "in",
+            "class."
+          ],
+          "answer": [
+            "naughty."
+          ],
+          "transcript": "My little brother is naughty. He never sits still in class.",
+          "distractors": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "type": "listen_fill_blank",
+      "title": "Listen & Complete",
+      "instructions": "Học sinh lắng nghe Audio và điền 3 từ còn thiếu để hoàn thiện câu.",
+      "count": 5,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/28/531f9acf-f63d-427d-a2cf-c6d9b654a56f-interest-2026-10-28t234327.915.png",
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/fd3b4469-c68e-4793-ac9c-11d3bc5d0889-she-has-got-long-curly-hairmp3"
+          },
+          "points": 1.25,
+          "blankIndices": [
+            3,
+            4,
+            5
+          ],
+          "words": [
+            "She",
+            "has",
+            "got",
+            "long",
+            "curly",
+            "hair."
+          ],
+          "answer": [
+            "long",
+            "curly",
+            "hair."
+          ],
+          "transcript": "She has got long curly hair.",
+          "distractors": []
+        },
+        {
+          "number": 2,
+          "media": {
+            "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/28/70d93402-bd1a-4ee9-b20b-fcef3ef61c0a-interest-2026-10-28t224157.966.png",
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/0f6571bf-d367-4cda-9e4c-d188be94e270-he-has-got-glassesmp3"
+          },
+          "points": 1.25,
+          "blankIndices": [
+            1,
+            2,
+            3
+          ],
+          "words": [
+            "He",
+            "has",
+            "got",
+            "glasses."
+          ],
+          "answer": [
+            "has",
+            "got",
+            "glasses."
+          ],
+          "transcript": "He has got glasses.",
+          "distractors": []
+        },
+        {
+          "number": 3,
+          "media": {
+            "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/28/aeb09eab-7ba9-4b31-9249-bcfb8398a3f2-happy-4.png",
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/1eaa4d36-f16a-40c5-a4bf-a319f5b89fec-she-is-young-and-happymp3"
+          },
+          "points": 1.25,
+          "blankIndices": [
+            2,
+            3,
+            4
+          ],
+          "words": [
+            "She",
+            "is",
+            "young",
+            "and",
+            "happy."
+          ],
+          "answer": [
+            "young",
+            "and",
+            "happy."
+          ],
+          "transcript": "She is young and happy.",
+          "distractors": []
+        },
+        {
+          "number": 4,
+          "media": {
+            "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/d4cfa314-e5a8-41bd-b83b-cb89b5990a5c-blond-hair.png",
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/f9860014-d021-458d-8058-2afdcba7217d-she-s-got-straight-blond-hairmp3"
+          },
+          "points": 1.25,
+          "blankIndices": [
+            2,
+            3,
+            4
+          ],
+          "words": [
+            "She's",
+            "got",
+            "straight",
+            "blond",
+            "hair."
+          ],
+          "answer": [
+            "straight",
+            "blond",
+            "hair."
+          ],
+          "transcript": "She's got straight blond hair.",
+          "distractors": []
+        },
+        {
+          "number": 5,
+          "media": {
+            "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/11/02/dbd72272-6596-4cf5-8afd-488d7365c64a-alone.png",
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/a630d45c-1c96-4b01-8d43-e7cc0bb06fbf-he-is-very-sadmp3"
+          },
+          "points": 1.25,
+          "blankIndices": [
+            1,
+            2,
+            3
+          ],
+          "words": [
+            "He",
+            "is",
+            "very",
+            "sad."
+          ],
+          "answer": [
+            "is",
+            "very",
+            "sad."
+          ],
+          "transcript": "He is very sad.",
+          "distractors": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "type": "listen_write",
+      "title": "Dictation Challenge",
+      "instructions": "Học sinh bấm loa để nghe câu. Gõ câu em nghe được vào ô trống.",
+      "count": 5,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/dd27489b-d36e-4a80-bf2d-99a9b10ced0a-she-is-pretty-and-has-got-curly-hair.mp3"
+          },
+          "points": 1.25,
+          "hint": "Gợi ý: Cô ấy xinh đẹp và có mái tóc xoăn.\nTừ khóa: pretty – curly hair",
+          "answer": [
+            "She is pretty and has got curly hair"
+          ],
+          "prompt": "",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/7ba33e5e-7499-499e-a671-f7060cca4883-my-brother-is-clever-but-very-naughtymp3"
+          },
+          "points": 1.25,
+          "hint": "Gợi ý: Anh/em trai tôi thông minh nhưng rất nghịch ngợm.\nTừ khóa: brother – clever – naughty",
+          "answer": [
+            "My brother is clever but very naughty."
+          ],
+          "prompt": "",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/fbc6f5ee-8614-44c9-83c9-555fd28c5d44-he-is-the-boy-who-has-got-glassesmp3"
+          },
+          "points": 1.25,
+          "hint": "Gợi ý: Cậu ấy là chàng trai đeo kính.\nTừ khóa: boy – glasses",
+          "answer": [
+            "He is the boy who has got glasses."
+          ],
+          "prompt": "",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/f1ad21f9-9787-4fec-85f7-22df17ac88be-my-sister-is-young-pretty-and-happymp3"
+          },
+          "points": 1.25,
+          "hint": "Gợi ý: Chị/em gái tôi trẻ trung, xinh đẹp và vui vẻ.\nTừ khóa: sister – young – pretty – happy",
+          "answer": [
+            "My sister is young, pretty and happy."
+          ],
+          "prompt": "",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/54b835c2-3911-4a2b-9c69-bace606aadf6-she-s-the-girl-who-has-got-curly-hairmp3"
+          },
+          "points": 1.25,
+          "hint": "Gợi ý: Cô ấy là cô bé có mái tóc xoăn.\nTừ khóa: girl – curly hair",
+          "answer": [
+            "She's the girl who has got curly hair."
+          ],
+          "prompt": "",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

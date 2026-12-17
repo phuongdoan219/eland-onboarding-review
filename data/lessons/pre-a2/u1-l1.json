@@ -1,0 +1,809 @@
+{
+  "map": "pre-a2",
+  "unit": 1,
+  "lesson": 1,
+  "adminLessonId": 53,
+  "unitTitle": "People Around the World",
+  "title": "Khám phá",
+  "xp": 15,
+  "steps": [
+    {
+      "index": 1,
+      "type": "video",
+      "title": "Watch the Story",
+      "count": 1,
+      "media": {
+        "video": "https://youtu.be/v5BYV7it9Tc"
+      },
+      "transcript": [
+        {
+          "text": "INTERNATIONAL DAY SURPRISE"
+        },
+        {
+          "text": "Lucas, Dylan, Ryan, Emma and Zoe walk into their classroom. There are colourful flags from different countries on the walls."
+        },
+        {
+          "text": "Narrator: “Today is International Day at school. The classroom is full of flags.”"
+        },
+        {
+          "text": "Emma: “Wow! There are so many countries!”"
+        },
+        {
+          "text": "Lucas: “Look! Vietnam, Thailand and Japan.”"
+        },
+        {
+          "text": "Zoe: “And I can see China and Korea too!"
+        },
+        {
+          "text": "There are two sets of cards on a table. One set shows countries. The other set shows nationalities."
+        },
+        {
+          "text": "Narrator: “The friends are playing a country and nationality game.”"
+        },
+        {
+          "text": "Dylan: “Japan — Japanese.”"
+        },
+        {
+          "text": "Ryan: “China — Chinese.”"
+        },
+        {
+          "text": "Zoe: “Korea — Korean.”"
+        },
+        {
+          "text": "Emma: “Thailand — Thai.”"
+        },
+        {
+          "text": "Lucas: “Vietnam — Vietnamese!”"
+        },
+        {
+          "text": "Dylan: “Great! What about the next cards?”"
+        },
+        {
+          "text": "Ryan picks up four more cards and puts them on the table."
+        },
+        {
+          "text": "Ryan: “England, France, Spain and Italy.”"
+        },
+        {
+          "text": "Emma: “People from France are French.”"
+        },
+        {
+          "text": "Zoe: “People from Spain are Spanish.”"
+        },
+        {
+          "text": "Dylan: “People from Italy are Italian.”"
+        },
+        {
+          "text": "Lucas: “And England is an English-speaking country.”"
+        },
+        {
+          "text": "The friends each choose a country card and pretend to be from that country."
+        },
+        {
+          "text": "Lucas: “Dylan, where are you from?”"
+        },
+        {
+          "text": "Dylan: “I’m from Japan. I’m Japanese.”"
+        },
+        {
+          "text": "Emma: “Zoe, are you from Spain?”"
+        },
+        {
+          "text": "Zoe: “No, I’m not. I’m from Italy. I’m Italian.”"
+        },
+        {
+          "text": "Ryan: “Emma, are you Spanish?”"
+        },
+        {
+          "text": "Emma: “Yes, I am!”"
+        },
+        {
+          "text": "Narrator: “The friends are having fun with countries and nationalities.”"
+        },
+        {
+          "text": "The game is finished. The friends start tidying the classroom. Ryan suddenly notices something under a table."
+        },
+        {
+          "text": "Ryan: “Hey! What’s that?”"
+        },
+        {
+          "text": "He pulls out a small suitcase."
+        },
+        {
+          "text": "Zoe: “A suitcase?”"
+        },
+        {
+          "text": "Emma: “Look at the stickers!”"
+        },
+        {
+          "text": "The suitcase has several flag stickers on it."
+        },
+        {
+          "text": "Lucas: “Japan, France, Italy…”"
+        },
+        {
+          "text": "Dylan: “Whose suitcase is it?”"
+        },
+        {
+          "text": "Lucas picks up the suitcase and tries to open it."
+        },
+        {
+          "text": "Lucas: “It’s locked!”"
+        },
+        {
+          "text": "Zoe: “Maybe it belongs to a new student.”"
+        },
+        {
+          "text": "Suddenly, they hear footsteps outside the classroom."
+        },
+        {
+          "text": "Sound: “Tap… tap… tap…”"
+        },
+        {
+          "text": "The five friends turn towards the door."
+        },
+        {
+          "text": "Emma: “Someone is coming!”"
+        },
+        {
+          "text": "The door slowly starts to open."
+        },
+        {
+          "text": "Narrator: “Who does the suitcase belong to?”"
+        },
+        {
+          "text": "The screen cuts to black before the person enters."
+        }
+      ],
+      "missing": [
+        {
+          "field": "transcript.time",
+          "status": "thiếu"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "type": "multiple_choice",
+      "title": "Quick Check",
+      "count": 3,
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Which country is NOT mentioned in the country and nationality game?",
+          "points": 1,
+          "options": [
+            {
+              "text": "Thailand"
+            },
+            {
+              "text": "Malaysia"
+            },
+            {
+              "text": "Korea"
+            },
+            {
+              "text": "Vietnam"
+            }
+          ],
+          "answer": [
+            1
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "Where is Dylan from in the role-playing game?",
+          "points": 1,
+          "options": [
+            {
+              "text": "Japan"
+            },
+            {
+              "text": "China"
+            },
+            {
+              "text": "Vietnam"
+            },
+            {
+              "text": "Italy"
+            }
+          ],
+          "answer": [
+            0
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "What do the friends find under the table?",
+          "points": 1,
+          "options": [
+            {
+              "text": "A school bag"
+            },
+            {
+              "text": "A box of cards"
+            },
+            {
+              "text": "A small suitcase"
+            },
+            {
+              "text": "A box"
+            }
+          ],
+          "answer": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "type": "vocabulary_board",
+      "title": "Word Bank",
+      "count": 20,
+      "cards": [
+        {
+          "word": "Vietnam (n)",
+          "phonetic": "/ˌvjetˈnæm/",
+          "meaning": "Việt Nam",
+          "example": "I am from Vietnam.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/9cf88101-171a-48f3-acad-678a00711c4d-vietnam-flag.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/ab6b2587-9500-42a5-ae6a-c0d221b76569-vietnam-axel.mp3"
+        },
+        {
+          "word": "Vietnamese (adj/n)",
+          "phonetic": "/ˌvjet.nəˈmiːz/",
+          "meaning": "người Việt Nam",
+          "example": "My best friend is Vietnamese.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/932b4156-6e51-4137-a1ef-f68ecd8e1fe2-vietnamese.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/47a64f42-1a81-4fd2-b2f0-abcadc3c601d-vietnamese.mp3"
+        },
+        {
+          "word": "Thailand (n)",
+          "phonetic": "/ˈtaɪ.lænd/",
+          "meaning": "Thái Lan",
+          "example": "My teacher is from Thailand.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/051d85c8-f4c4-4ba4-b7ea-9fabe19ea0e5-thailand-2.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/5d8a48b4-bac3-4c07-a199-7a04b7856cdb-thailand-axel.mp3"
+        },
+        {
+          "word": "Thai (adj/n)",
+          "phonetic": "/taɪ/",
+          "meaning": "người Thái",
+          "example": "He is Thai.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/ddee5d55-8c09-4cb4-9e3a-63cf3d990715-thailand.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/6a3d3d3a-d5f5-4cf5-814f-2917f772136a-thai-axel.mp3"
+        },
+        {
+          "word": "Japan (n)",
+          "phonetic": "/dʒəˈpæn/",
+          "meaning": "Nhật Bản",
+          "example": "My uncle lives in Japan.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/1e11b423-fe3c-48d3-9197-82690e0f700a-japan-flag.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/8d7e973a-42d4-4444-a867-1c56da9c965a-japan-axel.mp3"
+        },
+        {
+          "word": "Japanese (adj/n)",
+          "phonetic": "/ˌdʒæp.ənˈiːz/",
+          "meaning": "người Nhật",
+          "example": "He is Japanese.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/d2bb2e6c-80a8-4071-ade0-4c5018c7740d-japanese.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/50305bda-752a-4b43-9c60-0ee29a96770b-japanese.mp3"
+        },
+        {
+          "word": "China (n)",
+          "phonetic": "/ˈtʃaɪ.nə/",
+          "meaning": "Trung Quốc",
+          "example": "My new friend is from China.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/9cf35838-d980-47d0-8331-91764732ac50-china-flag.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/35d1728c-89a2-46dc-8448-b4f88f85ae71-china-axel.mp3"
+        },
+        {
+          "word": "Chinese (adj/n)",
+          "phonetic": "/tʃaɪˈniːz/",
+          "meaning": "người Trung Quốc",
+          "example": "She is Chinese.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/15f77d67-d72d-4707-a1c1-005fb36e01ee-chinese-2.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/102d3272-a27e-48c5-ab6f-e76b9728b7be-chinese.mp3"
+        },
+        {
+          "word": "Korea (n)",
+          "phonetic": "/kəˈriː.ə/",
+          "meaning": "Hàn Quốc",
+          "example": "My cousin lives in Korea.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/712b5e65-e517-4fec-8d68-c5711990b3a3-korea.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/3f52164c-1b8d-44d5-97f3-fb3372049e45-korea.mp3"
+        },
+        {
+          "word": "Korean (adj/n)",
+          "phonetic": "/kəˈriː.ən/",
+          "meaning": "người Hàn Quốc",
+          "example": "My new classmate is Korean.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/1de371ce-3436-4d75-9cb6-eda961d35c25-korean.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/82b28222-ebd5-4daf-97dc-5d07410271aa-korean.mp3"
+        },
+        {
+          "word": "England (n)",
+          "phonetic": "/ˈɪŋ.ɡlənd/",
+          "meaning": "Anh Quốc",
+          "example": "My English teacher is from England.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/7ab5c79b-30b0-4cf2-9f8f-9b2591952135-britain.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/f17c53df-06d3-4b2c-b842-376a28b9f4aa-england.mp3"
+        },
+        {
+          "word": "English-speaking (adj)",
+          "phonetic": "/ˈɪŋ.ɡlɪʃ ˈspiː.kɪŋ/",
+          "meaning": "các quốc gia hoặc cộng đồng sử dụng Tiếng Anh là ngôn ngữ chính",
+          "example": "Australia is an English-speaking country.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/58aa076d-83d8-41b1-baa8-d9e0b5a5918c-english-speaking.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/42ea7678-8961-4ebd-8c94-5891709913f1-english-speaking.mp3"
+        },
+        {
+          "word": "France (n)",
+          "phonetic": "/frɑːns/",
+          "meaning": "Pháp",
+          "example": "My aunt lives in France.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/da61e430-9cb3-46fc-88f3-39895da3230e-france.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/239b85f9-0b87-4f06-8c81-83bbff19ed56-france.mp3"
+        },
+        {
+          "word": "French (adj/n)",
+          "phonetic": "/frentʃ/",
+          "meaning": "người Pháp",
+          "example": "My neighbour is French.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/5d4b8eb3-e133-475e-95a3-4bdb6e9438b3-french.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/2f158c3e-646e-43f9-b448-5894221e818a-french.mp3"
+        },
+        {
+          "word": "Spain (n)",
+          "phonetic": "/speɪn/",
+          "meaning": "Tây Ban Nha",
+          "example": "My pen friend is from Spain.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/ac07f41b-a0b6-4dd1-af72-0c25a20e178d-spain.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/81ced47c-c3df-4868-92d8-edc47eb79354-spain.mp3"
+        },
+        {
+          "word": "Spanish (adj/n)",
+          "phonetic": "/ˈspæn.ɪʃ/",
+          "meaning": "người Tây Ban Nha",
+          "example": "He is Spanish.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/2274279b-31fa-4553-99ed-fdefc4d541b1-spanish.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/9e41325f-a493-4d51-b1ee-526d342ea92f-spanish.mp3"
+        },
+        {
+          "word": "Italy (n)",
+          "phonetic": "/ˈɪt.əl.i/",
+          "meaning": "Ý",
+          "example": "My uncle works in Italy.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/8d02d029-cd10-4bfb-ac87-291d92301e08-italy.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/0eab206a-3633-45f4-8e4c-0842c30ce106-italy.mp3"
+        },
+        {
+          "word": "Italian (adj)",
+          "phonetic": "/ɪˈtæl.jən/",
+          "meaning": "người Ý",
+          "example": "My new friend is Italian.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/a5358ce9-be95-4219-82cb-d55ebb0b7411-italian.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/f72623a9-a7ca-40ab-8959-efc45db688b4-italian.mp3"
+        },
+        {
+          "word": "country (n)",
+          "phonetic": "/ˈkʌn.tri/",
+          "meaning": "đất nước",
+          "example": "Vietnam is a beautiful country.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/00593193-6eeb-47fd-b70a-b9f13fca8c26-country-2.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/d0025505-abc9-4636-97e2-e6606b252ced-country-axel.mp3"
+        },
+        {
+          "word": "nationality (n)",
+          "phonetic": "/ˌnæʃ.ənˈæl.ə.ti/",
+          "meaning": "quốc tịch",
+          "example": "What nationality is your new friend?",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/30ebbfb3-cc4b-4692-a214-081f5b234a76-nationality.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/4da2d58b-5702-4b8a-8bd8-29e2c434e5dc-nationality-axel.mp3"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "type": "listen_choose",
+      "title": "Word Discovery",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/4c3fb1ae-9072-4692-97c0-9d635793f653-axel-11482557.mp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/8ddcfab6-a256-4a61-be44-34f804d6f3d1-japanese-3.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/a89e9c20-9216-49c2-bfbb-ad106e865f81-chinese.png"
+            }
+          ],
+          "answer": [
+            0
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/dfb86942-2485-468d-8194-054ad9317408-mia-lives-in-italymp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/1bcff6a9-b899-4c74-935f-e2e8f2be242f-eiffel-tower.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/12b580d5-5506-4e41-8158-2069cac97579-colosseum.png"
+            }
+          ],
+          "answer": [
+            1
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/14041e1d-9f28-4fd0-ba38-2b767fc12661-my-pen-friend-is-from-thailandmp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/34348242-3105-4d42-8f7c-571d97bd39e0-korean.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/37982959-ed5c-4215-8da1-3e59f96a4773-thailand.png"
+            }
+          ],
+          "answer": [
+            1
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/420f6924-96bb-40bf-b4b1-ee17dedf3c2f-emma-is-from-englandmp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/b692f1d3-84ff-43bd-868f-608e88a5acbc-interest-2026-10-29t172434.940.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/38ad212a-f235-4bb2-a077-c0caa675c01f-interest-2026-10-29t172504.569.png"
+            }
+          ],
+          "answer": [
+            0
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/4817e0e0-a90d-4530-ace5-d238eee70494-my-uncle-works-in-spainmp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/11/02/eb8ed180-06af-4435-ac36-7e5295d9d86c-answer-3.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/11/02/a9314f87-59a4-4cbc-b50a-16a93cee413a-answer-4.png"
+            }
+          ],
+          "answer": [
+            0
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/ee141242-2b5b-43af-8421-ad474c163f4e-yuna-is-korean.shecomesfromkoreamp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/7538c83b-e9ba-4ddd-a916-1986fe765f62-chinese.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/11/02/67d85069-f72e-498c-b118-150a92a8bf6e-answer-5.png"
+            }
+          ],
+          "answer": [
+            1
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/87c7abff-bf36-4906-a2ef-eec6b89f49f3-my-friend-is-vietnamesemp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/932b4156-6e51-4137-a1ef-f68ecd8e1fe2-vietnamese.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/ddee5d55-8c09-4cb4-9e3a-63cf3d990715-thailand.png"
+            }
+          ],
+          "answer": [
+            0
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "type": "listen_choose_multi",
+      "title": "Word Practice",
+      "count": 1,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/a6067df0-924e-4baa-bad5-5fc92b8aa212-axel-11483032.mp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "text": "Vietnamese"
+            },
+            {
+              "text": "Thailand"
+            },
+            {
+              "text": "Korean"
+            },
+            {
+              "text": "Italy"
+            },
+            {
+              "text": "Spanish"
+            },
+            {
+              "text": "Japanese"
+            },
+            {
+              "text": "China"
+            },
+            {
+              "text": "French"
+            },
+            {
+              "text": "England"
+            },
+            {
+              "text": "Chinese"
+            },
+            {
+              "text": "Japan"
+            },
+            {
+              "text": "Italian"
+            },
+            {
+              "text": "Thai"
+            },
+            {
+              "text": "Korea"
+            },
+            {
+              "text": "France"
+            }
+          ],
+          "answer": [
+            0,
+            2,
+            3,
+            5,
+            8,
+            9,
+            12
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "type": "listen_choose",
+      "title": "Word Challenge",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/61fff316-794b-41b0-813b-63473f49be9d-my-cousin-is-from-korea.sheiskoreanmp3"
+          },
+          "points": 1,
+          "transcript": "My cousin is from Korea. She is Korean.",
+          "hint": "My cousin is Korean.",
+          "options": [
+            {
+              "text": "True"
+            },
+            {
+              "text": "False"
+            }
+          ],
+          "answer": [
+            0
+          ]
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/a690f2ed-7cb9-42fc-bda4-173be3a6bec0-we-are-learning-about-japan.ourteachercanspeakjapanesemp3"
+          },
+          "points": 1,
+          "transcript": "We are learning about Japan. Our teacher can speak Japanese.",
+          "hint": "Our teacher can speak Chinese.",
+          "options": [
+            {
+              "text": "True"
+            },
+            {
+              "text": "False"
+            }
+          ],
+          "answer": [
+            1
+          ]
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/1c390063-1c06-4c34-b7e6-b546db679f8c-anna-s-nationality-is-italian.sheisfromitalymp3"
+          },
+          "points": 1,
+          "transcript": "Anna's nationality is Italian. She is from Italy.",
+          "hint": "Anna is from Italy.",
+          "options": [
+            {
+              "text": "True"
+            },
+            {
+              "text": "False"
+            }
+          ],
+          "answer": [
+            0
+          ]
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/f1dd8c1b-7a14-409b-bc78-6bc38292b73b-my-grandparents-live-in-hanoi-vietnammp3"
+          },
+          "points": 1,
+          "transcript": "My grandparents live in Hanoi, Vietnam.",
+          "hint": "My grandparents live in Thailand.",
+          "options": [
+            {
+              "text": "True"
+            },
+            {
+              "text": "False"
+            }
+          ],
+          "answer": [
+            1
+          ]
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/ee665423-9782-44b7-9c62-ba0a15074f5d-pablo-comes-from-spain.heisspanishmp3"
+          },
+          "points": 1,
+          "transcript": "Pablo comes from Spain. He is Spanish.",
+          "hint": "Pablo is Spanish.",
+          "options": [
+            {
+              "text": "True"
+            },
+            {
+              "text": "False"
+            }
+          ],
+          "answer": [
+            0
+          ]
+        },
+        {
+          "number": 6,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/8195c752-6915-4d83-9fc1-82542415408f-nina-comes-from-thailand.hernationalityisthaimp3"
+          },
+          "points": 1,
+          "transcript": "Nina comes from Thailand. Her nationality is Thai.",
+          "hint": "Nina is Vietnamese.",
+          "options": [
+            {
+              "text": "True"
+            },
+            {
+              "text": "False"
+            }
+          ],
+          "answer": [
+            1
+          ]
+        },
+        {
+          "number": 7,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/66043096-121c-4170-bb02-f50f9cc52a0a-my-uncle-lives-in-paris-francemp3"
+          },
+          "points": 1,
+          "transcript": "My uncle lives in Paris, France.",
+          "hint": "My uncle lives in France.",
+          "options": [
+            {
+              "text": "True"
+            },
+            {
+              "text": "False"
+            }
+          ],
+          "answer": [
+            0
+          ]
+        }
+      ]
+    }
+  ]
+}

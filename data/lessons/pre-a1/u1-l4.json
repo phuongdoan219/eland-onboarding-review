@@ -1,0 +1,176 @@
+{
+  "map": "pre-a1",
+  "unit": 1,
+  "lesson": 4,
+  "adminLessonId": 4,
+  "unitTitle": "Hello, friends!",
+  "title": "Tỏa sáng",
+  "xp": 25,
+  "steps": [
+    {
+      "index": 1,
+      "type": "card_match",
+      "title": "Memory Boost",
+      "instructions": "Con hãy lật thẻ và ghép đùng từ Tiếng Anh và Tiếng sao cho đúng nhất. Với phần ngữ pháp thì sẽ nối câu hỏi và câu trả lời tương ứng con nhé.",
+      "count": 5,
+      "pairs": [
+        [
+          {
+            "text": "friend"
+          },
+          {
+            "text": "người bạn"
+          }
+        ],
+        [
+          {
+            "text": "name"
+          },
+          {
+            "text": "tên"
+          }
+        ],
+        [
+          {
+            "text": "please"
+          },
+          {
+            "text": "xin/ hãy"
+          }
+        ],
+        [
+          {
+            "text": "sorry"
+          },
+          {
+            "text": "xin lỗi"
+          }
+        ],
+        [
+          {
+            "text": "What's your name?"
+          },
+          {
+            "text": "I'm Lisa."
+          }
+        ]
+      ]
+    },
+    {
+      "index": 2,
+      "type": "listen_repeat",
+      "title": "Listen & Repeat",
+      "instructions": "Con hãy nghe thật kĩ và nhắc lại cho đúng nhé.",
+      "count": 5,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/412d11ac-5f1e-4620-9d4b-af456952b22f-thank-you.mp3"
+          },
+          "points": 1.25,
+          "transcript": "Thank you!",
+          "prompt": "Thank you!"
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/222b0c73-7118-46f9-9a8b-831b0493e87d-i-m-happymp3"
+          },
+          "points": 1.25,
+          "transcript": "I'm happy!",
+          "prompt": "I'm happy!"
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/fec025a9-b04e-4428-9c97-332016868884-what-s-your-name.mp3"
+          },
+          "points": 1.25,
+          "transcript": "What's your name?",
+          "prompt": "What's your name?"
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/1eb32809-f765-48c4-8d7d-99c0bee71d2b-my-name-is-lilymp3"
+          },
+          "points": 1.25,
+          "transcript": "My name is Lily.",
+          "prompt": "My name is Lily."
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/01f21bfa-2c91-48bb-9364-7dd765f9bf2b-hello-i-m-ben.-what-s-your-name.mp3"
+          },
+          "points": 1.25,
+          "transcript": "Hello! I'm Ben. What's your name?",
+          "prompt": "Hello! I'm Ben. What's your name?"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "type": "dubbing",
+      "title": "Shadowing Challenge",
+      "instructions": "Con hãy thử đóng vai là các nhân vật và nói theo nhé.",
+      "count": 5,
+      "media": {
+        "video": "https://youtu.be/ImURRdhZruM?si=CZ9VMCoUhZeiKQsJ"
+      },
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "start": 3.8,
+            "end": 6.8
+          },
+          "points": 1.25,
+          "transcript": "Hello! Hello!",
+          "prompt": "Hello! Hello!"
+        },
+        {
+          "number": 2,
+          "media": {
+            "start": 10.7,
+            "end": 14
+          },
+          "points": 1.25,
+          "transcript": "I’m Ethan. And you? I’m Lily.",
+          "prompt": "I’m Ethan. And you? I’m Lily."
+        },
+        {
+          "number": 3,
+          "media": {
+            "start": 14.8,
+            "end": 17.1
+          },
+          "points": 1.25,
+          "transcript": "Lily? Yes!",
+          "prompt": "Lily? Yes!"
+        },
+        {
+          "number": 4,
+          "media": {
+            "start": 21.1,
+            "end": 23.9
+          },
+          "points": 1.25,
+          "transcript": "Your name: Lily. Yes!",
+          "prompt": "Your name: Lily. Yes!"
+        },
+        {
+          "number": 5,
+          "media": {
+            "start": 24.6,
+            "end": 29.9
+          },
+          "points": 1.25,
+          "transcript": "Your name card, Ethan. Thank you! OK!",
+          "prompt": "Your name card, Ethan. Thank you! OK!"
+        }
+      ]
+    }
+  ]
+}

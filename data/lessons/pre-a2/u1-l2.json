@@ -1,0 +1,755 @@
+{
+  "map": "pre-a2",
+  "unit": 1,
+  "lesson": 2,
+  "adminLessonId": 54,
+  "unitTitle": "People Around the World",
+  "title": "Giải mã",
+  "xp": 15,
+  "steps": [
+    {
+      "index": 1,
+      "type": "multiple_choice",
+      "title": "Memory Boost",
+      "count": 1,
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "What happens when Lucas tries to open the suitcase?",
+          "points": 1,
+          "options": [
+            {
+              "text": "He finds some pictures inside."
+            },
+            {
+              "text": "He discovers that it is locked."
+            },
+            {
+              "text": "He sees a name on it."
+            },
+            {
+              "text": "He took out a secret letter."
+            }
+          ],
+          "answer": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "type": "video",
+      "title": "Watch What's Next",
+      "count": 1,
+      "media": {
+        "video": "https://youtu.be/ftOOVCaTW50"
+      },
+      "transcript": [
+        {
+          "text": "THE OWNER OF THE SUITCASE"
+        },
+        {
+          "text": "The video begins with the same classroom door from the end of Part 1. The door opens and a new student appears."
+        },
+        {
+          "text": "Narrator: “Someone is at the door.”"
+        },
+        {
+          "text": "The new student looks around the classroom."
+        },
+        {
+          "text": "New student: “Excuse me. Have you got my suitcase?”"
+        },
+        {
+          "text": "Lucas looks at the suitcase in his hands."
+        },
+        {
+          "text": "Lucas: “Is this yours?”"
+        },
+        {
+          "text": "New student: “Yes, it is! Thank you!”"
+        },
+        {
+          "text": "Emma: “So you’re the owner!”"
+        },
+        {
+          "text": "The new student walks into the classroom and smiles."
+        },
+        {
+          "text": "Lucas: “Hi! I’m Lucas.”"
+        },
+        {
+          "text": "New student: “Hi. I’m Joon.”"
+        },
+        {
+          "text": "Dylan: “Where are you from, Joon?”"
+        },
+        {
+          "text": "Joon: “I’m from Korea.”"
+        },
+        {
+          "text": "Zoe: “So you’re Korean!”"
+        },
+        {
+          "text": "Joon: “Yes, I am.”"
+        },
+        {
+          "text": "Ryan looks at one of the flag stickers on Joon’s suitcase."
+        },
+        {
+          "text": "Ryan: “Are you from China?”"
+        },
+        {
+          "text": "Joon: “No, I’m not. I’m from Korea.”"
+        },
+        {
+          "text": "Emma: “So you’re Korean, not Chinese.”"
+        },
+        {
+          "text": "Joon: “That’s right!”"
+        },
+        {
+          "text": "Narrator: “Joon is from Korea. His nationality is Korean.”"
+        },
+        {
+          "text": "Joon opens the suitcase. Inside are postcards from different countries."
+        },
+        {
+          "text": "Joon: “Look! I have postcards from my friends.”"
+        },
+        {
+          "text": "He shows a postcard with a girl and the French flag."
+        },
+        {
+          "text": "Joon: “This is Sophie.”"
+        },
+        {
+          "text": "Zoe: “Where is she from?”"
+        },
+        {
+          "text": "Joon: “She is from France.”"
+        },
+        {
+          "text": "Lucas: “What nationality is she?”"
+        },
+        {
+          "text": "Emma: “She is French!”"
+        },
+        {
+          "text": "Joon: “Correct!”"
+        },
+        {
+          "text": "Joon shows three more postcards."
+        },
+        {
+          "text": "Joon: “This is Marco. He is from Italy.”"
+        },
+        {
+          "text": "Dylan: “He is Italian.”"
+        },
+        {
+          "text": "Joon: “This is Yuki. She is from Japan.”"
+        },
+        {
+          "text": "Ryan: “She is Japanese.”"
+        },
+        {
+          "text": "Joon: “And this is Mai. She is from Vietnam.”"
+        },
+        {
+          "text": "Zoe: “She is Vietnamese!”"
+        },
+        {
+          "text": "Joon puts the postcards back into his suitcase. The group stands together in front of the International Day display."
+        },
+        {
+          "text": "Narrator: “Now the friends know who the mystery suitcase belongs to.”"
+        },
+        {
+          "text": "Lucas: “Welcome to our class, Joon!”"
+        },
+        {
+          "text": "Joon: “Thank you!”"
+        },
+        {
+          "text": "Emma: “Now we have a new friend!”"
+        },
+        {
+          "text": "Teacher: “Everyone, let’s take a photo!”"
+        },
+        {
+          "text": "All: “Yes!”"
+        },
+        {
+          "text": "Everyone smiles for the camera."
+        },
+        {
+          "text": "Narrator: “Different countries, different nationalities, and new friends!”"
+        }
+      ],
+      "missing": [
+        {
+          "field": "transcript.time",
+          "status": "thiếu"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "type": "multiple_choice",
+      "title": "Quick Check",
+      "count": 3,
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Where is the new student, Joon, from?",
+          "points": 1,
+          "options": [
+            {
+              "text": "China"
+            },
+            {
+              "text": "Korea"
+            },
+            {
+              "text": "Japan"
+            },
+            {
+              "text": "Malaysia"
+            }
+          ],
+          "answer": [
+            1
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "What nationality is Sophie?",
+          "points": 1,
+          "options": [
+            {
+              "text": "French"
+            },
+            {
+              "text": "Italian"
+            },
+            {
+              "text": "Spanish"
+            },
+            {
+              "text": "Korean"
+            }
+          ],
+          "answer": [
+            0
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "What does Joon keep in his suitcase?",
+          "points": 1,
+          "options": [
+            {
+              "text": "Some country flags"
+            },
+            {
+              "text": "Some school books"
+            },
+            {
+              "text": "Postcards from his friends"
+            },
+            {
+              "text": "Some pictures"
+            }
+          ],
+          "answer": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "type": "grammar_board",
+      "title": "Grammar Box",
+      "count": 1,
+      "content": [],
+      "images": [
+        {
+          "src": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/11/02/33b902a6-cefd-46b3-b6c3-fd3e1aee7b77-9ea1937d-3803-4ced-9636-5ffb507d3fc4.png",
+          "alt": "9ea1937d-3803-4ced-9636-5ffb507d3fc4.png"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "type": "listen_arrange",
+      "title": "Grammar Discovery",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/f25871c0-a4f0-400a-baee-d24bf2c86ad6-my-new-friend-is-from-japanmp3"
+          },
+          "points": 1,
+          "answer": [
+            "My",
+            "new",
+            "friend",
+            "is",
+            "from",
+            "Japan."
+          ],
+          "transcript": "My new friend is from Japan."
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/c96a40b9-612b-4a33-930b-d041e9857f0d-where-are-your-classmates-from.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "Where",
+            "are",
+            "your",
+            "classmates",
+            "from?"
+          ],
+          "transcript": "Where are your classmates from?"
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/4b83f621-7e7a-464f-933a-f8960e47932b-anna-isn-t-italian.sheisfrenchmp3"
+          },
+          "points": 1,
+          "answer": [
+            "Anna",
+            "isn't",
+            "Italian.",
+            "She",
+            "is",
+            "French."
+          ],
+          "transcript": "Anna isn't Italian. She is French."
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/fdd29d05-3755-4d31-b21b-2604a65275df-what-nationality-is-your-new-english-teacher.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "What",
+            "nationality",
+            "is",
+            "your",
+            "new",
+            "English",
+            "teacher?"
+          ],
+          "transcript": "What nationality is your new English teacher?"
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/78d8d768-7c2c-4b1f-abbb-5156e4e6fbe0-my-cousins-are-from-korea-but-i-am-from-vietnammp3"
+          },
+          "points": 1,
+          "answer": [
+            "My",
+            "cousins",
+            "are",
+            "from",
+            "Korea,",
+            "but",
+            "I",
+            "am",
+            "from",
+            "Vietnam."
+          ],
+          "transcript": "My cousins are from Korea, but I am from Vietnam."
+        },
+        {
+          "number": 6,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/abcf2726-515f-4adb-8ec7-0daae3a9cfb3-i-m-not-from-thailand.imfromchinamp3"
+          },
+          "points": 1,
+          "answer": [
+            "I'm",
+            "not",
+            "from",
+            "Thailand.",
+            "I'm",
+            "from",
+            "China."
+          ],
+          "transcript": "I'm not from Thailand. I'm from China."
+        },
+        {
+          "number": 7,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/db74a4a6-5616-422f-af02-aea59d733970-what-nationality-is-he.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "What",
+            "nationality",
+            "is",
+            "he?"
+          ],
+          "transcript": "What nationality is he?"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "type": "listen_choose",
+      "title": "Grammar Practice",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/8b64f2f0-fd10-4042-a12d-c7ba00c92e74-she-s-from-italy.mp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "text": "She is from England."
+            },
+            {
+              "text": "She is from Italy."
+            },
+            {
+              "text": "She is from Japan."
+            },
+            {
+              "text": "She is from France."
+            }
+          ],
+          "answer": [
+            1
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/0068ba19-9e72-40ce-844c-2dfd25d66f66-what-nationality-are-you-i-m-vietnamese.mp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "text": "I am Vietnamese."
+            },
+            {
+              "text": "I am Japanese."
+            },
+            {
+              "text": "I am Chinese ."
+            },
+            {
+              "text": "I am French."
+            }
+          ],
+          "answer": [
+            0
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/12b4f595-3bb5-42af-8c4c-bf79432016bd-where-are-you-and-your-sister-from-we-re-from-japan.mp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "text": "They are from France."
+            },
+            {
+              "text": "They are from Japan."
+            },
+            {
+              "text": "They are from England."
+            },
+            {
+              "text": "They are from Spain."
+            }
+          ],
+          "answer": [
+            1
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/a2e944ce-e029-419e-a29e-0b5a0315c532-kayla-11511435.mp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "text": "He is Italian."
+            },
+            {
+              "text": "He is Chinese."
+            },
+            {
+              "text": "He is French."
+            },
+            {
+              "text": "He is Vietnamese."
+            }
+          ],
+          "answer": [
+            2
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/c5f33353-8fc3-44e3-8a77-ff8e9a7c9820-kayla-11511439.mp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "text": "She is from Italy."
+            },
+            {
+              "text": "She is from England."
+            },
+            {
+              "text": "She is from Korea."
+            },
+            {
+              "text": "She is from Spain."
+            }
+          ],
+          "answer": [
+            3
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/0b358218-ad27-4736-87f3-5d1406660c0c-kayla-11511448.mp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "text": "She is from Japan."
+            },
+            {
+              "text": "She is from Korea."
+            },
+            {
+              "text": "She is from Italy."
+            },
+            {
+              "text": "She is from China."
+            }
+          ],
+          "answer": [
+            1
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/8ad1a78d-59c5-45a8-b25c-4b93ad52de53-kayla-11511454.mp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "text": "She is from Korea."
+            },
+            {
+              "text": "She is from China."
+            },
+            {
+              "text": "She is from Thailand."
+            },
+            {
+              "text": "She is from Japan."
+            }
+          ],
+          "answer": [
+            0
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "type": "listen_find_error",
+      "title": "Grammar Challenge",
+      "instructions": "Hãy nghe audio, tìm ra lỗi sai và sửa lỗi. Chỉ nhập từ đúng (từ đã sửa) vào ô trống.",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "My brother are from Vietnam, but his best friend is Japanese.",
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/12/2a707343-1ab5-4ac6-b43e-13db048424e2-axel-11598197.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "is"
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "Where is your parents from?",
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/12/f31443a6-0071-43ed-b8cb-75cd6587a5a7-axel-11598203.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "are"
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "Are Anna from Italy?",
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/12/6ff0935a-8272-40b8-a63d-d5cb45dd37c7-axel-11598131.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "Is"
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "prompt": "My classmates aren't Chinese. They is Korean.",
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/12/99ba1604-e839-4c7a-821d-c05741405d47-axel-11598215.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "are"
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "prompt": "What nationality are your teacher?",
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/12/746799f1-6cc5-4d79-a3e5-e7cd960691ff-axel-11598221.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "is"
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "prompt": "A: Is your sister French? B: No, she aren't.",
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/12/d543129c-bec4-4a8d-a24f-d99b798dd819-axel-11598227.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "isn't"
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "prompt": "Where are your new friend from?",
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/12/967de7b6-b12b-4be1-ab8f-15afd76f09fc-axel-11598236.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "is"
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

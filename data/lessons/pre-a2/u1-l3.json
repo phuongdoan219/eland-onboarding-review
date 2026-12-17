@@ -1,0 +1,735 @@
+{
+  "map": "pre-a2",
+  "unit": 1,
+  "lesson": 3,
+  "adminLessonId": 55,
+  "unitTitle": "People Around the World",
+  "title": "Rèn luyện",
+  "xp": 20,
+  "steps": [
+    {
+      "index": 1,
+      "type": "card_match",
+      "title": "Memory Boost",
+      "count": 8,
+      "pairs": [
+        [
+          {
+            "text": "Vietnam"
+          },
+          {
+            "text": "Việt Nam"
+          }
+        ],
+        [
+          {
+            "text": "Vietnamese"
+          },
+          {
+            "text": "người Việt Nam"
+          }
+        ],
+        [
+          {
+            "text": "Thailand"
+          },
+          {
+            "text": "Thái Lan"
+          }
+        ],
+        [
+          {
+            "text": "Thai"
+          },
+          {
+            "text": "người Thái"
+          }
+        ],
+        [
+          {
+            "text": "Japan"
+          },
+          {
+            "text": "Nhật Bản"
+          }
+        ],
+        [
+          {
+            "text": "Japanese"
+          },
+          {
+            "text": "người Nhật"
+          }
+        ],
+        [
+          {
+            "text": "Where are you from?"
+          },
+          {
+            "text": "I'm from Vietnam."
+          }
+        ],
+        [
+          {
+            "text": "What nationality is he?"
+          },
+          {
+            "text": "He is Korean."
+          }
+        ]
+      ]
+    },
+    {
+      "index": 2,
+      "type": "listen_fill_blank",
+      "title": "Listen & Catch",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/5c3cf49e-fd04-4e6d-a1f9-cf3b48221feb-my-new-friend-is-from-vietnammp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            5
+          ],
+          "words": [
+            "My",
+            "new",
+            "friend",
+            "is",
+            "from",
+            "Vietnam."
+          ],
+          "answer": [
+            "Vietnam."
+          ],
+          "transcript": "My new friend is from Vietnam.",
+          "distractors": []
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/dbd9af7e-9534-4e13-92ee-ec67ef10480c-anna-is-italian-but-she-lives-in-chinamp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            2
+          ],
+          "words": [
+            "Anna",
+            "is",
+            "Italian,",
+            "but",
+            "she",
+            "lives",
+            "in",
+            "China."
+          ],
+          "answer": [
+            "Italian,"
+          ],
+          "transcript": "Anna is Italian, but she lives in China.",
+          "distractors": []
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/c12afe82-1ee4-43b0-ac02-84d956bd1b0a-is-your-english-teacher-from-france.mp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            5
+          ],
+          "words": [
+            "Is",
+            "your",
+            "English",
+            "teacher",
+            "from",
+            "France?"
+          ],
+          "answer": [
+            "France?"
+          ],
+          "transcript": "Is your English teacher from France?",
+          "distractors": []
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/d4985baf-1278-430f-9b32-a2310a3a67f7-my-brother-s-friend-is-japanesemp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            4
+          ],
+          "words": [
+            "My",
+            "brother's",
+            "friend",
+            "is",
+            "Japanese."
+          ],
+          "answer": [
+            "Japanese."
+          ],
+          "transcript": "My brother's friend is Japanese.",
+          "distractors": []
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/744dda67-92fd-48c2-9479-2138ca4e94a6-their-nationality-is-koreanmp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            1
+          ],
+          "words": [
+            "Their",
+            "nationality",
+            "is",
+            "Korean."
+          ],
+          "answer": [
+            "nationality"
+          ],
+          "transcript": "Their nationality is Korean.",
+          "distractors": []
+        },
+        {
+          "number": 6,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/d97f99d6-1e24-400f-972b-30ea825f3b22-my-cousin-isn-t-french.shesspanishmp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            5
+          ],
+          "words": [
+            "My",
+            "cousin",
+            "isn't",
+            "French.",
+            "She's",
+            "Spanish."
+          ],
+          "answer": [
+            "Spanish."
+          ],
+          "transcript": "My cousin isn't French. She's Spanish.",
+          "distractors": []
+        },
+        {
+          "number": 7,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/d4c72773-a711-4d65-ba3d-c6cfedb9b5c6-where-is-your-sister-from-is-she-from-thailand.mp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            8
+          ],
+          "words": [
+            "Where",
+            "is",
+            "your",
+            "sister",
+            "from?",
+            "Is",
+            "she",
+            "from",
+            "Thailand?"
+          ],
+          "answer": [
+            "Thailand?"
+          ],
+          "transcript": "Where is your sister from? Is she from Thailand?",
+          "distractors": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "type": "listen_fill_blank",
+      "title": "Listen & Complete",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/4ddff5fa-190f-4d65-afbd-c0427e851fff-my-cousin-is-from-england-but-she-lives-in-vietnammp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            3,
+            4
+          ],
+          "words": [
+            "My",
+            "cousin",
+            "is",
+            "from",
+            "England,",
+            "but",
+            "she",
+            "lives",
+            "in",
+            "Vietnam."
+          ],
+          "answer": [
+            "from",
+            "England,"
+          ],
+          "transcript": "My cousin is from England, but she lives in Vietnam.",
+          "distractors": []
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/ebfbded1-5000-4358-9f6e-9e06f3e8521d-my-two-friends-are-from-different-countriesmp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            0,
+            1,
+            2
+          ],
+          "words": [
+            "My",
+            "two",
+            "friends",
+            "are",
+            "from",
+            "different",
+            "countries."
+          ],
+          "answer": [
+            "My",
+            "two",
+            "friends"
+          ],
+          "transcript": "My two friends are from different countries.",
+          "distractors": []
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/00b69f8c-bfb2-417c-b35b-a730408ef325-our-teacher-isn-t-from-france.shesfromitalymp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            2,
+            3,
+            4
+          ],
+          "words": [
+            "Our",
+            "teacher",
+            "isn't",
+            "from",
+            "France.",
+            "She's",
+            "from",
+            "Italy."
+          ],
+          "answer": [
+            "isn't",
+            "from",
+            "France."
+          ],
+          "transcript": "Our teacher isn't from France. She's from Italy.",
+          "distractors": []
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/5c45cfb4-536c-4ef0-9320-418ccea0e6cd-my-best-friend-is-from-koreamp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            3,
+            4,
+            5
+          ],
+          "words": [
+            "My",
+            "best",
+            "friend",
+            "is",
+            "from",
+            "Korea."
+          ],
+          "answer": [
+            "is",
+            "from",
+            "Korea."
+          ],
+          "transcript": "My best friend is from Korea.",
+          "distractors": []
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/2e282c05-c610-43e3-a1bd-d2f4750028b1-there-are-many-english-speaking-students-in-our-classmp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            3,
+            4
+          ],
+          "words": [
+            "There",
+            "are",
+            "many",
+            "English-speaking",
+            "students",
+            "in",
+            "our",
+            "class."
+          ],
+          "answer": [
+            "English-speaking",
+            "students"
+          ],
+          "transcript": "There are many English-speaking students in our class.",
+          "distractors": []
+        },
+        {
+          "number": 6,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/2ceaa1c7-7779-49dc-b7b5-06330f109efb-what-nationality-is-your-new-classmate.mp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            0,
+            1
+          ],
+          "words": [
+            "What",
+            "nationality",
+            "is",
+            "your",
+            "new",
+            "classmate?"
+          ],
+          "answer": [
+            "What",
+            "nationality"
+          ],
+          "transcript": "What nationality is your new classmate?",
+          "distractors": []
+        },
+        {
+          "number": 7,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/24ff47f5-baab-45b3-9da0-9726dfcb4d99-my-brother-is-from-japan-not-koreanmp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            3,
+            4
+          ],
+          "words": [
+            "My",
+            "brother",
+            "is",
+            "from",
+            "Japan,",
+            "not",
+            "Korean."
+          ],
+          "answer": [
+            "from",
+            "Japan,"
+          ],
+          "transcript": "My brother is from Japan, not Korean.",
+          "distractors": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "type": "listen_fill_blank",
+      "title": "Dictation Challenge",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/ecfcff07-be5f-4a2a-9d1c-3115f05100a5-my-name-is-lucy-and-i-m-from-england.imenglishmp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "words": [
+            "My",
+            "name",
+            "is",
+            "Lucy,",
+            "and",
+            "I'm",
+            "from",
+            "England.",
+            "I'm",
+            "English."
+          ],
+          "answer": [
+            "I'm",
+            "from",
+            "England.",
+            "I'm",
+            "English."
+          ],
+          "transcript": "My name is Lucy, and I'm from England. I'm English.",
+          "distractors": []
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/44713999-9223-4b37-b810-ea9d39b6667b-anna-isn-t-from-korea.shesfromchinaandsheschinesemp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "words": [
+            "Anna",
+            "isn't",
+            "from",
+            "Korea.",
+            "She's",
+            "from",
+            "China,",
+            "and",
+            "she's",
+            "Chinese."
+          ],
+          "answer": [
+            "She's",
+            "from",
+            "China,",
+            "and",
+            "she's",
+            "Chinese."
+          ],
+          "transcript": "Anna isn't from Korea. She's from China, and she's Chinese.",
+          "distractors": []
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/93b43bfa-75a0-4599-b650-1256c947d563-what-nationality-is-your-new-friend-she-s-chinesemp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "words": [
+            "What",
+            "nationality",
+            "is",
+            "your",
+            "new",
+            "friend?",
+            "–",
+            "She's",
+            "Chinese."
+          ],
+          "answer": [
+            "What",
+            "nationality",
+            "is",
+            "your",
+            "new",
+            "friend?"
+          ],
+          "transcript": "What nationality is your new friend? – She's Chinese.",
+          "distractors": []
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/02201f19-f25e-4937-a346-ad081879a7f8-my-parents-are-from-spain-but-my-sister-and-i-live-in-francemp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "words": [
+            "My",
+            "parents",
+            "are",
+            "from",
+            "Spain,",
+            "but",
+            "my",
+            "sister",
+            "and",
+            "I",
+            "live",
+            "in",
+            "France."
+          ],
+          "answer": [
+            "My",
+            "parents",
+            "are",
+            "from",
+            "Spain,",
+            "but"
+          ],
+          "transcript": "My parents are from Spain, but my sister and I live in France.",
+          "distractors": []
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/f87315e0-b8f1-485a-9e4c-fc5e38164aa6-is-your-new-english-teacher-french-no-he-s-italianmp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "words": [
+            "Is",
+            "your",
+            "new",
+            "English",
+            "teacher",
+            "French",
+            "?",
+            "–",
+            "No,",
+            "he's",
+            "Italian."
+          ],
+          "answer": [
+            "Is",
+            "your",
+            "new",
+            "English",
+            "teacher",
+            "French"
+          ],
+          "transcript": "Is your new English teacher French ? – No, he's Italian.",
+          "distractors": []
+        },
+        {
+          "number": 6,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/e9aa44f1-76a5-41ca-8464-63ac83ac0eaa-we-have-two-new-students.oneisthaiandtheotherisjapanesemp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "words": [
+            "We",
+            "have",
+            "two",
+            "new",
+            "students.",
+            "One",
+            "is",
+            "Thai,",
+            "and",
+            "the",
+            "other",
+            "is",
+            "Japanese."
+          ],
+          "answer": [
+            "One",
+            "is",
+            "Thai,",
+            "and",
+            "the",
+            "other",
+            "is",
+            "Japanese."
+          ],
+          "transcript": "We have two new students. One is Thai, and the other is Japanese.",
+          "distractors": []
+        },
+        {
+          "number": 7,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/74a67901-6940-4d44-8d80-3819c957a49f-where-are-you-from-and-what-s-your-nationality-i-m-from-vietnammp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "words": [
+            "Where",
+            "are",
+            "you",
+            "from,",
+            "and",
+            "what's",
+            "your",
+            "nationality",
+            "?",
+            "–",
+            "I'm",
+            "from",
+            "Vietnam."
+          ],
+          "answer": [
+            "Where",
+            "are",
+            "you",
+            "from,",
+            "and",
+            "what's",
+            "your",
+            "nationality"
+          ],
+          "transcript": "Where are you from, and what's your nationality ? – I'm from Vietnam.",
+          "distractors": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,738 @@
+{
+  "map": "a1",
+  "unit": 3,
+  "lesson": 2,
+  "adminLessonId": 50,
+  "unitTitle": "My Morning Routine",
+  "title": "Giải mã",
+  "xp": 15,
+  "steps": [
+    {
+      "index": 1,
+      "type": "multiple_choice",
+      "title": "Memory Boost",
+      "count": 5,
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "What is missing at the end of Video 1?",
+          "media": {
+            "review": "https://youtu.be/t2KK0lVpno8",
+            "start": 99,
+            "end": 121
+          },
+          "points": 1.25,
+          "options": [
+            {
+              "text": "Mason’s hat."
+            },
+            {
+              "text": "Mason’s bag."
+            },
+            {
+              "text": "Mason’s shoe."
+            },
+            {
+              "text": "Mason’s coat."
+            }
+          ],
+          "answer": [
+            2
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "Where do the friends see wet marks?",
+          "media": {
+            "review": "https://youtu.be/t2KK0lVpno8",
+            "start": 123,
+            "end": 153
+          },
+          "points": 1.25,
+          "options": [
+            {
+              "text": "On the floor"
+            },
+            {
+              "text": "On the bed"
+            },
+            {
+              "text": "On the table"
+            },
+            {
+              "text": "On the shoes"
+            }
+          ],
+          "answer": [
+            0
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "What do you use with a toothbrush?",
+          "points": 1.25,
+          "hint": "Đồ vật này thường đựng trong một chiếc tuýp.",
+          "options": [
+            {
+              "text": "Water"
+            },
+            {
+              "text": "Clothes"
+            },
+            {
+              "text": "Toothpaste"
+            },
+            {
+              "text": "A bed"
+            }
+          ],
+          "answer": [
+            2
+          ]
+        },
+        {
+          "number": 4,
+          "prompt": "What is in your mouth?",
+          "points": 1.25,
+          "hint": "Bộ phận này giúp em cắn và nhai thức ăn.",
+          "options": [
+            {
+              "text": "A towel"
+            },
+            {
+              "text": "A tooth"
+            },
+            {
+              "text": "A shoe"
+            },
+            {
+              "text": "A bed"
+            }
+          ],
+          "answer": [
+            1
+          ]
+        },
+        {
+          "number": 5,
+          "prompt": "What do you do in the shower?",
+          "points": 1.25,
+          "hint": "Nghĩ về việc dùng nước trong phòng tắm.",
+          "options": [
+            {
+              "text": "Wash my face."
+            },
+            {
+              "text": "Sleep"
+            },
+            {
+              "text": "Eat"
+            },
+            {
+              "text": "Drink"
+            }
+          ],
+          "answer": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "type": "video",
+      "title": "Watch What's Next",
+      "count": 1,
+      "media": {
+        "video": "https://youtu.be/vAwrX5NAkcY"
+      },
+      "transcript": [
+        {
+          "line": 2,
+          "kind": "action",
+          "text": "The video begins with the five friends looking at the wet marks."
+        },
+        {
+          "line": 3,
+          "kind": "line",
+          "text": "The friends follow the water."
+        },
+        {
+          "line": 4,
+          "kind": "action",
+          "text": "Oliver walks first."
+        },
+        {
+          "line": 5,
+          "kind": "line",
+          "text": "Come on!"
+        },
+        {
+          "line": 6,
+          "kind": "line",
+          "text": "Where does it go?"
+        },
+        {
+          "line": 7,
+          "kind": "action",
+          "text": "The marks lead towards the bathroom."
+        },
+        {
+          "line": 8,
+          "kind": "line",
+          "text": "Back to the bathroom?"
+        },
+        {
+          "line": 9,
+          "kind": "action",
+          "text": "Mason looks confused."
+        },
+        {
+          "line": 10,
+          "kind": "line",
+          "text": "But I need my shoe!"
+        },
+        {
+          "line": 12,
+          "kind": "action",
+          "text": "A towel on the bathroom floor suddenly moves."
+        },
+        {
+          "line": 13,
+          "kind": "line",
+          "text": "The towel is moving!"
+        },
+        {
+          "line": 14,
+          "kind": "action",
+          "text": "Everyone steps back."
+        },
+        {
+          "line": 15,
+          "kind": "action",
+          "text": "Mason slowly lifts the towel."
+        },
+        {
+          "line": 16,
+          "kind": "action",
+          "text": "His missing shoe is underneath it."
+        },
+        {
+          "line": 17,
+          "kind": "line",
+          "text": "My shoe!"
+        },
+        {
+          "line": 18,
+          "kind": "line",
+          "text": "Oh!"
+        },
+        {
+          "line": 19,
+          "kind": "line",
+          "text": "Mason finds his shoe under the wet towel."
+        },
+        {
+          "line": 21,
+          "kind": "action",
+          "text": "Ben looks at Mason."
+        },
+        {
+          "line": 22,
+          "kind": "line",
+          "text": "Why is your shoe here?"
+        },
+        {
+          "line": 23,
+          "kind": "action",
+          "text": "Mason thinks."
+        },
+        {
+          "line": 24,
+          "kind": "action",
+          "text": "Then he remembers."
+        },
+        {
+          "line": 25,
+          "kind": "action",
+          "text": "A short flashback shows Mason getting undressed the night before."
+        },
+        {
+          "line": 26,
+          "kind": "line",
+          "text": "At night, Mason gets undressed before he goes to bed."
+        },
+        {
+          "line": 27,
+          "kind": "action",
+          "text": "Mason puts his clothes near the bed but accidentally leaves one shoe near the bathroom."
+        },
+        {
+          "line": 28,
+          "kind": "line",
+          "text": "Oh! I remember!"
+        },
+        {
+          "line": 29,
+          "kind": "line",
+          "text": "You leave your shoe here!"
+        },
+        {
+          "line": 30,
+          "kind": "action",
+          "text": "Mason laughs."
+        },
+        {
+          "line": 31,
+          "kind": "line",
+          "text": "Oops!"
+        },
+        {
+          "line": 33,
+          "kind": "action",
+          "text": "The shoe is a little wet."
+        },
+        {
+          "line": 34,
+          "kind": "action",
+          "text": "Chloe gives Mason a towel."
+        },
+        {
+          "line": 35,
+          "kind": "line",
+          "text": "Here."
+        },
+        {
+          "line": 36,
+          "kind": "line",
+          "text": "Mason dries his shoe with the towel."
+        },
+        {
+          "line": 37,
+          "kind": "action",
+          "text": "Mason puts it on."
+        },
+        {
+          "line": 38,
+          "kind": "line",
+          "text": "Now I’m ready!"
+        },
+        {
+          "line": 39,
+          "kind": "action",
+          "text": "Oliver looks at the clock."
+        },
+        {
+          "line": 40,
+          "kind": "line",
+          "text": "Good! It’s time to go."
+        },
+        {
+          "line": 42,
+          "kind": "action",
+          "text": "The five friends stand near the front door."
+        },
+        {
+          "line": 43,
+          "kind": "line",
+          "text": "Every morning, Oliver wakes up early."
+        },
+        {
+          "line": 45,
+          "kind": "action",
+          "text": "The five friends put on their shoes and pick up their school bags."
+        },
+        {
+          "line": 46,
+          "kind": "line",
+          "text": "Ready?"
+        },
+        {
+          "line": 47,
+          "kind": "line",
+          "text": "Ready!"
+        },
+        {
+          "line": 48,
+          "kind": "action",
+          "text": "Mason checks both feet."
+        },
+        {
+          "line": 49,
+          "kind": "line",
+          "text": "Two shoes!"
+        },
+        {
+          "line": 50,
+          "kind": "action",
+          "text": "Everyone laughs."
+        },
+        {
+          "line": 51,
+          "kind": "line",
+          "text": "Let’s go!"
+        },
+        {
+          "line": 52,
+          "kind": "action",
+          "text": "The five friends leave the house together."
+        },
+        {
+          "line": 53,
+          "kind": "line",
+          "text": "A busy morning, and now the friends are ready for school!"
+        },
+        {
+          "line": 54,
+          "kind": "action",
+          "text": "TEXT ON SCREEN:"
+        },
+        {
+          "line": 55,
+          "kind": "action",
+          "text": "MY MORNING ROUTINE"
+        }
+      ],
+      "missing": [
+        {
+          "field": "transcript.time",
+          "status": "thiếu"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "type": "multiple_choice",
+      "title": "Quick Check",
+      "instructions": "Học sinh chọn đáp án để trả lời các câu hỏi",
+      "count": 5,
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "\"Oliver wakes up early.\"\nĐâu là\nchủ ngữ\ntrong câu?",
+          "points": 1.25,
+          "options": [
+            {
+              "text": "wakes"
+            },
+            {
+              "text": "early"
+            },
+            {
+              "text": "Oliver"
+            },
+            {
+              "text": "up"
+            }
+          ],
+          "answer": [
+            2
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "\"Mason finds his shoe.\"\nĐâu là\nđộng từ\ntrong câu?",
+          "points": 1.25,
+          "options": [
+            {
+              "text": "Mason"
+            },
+            {
+              "text": "finds"
+            },
+            {
+              "text": "his"
+            },
+            {
+              "text": "shoe"
+            }
+          ],
+          "answer": [
+            1
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "At night, Mason gets undressed.\nĐâu là\nchủ ngữ\ntrong câu?",
+          "points": 1.25,
+          "options": [
+            {
+              "text": "At night"
+            },
+            {
+              "text": "Mason"
+            },
+            {
+              "text": "gets"
+            },
+            {
+              "text": "undressed"
+            }
+          ],
+          "answer": [
+            1
+          ]
+        },
+        {
+          "number": 4,
+          "prompt": "\"Mason dries his shoe.\"\nĐâu là\nđộng từ\ntrong câu?",
+          "points": 1.25,
+          "options": [
+            {
+              "text": "Mason"
+            },
+            {
+              "text": "his"
+            },
+            {
+              "text": "shoe"
+            },
+            {
+              "text": "dries"
+            }
+          ],
+          "answer": [
+            3
+          ]
+        },
+        {
+          "number": 5,
+          "prompt": "\"Oliver looks at the clock.\"\nĐâu là cặp\nchủ ngữ và động từ\n?",
+          "points": 1,
+          "options": [
+            {
+              "text": "looks — clock"
+            },
+            {
+              "text": "looks — clock"
+            },
+            {
+              "text": "clock — Oliver"
+            },
+            {
+              "text": "clock — Oliver"
+            }
+          ],
+          "answer": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "type": "grammar_board",
+      "title": "Grammar Box",
+      "count": 1,
+      "content": [],
+      "images": [
+        {
+          "alt": "1c175fc1-a0da-466d-95bd-d11b4d3def8b.png",
+          "src": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/deec2e62-9385-4ce9-93de-8045c87449c2-1c175fc1-a0da-466d-95bd-d11b4d3def8b.png"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "type": "listen_arrange",
+      "title": "Grammar Discovery",
+      "instructions": "Học sinh nghe audio và viết các từ để tạo thành câu hoàn chỉnh.",
+      "count": 5,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/e599c0b0-4223-404c-88a1-8795b16fc241-i-wake-up-in-the-morningmp3"
+          },
+          "points": 1.25,
+          "hint": "Bắt đầu bằng\nI\n; thời gian đặt ở cuối câu.",
+          "answer": [
+            "I",
+            "wake",
+            "up",
+            "in",
+            "the",
+            "morning."
+          ],
+          "transcript": "I wake up in the morning."
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/61f6cd50-50c5-4a0b-8c20-40c864b7b2d8-he-gets-upmp3"
+          },
+          "points": 1.25,
+          "hint": "Bắt đầu bằng He; hoạt động thức dậy.",
+          "answer": [
+            "He",
+            "gets",
+            "up."
+          ],
+          "transcript": "He gets up."
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/03a0a8b7-4af0-4384-8820-9c255dbc7fcd-she-gets-dressedmp3"
+          },
+          "points": 1.25,
+          "hint": "Cô ấy mặc quần áo.",
+          "answer": [
+            "She",
+            "gets",
+            "dressed."
+          ],
+          "transcript": "She gets dressed."
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/72e74ef4-bfaf-49f4-bc77-473e97add20f-he-washes-his-facemp3"
+          },
+          "points": 1.25,
+          "hint": "Bắt đầu bằng\nHe\n; hành động đứng trước\nhis face\n.",
+          "answer": [
+            "He",
+            "washes",
+            "his",
+            "face."
+          ],
+          "transcript": "He washes his face."
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/14e74c0f-0611-4400-b74d-f35c7d792c0f-she-drinks-milk.-2.mp3"
+          },
+          "points": 1.25,
+          "hint": "Bắt đầu bằng\nShe\n; hành động đứng trước\nmilk\n.",
+          "answer": [
+            "She",
+            "drinks",
+            "milk."
+          ],
+          "transcript": "She drinks milk."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "type": "multiple_choice",
+      "title": "Grammar Challenge",
+      "instructions": "Học sinh chọn đáp án phù hợp để hoàn thiện câu.",
+      "count": 5,
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Every morning, Tom ______ at six o'clock and gets out of bed.",
+          "points": 1.25,
+          "options": [
+            {
+              "text": "get up"
+            },
+            {
+              "text": "getting up"
+            },
+            {
+              "text": "gets up"
+            },
+            {
+              "text": "is get up"
+            }
+          ],
+          "answer": [
+            2
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "Anna ______ her face with water every morning.",
+          "points": 1.25,
+          "options": [
+            {
+              "text": "washes"
+            },
+            {
+              "text": "wash"
+            },
+            {
+              "text": "washing"
+            },
+            {
+              "text": "is wash"
+            }
+          ],
+          "answer": [
+            0
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "My brother drinks ______ for breakfast every day.",
+          "points": 1.25,
+          "options": [
+            {
+              "text": "a towel"
+            },
+            {
+              "text": "a toothbrush"
+            },
+            {
+              "text": "a shoe"
+            },
+            {
+              "text": "milk"
+            }
+          ],
+          "answer": [
+            3
+          ]
+        },
+        {
+          "number": 4,
+          "prompt": "Lily puts on her school uniform every morning. She ______.",
+          "points": 1.25,
+          "options": [
+            {
+              "text": "gets undressed"
+            },
+            {
+              "text": "gets dressed"
+            },
+            {
+              "text": "takes a shower"
+            },
+            {
+              "text": "goes to sleep"
+            }
+          ],
+          "answer": [
+            1
+          ]
+        },
+        {
+          "number": 5,
+          "prompt": "Ben usually ______ breakfast with his family at seven o'clock.",
+          "points": 1.25,
+          "options": [
+            {
+              "text": "eat"
+            },
+            {
+              "text": "eating"
+            },
+            {
+              "text": "eats"
+            },
+            {
+              "text": "is eat"
+            }
+          ],
+          "answer": [
+            2
+          ]
+        }
+      ]
+    }
+  ]
+}

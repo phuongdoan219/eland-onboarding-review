@@ -1,0 +1,225 @@
+{
+  "map": "a2",
+  "unit": 3,
+  "lesson": 4,
+  "adminLessonId": 76,
+  "unitTitle": "Choosing an Activity",
+  "title": "Tỏa sáng",
+  "xp": 25,
+  "steps": [
+    {
+      "index": 1,
+      "type": "card_match",
+      "title": "Memory Boost",
+      "count": 8,
+      "pairs": [
+        [
+          {
+            "text": "yoga"
+          },
+          {
+            "text": "yoga"
+          }
+        ],
+        [
+          {
+            "text": "judo"
+          },
+          {
+            "text": "võ judo"
+          }
+        ],
+        [
+          {
+            "text": "karate"
+          },
+          {
+            "text": "võ karate"
+          }
+        ],
+        [
+          {
+            "text": "ballet"
+          },
+          {
+            "text": "múa ba lê"
+          }
+        ],
+        [
+          {
+            "text": "art club"
+          },
+          {
+            "text": "câu lạc bộ mỹ thuật"
+          }
+        ],
+        [
+          {
+            "text": "dance class"
+          },
+          {
+            "text": "lớp học nhảy"
+          }
+        ],
+        [
+          {
+            "text": "So sánh hơn"
+          },
+          {
+            "text": "Dùng để so sánh mức độ của một đặc điểm giữa hai hoạt động."
+          }
+        ],
+        [
+          {
+            "text": "So sánh nhất"
+          },
+          {
+            "text": "Dùng để diễn tả một hoạt động có đặc điểm nổi bật nhất trong nhóm."
+          }
+        ]
+      ]
+    },
+    {
+      "index": 2,
+      "type": "listen_repeat",
+      "title": "Listen & Repeat",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/d28e194e-0018-4e6d-95e4-999740338d55-i-enjoy-yoga-because-it-helps-me-relaxmp3"
+          },
+          "points": 1,
+          "transcript": "I enjoy yoga because it helps me relax.",
+          "prompt": "I enjoy yoga because it helps me relax."
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/411d3f16-e48b-4061-8df7-10c42cc0fbc1-my-brother-thinks-skateboarding-is-more-exciting-than-golfmp3"
+          },
+          "points": 1,
+          "transcript": "My brother thinks skateboarding is more exciting than golf.",
+          "prompt": "My brother thinks skateboarding is more exciting than golf."
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/d0fbd439-4676-441a-863d-c01b7e5cd248-for-me-skiing-is-the-most-exciting-winter-sport.-3.mp3"
+          },
+          "points": 1,
+          "transcript": "For me, skiing is the most exciting winter sport.",
+          "prompt": "For me, skiing is the most exciting winter sport."
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/d6283f5e-d3b8-4043-b9f1-6ea541225c76-which-do-you-prefer-the-art-club-or-the-reading-club.mp3"
+          },
+          "points": 1,
+          "transcript": "Which do you prefer, the art club or the reading club?",
+          "prompt": "Which do you prefer, the art club or the reading club?"
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/5758aed1-6afb-4078-ad3f-0b4a4c9f6330-i-think-ballet-is-more-difficult-than-yoga-because-you-need-to-practise-many-different-dance-movesmp3"
+          },
+          "points": 1,
+          "transcript": "I think ballet is more difficult than yoga because you need to practise many different dance moves.",
+          "prompt": "I think ballet is more difficult than yoga because you need to practise many different dance moves."
+        },
+        {
+          "number": 6,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/c8e0fa4e-0abe-4f16-b278-45fe800ebe8f-my-friends-love-outdoor-sports-but-i-prefer-the-reading-club-because-it-is-quieter-and-more-relaxingmp3"
+          },
+          "points": 1,
+          "transcript": "My friends love outdoor sports, but I prefer the reading club because it is quieter and more relaxing.",
+          "prompt": "My friends love outdoor sports, but I prefer the reading club because it is quieter and more relaxing."
+        },
+        {
+          "number": 7,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/fbca5fd0-6b00-4dab-93d6-068626e4e3ab-we-tried-several-activities-at-school-and-i-decided-to-join-the-cookery-club-because-it-was-the-most-interesting-choice-for-memp3"
+          },
+          "points": 1,
+          "transcript": "We tried several activities at school, and I decided to join the cookery club because it was the most interesting choice for me.",
+          "prompt": "We tried several activities at school, and I decided to join the cookery club because it was the most interesting choice for me."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "type": "dubbing",
+      "title": "Shadowing Challenge",
+      "count": 6,
+      "media": {
+        "video": "https://youtu.be/PUTHUkDu4zw"
+      },
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "start": 0,
+            "end": 4.7
+          },
+          "points": 1,
+          "transcript": "Today is Activity Day. The five friends want to choose something fun.",
+          "prompt": "Today is Activity Day. The five friends want to choose something fun."
+        },
+        {
+          "number": 2,
+          "media": {
+            "start": 4.7,
+            "end": 8.6
+          },
+          "points": 1,
+          "transcript": "Look! Golf, cricket and skiing! And diving and windsurfing!",
+          "prompt": "Look! Golf, cricket and skiing! And diving and windsurfing!"
+        },
+        {
+          "number": 3,
+          "media": {
+            "start": 8.6,
+            "end": 15.2
+          },
+          "points": 1,
+          "transcript": "There are so many activities!",
+          "prompt": "There are so many activities!"
+        },
+        {
+          "number": 4,
+          "media": {
+            "start": 15.2,
+            "end": 19.8
+          },
+          "points": 1,
+          "transcript": "I like skateboarding. Yoga is easier than skateboarding.",
+          "prompt": "I like skateboarding. Yoga is easier than skateboarding."
+        },
+        {
+          "number": 5,
+          "media": {
+            "start": 19.8,
+            "end": 23.8
+          },
+          "points": 1,
+          "transcript": "Judo is more exciting than yoga. What about karate?",
+          "prompt": "Judo is more exciting than yoga. What about karate?"
+        },
+        {
+          "number": 6,
+          "media": {
+            "start": 23.8,
+            "end": 28.7
+          },
+          "points": 1,
+          "transcript": "For me, karate is the most exciting!",
+          "prompt": "For me, karate is the most exciting!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,480 @@
+{
+  "map": "a1",
+  "unit": 3,
+  "lesson": 3,
+  "adminLessonId": 51,
+  "unitTitle": "My Morning Routine",
+  "title": "Rèn luyện",
+  "xp": 20,
+  "steps": [
+    {
+      "index": 1,
+      "type": "card_match",
+      "title": "Memory Boost",
+      "count": 8,
+      "pairs": [
+        [
+          {
+            "text": "wake up"
+          },
+          {
+            "text": "thức dậy"
+          }
+        ],
+        [
+          {
+            "text": "get up"
+          },
+          {
+            "text": "thức dậy, rời khỏi giường sau khi ngủ"
+          }
+        ],
+        [
+          {
+            "text": "get dressed"
+          },
+          {
+            "text": "mặc quần áo"
+          }
+        ],
+        [
+          {
+            "text": "get undressed"
+          },
+          {
+            "text": "cởi quần áo"
+          }
+        ],
+        [
+          {
+            "text": "wash"
+          },
+          {
+            "text": "rửa"
+          }
+        ],
+        [
+          {
+            "text": "toothbrush"
+          },
+          {
+            "text": "bàn chải đánh răng"
+          }
+        ],
+        [
+          {
+            "text": "I + hành động"
+          },
+          {
+            "text": "dùng để nói về những việc làm mình thường làm hàng ngày"
+          }
+        ],
+        [
+          {
+            "text": "She/He + hành động (+s/es)"
+          },
+          {
+            "text": "dùng để nói về những việc làm bạn nữ/bạn nam thường làm hàng ngày"
+          }
+        ]
+      ]
+    },
+    {
+      "index": 2,
+      "type": "listen_fill_blank",
+      "title": "Listen & Catch",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/bb91eaf2-368c-4686-a458-b25b79465939-i-wake-up-in-the-morning.-2.mp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            1
+          ],
+          "words": [
+            "I",
+            "wake",
+            "up",
+            "in",
+            "the",
+            "morning."
+          ],
+          "answer": [
+            "wake"
+          ],
+          "transcript": "I wake up in the morning.",
+          "distractors": []
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/c7ae1ee8-b07d-4770-bac1-be83c96868d3-she-gets-dressed-every-morningmp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            1
+          ],
+          "words": [
+            "She",
+            "gets",
+            "dressed",
+            "every",
+            "morning."
+          ],
+          "answer": [
+            "gets"
+          ],
+          "transcript": "She gets dressed every morning.",
+          "distractors": []
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/fe029363-63a5-4d97-91f3-dfc07195822c-my-brother-uses-a-toothbrush-to-clean-his-teethmp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            4
+          ],
+          "words": [
+            "My",
+            "brother",
+            "uses",
+            "a",
+            "toothbrush",
+            "to",
+            "clean",
+            "his",
+            "teeth."
+          ],
+          "answer": [
+            "toothbrush"
+          ],
+          "transcript": "My brother uses a toothbrush to clean his teeth.",
+          "distractors": []
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/6e66f4ba-40af-48e2-985c-4f6d6a0742ac-he-drinks-milk-for-breakfastmp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            2
+          ],
+          "words": [
+            "He",
+            "drinks",
+            "milk",
+            "for",
+            "breakfast."
+          ],
+          "answer": [
+            "milk"
+          ],
+          "transcript": "He drinks milk for breakfast.",
+          "distractors": []
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/44e36482-30b2-4a32-b7d0-3202fd2ad97e-she-washes-her-face-with-watermp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            5
+          ],
+          "words": [
+            "She",
+            "washes",
+            "her",
+            "face",
+            "with",
+            "water."
+          ],
+          "answer": [
+            "water."
+          ],
+          "transcript": "She washes her face with water.",
+          "distractors": []
+        },
+        {
+          "number": 6,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/020711dd-2fdb-48db-a5bd-3e5b208234b9-he-eats-breakfast-in-the-morningmp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            2
+          ],
+          "words": [
+            "He",
+            "eats",
+            "breakfast",
+            "in",
+            "the",
+            "morning."
+          ],
+          "answer": [
+            "breakfast"
+          ],
+          "transcript": "He eats breakfast in the morning.",
+          "distractors": []
+        },
+        {
+          "number": 7,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/9517dc11-38bf-4a27-b144-dbd01f80fef6-she-uses-a-towel-after-her-showermp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            3
+          ],
+          "words": [
+            "She",
+            "uses",
+            "a",
+            "towel",
+            "after",
+            "her",
+            "shower."
+          ],
+          "answer": [
+            "towel"
+          ],
+          "transcript": "She uses a towel after her shower.",
+          "distractors": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "type": "listen_fill_blank",
+      "title": "Listen & Complete",
+      "instructions": "Học sinh lắng nghe Audio và điền 3 từ còn thiếu để hoàn thiện câu.",
+      "count": 5,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/74a229bc-d4c3-4421-b89a-d125828f8fd8-wake-up-2.png",
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/8b49fb55-950f-44ce-b2ee-aa3686828a80-he-wakes-upmp3"
+          },
+          "points": 1.25,
+          "blankIndices": [
+            1,
+            2
+          ],
+          "words": [
+            "He",
+            "wakes",
+            "up."
+          ],
+          "answer": [
+            "wakes",
+            "up."
+          ],
+          "transcript": "He wakes up.",
+          "distractors": []
+        },
+        {
+          "number": 2,
+          "media": {
+            "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/f01df6a4-7400-426c-bd03-5883a6ccf976-get-dressed-3.png",
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/fc4e9fc3-16ae-4b7d-a1c9-5ee158619f83-she-gets-dressedmp3"
+          },
+          "points": 1.25,
+          "blankIndices": [
+            1,
+            2
+          ],
+          "words": [
+            "She",
+            "gets",
+            "dressed."
+          ],
+          "answer": [
+            "gets",
+            "dressed."
+          ],
+          "transcript": "She gets dressed.",
+          "distractors": []
+        },
+        {
+          "number": 3,
+          "media": {
+            "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/8d3031e9-3830-4d52-93ff-2b931320b6d7-wash.png",
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/76d21e78-68f5-456c-9a71-36b9069e5a28-he-washes-his-facemp3"
+          },
+          "points": 1.25,
+          "blankIndices": [
+            1,
+            2,
+            3
+          ],
+          "words": [
+            "He",
+            "washes",
+            "his",
+            "face."
+          ],
+          "answer": [
+            "washes",
+            "his",
+            "face."
+          ],
+          "transcript": "He washes his face.",
+          "distractors": []
+        },
+        {
+          "number": 4,
+          "media": {
+            "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/b866c2a5-34e3-4e69-baa0-843bd63c3741-drink-milk.png",
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/c16106e2-c7e7-4514-b427-0221effba19c-she-drinks-milkmp3"
+          },
+          "points": 1.25,
+          "blankIndices": [
+            1,
+            2
+          ],
+          "words": [
+            "She",
+            "drinks",
+            "milk."
+          ],
+          "answer": [
+            "drinks",
+            "milk."
+          ],
+          "transcript": "She drinks milk.",
+          "distractors": []
+        },
+        {
+          "number": 5,
+          "media": {
+            "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/11/02/843b25a1-8294-4d2a-bfdd-a159eee9c3c5-have-breakfast-5.png",
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/a50ee038-47fe-4eed-a798-eb1a168d0166-he-eats-breakfastmp3"
+          },
+          "points": 1.25,
+          "blankIndices": [
+            1,
+            2
+          ],
+          "words": [
+            "He",
+            "eats",
+            "breakfast."
+          ],
+          "answer": [
+            "eats",
+            "breakfast."
+          ],
+          "transcript": "He eats breakfast.",
+          "distractors": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "type": "listen_write",
+      "title": "Dictation Challenge",
+      "instructions": "Học sinh bấm loa để nghe câu. Gõ câu em nghe được vào ô trống.",
+      "count": 5,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/e599c0b0-4223-404c-88a1-8795b16fc241-i-wake-up-in-the-morningmp3"
+          },
+          "points": 1.25,
+          "hint": "Gợi ý: Tôi thức dậy vào buổi sáng.\nTừ khóa:\nwake up – morning",
+          "answer": [
+            "I wake up in the morning."
+          ],
+          "prompt": "",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/acfff61c-1a98-4e78-828e-81250b9f6160-he-gets-up-and-gets-dressedmp3"
+          },
+          "points": 1.25,
+          "hint": "Gợi ý: Anh ấy thức dậy và mặc quần áo.\nTừ khóa:\nget up – get dressed",
+          "answer": [
+            "He gets up and gets dressed."
+          ],
+          "prompt": "",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/b1d47e7e-c491-4e14-bcd1-3bfe02958853-she-washes-her-facemp3"
+          },
+          "points": 1.25,
+          "hint": "Gợi ý: Cô ấy rửa mặt.\nTừ khóa:\nwash – face",
+          "answer": [
+            "She washes her face."
+          ],
+          "prompt": "",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/6e66f4ba-40af-48e2-985c-4f6d6a0742ac-he-drinks-milk-for-breakfastmp3"
+          },
+          "points": 1.25,
+          "hint": "Gợi ý: Anh ấy uống sữa vào bữa sáng.\nTừ khóa:\ndrink – milk – breakfast",
+          "answer": [
+            "He drinks milk for breakfast."
+          ],
+          "prompt": "",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/4ace4125-9733-4a21-a030-0cbacb59af1c-she-eats-breakfast-in-the-morningmp3"
+          },
+          "points": 1.25,
+          "hint": "Gợi ý: Cô ấy ăn sáng vào buổi sáng.\nTừ khóa:\neat – breakfast – morning",
+          "answer": [
+            "She eats breakfast in the morning."
+          ],
+          "prompt": "",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

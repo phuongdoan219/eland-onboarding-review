@@ -1,0 +1,215 @@
+{
+  "map": "pre-a2",
+  "unit": 1,
+  "lesson": 4,
+  "adminLessonId": 56,
+  "unitTitle": "People Around the World",
+  "title": "Tỏa sáng",
+  "xp": 25,
+  "steps": [
+    {
+      "index": 1,
+      "type": "card_match",
+      "title": "Memory Boost",
+      "count": 8,
+      "pairs": [
+        [
+          {
+            "text": "nationality"
+          },
+          {
+            "text": "quốc tịch"
+          }
+        ],
+        [
+          {
+            "text": "country"
+          },
+          {
+            "text": "đất nước"
+          }
+        ],
+        [
+          {
+            "text": "Italy"
+          },
+          {
+            "text": "Ý"
+          }
+        ],
+        [
+          {
+            "text": "Italian"
+          },
+          {
+            "text": "người Ý"
+          }
+        ],
+        [
+          {
+            "text": "Spain"
+          },
+          {
+            "text": "Tây Ban Nha"
+          }
+        ],
+        [
+          {
+            "text": "French"
+          },
+          {
+            "text": "người Pháp"
+          }
+        ],
+        [
+          {
+            "text": "Where is he from?"
+          },
+          {
+            "text": "He is from Thailand."
+          }
+        ],
+        [
+          {
+            "text": "What nationality is she?"
+          },
+          {
+            "text": "She is Chinese."
+          }
+        ]
+      ]
+    },
+    {
+      "index": 2,
+      "type": "listen_repeat",
+      "title": "Listen & Repeat",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/2fa6dcdd-7fd2-49d3-9acb-80bfcf2a10ab-i-m-from-vietnam.imvietnamesemp3"
+          },
+          "points": 1,
+          "transcript": "I'm from Vietnam. I'm Vietnamese.",
+          "prompt": "I'm from Vietnam. I'm Vietnamese."
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/b527a857-4038-4ae3-88d1-1b912ae3b652-my-best-friend-is-from-japan.shesjapanesemp3"
+          },
+          "points": 1,
+          "transcript": "My best friend is from Japan. She's Japanese.",
+          "prompt": "My best friend is from Japan. She's Japanese."
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/8f9ae1d4-d471-4f64-8519-82abff6f0853-he-isn-t-chinese.heskoreanmp3"
+          },
+          "points": 1,
+          "transcript": "He isn't Chinese. He's Korean.",
+          "prompt": "He isn't Chinese. He's Korean."
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/e8df2d41-310b-4f97-a873-3c47f64835ce-where-are-you-from-i-m-from-thailandmp3"
+          },
+          "points": 1,
+          "transcript": "Where are you from? I'm from Thailand.",
+          "prompt": "Where are you from? I'm from Thailand."
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/254c19ea-c0db-4e1c-b5fb-2cef02a20c93-my-sister-is-from-france-but-she-lives-in-england-nowmp3"
+          },
+          "points": 1,
+          "transcript": "My sister is from France, but she lives in England now.",
+          "prompt": "My sister is from France, but she lives in England now."
+        },
+        {
+          "number": 6,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/df23ba8c-f353-4157-9c50-b6ed2f88e547-what-nationality-is-your-new-classmate-she-s-italian-but-she-s-living-in-spainmp3"
+          },
+          "points": 1,
+          "transcript": "What nationality is your new classmate? She's Italian, but she's living in Spain.",
+          "prompt": "What nationality is your new classmate? She's Italian, but she's living in Spain."
+        },
+        {
+          "number": 7,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/5dfdd35e-b13d-48a1-9b19-ab82d774cb1a-our-class-has-students-from-different-countries.somearevietnameseandothersarejapaneseorkoreanmp3"
+          },
+          "points": 1,
+          "transcript": "Our class has students from different countries. Some are Vietnamese, and others are Japanese or Korean.",
+          "prompt": "Our class has students from different countries. Some are Vietnamese, and others are Japanese or Korean."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "type": "dubbing",
+      "title": "Shadowing Challenge",
+      "count": 5,
+      "media": {
+        "video": "https://youtu.be/8oSAici43FI"
+      },
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "start": 0,
+            "end": 6.4
+          },
+          "points": 1,
+          "transcript": "Today is International Day at school. The classroom is full of flags.",
+          "prompt": "Today is International Day at school. The classroom is full of flags."
+        },
+        {
+          "number": 2,
+          "media": {
+            "start": 6.4,
+            "end": 11.4
+          },
+          "points": 1,
+          "transcript": "Wow! There are so many countries! Look! Vietnam, Thailand and Japan.",
+          "prompt": "Wow! There are so many countries! Look! Vietnam, Thailand and Japan."
+        },
+        {
+          "number": 3,
+          "media": {
+            "start": 11.4,
+            "end": 14.6
+          },
+          "points": 1,
+          "transcript": "And I can see China and Korea too!",
+          "prompt": "And I can see China and Korea too!"
+        },
+        {
+          "number": 4,
+          "media": {
+            "start": 14.6,
+            "end": 24.6
+          },
+          "points": 1,
+          "transcript": "The friends are playing a country and nationality game. Japan — Japanese. China — Chinese.",
+          "prompt": "The friends are playing a country and nationality game. Japan — Japanese. China — Chinese."
+        },
+        {
+          "number": 5,
+          "media": {
+            "start": 24.6,
+            "end": 36
+          },
+          "points": 1,
+          "transcript": "Korea — Korean. Thailand — Thai. Vietnam — Vietnamese! Great! What about the next cards?",
+          "prompt": "Korea — Korean. Thailand — Thai. Vietnam — Vietnamese! Great! What about the next cards?"
+        }
+      ]
+    }
+  ]
+}

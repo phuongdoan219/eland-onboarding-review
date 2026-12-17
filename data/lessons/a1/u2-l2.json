@@ -1,0 +1,694 @@
+{
+  "map": "a1",
+  "unit": 2,
+  "lesson": 2,
+  "adminLessonId": 46,
+  "unitTitle": "What Do They Look Like?",
+  "title": "Giải mã",
+  "xp": 15,
+  "steps": [
+    {
+      "index": 1,
+      "type": "multiple_choice",
+      "title": "Memory Boost",
+      "count": 1,
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "What does the mystery person in the photo look like?",
+          "points": 1,
+          "options": [
+            {
+              "text": "He has got straight hair, glasses and a beard."
+            },
+            {
+              "text": "He has got curly hair, glasses and a moustache."
+            },
+            {
+              "text": "He has got curly hair, a beard and no glasses."
+            },
+            {
+              "text": "He has got straight hair, a moustache and no glasses."
+            }
+          ],
+          "answer": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "type": "video",
+      "title": "Watch What's Next",
+      "count": 1,
+      "media": {
+        "video": "https://youtu.be/OrammhJ8LLk"
+      },
+      "transcript": [
+        {
+          "line": 2,
+          "kind": "action",
+          "text": "The video begins with the same mystery photo."
+        },
+        {
+          "line": 3,
+          "kind": "action",
+          "text": "Oliver holds it while the other friends look closely."
+        },
+        {
+          "line": 4,
+          "kind": "line",
+          "text": "The friends are looking carefully at the mystery photo.” 05s Oliver: “The person has got curly blond hair."
+        },
+        {
+          "line": 5,
+          "kind": "line",
+          "text": "He has got glasses."
+        },
+        {
+          "line": 6,
+          "kind": "line",
+          "text": "And he has got a moustache."
+        },
+        {
+          "line": 7,
+          "kind": "line",
+          "text": "But who is he?"
+        },
+        {
+          "line": 8,
+          "kind": "action",
+          "text": "Mason smiles quietly. 09s"
+        },
+        {
+          "line": 10,
+          "kind": "action",
+          "text": "Chloe looks at Oliver, then at the photo."
+        },
+        {
+          "line": 11,
+          "kind": "line",
+          "text": "Is it Oliver?"
+        },
+        {
+          "line": 12,
+          "kind": "action",
+          "text": "Ben looks at Oliver’s real hair."
+        },
+        {
+          "line": 13,
+          "kind": "line",
+          "text": "No. Oliver has got brown hair."
+        },
+        {
+          "line": 14,
+          "kind": "line",
+          "text": "His hair isn’t curly."
+        },
+        {
+          "line": 15,
+          "kind": "action",
+          "text": "Oliver points to his face."
+        },
+        {
+          "line": 16,
+          "kind": "line",
+          "text": "And I haven’t got glasses!"
+        },
+        {
+          "line": 17,
+          "kind": "line",
+          "text": "It isn’t Oliver."
+        },
+        {
+          "line": 19,
+          "kind": "action",
+          "text": "Oliver looks at Ben."
+        },
+        {
+          "line": 20,
+          "kind": "line",
+          "text": "Ben has got glasses."
+        },
+        {
+          "line": 21,
+          "kind": "action",
+          "text": "Chloe looks at Ben’s hair."
+        },
+        {
+          "line": 22,
+          "kind": "line",
+          "text": "But Ben has got black hair."
+        },
+        {
+          "line": 23,
+          "kind": "action",
+          "text": "Sophie points to the photo."
+        },
+        {
+          "line": 24,
+          "kind": "line",
+          "text": "The person has got curly blond hair."
+        },
+        {
+          "line": 25,
+          "kind": "action",
+          "text": "Ben touches his upper lip."
+        },
+        {
+          "line": 26,
+          "kind": "line",
+          "text": "And I haven’t got a moustache!"
+        },
+        {
+          "line": 27,
+          "kind": "action",
+          "text": "Everyone laughs."
+        },
+        {
+          "line": 28,
+          "kind": "line",
+          "text": "It isn’t Ben."
+        },
+        {
+          "line": 30,
+          "kind": "action",
+          "text": "Sophie suddenly remembers the costume table."
+        },
+        {
+          "line": 31,
+          "kind": "line",
+          "text": "Wait! Mason had the blond wig!"
+        },
+        {
+          "line": 32,
+          "kind": "action",
+          "text": "Chloe looks at Mason."
+        },
+        {
+          "line": 33,
+          "kind": "line",
+          "text": "And the moustache!"
+        },
+        {
+          "line": 34,
+          "kind": "action",
+          "text": "Oliver smiles."
+        },
+        {
+          "line": 35,
+          "kind": "line",
+          "text": "Mason has got curly hair too!"
+        },
+        {
+          "line": 36,
+          "kind": "action",
+          "text": "Mason starts laughing."
+        },
+        {
+          "line": 37,
+          "kind": "action",
+          "text": "He takes the blond wig, fake moustache and a pair of costume glasses from behind his back."
+        },
+        {
+          "line": 38,
+          "kind": "line",
+          "text": "Surprise!"
+        },
+        {
+          "line": 39,
+          "kind": "line",
+          "text": "Mason!"
+        },
+        {
+          "line": 40,
+          "kind": "line",
+          "text": "The mystery person is Mason!"
+        },
+        {
+          "line": 42,
+          "kind": "action",
+          "text": "Mason puts the blond wig, costume glasses and fake moustache on again."
+        },
+        {
+          "line": 43,
+          "kind": "action",
+          "text": "His real curly hair is partly visible under the wig."
+        },
+        {
+          "line": 44,
+          "kind": "line",
+          "text": "You’ve got blond hair now!"
+        },
+        {
+          "line": 45,
+          "kind": "line",
+          "text": "And glasses!"
+        },
+        {
+          "line": 46,
+          "kind": "line",
+          "text": "And a big moustache!"
+        },
+        {
+          "line": 47,
+          "kind": "line",
+          "text": "You look very different!"
+        },
+        {
+          "line": 48,
+          "kind": "action",
+          "text": "Mason makes a serious face."
+        },
+        {
+          "line": 49,
+          "kind": "line",
+          "text": "Do I look clever?"
+        },
+        {
+          "line": 50,
+          "kind": "action",
+          "text": "Ben laughs."
+        },
+        {
+          "line": 51,
+          "kind": "line",
+          "text": "No! You look naughty!"
+        },
+        {
+          "line": 52,
+          "kind": "action",
+          "text": "Mason smiles."
+        },
+        {
+          "line": 54,
+          "kind": "action",
+          "text": "The five friends stand together for a final photo."
+        },
+        {
+          "line": 55,
+          "kind": "line",
+          "text": "The five friends all look different."
+        },
+        {
+          "line": 56,
+          "kind": "action",
+          "text": "Oliver points to Sophie."
+        },
+        {
+          "line": 57,
+          "kind": "line",
+          "text": "Sophie is the girl who has got long, straight hair."
+        },
+        {
+          "line": 58,
+          "kind": "action",
+          "text": "Sophie points to Chloe."
+        },
+        {
+          "line": 59,
+          "kind": "line",
+          "text": "Chloe is the girl who has got short brown hair."
+        },
+        {
+          "line": 60,
+          "kind": "action",
+          "text": "Chloe points to Ben."
+        },
+        {
+          "line": 61,
+          "kind": "line",
+          "text": "Ben is the boy who has got glasses."
+        },
+        {
+          "line": 62,
+          "kind": "action",
+          "text": "Ben points to Mason."
+        },
+        {
+          "line": 63,
+          "kind": "line",
+          "text": "Mason is the boy who has got curly hair."
+        },
+        {
+          "line": 64,
+          "kind": "action",
+          "text": "Mason points to Oliver."
+        },
+        {
+          "line": 65,
+          "kind": "line",
+          "text": "And Oliver is tall and thin!"
+        },
+        {
+          "line": 66,
+          "kind": "action",
+          "text": "Everyone smiles."
+        },
+        {
+          "line": 67,
+          "kind": "line",
+          "text": "Different hair, different faces, but five happy friends."
+        },
+        {
+          "line": 68,
+          "kind": "action",
+          "text": "The camera flashes."
+        },
+        {
+          "line": 69,
+          "kind": "sound",
+          "text": "Click!"
+        },
+        {
+          "line": 70,
+          "kind": "action",
+          "text": "TEXT ON SCREEN:"
+        },
+        {
+          "line": 71,
+          "kind": "action",
+          "text": "WHAT DO THEY LOOK LIKE?"
+        }
+      ],
+      "missing": [
+        {
+          "field": "transcript.time",
+          "status": "thiếu"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "type": "multiple_choice",
+      "title": "Quick Check",
+      "instructions": "Học sinh chọn đáp án để trả lời các câu hỏi",
+      "count": 5,
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "“Oliver is tall and thin.”\nTừ nào là động từ\nbe\ntrong câu?",
+          "points": 1.25,
+          "options": [
+            {
+              "text": "Oliver"
+            },
+            {
+              "text": "is"
+            },
+            {
+              "text": "tall"
+            },
+            {
+              "text": "thin"
+            }
+          ],
+          "answer": [
+            1
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "“Oliver is tall.”\nTừ nào là\ntính từ\n(\nadjective\n) miêu tả Oliver?",
+          "points": 1.25,
+          "options": [
+            {
+              "text": "Oliver"
+            },
+            {
+              "text": "is"
+            },
+            {
+              "text": "tall"
+            },
+            {
+              "text": "Oliver is"
+            }
+          ],
+          "answer": [
+            2
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "Cấu trúc nào đúng để nói Ben có kính?",
+          "points": 1.25,
+          "options": [
+            {
+              "text": "Ben + has got + glasses."
+            },
+            {
+              "text": "Ben + is + glasses."
+            },
+            {
+              "text": "Ben + glasses + has got."
+            },
+            {
+              "text": "Ben + glasses + is."
+            }
+          ],
+          "answer": [
+            0
+          ]
+        },
+        {
+          "number": 4,
+          "prompt": "“Ben has got glasses.”\nTừ nào là\ndanh từ\n(\nnoun\n) chỉ đồ vật Ben có?",
+          "points": 1.25,
+          "options": [
+            {
+              "text": "Ben"
+            },
+            {
+              "text": "has"
+            },
+            {
+              "text": "got"
+            },
+            {
+              "text": "glasses"
+            }
+          ],
+          "answer": [
+            3
+          ]
+        },
+        {
+          "number": 5,
+          "prompt": "“Ben is the boy who has got glasses.”\nTừ nào nối\nthe boy\nvới đặc điểm\nhas got glasses\n, giúp chúng ta nhận diện Ben?",
+          "points": 1.25,
+          "options": [
+            {
+              "text": "is"
+            },
+            {
+              "text": "who"
+            },
+            {
+              "text": "the"
+            },
+            {
+              "text": "got"
+            }
+          ],
+          "answer": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "type": "grammar_board",
+      "title": "Grammar Box",
+      "count": 1,
+      "content": [],
+      "images": [
+        {
+          "alt": "2aae7eec-3f41-4f5f-aa8d-e3cca2a46bca.png",
+          "src": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/1e3993dd-fb5f-4541-a7f8-136ed7196b96-2aae7eec-3f41-4f5f-aa8d-e3cca2a46bca.png"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "type": "listen_arrange",
+      "title": "Grammar Discovery",
+      "instructions": "Học sinh nghe audio và viết các từ để tạo thành câu hoàn chỉnh.",
+      "count": 5,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/cd7939b6-c93b-451f-a7bc-38f260c31a36-she-is-prettymp3"
+          },
+          "points": 1.25,
+          "answer": [
+            "She",
+            "is",
+            "pretty."
+          ],
+          "transcript": "She is pretty."
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/be402771-ccdb-43d3-b677-f8bd0e1048a8-she-has-got-glassesmp3"
+          },
+          "points": 1.25,
+          "answer": [
+            "She",
+            "has",
+            "got",
+            "glasses."
+          ],
+          "transcript": "She has got glasses."
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/f3b448ed-fd91-464b-af82-ee68c987caf1-the-boy-is-clevermp3"
+          },
+          "points": 1.25,
+          "answer": [
+            "The",
+            "boy",
+            "is",
+            "clever."
+          ],
+          "transcript": "The boy is clever."
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/49ee1161-dff9-4853-bbdd-32dffa7a9b31-the-girl-has-got-blond-hairmp3"
+          },
+          "points": 1.25,
+          "answer": [
+            "The",
+            "girl",
+            "has",
+            "got",
+            "blond",
+            "hair."
+          ],
+          "transcript": "The girl has got blond hair."
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/b58e0567-dbea-4917-b0df-acbd571b0dcc-she-is-the-girl-who-has-got-curly-hairmp3"
+          },
+          "points": 1.25,
+          "answer": [
+            "She",
+            "is",
+            "the",
+            "girl",
+            "who",
+            "has",
+            "got",
+            "curly",
+            "hair."
+          ],
+          "transcript": "She is the girl who has got curly hair."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "type": "listen_find_error",
+      "title": "Grammar Challenge",
+      "instructions": "Hãy nghe audio, tìm ra lỗi sai và sửa lỗi. Chỉ nhập từ đúng (từ đã sửa) vào ô trống.",
+      "count": 5,
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "She has got straight hair.",
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/e224beb8-cc29-40ed-89c0-29ce92c15be4-she-has-got-curly-hairmp3"
+          },
+          "points": 1.25,
+          "answer": [
+            "curly"
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "He has got a moustache.",
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/0b0cac21-fbfe-4863-8c8a-fdac1deb2bf6-he-has-got-glassesmp3"
+          },
+          "points": 1.25,
+          "answer": [
+            "glasses"
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "She is sad.",
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/fd06bb5d-831b-4ac5-a331-6b9d94a093f4-she-is-happymp3"
+          },
+          "points": 1.25,
+          "answer": [
+            "happy"
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "prompt": "He has got a brown moustache.",
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/b747e944-6df7-4607-a5c7-b15c0a56d5ea-he-has-got-a-black-moustachemp3"
+          },
+          "points": 1.25,
+          "answer": [
+            "black"
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "prompt": "She is pretty and has got short, blond hair.",
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/d1a426d9-d854-4b16-bb26-9a2924af0264-she-is-pretty-and-has-got-long-blond-hairmp3"
+          },
+          "points": 1.25,
+          "answer": [
+            "long"
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

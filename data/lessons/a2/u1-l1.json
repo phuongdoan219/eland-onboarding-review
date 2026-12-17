@@ -1,0 +1,820 @@
+{
+  "map": "a2",
+  "unit": 1,
+  "lesson": 1,
+  "adminLessonId": 61,
+  "unitTitle": "People and Feelings",
+  "title": "Khám phá",
+  "xp": 15,
+  "steps": [
+    {
+      "index": 1,
+      "type": "video",
+      "title": "Watch the Story",
+      "count": 1,
+      "media": {
+        "video": "https://youtu.be/i7V0iYuFkJE"
+      },
+      "transcript": [
+        {
+          "text": "THE NEW NEIGHBOUR"
+        },
+        {
+          "text": "Aaron, Dylan, Marcus, Nora and Hazel are sitting in front of Aaron’s house. They are talking and drinking juice."
+        },
+        {
+          "text": "Narrator: “It is a pleasant Saturday afternoon. The five friends often meet here at the weekend.”"
+        },
+        {
+          "text": "Nora: “I love this street. Everyone is so friendly.”"
+        },
+        {
+          "text": "Hazel: “Yes. Our neighbours are always kind and polite.”"
+        },
+        {
+          "text": "Dylan: “Look! Someone is moving into the house next door.”"
+        },
+        {
+          "text": "The friends turn towards the house."
+        },
+        {
+          "text": "A woman is carrying a box from a car to the house. She looks tired but happy."
+        },
+        {
+          "text": "Narrator: “A new neighbour is moving in today.”"
+        },
+        {
+          "text": "Aaron: “She looks worried.”"
+        },
+        {
+          "text": "Marcus: “And she is carrying a very heavy box!”"
+        },
+        {
+          "text": "Nora: “Let’s help her.”"
+        },
+        {
+          "text": "The five friends walk towards the woman."
+        },
+        {
+          "text": "Aaron: “Hello! Do you need some help?”"
+        },
+        {
+          "text": "Woman: “Oh, yes, please. That’s very kind of you.”"
+        },
+        {
+          "text": "Aaron and Marcus carry the box. Nora and Hazel help with some smaller bags."
+        },
+        {
+          "text": "Narrator: “The woman’s name is Mrs Green. She is friendly and lovely.”"
+        },
+        {
+          "text": "Mrs Green: “Thank you, everyone. I’m Mrs Green.”"
+        },
+        {
+          "text": "Hazel: “Nice to meet you. Are you moving here today?”"
+        },
+        {
+          "text": "Mrs Green: “Yes, I am.”"
+        },
+        {
+          "text": "Dylan: “Do you live alone?”"
+        },
+        {
+          "text": "Mrs Green: “No. I live with my husband and my teenage son.”"
+        },
+        {
+          "text": "The friends put the boxes inside the house."
+        },
+        {
+          "text": "Marcus: “Is your son here?”"
+        },
+        {
+          "text": "Mrs Green: “Not now. He usually plays basketball on Saturdays.”"
+        },
+        {
+          "text": "Aaron: “Is he strong?”"
+        },
+        {
+          "text": "Mrs Green: “Yes, he is. He’s very strong and brave.”"
+        },
+        {
+          "text": "Nora: “He sounds interesting!”"
+        },
+        {
+          "text": "Mrs Green: “He is also very friendly.”"
+        },
+        {
+          "text": "Suddenly, they hear a loud sound outside."
+        },
+        {
+          "text": "Sound: “CRASH!”"
+        },
+        {
+          "text": "Everyone stops."
+        },
+        {
+          "text": "Hazel: “What was that?”"
+        },
+        {
+          "text": "They run outside. A large box has fallen near the gate."
+        },
+        {
+          "text": "Narrator: “Something has fallen from the moving truck.”"
+        },
+        {
+          "text": "Mrs Green looks upset."
+        },
+        {
+          "text": "Mrs Green: “Oh no! That box has something very important inside.”"
+        },
+        {
+          "text": "Aaron walks closer to the box."
+        },
+        {
+          "text": "Aaron: “Wait… the box is moving!”"
+        },
+        {
+          "text": "Everyone looks surprised."
+        },
+        {
+          "text": "Dylan: “Moving?”"
+        },
+        {
+          "text": "A strange scratching sound comes from inside."
+        },
+        {
+          "text": "Sound: “Scratch… scratch…”"
+        },
+        {
+          "text": "Nora: “There’s something inside!”"
+        },
+        {
+          "text": "The box moves again."
+        },
+        {
+          "text": "Mrs Green suddenly looks very worried."
+        },
+        {
+          "text": "Mrs Green: “Please don’t open it yet!”"
+        },
+        {
+          "text": "The friends freeze."
+        }
+      ],
+      "missing": [
+        {
+          "field": "transcript.time",
+          "status": "thiếu"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "type": "multiple_choice",
+      "title": "Quick Check",
+      "count": 3,
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "What are the five friends doing at the beginning of the video?",
+          "points": 1,
+          "options": [
+            {
+              "text": "Playing basketball"
+            },
+            {
+              "text": "Talking and drinking juice"
+            },
+            {
+              "text": "Helping their neighbour"
+            }
+          ],
+          "answer": [
+            1
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "How does Mrs Green feel when the friends first see her?",
+          "points": 1,
+          "options": [
+            {
+              "text": "Angry"
+            },
+            {
+              "text": "Excited"
+            },
+            {
+              "text": "Worried"
+            }
+          ],
+          "answer": [
+            2
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "What does Mrs Green's son usually do on Saturdays?",
+          "points": 1,
+          "options": [
+            {
+              "text": "He plays basketball."
+            },
+            {
+              "text": "He helps his parents."
+            },
+            {
+              "text": "He visits his friends."
+            }
+          ],
+          "answer": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "type": "vocabulary_board",
+      "title": "Word Bank",
+      "count": 20,
+      "cards": [
+        {
+          "word": "friendly (adj)",
+          "phonetic": "/ˈfrend.li/",
+          "meaning": "thân thiện",
+          "example": "My new classmates are very friendly and helpful.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/06e7e180-797c-4405-a977-513d36d9b936-friendly.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/fcae06e5-8c35-47d2-a5f2-5caa3d835b09-friendly.mp3"
+        },
+        {
+          "word": "kind (adj)",
+          "phonetic": "/kaɪnd/",
+          "meaning": "tốt bụng",
+          "example": "My grandmother is kind to everyone she meets.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/512347e0-ea9e-4398-989b-9a983f5552a8-kind.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/09fe8464-ffc6-4ef9-a2aa-2cc985d95b74-kind.mp3"
+        },
+        {
+          "word": "brave (adj)",
+          "phonetic": "/breɪv/",
+          "meaning": "dũng cảm",
+          "example": "The brave boy is helping a little girl.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/142757a5-6727-43f3-bda7-16c47d363686-brave.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/b6660465-a0e0-4b2f-910e-fb812b4d2c80-brave.mp3"
+        },
+        {
+          "word": "lovely (adj)",
+          "phonetic": "/ˈlʌv.li/",
+          "meaning": "đáng yêu",
+          "example": "My little sister has a lovely smile.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/17e253e3-5221-49e4-bc37-679b49dd0e9c-lovely.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/dda2407b-ed0c-4e35-9427-8e5e06350516-lovely.mp3"
+        },
+        {
+          "word": "pleasant (adj)",
+          "phonetic": "/ˈplez.ənt/",
+          "meaning": "dễ chịu",
+          "example": "We are having a pleasant time at the park.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/63cb7615-2b8a-40f8-b0c1-5dd14b557e1a-pleasant.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/466bbb96-b219-4121-a48b-cb6af5ae3a04-pleasant.mp3"
+        },
+        {
+          "word": "polite (adj)",
+          "phonetic": "/pəˈlaɪt/",
+          "meaning": "lịch sự",
+          "example": "Our teacher is always polite to her students.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/5ccf0b6e-3d59-478a-b66a-d66a877d593a-polite.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/6805e547-e22a-42a2-afb7-5e4660406794-polite.mp3"
+        },
+        {
+          "word": "alone (adj)",
+          "phonetic": "/əˈləʊn/",
+          "meaning": "cô đơn",
+          "example": "Tom is sitting alone in the classroom.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/ddd7d630-fcc1-4e01-b119-d75c63326eb2-alone.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/4a0e1177-b9d3-42d6-9bdd-5378c86abbb0-alone.mp3"
+        },
+        {
+          "word": "unhappy (adj)",
+          "phonetic": "/ʌnˈhæp.i/",
+          "meaning": "không vui",
+          "example": "He is unhappy because he lost his favourite toy.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/ab2d587c-df95-48e4-ac6e-bb59f27980c0-sad-face-boy.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/338bf985-7191-454b-b391-2c7c5e46f9d4-unhappy.mp3"
+        },
+        {
+          "word": "worried (adj)",
+          "phonetic": "/ˈwʌr.id/",
+          "meaning": "lo lắng",
+          "example": "My mum is worried about my exam results.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/adb3a770-a425-4cfa-817e-0a0b5f6f0ac5-worried.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/71fd9a93-e3c5-46b7-8dee-38a78a4fc5cb-worried.mp3"
+        },
+        {
+          "word": "upset (adj)",
+          "phonetic": "/ʌpˈset/",
+          "meaning": "buồn bã",
+          "example": "He is upset because his best friend is moving away.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/903bc471-9365-465b-b10b-49f0f77e9968-upset.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/0fbc09d4-ab35-4a8a-9c90-2c94e97ddabe-upset.mp3"
+        },
+        {
+          "word": "excited (adj)",
+          "phonetic": "/ɪkˈsaɪ.tɪd/",
+          "meaning": "hào hứng",
+          "example": "The children are excited about their school trip.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/2d663aa8-1465-40bb-bd19-0cdcd45594d9-excited.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/f2878b05-0b69-4ad9-b33e-5d4b569ba561-excited.mp3"
+        },
+        {
+          "word": "interested (adj)",
+          "phonetic": "/ˈɪn.tres.tɪd/",
+          "meaning": "thú vị",
+          "example": "My brother is interested in learning new languages.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/d4616b62-d0ba-4658-8fe5-fd1ff1767c81-interest.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/043d9a74-bfca-4762-9b1e-ae7025e93d19-interested.mp3"
+        },
+        {
+          "word": "lucky (adj)",
+          "phonetic": "/ˈlʌk.i/",
+          "meaning": "may mắn",
+          "example": "I feel lucky because I have such good friends.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/557d9dcc-3e19-425c-8adc-65ce59d5c50c-lucky.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/a6c74800-a4c5-445b-9f08-51e4b8479d1d-lucky.mp3"
+        },
+        {
+          "word": "strong (adj)",
+          "phonetic": "/strɒŋ/",
+          "meaning": "mạnh mẽ",
+          "example": "My father is strong and exercises every day.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/3db977e8-16b4-4152-9d9f-e4fd95315aa7-strong.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/ca06b16d-f892-4e7e-a090-15cc813376c5-strong.mp3"
+        },
+        {
+          "word": "weak (adj)",
+          "phonetic": "/wiːk/",
+          "meaning": "yếu đuối",
+          "example": "The little puppy is still too weak to walk.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/1d7671c9-4aaf-411d-9411-75e292fd6748-weak.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/42650f0f-49fb-4144-a08c-1af726af8920-weak.mp3"
+        },
+        {
+          "word": "rich (adj)",
+          "phonetic": "/rɪtʃ/",
+          "meaning": "giàu",
+          "example": "His family is rich, but they live a simple life.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/b9d5287d-0ae5-4ee5-a324-adbaae9f0956-rich.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/e37226bb-b3e7-410f-a1f6-79306037025d-rich.mp3"
+        },
+        {
+          "word": "poor (adj)",
+          "phonetic": "/pɔːr/",
+          "meaning": "nghèo",
+          "example": "They are poor, but they always help each other.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/73d5a1f9-224f-475c-9772-b60b95d8c040-poor.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/43ad65d3-0825-4dfa-88ab-37c9be5f19df-poor.mp3"
+        },
+        {
+          "word": "married (adj)",
+          "phonetic": "/ˈmær.id/",
+          "meaning": "đã kết hôn",
+          "example": "My aunt is married and has two children.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/442ca0f8-bbd1-413c-b2ab-8a59dd7e45c7-married.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/78fa3fd2-ec21-4883-8fa5-df59f26e9f30-married.mp3"
+        },
+        {
+          "word": "teenager (adj)",
+          "phonetic": "/ˈtiːnˌeɪ.dʒər/",
+          "meaning": "thanh thiếu niên",
+          "example": "The teenager is studying for his final exams.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/4af95aaa-1edd-4276-99d3-70c5d759157f-teenager.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/493c5ff5-148d-4952-8a1d-4c92e1bab6a6-teenager.mp3"
+        },
+        {
+          "word": "neighbour (adj)",
+          "phonetic": "/ˈneɪ.bər/",
+          "meaning": "hàng xóm",
+          "example": "Our neighbour often helps us with our garden.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/f1f3746c-ef35-45a0-b9ac-1500d1c1fb99-neighbour.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/b2f30f89-aebf-44f3-85b8-4efa4421c0a1-neighbour.mp3"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "type": "listen_choose",
+      "title": "Word Discovery",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/12/8cba2800-35bc-4b6c-9946-01c0315e3f80-although-the-little-boy-is-afraid-of-the-big-dog-he-is-brave-enough-to-help-his-sistermp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/87e2ba7a-fba5-4c12-ad91-f67fa1f11975-worried.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/708a8495-60c5-4069-9617-0cf26580e936-interest-2026-10-31t075549.048.png"
+            }
+          ],
+          "answer": [
+            1
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/8829fcc7-c19a-4b78-a62b-97642c95aec9-mrs-brown-is-always-polite-and-never-says-anything-rudemp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/3dd5a63a-2003-47ea-8b3f-52a97c0eb584-interest-2026-10-31t075824.594.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/152e73bb-39dd-4969-9ff4-fdd4d5238e15-interest-2026-10-31t080343.787.png"
+            }
+          ],
+          "answer": [
+            0
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/64313a72-047e-4f72-b95c-3b4e5e511327-lucy-feels-very-unhappy-because-her-best-friend-is-moving-to-another-countrymp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/31d2f16f-3f14-4944-80a2-a55748eeaa0d-interest-2026-10-31t080557.667.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/a28f4bc5-59ae-4cbd-83c3-44a6eec290cf-interest-2026-10-31t080815.886.png"
+            }
+          ],
+          "answer": [
+            1
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/336cbddf-9d8a-4f57-a1e7-270ea114ecdd-my-grandfather-is-seventy-five-years-old-but-he-is-still-very-strongmp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/7f6f9c88-5a49-4f3c-95bf-5ae86244616b-interest-2026-10-31t081109.168.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/d027f6f7-9abf-4342-8a1f-6e15217ee310-interest-2026-10-31t081027.686.png"
+            }
+          ],
+          "answer": [
+            1
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/a51652a8-4a96-4450-a4d9-d21f97a50244-jack-doesn-t-have-much-money-but-he-is-very-kind-and-always-shares-his-lunch-with-othersmp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/11/02/100c0f12-7fe9-4959-b9b0-ee2bad7b6f65-kind.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/11/02/02244e8a-06dd-4225-9225-bff020eaf96f-selfish.png"
+            }
+          ],
+          "answer": [
+            0
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/909b4890-887b-4e20-8ad5-1cc7490bdb87-we-had-a-pleasant-afternoon-in-the-park.theweatherwasbeautifulandeveryonehadagreattimemp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/11/02/ca953c83-ca57-4fc2-96af-f5904582013a-answer-29.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/11/02/9b5ca3b5-341b-43b1-83a6-e2c99f4f55e9-answer-30.png"
+            }
+          ],
+          "answer": [
+            0
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/e0efc829-f4da-48fc-bc60-25500bc285a5-my-sister-is-very-interested-in-learning-about-different-cultures-around-the-worldmp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/11/02/7146490b-05ce-4fe8-8a9c-3e27626d4836-answer-31.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/11/02/4d9bac7c-1fdc-4154-9a29-32a59904f10c-answer-32.png"
+            }
+          ],
+          "answer": [
+            1
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "type": "listen_choose_multi",
+      "title": "Word Practice",
+      "count": 1,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/11/ca6e6e2e-71f0-425a-a858-99dc2c2fc70c-bowie-11592546.mp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "text": "friendly"
+            },
+            {
+              "text": "worried"
+            },
+            {
+              "text": "brave"
+            },
+            {
+              "text": "lucky"
+            },
+            {
+              "text": "unhappy"
+            },
+            {
+              "text": "pleasant"
+            },
+            {
+              "text": "strong"
+            },
+            {
+              "text": "excited"
+            },
+            {
+              "text": "rich"
+            },
+            {
+              "text": "polite"
+            },
+            {
+              "text": "weak"
+            },
+            {
+              "text": "interested"
+            },
+            {
+              "text": "upset"
+            },
+            {
+              "text": "kind"
+            },
+            {
+              "text": "alone"
+            }
+          ],
+          "answer": [
+            1,
+            2,
+            3,
+            5,
+            7,
+            8,
+            12
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "type": "multiple_choice",
+      "title": "Word Challenge",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Emma always says \"please\" and \"thank you\". She also waits for others to finish speaking before she talks.\nWhat is Emma like?",
+          "points": 1,
+          "options": [
+            {
+              "text": "Worried"
+            },
+            {
+              "text": "Lucky"
+            },
+            {
+              "text": "Polite"
+            },
+            {
+              "text": "Impolite"
+            }
+          ],
+          "answer": [
+            2
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "Oliver is fifteen years old. He goes to secondary school and enjoys spending time with his friends.\nWhich word best describes Oliver?",
+          "points": 1,
+          "options": [
+            {
+              "text": "Teenager"
+            },
+            {
+              "text": "Neighbour"
+            },
+            {
+              "text": "Married"
+            },
+            {
+              "text": "Adult"
+            }
+          ],
+          "answer": [
+            0
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "When Mia's parents went away for the weekend, she stayed at home without anyone else.\nHow did Mia spend the weekend?",
+          "points": 1,
+          "options": [
+            {
+              "text": "With her neighbours"
+            },
+            {
+              "text": "Alone"
+            },
+            {
+              "text": "With her family"
+            },
+            {
+              "text": "With her friends"
+            }
+          ],
+          "answer": [
+            1
+          ]
+        },
+        {
+          "number": 4,
+          "prompt": "A family has just moved into the house next to yours. They often smile and say hello when they see you.\nWho are they?",
+          "points": 1,
+          "options": [
+            {
+              "text": "Classmates"
+            },
+            {
+              "text": "Relatives"
+            },
+            {
+              "text": "Neighbours"
+            },
+            {
+              "text": "Students"
+            }
+          ],
+          "answer": [
+            2
+          ]
+        },
+        {
+          "number": 5,
+          "prompt": "Ben has studied for his important exam, but he keeps thinking about what will happen if he fails.\nHow does Ben feel?",
+          "points": 1,
+          "options": [
+            {
+              "text": "Worried"
+            },
+            {
+              "text": "Lovely"
+            },
+            {
+              "text": "Lucky"
+            },
+            {
+              "text": "Brave"
+            }
+          ],
+          "answer": [
+            0
+          ]
+        },
+        {
+          "number": 6,
+          "prompt": "Mr and Mrs Taylor had their wedding five years ago. They now have two children.\nWhich word describes their relationship?",
+          "points": 1,
+          "options": [
+            {
+              "text": "Alone"
+            },
+            {
+              "text": "Married"
+            },
+            {
+              "text": "Poor"
+            },
+            {
+              "text": "Rich"
+            }
+          ],
+          "answer": [
+            1
+          ]
+        },
+        {
+          "number": 7,
+          "prompt": "Sophie saw a small kitten sleeping in a basket. She smiled and said, \"It's so cute!\"\nWhich word could Sophie use to describe the kitten?",
+          "points": 1,
+          "options": [
+            {
+              "text": "Weak"
+            },
+            {
+              "text": "Upset"
+            },
+            {
+              "text": "Lovely"
+            },
+            {
+              "text": "Brave"
+            }
+          ],
+          "answer": [
+            2
+          ]
+        }
+      ]
+    }
+  ]
+}

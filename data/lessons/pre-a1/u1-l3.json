@@ -1,0 +1,377 @@
+{
+  "map": "pre-a1",
+  "unit": 1,
+  "lesson": 3,
+  "adminLessonId": 3,
+  "unitTitle": "Hello, friends!",
+  "title": "Rèn luyện",
+  "xp": 20,
+  "steps": [
+    {
+      "index": 1,
+      "type": "card_match",
+      "title": "Memory Boost",
+      "instructions": "Con hãy lật thẻ và ghép đùng từ Tiếng Anh và Tiếng sao cho đúng nhất. Với phần ngữ pháp thì sẽ nối câu hỏi và câu trả lời tương ứng con nhé.",
+      "count": 5,
+      "pairs": [
+        [
+          {
+            "text": "hello"
+          },
+          {
+            "text": "xin chào"
+          }
+        ],
+        [
+          {
+            "text": "goodbye"
+          },
+          {
+            "text": "tạm biệt"
+          }
+        ],
+        [
+          {
+            "text": "your"
+          },
+          {
+            "text": "của bạn"
+          }
+        ],
+        [
+          {
+            "text": "my"
+          },
+          {
+            "text": "của tôi"
+          }
+        ],
+        [
+          {
+            "text": "What's your name?"
+          },
+          {
+            "text": "I'm Noah."
+          }
+        ]
+      ]
+    },
+    {
+      "index": 2,
+      "type": "listen_fill_blank",
+      "title": "Listen & Catch",
+      "instructions": "Con hãy nghe kĩ và điền các từ còn thiếu vào chỗ trống nhé.",
+      "count": 5,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/6d0f442b-bc4a-4b45-8532-a9d2d6a0d4df-hello-i-m-benmp3"
+          },
+          "points": 1.25,
+          "blankIndices": [
+            0
+          ],
+          "words": [
+            "Hello!",
+            "I'm",
+            "Ben."
+          ],
+          "answer": [
+            "Hello!"
+          ],
+          "transcript": "Hello! I'm Ben.",
+          "distractors": []
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/1eb32809-f765-48c4-8d7d-99c0bee71d2b-my-name-is-lilymp3"
+          },
+          "points": 1.25,
+          "blankIndices": [
+            1
+          ],
+          "words": [
+            "My",
+            "name",
+            "is",
+            "Lily."
+          ],
+          "answer": [
+            "name"
+          ],
+          "transcript": "My name is Lily.",
+          "distractors": []
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/222b0c73-7118-46f9-9a8b-831b0493e87d-i-m-happymp3"
+          },
+          "points": 1.25,
+          "blankIndices": [
+            1
+          ],
+          "words": [
+            "I'm",
+            "happy."
+          ],
+          "answer": [
+            "happy."
+          ],
+          "transcript": "I'm happy.",
+          "distractors": []
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/9bbd2f3a-c5d2-4df3-8b79-e4b86752a576-you-re-my-friendmp3"
+          },
+          "points": 1.25,
+          "blankIndices": [
+            2
+          ],
+          "words": [
+            "You're",
+            "my",
+            "friend."
+          ],
+          "answer": [
+            "friend."
+          ],
+          "transcript": "You're my friend.",
+          "distractors": []
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/12/10/a8aaf4bd-9628-401b-97c0-dbbc53ede38c-kayla-11789095.mp3"
+          },
+          "points": 1.25,
+          "blankIndices": [
+            2
+          ],
+          "words": [
+            "What's",
+            "your",
+            "name?"
+          ],
+          "answer": [
+            "name?"
+          ],
+          "transcript": "What's your name?",
+          "distractors": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "type": "listen_fill_blank",
+      "title": "Listen & Complete",
+      "instructions": "Con hãy nghe kĩ và điền các từ còn thiếu vào chỗ trống nhé.",
+      "count": 5,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/26/ebc85d38-6d83-4353-8d3f-1e8fec17d4b0-I_m_Benmp3"
+          },
+          "points": 1.25,
+          "blankIndices": [
+            0
+          ],
+          "words": [
+            "I'm",
+            "Ben."
+          ],
+          "answer": [
+            "I'm"
+          ],
+          "transcript": "I'm Ben.",
+          "distractors": []
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/26/8c67c8eb-95d3-420e-9825-666fc951b4ec-What_s_your_name.mp3"
+          },
+          "points": 1.25,
+          "blankIndices": [
+            0
+          ],
+          "words": [
+            "What's",
+            "your",
+            "name?"
+          ],
+          "answer": [
+            "What's"
+          ],
+          "transcript": "What's your name?",
+          "distractors": []
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/26/e62d6b51-1c2c-474b-a0c1-ee6518e1c078-My_name_is_Lilymp3"
+          },
+          "points": 1.25,
+          "blankIndices": [
+            1
+          ],
+          "words": [
+            "My",
+            "name",
+            "is",
+            "Lily."
+          ],
+          "answer": [
+            "name"
+          ],
+          "transcript": "My name is Lily.",
+          "distractors": []
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/26/13d485a8-a136-456b-982b-fab27e28d500-Hello__I_m_Noahmp3"
+          },
+          "points": 1.25,
+          "blankIndices": [
+            1
+          ],
+          "words": [
+            "Hello!",
+            "I'm",
+            "Noah."
+          ],
+          "answer": [
+            "I'm"
+          ],
+          "transcript": "Hello! I'm Noah.",
+          "distractors": []
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/12/05/1faa75a2-1639-4e4e-8eaf-c521d59e7783-axel-11758587.mp3"
+          },
+          "points": 1.25,
+          "blankIndices": [
+            1
+          ],
+          "words": [
+            "Hi,",
+            "I'm",
+            "Ethan."
+          ],
+          "answer": [
+            "I'm"
+          ],
+          "transcript": "Hi, I'm Ethan.",
+          "distractors": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "type": "listen_write",
+      "title": "Dictation Challenge",
+      "instructions": "Con hãy nghe kĩ và viết lại nội dung con nghe được nhé.",
+      "count": 5,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/16a2c1fa-8d42-44ce-b6ee-1fa1a3c83949-hello-i-m-lilymp3"
+          },
+          "points": 1.25,
+          "answer": [
+            "Hello, I'm Lily."
+          ],
+          "prompt": "",
+          "hint": "Hello · Lily",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/fec025a9-b04e-4428-9c97-332016868884-what-s-your-name.mp3"
+          },
+          "points": 1.25,
+          "answer": [
+            "What's your name?"
+          ],
+          "prompt": "",
+          "hint": "What's · name",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/b854e072-dd22-438b-988a-41164048c439-my-name-is-benmp3"
+          },
+          "points": 1.25,
+          "answer": [
+            "My name is Ben."
+          ],
+          "prompt": "",
+          "hint": "My · Ben",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/2ef18674-ebe1-4113-bee9-3ad476f8ef69-i-m-happymp3"
+          },
+          "points": 1.25,
+          "answer": [
+            "I'm happy."
+          ],
+          "prompt": "",
+          "hint": "I · happy",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/12/05/1b0bdb89-a05b-4c2c-9eac-216f1aad9f75-kayla-11758589.mp3"
+          },
+          "points": 1.25,
+          "answer": [
+            "She is a girl."
+          ],
+          "prompt": "",
+          "hint": "She · girl",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

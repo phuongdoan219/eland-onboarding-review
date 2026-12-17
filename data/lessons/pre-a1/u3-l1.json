@@ -1,0 +1,972 @@
+{
+  "map": "pre-a1",
+  "unit": 3,
+  "lesson": 1,
+  "adminLessonId": 21,
+  "unitTitle": "Colour and Compare",
+  "title": "Khám phá",
+  "xp": 15,
+  "steps": [
+    {
+      "index": 1,
+      "type": "video",
+      "title": "Watch the Story",
+      "count": 1,
+      "media": {
+        "video": "https://youtu.be/OB78ai6dCSM"
+      },
+      "transcript": [
+        {
+          "text": "THE MAGIC PAINT WALL"
+        },
+        {
+          "text": "Ethan, Leo, Noah, Lily and Ava are in the art room. There is a big white wall for a class painting."
+        },
+        {
+          "text": "Narrator: “It is painting time. The five friends have lots of colours.”"
+        },
+        {
+          "text": "Ethan holds up red paint."
+        },
+        {
+          "text": "Ethan: “It’s red.”"
+        },
+        {
+          "text": "Lily holds up blue paint."
+        },
+        {
+          "text": "Lily: “It’s blue.”"
+        },
+        {
+          "text": "Noah shows yellow and green."
+        },
+        {
+          "text": "Noah: “Yellow and green!”"
+        },
+        {
+          "text": "Ava holds up pink paint."
+        },
+        {
+          "text": "Ava: “And pink!”"
+        },
+        {
+          "text": "Leo puts more paint pots on the table."
+        },
+        {
+          "text": "Leo: “Purple, orange and brown!”"
+        },
+        {
+          "text": "Ethan points to two more."
+        },
+        {
+          "text": "Ethan: “Black and white.”"
+        },
+        {
+          "text": "Lily holds up the last one."
+        },
+        {
+          "text": "Lily: “Grey!”"
+        },
+        {
+          "text": "Narrator: “So many colours!”"
+        },
+        {
+          "text": "The children begin painting shapes on the wall."
+        },
+        {
+          "text": "Ava paints a large circle."
+        },
+        {
+          "text": "Ava: “It’s big.”"
+        },
+        {
+          "text": "Noah paints a small circle."
+        },
+        {
+          "text": "Noah: “It’s small.”"
+        },
+        {
+          "text": "Leo paints a long line."
+        },
+        {
+          "text": "Leo: “It’s long.”"
+        },
+        {
+          "text": "Lily paints a short line."
+        },
+        {
+          "text": "Lily: “It’s short.”"
+        },
+        {
+          "text": "There are two paintbrushes on a table."
+        },
+        {
+          "text": "Ethan picks up an old one."
+        },
+        {
+          "text": "Ethan: “This brush is old.”"
+        },
+        {
+          "text": "Ava holds a bright new brush."
+        },
+        {
+          "text": "Ava: “This one is new.”"
+        },
+        {
+          "text": "Noah looks at a dirty cloth."
+        },
+        {
+          "text": "Noah: “It’s dirty.”"
+        },
+        {
+          "text": "Lily holds up a clean cloth."
+        },
+        {
+          "text": "Lily: “It’s clean.”"
+        },
+        {
+          "text": "The children step back and look at the wall."
+        },
+        {
+          "text": "There are colourful flowers, stars and shapes."
+        },
+        {
+          "text": "Narrator: “The wall is colourful and beautiful.”"
+        },
+        {
+          "text": "Leo: “Red, blue, yellow…”"
+        },
+        {
+          "text": "Ava: “Green, pink, purple!”"
+        },
+        {
+          "text": "Ethan: “It’s beautiful!”"
+        },
+        {
+          "text": "Everyone smiles."
+        },
+        {
+          "text": "Suddenly, one purple shape on the wall starts to glow."
+        },
+        {
+          "text": "Sound: “Whoooosh…”"
+        },
+        {
+          "text": "The children look surprised."
+        },
+        {
+          "text": "Lily: “Look!”"
+        },
+        {
+          "text": "The purple shape slowly becomes a small door."
+        },
+        {
+          "text": "Noah: “A door?”"
+        },
+        {
+          "text": "The door has a long orange handle and a small yellow star."
+        },
+        {
+          "text": "Ethan: “It’s small.”"
+        },
+        {
+          "text": "Leo: “And new!”"
+        },
+        {
+          "text": "The little door slowly opens by itself."
+        },
+        {
+          "text": "A bright light shines through."
+        },
+        {
+          "text": "Ava: “Wow!”"
+        },
+        {
+          "text": "Narrator: “There is something behind the painted wall…”"
+        },
+        {
+          "text": "The children move closer."
+        }
+      ],
+      "missing": [
+        {
+          "field": "transcript.time",
+          "status": "thiếu"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "type": "multiple_choice",
+      "title": "Quick Check",
+      "count": 3,
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "What colour is the paint Lily holds up?",
+          "points": 1,
+          "options": [
+            {
+              "text": "Red"
+            },
+            {
+              "text": "Blue"
+            },
+            {
+              "text": "Yellow"
+            },
+            {
+              "text": "Green"
+            }
+          ],
+          "answer": [
+            1
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "What does Ava paint on the wall?",
+          "points": 1,
+          "options": [
+            {
+              "text": "A big circle"
+            },
+            {
+              "text": "A small circle"
+            },
+            {
+              "text": "A long line"
+            },
+            {
+              "text": "A short line"
+            }
+          ],
+          "answer": [
+            0
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "What happens to the purple shape at the end of the video",
+          "points": 1,
+          "options": [
+            {
+              "text": "It turns into a flower."
+            },
+            {
+              "text": "It becomes a big star."
+            },
+            {
+              "text": "It disappears."
+            },
+            {
+              "text": "It becomes a small door."
+            }
+          ],
+          "answer": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "type": "vocabulary_board",
+      "title": "Word Bank",
+      "count": 20,
+      "cards": [
+        {
+          "word": "red (n, adj)",
+          "phonetic": "/red/",
+          "meaning": "màu đỏ",
+          "example": "It is a red apple.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/27/fddb8ba6-8b02-4144-b154-85345239a07b-red-2.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/27/39d48e84-d7c2-45a6-9b51-21c9ca2666e9-red.mp3"
+        },
+        {
+          "word": "blue (n, adj)",
+          "phonetic": "/bluː",
+          "meaning": "màu xanh dương",
+          "example": "It is a blue bag.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/27/101e7f32-f5cf-43f6-8375-9493af2ae474-blue.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/27/852bc449-cd9d-4e77-8271-81896fedb9cc-blue.mp3"
+        },
+        {
+          "word": "yellow (n, adj)",
+          "phonetic": "/ˈjel.əʊ/",
+          "meaning": "màu vàng",
+          "example": "It is a yellow banana.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/27/61046af7-1a96-4732-83c6-a70e8538262b-yellow.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/27/73267c1f-b03e-46de-b7cb-3fd15d17ce01-yellow.mp3"
+        },
+        {
+          "word": "green (n, adj)",
+          "phonetic": "/ɡriːn/",
+          "meaning": "màu xanh lá",
+          "example": "It is a green frog.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/27/97df1121-1efc-4a1b-a61f-3bb0be93e5e0-green-4.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/27/5d03c0e5-7da2-4003-b7e0-219e3d07410a-green-2.mp3"
+        },
+        {
+          "word": "pink (n, adj)",
+          "phonetic": "/pɪŋk/",
+          "meaning": "màu hồng",
+          "example": "It is a pink flower.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/27/e03e338a-e320-4bfd-b478-8a2c422258f4-pink.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/27/d99d2cfd-6731-445b-9c07-dd15c320b1e0-pink.mp3"
+        },
+        {
+          "word": "purple (n, adj)",
+          "phonetic": "/ˈpɝː.pəl/",
+          "meaning": "màu tím",
+          "example": "It is a purple balloon.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/27/86de0854-8948-477c-b40d-bcdff1700ad6-purple.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/27/82da9deb-e6d9-4fa1-b520-098542a51f95-purple.mp3"
+        },
+        {
+          "word": "orange (n, adj)",
+          "phonetic": "/ˈɒr.ɪndʒ/",
+          "meaning": "màu cam",
+          "example": "It is an orange carrot.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/27/a0f9edd9-a601-4a6a-8abe-040b990457aa-orange-3.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/27/2380e0ba-b348-4faf-9129-f5f4d68fbd24-orange.mp3"
+        },
+        {
+          "word": "brown (n, adj)",
+          "phonetic": "/braʊn/",
+          "meaning": "màu nâu",
+          "example": "It is a brown dog.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/27/8fcff5d2-dd40-41d8-87aa-a9a09cde25a5-brown.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/27/a38f480b-f1b0-4984-88c3-d852e25838d6-brown.mp3"
+        },
+        {
+          "word": "black (n, adj)",
+          "phonetic": "/blæk/",
+          "meaning": "màu đen",
+          "example": "It is a black cat.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/27/516f4e35-e9f6-4eb0-8e93-981da0bda3a1-black.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/27/c25e4682-f776-42db-9644-426c12307460-black.mp3"
+        },
+        {
+          "word": "white (n, adj)",
+          "phonetic": "/waɪt/",
+          "meaning": "màu trắng",
+          "example": "It is a white rabbit.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/27/e0a88987-67a6-4c55-adae-e2f76d99c813-white.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/27/76b8a9e3-ae95-454e-b8d6-c6d07cc86c6b-white.mp3"
+        },
+        {
+          "word": "grey (n, adj)",
+          "phonetic": "/ɡreɪ/",
+          "meaning": "màu xám",
+          "example": "It is a grey elephant.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/27/41ff6a58-be90-4435-99d0-6cbcd56c3c30-rey.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/27/7c153aca-68e3-432c-b8e6-ca21bbe788d3-rey.mp3"
+        },
+        {
+          "word": "big (adj)",
+          "phonetic": "/bɪɡ/",
+          "meaning": "to / lớn",
+          "example": "It is a big ball.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/27/fe0b655a-cf4c-4132-bc94-ee47e4922fd0-big.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/27/0c02c35c-537f-44f3-9c22-1150580f6900-big.mp3"
+        },
+        {
+          "word": "small (adj)",
+          "phonetic": "/smɑːl/",
+          "meaning": "nhỏ / bé",
+          "example": "It is a small cat.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/27/733fb96c-9f74-4991-977a-450cce17e49a-small.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/27/7632935e-7d9a-498d-ac9e-af5f88f63bd9-small.mp3"
+        },
+        {
+          "word": "long (adj)",
+          "phonetic": "/lɑːŋ/",
+          "meaning": "dài",
+          "example": "It is a long ruler.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/27/7233aba1-6d3f-4246-bb4d-e36190110ae0-long.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/27/424c2319-0bc3-4ac0-bce6-0d4b6f8c97c4-long.mp3"
+        },
+        {
+          "word": "short (adj)",
+          "phonetic": "/ʃɔːrt/",
+          "meaning": "ngắn / thấp",
+          "example": "It is a short pencil.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/27/52138e33-24ec-4dc0-b73d-9c98fabd2a58-short.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/27/7b87cab8-4f47-4444-8bbb-a8612b3ba534-short.mp3"
+        },
+        {
+          "word": "old (adj)",
+          "phonetic": "/əʊld/",
+          "meaning": "già / cũ",
+          "example": "It is an old bike.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/27/db1a7bf0-dc20-4d91-935d-af3a832efee7-grandma.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/27/aa4c0275-9566-4ff0-92ed-ab119299f8d3-old.mp3"
+        },
+        {
+          "word": "new (adj)",
+          "phonetic": "/njuː/",
+          "meaning": "mới",
+          "example": "It is a new ball.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/27/068deda1-74c4-47f9-8e84-3b711dd569f3-new.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/27/5479c05b-f62b-467a-a423-c4d831195a61-new.mp3"
+        },
+        {
+          "word": "clean (adj)",
+          "phonetic": "/kliːn/",
+          "meaning": "sạch sẽ",
+          "example": "It is a clean shirt.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/27/c00e27bd-3699-4d75-929c-da3e28e6f6be-clean-2.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/27/8afc9b21-6875-4b74-8625-fd71c187aed5-clean.mp3"
+        },
+        {
+          "word": "dirty (adj)",
+          "phonetic": "/ˈdɜː.ti/",
+          "meaning": "dơ bẩn",
+          "example": "It is a dirty shoe.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/27/649bf51c-a577-43cb-a0fc-6a75ebde7392-dirty.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/27/21201b9e-4589-4730-856b-20d229c893d0-dirty.mp3"
+        },
+        {
+          "word": "beautiful (adj)",
+          "phonetic": "/ˈbjuː.tɪ.fəl/",
+          "meaning": "xinh đẹp",
+          "example": "It is a beautiful flower.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/11/01/ff37ec1e-d8f2-40c6-9661-0d9e797338f9-flower-3.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/27/3b3094d1-2070-4658-bf74-215e3a4257fd-beautiful.mp3"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "type": "listen_choose",
+      "title": "Word Discovery",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/27/c860ea8a-a0be-4518-8c73-921ed8fd592e-red.mp3"
+          },
+          "points": 1,
+          "transcript": "Red",
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/27/196cc2bb-2aab-45bf-bcf3-aae4e6a5132c-apple.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/27/f904a8dc-ae22-4e5d-8322-c66bf7e4cbbf-green-apple.png"
+            }
+          ],
+          "answer": [
+            0
+          ]
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/27/3fa47798-d4b3-466e-a2f2-2418f73e0420-pink.mp3"
+          },
+          "points": 1,
+          "transcript": "Pink",
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/27/9855155e-049e-4b90-a94b-f82c193df34f-blue-balloon.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/27/96b7e4f1-1379-4b5d-9031-692606e0c2eb-pink-balloon.png"
+            }
+          ],
+          "answer": [
+            1
+          ]
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/27/264952ee-c38d-41f2-a9b1-3f6ca6091206-big-2.mp3"
+          },
+          "points": 1,
+          "transcript": "Big",
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/27/37c08391-c1c4-461a-aa97-6bd1dfe1621c-small-elephant.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/27/580dceff-7361-4cd6-9dac-67489a14c4d7-big-elephant.png"
+            }
+          ],
+          "answer": [
+            1
+          ]
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/27/0f8cb612-fa52-4622-84f4-aadd9559206f-long.mp3"
+          },
+          "points": 1,
+          "transcript": "Long",
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/27/a3d9bea0-943a-4eb0-8d74-5d9b7bf07b82-long.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/27/b62060a8-9bd7-4d33-ab9d-1af57e0f9500-short.png"
+            }
+          ],
+          "answer": [
+            0
+          ]
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/27/2dff18d8-0158-4b2e-a69a-5d74f81a23b2-dirty.mp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/28/59c80aae-8d4b-4418-ac9f-ce61a943b0ac-white-shirt.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/11/01/29c1b792-4e35-44df-aa48-7122fe628106-dirty-shirt.png"
+            }
+          ],
+          "answer": [
+            1
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/01/17e3b251-93c2-4dd7-81e1-0ed3fcc18ebc-old.mp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/28/35f091fd-601e-4c83-adce-725e7eff781d-old-brown-teddy-bear.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/11/01/f75f8c84-4936-4f68-a190-ad8e564c07ef-teddy-bear.png"
+            }
+          ],
+          "answer": [
+            0
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/01/26a3f85b-57ef-4c65-b7c5-9158d928aec3-grey.mp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/11/01/be90110b-d60c-4e2d-9c8d-9edc6ff26d9a-brown-dog.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/11/01/4fbe87da-3195-45eb-9d42-484ecce2f79b-grey-dog.png"
+            }
+          ],
+          "answer": [
+            1
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "type": "listen_choose",
+      "title": "Word Practice",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/01/f505fb1b-8f14-4554-a369-352d2c0a1369-black.mp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "text": "blue"
+            },
+            {
+              "text": "black"
+            },
+            {
+              "text": "brown"
+            }
+          ],
+          "answer": [
+            1
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/01/e905f8df-3f8d-43ad-afda-eba1fad94e15-long.mp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "text": "small"
+            },
+            {
+              "text": "short"
+            },
+            {
+              "text": "long"
+            }
+          ],
+          "answer": [
+            2
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/01/781fca32-04c0-4d69-b0c4-48fdee93cb8b-purple.mp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "text": "purple"
+            },
+            {
+              "text": "pink"
+            },
+            {
+              "text": "orange"
+            }
+          ],
+          "answer": [
+            0
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/01/57b78898-23d9-4ca0-a119-c9dd42e96df1-dirty.mp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "text": "clean"
+            },
+            {
+              "text": "new"
+            },
+            {
+              "text": "dirty"
+            }
+          ],
+          "answer": [
+            2
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/01/7e069765-63f3-4855-b38c-c076cc2fb5ab-yellow.mp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "text": "white"
+            },
+            {
+              "text": "yellow"
+            },
+            {
+              "text": "green"
+            }
+          ],
+          "answer": [
+            1
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/27/3b3094d1-2070-4658-bf74-215e3a4257fd-beautiful.mp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "text": "beautiful"
+            },
+            {
+              "text": "big"
+            },
+            {
+              "text": "old"
+            }
+          ],
+          "answer": [
+            0
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/01/56a87bd2-99f0-470a-bce3-a266d5170179-new.mp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "text": "new"
+            },
+            {
+              "text": "small"
+            },
+            {
+              "text": "old"
+            }
+          ],
+          "answer": [
+            0
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "type": "listen_choose",
+      "title": "Word Challenge",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/27/04ca3113-4fb9-459b-816c-c2ad4b86873d-car-6.png",
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/27/d3b11c3b-8ec0-43e9-acd3-f9a4f96c1c9f-it-s-redmp3"
+          },
+          "points": 1,
+          "transcript": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/27/d3b11c3b-8ec0-43e9-acd3-f9a4f96c1c9f-it-s-redmp3",
+          "options": [
+            {
+              "text": "True"
+            },
+            {
+              "text": "False"
+            }
+          ],
+          "answer": [
+            0
+          ]
+        },
+        {
+          "number": 2,
+          "media": {
+            "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/11/12/b818e59e-9e4e-4a75-a3e0-30698e0ce5de-exec-a0ee4815-3cc7-4cf0-82b9-b810ee90bd71.png",
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/27/9da1b39d-79cf-4b77-b604-d248097067de-it-s-bigmp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "text": "True"
+            },
+            {
+              "text": "False"
+            }
+          ],
+          "answer": [
+            1
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "media": {
+            "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/27/bf06e2a7-98d2-4032-bd74-3b3be845c1b7-white-t-shirt.png",
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/27/2f7d861f-b3b7-4c34-8cc2-fa7e60b3ac66-it-s-cleanmp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "text": "True"
+            },
+            {
+              "text": "False"
+            }
+          ],
+          "answer": [
+            0
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "media": {
+            "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/11/12/9f2137f4-b8f6-42a4-963f-785ecc408245-exec-805fa61a-8e49-4ea4-a80c-70c6b629d54f.png",
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/27/ecd93afd-6b0c-4cc2-b69f-2b68d00096f0-it-s-longmp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "text": "True"
+            },
+            {
+              "text": "False"
+            }
+          ],
+          "answer": [
+            1
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "media": {
+            "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/11/01/bfe0170b-b2ec-4f61-b17b-260c6e66ca84-backpack.png",
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/01/3c156c5f-dfc9-448c-a277-656ddf7f4e82-it-s-newmp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "text": "True"
+            },
+            {
+              "text": "False"
+            }
+          ],
+          "answer": [
+            0
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "media": {
+            "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/11/01/b4f9b877-b012-4600-b347-097e64fb9969-purple-flower.png",
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/12/2bd1768c-31e4-4b23-843a-bd56fc3f3b27-imani-11598777.mp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "text": "True"
+            },
+            {
+              "text": "False"
+            }
+          ],
+          "answer": [
+            1
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "media": {
+            "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/11/01/2f0b5d0c-228b-480b-9bed-412336225d2d-pink-dress.png",
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/01/b9424988-44dc-4c70-beb9-e60603c99aef-it-s-beautifulmp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "text": "True"
+            },
+            {
+              "text": "False"
+            }
+          ],
+          "answer": [
+            0
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

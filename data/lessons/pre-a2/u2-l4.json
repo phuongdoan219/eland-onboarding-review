@@ -1,0 +1,225 @@
+{
+  "map": "pre-a2",
+  "unit": 2,
+  "lesson": 4,
+  "adminLessonId": 60,
+  "unitTitle": "Learning at School",
+  "title": "Tỏa sáng",
+  "xp": 25,
+  "steps": [
+    {
+      "index": 1,
+      "type": "card_match",
+      "title": "Memory Boost",
+      "count": 8,
+      "pairs": [
+        [
+          {
+            "text": "study"
+          },
+          {
+            "text": "học"
+          }
+        ],
+        [
+          {
+            "text": "student"
+          },
+          {
+            "text": "học sinh / sinh viên"
+          }
+        ],
+        [
+          {
+            "text": "school uniform"
+          },
+          {
+            "text": "đồng phục"
+          }
+        ],
+        [
+          {
+            "text": "pencil case"
+          },
+          {
+            "text": "hộp bút"
+          }
+        ],
+        [
+          {
+            "text": "textbook"
+          },
+          {
+            "text": "sách giáo khoa"
+          }
+        ],
+        [
+          {
+            "text": "notebook"
+          },
+          {
+            "text": "vở"
+          }
+        ],
+        [
+          {
+            "text": "What subjects + do/does + S + study?"
+          },
+          {
+            "text": "S + study/studies + ..."
+          }
+        ],
+        [
+          {
+            "text": "Do/Does + S + V + ...?"
+          },
+          {
+            "text": "Yes, S + do/does./No, S + don't/doesn't."
+          }
+        ]
+      ]
+    },
+    {
+      "index": 2,
+      "type": "listen_repeat",
+      "title": "Listen & Repeat",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/aae71ced-0f37-4398-ac8c-95ceaaffd401-i-study-maths-science-and-english-at-schoolmp3"
+          },
+          "points": 1,
+          "transcript": "I study maths, science and English at school.",
+          "prompt": "I study maths, science and English at school."
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/a95589d9-e397-478a-8ec6-4533e3b67c54-my-favourite-subject-is-art-because-i-love-drawingmp3"
+          },
+          "points": 1,
+          "transcript": "My favourite subject is art because I love drawing.",
+          "prompt": "My favourite subject is art because I love drawing."
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/869e7c0d-a005-4280-8197-dd13879e281b-we-don-t-have-history-on-fridays.mp3"
+          },
+          "points": 1,
+          "transcript": "We don't have history on Fridays.",
+          "prompt": "We don't have history on Fridays."
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/a796ad62-dadf-4fc4-8b4c-757678abdefa-what-subjects-does-your-best-friend-study-on-mondays.mp3"
+          },
+          "points": 1,
+          "transcript": "What subjects does your best friend study on Mondays?",
+          "prompt": "What subjects does your best friend study on Mondays?"
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/e6478754-c8e3-4e72-ba32-48289f9bc329-i-always-check-my-timetable-before-school-because-i-don-t-want-to-forget-my-textbooksmp3"
+          },
+          "points": 1,
+          "transcript": "I always check my timetable before school because I don't want to forget my textbooks.",
+          "prompt": "I always check my timetable before school because I don't want to forget my textbooks."
+        },
+        {
+          "number": 6,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/e613e687-5df0-4dcb-bf17-4e67a1ce5ff1-my-brother-enjoys-geography-but-he-doesn-t-like-maths-because-he-finds-it-difficultmp3"
+          },
+          "points": 1,
+          "transcript": "My brother enjoys geography, but he doesn't like maths because he finds it difficult.",
+          "prompt": "My brother enjoys geography, but he doesn't like maths because he finds it difficult."
+        },
+        {
+          "number": 7,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/d30ae0dd-c7c7-4b1f-8760-f37184caa67e-our-science-teacher-gives-us-interesting-projects-and-we-often-work-together-to-prepare-for-our-examsmp3"
+          },
+          "points": 1,
+          "transcript": "Our science teacher gives us interesting projects, and we often work together to prepare for our exams.",
+          "prompt": "Our science teacher gives us interesting projects, and we often work together to prepare for our exams."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "type": "dubbing",
+      "title": "Shadowing Challenge",
+      "count": 6,
+      "media": {
+        "video": "https://youtu.be/u7rOdySqJxA"
+      },
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "start": 0,
+            "end": 12.8
+          },
+          "points": 1,
+          "transcript": "It is Monday morning. The five students are checking their timetable.",
+          "prompt": "It is Monday morning. The five students are checking their timetable."
+        },
+        {
+          "number": 2,
+          "media": {
+            "start": 12.8,
+            "end": 20.9
+          },
+          "points": 1,
+          "transcript": "What subjects do we study today? Maths, science and history. And geography!",
+          "prompt": "What subjects do we study today? Maths, science and history. And geography!"
+        },
+        {
+          "number": 3,
+          "media": {
+            "start": 20.9,
+            "end": 24.1
+          },
+          "points": 1,
+          "transcript": "Do we have art today? Yes, we do.",
+          "prompt": "Do we have art today? Yes, we do."
+        },
+        {
+          "number": 4,
+          "media": {
+            "start": 24.1,
+            "end": 31.8
+          },
+          "points": 1,
+          "transcript": "Lucas, what subjects do you study?",
+          "prompt": "Lucas, what subjects do you study?"
+        },
+        {
+          "number": 5,
+          "media": {
+            "start": 31.8,
+            "end": 38.7
+          },
+          "points": 1,
+          "transcript": "I study maths, science and PE. Do you like science? Yes, I do.",
+          "prompt": "I study maths, science and PE. Do you like science? Yes, I do."
+        },
+        {
+          "number": 6,
+          "media": {
+            "start": 38.7,
+            "end": 47.5
+          },
+          "points": 1,
+          "transcript": "Ryan, does he like history? No, he doesn’t. He likes PE! Everyone laughs.",
+          "prompt": "Ryan, does he like history? No, he doesn’t. He likes PE! Everyone laughs."
+        }
+      ]
+    }
+  ]
+}

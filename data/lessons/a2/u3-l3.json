@@ -1,0 +1,693 @@
+{
+  "map": "a2",
+  "unit": 3,
+  "lesson": 3,
+  "adminLessonId": 75,
+  "unitTitle": "Choosing an Activity",
+  "title": "Rèn luyện",
+  "xp": 20,
+  "steps": [
+    {
+      "index": 1,
+      "type": "card_match",
+      "title": "Memory Boost",
+      "count": 8,
+      "pairs": [
+        [
+          {
+            "text": "golf"
+          },
+          {
+            "text": "gôn"
+          }
+        ],
+        [
+          {
+            "text": "cricket"
+          },
+          {
+            "text": "bóng gậy"
+          }
+        ],
+        [
+          {
+            "text": "skiing"
+          },
+          {
+            "text": "trượt tuyết"
+          }
+        ],
+        [
+          {
+            "text": "diving"
+          },
+          {
+            "text": "lặn"
+          }
+        ],
+        [
+          {
+            "text": "windsurfing"
+          },
+          {
+            "text": "lướt sóng"
+          }
+        ],
+        [
+          {
+            "text": "skateboarding"
+          },
+          {
+            "text": "trượt ván"
+          }
+        ],
+        [
+          {
+            "text": "So sánh hơn"
+          },
+          {
+            "text": "S + be + adj-er + than + N./S + be + more + adjective + than + N."
+          }
+        ],
+        [
+          {
+            "text": "So sánh nhất"
+          },
+          {
+            "text": "S + be + the + adj-est + N./S + be + the most + adjective + N."
+          }
+        ]
+      ]
+    },
+    {
+      "index": 2,
+      "type": "listen_write",
+      "title": "Listen & Catch",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/4f53bc70-9bd6-441c-b4d1-7398b0601ff7-windsurfing.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "windsurfing"
+          ],
+          "prompt": "",
+          "hint": "",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/967051cc-0924-4aaf-b40d-510e579b1102-skateboarding.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "skateboarding"
+          ],
+          "prompt": "",
+          "hint": "",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/482d7c6d-512b-49f3-ab3b-6fba6ac01905-cookery-club.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "cookery club"
+          ],
+          "prompt": "",
+          "hint": "",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/8d40c1ab-e2c7-447b-a9e4-82cc44f3a783-stamp-collection.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "stamp collection"
+          ],
+          "prompt": "",
+          "hint": "",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/14d8f152-75ad-4fc5-9750-5a91103e4fb0-model-making.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "model-making"
+          ],
+          "prompt": "",
+          "hint": "",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/f7f7311a-99df-48da-b03c-3f6e8b6ba134-chessboard.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "Chessboard"
+          ],
+          "prompt": "",
+          "hint": "",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/b3b7453a-3788-452b-ad02-8b43e11f88af-playing-card.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "Playing card"
+          ],
+          "prompt": "",
+          "hint": "",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "type": "listen_fill_blank",
+      "title": "Listen & Complete",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/a919b0fa-b74a-436e-9163-503ff0fb4ef7-my-brother-enjoys-playing-cricket-with-his-friends-on-a-large-fieldmp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            4
+          ],
+          "words": [
+            "My",
+            "brother",
+            "enjoys",
+            "playing",
+            "cricket",
+            "with",
+            "his",
+            "friends",
+            "on",
+            "a",
+            "large",
+            "field."
+          ],
+          "answer": [
+            "cricket"
+          ],
+          "transcript": "My brother enjoys playing cricket with his friends on a large field.",
+          "distractors": []
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/efcae58c-317e-4425-b94a-4d4236f15351-emma-practises-ballet-because-she-loves-dancing-to-classical-musicmp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            2
+          ],
+          "words": [
+            "Emma",
+            "practises",
+            "ballet",
+            "because",
+            "she",
+            "loves",
+            "dancing",
+            "to",
+            "classical",
+            "music."
+          ],
+          "answer": [
+            "ballet"
+          ],
+          "transcript": "Emma practises ballet because she loves dancing to classical music.",
+          "distractors": []
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/6f4869ac-2426-46d4-9cb5-2f86699adc50-i-think-yoga-is-easier-than-karate-for-beginnersmp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            4
+          ],
+          "words": [
+            "I",
+            "think",
+            "yoga",
+            "is",
+            "easier",
+            "than",
+            "karate",
+            "for",
+            "beginners."
+          ],
+          "answer": [
+            "easier"
+          ],
+          "transcript": "I think yoga is easier than karate for beginners.",
+          "distractors": []
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/2aafedbb-bacc-4cb0-85e7-1c6e2fd8f553-lucy-finds-skateboarding-more-exciting-than-golfmp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            3
+          ],
+          "words": [
+            "Lucy",
+            "finds",
+            "skateboarding",
+            "more",
+            "exciting",
+            "than",
+            "golf."
+          ],
+          "answer": [
+            "more"
+          ],
+          "transcript": "Lucy finds skateboarding more exciting than golf.",
+          "distractors": []
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/96591939-ef29-40af-bc3f-fa085a0e75c6-in-my-opinion-diving-is-the-most-exciting-water-activitymp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            6
+          ],
+          "words": [
+            "In",
+            "my",
+            "opinion,",
+            "diving",
+            "is",
+            "the",
+            "most",
+            "exciting",
+            "water",
+            "activity."
+          ],
+          "answer": [
+            "most"
+          ],
+          "transcript": "In my opinion, diving is the most exciting water activity.",
+          "distractors": []
+        },
+        {
+          "number": 6,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/908d295b-286b-4921-8976-4416bebca496-my-sister-enjoys-judo-because-she-likes-throwing-her-opponents-and-learning-self-defencemp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            3
+          ],
+          "words": [
+            "My",
+            "sister",
+            "enjoys",
+            "judo",
+            "because",
+            "she",
+            "likes",
+            "throwing",
+            "her",
+            "opponents",
+            "and",
+            "learning",
+            "self-defence."
+          ],
+          "answer": [
+            "judo"
+          ],
+          "transcript": "My sister enjoys judo because she likes throwing her opponents and learning self-defence.",
+          "distractors": []
+        },
+        {
+          "number": 7,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/cf2457f6-bccb-41cf-8c7b-0a46f40ce88d-we-are-playing-a-quiz-to-see-how-much-we-know-about-different-sportsmp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            4
+          ],
+          "words": [
+            "We",
+            "are",
+            "playing",
+            "a",
+            "quiz",
+            "to",
+            "see",
+            "how",
+            "much",
+            "we",
+            "know",
+            "about",
+            "different",
+            "sports."
+          ],
+          "answer": [
+            "quiz"
+          ],
+          "transcript": "We are playing a quiz to see how much we know about different sports.",
+          "distractors": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "type": "listen_fill_blank",
+      "title": "Dictation Challenge",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/6f4869ac-2426-46d4-9cb5-2f86699adc50-i-think-yoga-is-easier-than-karate-for-beginnersmp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "words": [
+            "I",
+            "think",
+            "yoga",
+            "is",
+            "easier",
+            "than",
+            "karate",
+            "for",
+            "beginners."
+          ],
+          "answer": [
+            "is",
+            "easier",
+            "than",
+            "karate",
+            "for",
+            "beginners."
+          ],
+          "transcript": "I think yoga is easier than karate for beginners.",
+          "distractors": []
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/98a31c5a-f551-41d4-a7fc-bf5243658cba-my-brother-finds-skateboarding-more-exciting-than-golfmp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "words": [
+            "My",
+            "brother",
+            "finds",
+            "skateboarding",
+            "more",
+            "exciting",
+            "than",
+            "golf."
+          ],
+          "answer": [
+            "skateboarding",
+            "more",
+            "exciting",
+            "than",
+            "golf."
+          ],
+          "transcript": "My brother finds skateboarding more exciting than golf.",
+          "distractors": []
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/c550524f-8754-4751-ba2d-7e60e7c5808a-for-lucy-ballet-is-the-most-interesting-dance-activitymp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "words": [
+            "For",
+            "Lucy,",
+            "ballet",
+            "is",
+            "the",
+            "most",
+            "interesting",
+            "dance",
+            "activity."
+          ],
+          "answer": [
+            "is",
+            "the",
+            "most",
+            "interesting",
+            "dance",
+            "activity."
+          ],
+          "transcript": "For Lucy, ballet is the most interesting dance activity.",
+          "distractors": []
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/e4cbce4d-e894-4b48-b8fb-6f64dbed109d-we-enjoy-visiting-the-art-club-because-it-is-quieter-than-the-dance-classmp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "words": [
+            "We",
+            "enjoy",
+            "visiting",
+            "the",
+            "art",
+            "club",
+            "because",
+            "it",
+            "is",
+            "quieter",
+            "than",
+            "the",
+            "dance",
+            "class."
+          ],
+          "answer": [
+            "it",
+            "is",
+            "quieter",
+            "than",
+            "the",
+            "dance",
+            "class."
+          ],
+          "transcript": "We enjoy visiting the art club because it is quieter than the dance class.",
+          "distractors": []
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/4d226fdd-2ccf-4856-9e3a-24a07a98324c-in-my-opinion-windsurfing-is-more-difficult-than-swimmingmp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "words": [
+            "In",
+            "my",
+            "opinion,",
+            "windsurfing",
+            "is",
+            "more",
+            "difficult",
+            "than",
+            "swimming."
+          ],
+          "answer": [
+            "is",
+            "more",
+            "difficult",
+            "than",
+            "swimming."
+          ],
+          "transcript": "In my opinion, windsurfing is more difficult than swimming.",
+          "distractors": []
+        },
+        {
+          "number": 6,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/18a27451-5be4-4872-9b6d-836008e4c925-emma-thinks-the-reading-club-is-the-best-choice-for-hermp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "words": [
+            "Emma",
+            "thinks",
+            "the",
+            "reading",
+            "club",
+            "is",
+            "the",
+            "best",
+            "choice",
+            "for",
+            "her."
+          ],
+          "answer": [
+            "the",
+            "reading",
+            "club",
+            "is",
+            "the",
+            "best",
+            "choice",
+            "for",
+            "her."
+          ],
+          "transcript": "Emma thinks the reading club is the best choice for her.",
+          "distractors": []
+        },
+        {
+          "number": 7,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/6a531472-a9b7-4ed2-ae17-7bf610225afe-of-these-three-activities-model-making-is-the-most-enjoyable-for-tommp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "words": [
+            "Of",
+            "these",
+            "three",
+            "activities,",
+            "model-making",
+            "is",
+            "the",
+            "most",
+            "enjoyable",
+            "for",
+            "Tom."
+          ],
+          "answer": [
+            "model-making",
+            "is",
+            "the",
+            "most",
+            "enjoyable",
+            "for",
+            "Tom."
+          ],
+          "transcript": "Of these three activities, model-making is the most enjoyable for Tom.",
+          "distractors": []
+        }
+      ]
+    }
+  ]
+}

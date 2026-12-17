@@ -1,0 +1,743 @@
+{
+  "map": "a2",
+  "unit": 1,
+  "lesson": 2,
+  "adminLessonId": 62,
+  "unitTitle": "People and Feelings",
+  "title": "Giải mã",
+  "xp": 15,
+  "steps": [
+    {
+      "index": 1,
+      "type": "multiple_choice",
+      "title": "Memory Boost",
+      "count": 1,
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Why are the friends surprised at the end of the video?",
+          "points": 1,
+          "options": [
+            {
+              "text": "Mrs. Green's son arrives."
+            },
+            {
+              "text": "A box is moving by itself."
+            },
+            {
+              "text": "The moving truck disappears."
+            },
+            {
+              "text": "A strange car appears."
+            }
+          ],
+          "answer": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "type": "video",
+      "title": "Watch What's Next",
+      "count": 1,
+      "media": {
+        "video": "https://www.youtube.com/watch?v=hdTTKGzlDHs"
+      },
+      "transcript": [
+        {
+          "text": "THE SURPRISE IN THE BOX"
+        },
+        {
+          "text": "The video begins with the same box from the end of Part 1. The friends are standing around it."
+        },
+        {
+          "text": "Narrator: “Something is moving inside the box.”"
+        },
+        {
+          "text": "Aaron: “Mrs Green, what is it?”"
+        },
+        {
+          "text": "Mrs Green smiles nervously."
+        },
+        {
+          "text": "Mrs Green: “All right. You can open it now.”"
+        },
+        {
+          "text": "Marcus slowly opens the box."
+        },
+        {
+          "text": "A small dog jumps out."
+        },
+        {
+          "text": "All: “Oh!”"
+        },
+        {
+          "text": "Hazel: “It’s a dog!”"
+        },
+        {
+          "text": "The dog runs around the garden excitedly."
+        },
+        {
+          "text": "Mrs Green: “His name is Lucky.”"
+        },
+        {
+          "text": "Nora: “Lucky! What a lovely name!”"
+        },
+        {
+          "text": "Narrator: “Lucky is usually calm, but today he is very excited.”"
+        },
+        {
+          "text": "Dylan: “He’s running everywhere!”"
+        },
+        {
+          "text": "Marcus: “He doesn’t look weak at all!”"
+        },
+        {
+          "text": "Mrs Green: “No! He is small, but he is strong.”"
+        },
+        {
+          "text": "Lucky suddenly runs towards the open gate."
+        },
+        {
+          "text": "Aaron: “Lucky! Stop!”"
+        },
+        {
+          "text": "The friends run after him."
+        },
+        {
+          "text": "Narrator: “Lucky is running out of the garden.”"
+        },
+        {
+          "text": "Hazel: “He usually stays near Mrs Green, doesn’t he?”"
+        },
+        {
+          "text": "Mrs Green: “Yes, he does. But today everything is new.”"
+        },
+        {
+          "text": "Nora: “Don’t worry. We’re getting him!”"
+        },
+        {
+          "text": "Lucky stops near the road. Marcus slowly walks towards him."
+        },
+        {
+          "text": "Narrator: “Marcus is walking carefully towards Lucky.”"
+        },
+        {
+          "text": "Aaron: “Be careful!”"
+        },
+        {
+          "text": "Marcus picks Lucky up."
+        },
+        {
+          "text": "Mrs Green: “Thank you, Marcus!”"
+        },
+        {
+          "text": "Nora: “That was brave!”"
+        },
+        {
+          "text": "Marcus: “I was a little worried, but Lucky is safe now.”"
+        },
+        {
+          "text": "A man and a teenage boy arrive at the house."
+        },
+        {
+          "text": "Narrator: “Mrs Green’s husband and son are arriving home.”"
+        },
+        {
+          "text": "Mrs Green: “This is my husband, Mr Green, and this is my son, Leo.”"
+        },
+        {
+          "text": "Leo: “Hi!”"
+        },
+        {
+          "text": "Aaron: “Nice to meet you.”"
+        },
+        {
+          "text": "Dylan: “Mrs Green says you usually play basketball on Saturdays.”"
+        },
+        {
+          "text": "Leo: “That’s right. I love basketball.”"
+        },
+        {
+          "text": "Hazel: “You must be very strong!”"
+        },
+        {
+          "text": "Leo laughs."
+        },
+        {
+          "text": "Everyone stands together in the garden. Lucky is sitting next to Mrs Green."
+        },
+        {
+          "text": "Narrator: “The Green family is new to the street, but they already have new friends.”"
+        },
+        {
+          "text": "Mrs Green: “We are very lucky to have such kind neighbours.”"
+        },
+        {
+          "text": "Nora: “And we are lucky to have you too!”"
+        },
+        {
+          "text": "Aaron: “Welcome to the neighbourhood!”"
+        },
+        {
+          "text": "All: “Welcome!”"
+        },
+        {
+          "text": "Narrator: “A friendly neighbour can make every day more pleasant.”"
+        }
+      ],
+      "missing": [
+        {
+          "field": "transcript.time",
+          "status": "thiếu"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "type": "multiple_choice",
+      "title": "Quick Check",
+      "count": 3,
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "What is inside the moving box?",
+          "points": 1,
+          "options": [
+            {
+              "text": "A small cat"
+            },
+            {
+              "text": "A small dog"
+            },
+            {
+              "text": "A baby rabbit"
+            },
+            {
+              "text": "A big bird"
+            }
+          ],
+          "answer": [
+            1
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "What does Lucky usually do?",
+          "points": 1,
+          "options": [
+            {
+              "text": "He stays near Mrs. Green."
+            },
+            {
+              "text": "He runs around the street."
+            },
+            {
+              "text": "He plays with the neighbours."
+            },
+            {
+              "text": "He doesn't move."
+            }
+          ],
+          "answer": [
+            0
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "Who brings Lucky back safely?",
+          "points": 1,
+          "options": [
+            {
+              "text": "Aaron"
+            },
+            {
+              "text": "Dylan"
+            },
+            {
+              "text": "Marcus"
+            },
+            {
+              "text": "Mrs. Green"
+            }
+          ],
+          "answer": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "type": "grammar_board",
+      "title": "Grammar Box",
+      "count": 1,
+      "content": [],
+      "images": [
+        {
+          "src": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/11/02/ba026803-3b10-48c0-8056-012eec9aaa1e-e8688f5b-e3fd-497d-958e-61a5d2b91b20.png",
+          "alt": "e8688f5b-e3fd-497d-958e-61a5d2b91b20.png"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "type": "listen_arrange",
+      "title": "Grammar Discovery",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/43fb0fb4-5370-4a96-b117-09d8c01a212b-my-neighbour-always-says-hello-when-she-sees-usmp3"
+          },
+          "points": 1,
+          "answer": [
+            "My",
+            "neighbour",
+            "always",
+            "says",
+            "hello",
+            "when",
+            "she",
+            "sees",
+            "us."
+          ],
+          "transcript": "My neighbour always says hello when she sees us."
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/d74b4dce-2fc4-407a-afac-75acf5edca48-the-brave-firefighter-is-running-into-the-buildingmp3"
+          },
+          "points": 1,
+          "answer": [
+            "The",
+            "brave",
+            "firefighter",
+            "is",
+            "running",
+            "into",
+            "the",
+            "building."
+          ],
+          "transcript": "The brave firefighter is running into the building."
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/ced85711-306c-45d5-ad1f-e6db9346e2b5-anna-is-usually-polite-to-everyonemp3"
+          },
+          "points": 1,
+          "answer": [
+            "Anna",
+            "is",
+            "usually",
+            "polite",
+            "to",
+            "everyone."
+          ],
+          "transcript": "Anna is usually polite to everyone."
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/245ed4d2-1827-475a-9919-0501e758236a-my-teenage-brother-plays-football-every-saturdaymp3"
+          },
+          "points": 1,
+          "answer": [
+            "My",
+            "teenage",
+            "brother",
+            "plays",
+            "football",
+            "every",
+            "Saturday."
+          ],
+          "transcript": "My teenage brother plays football every Saturday."
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/729d95de-78e6-443d-a987-8e03eab1ace2-my-worried-sister-is-studying-for-her-exam-right-nowmp3"
+          },
+          "points": 1,
+          "answer": [
+            "My",
+            "worried",
+            "sister",
+            "is",
+            "studying",
+            "for",
+            "her",
+            "exam",
+            "right",
+            "now."
+          ],
+          "transcript": "My worried sister is studying for her exam right now."
+        },
+        {
+          "number": 6,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/7c14a9b9-c2d8-496e-85d9-0b15e41b0398-jack-often-helps-his-poor-neighbours-with-their-shoppingmp3"
+          },
+          "points": 1,
+          "answer": [
+            "Jack",
+            "often",
+            "helps",
+            "his",
+            "poor",
+            "neighbours",
+            "with",
+            "their",
+            "shopping."
+          ],
+          "transcript": "Jack often helps his poor neighbours with their shopping."
+        },
+        {
+          "number": 7,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/c6a9f585-6190-4b16-a1b5-6dc1ef7df9c3-why-is-your-little-sister-crying.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "Why",
+            "is",
+            "your",
+            "little",
+            "sister",
+            "crying?"
+          ],
+          "transcript": "Why is your little sister crying?"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "type": "multiple_choice",
+      "title": "Grammar Practice",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "What is your new neighbour like?\nClues: She / kind / friendly / always help others",
+          "points": 1,
+          "options": [
+            {
+              "text": "She is kind and friendly, and she never helps other people."
+            },
+            {
+              "text": "She are kind and friendly, and she always helps other people."
+            },
+            {
+              "text": "She is kind and friendly, and she always helps other people."
+            },
+            {
+              "text": "She is kind and friendly, and she always help other people."
+            }
+          ],
+          "answer": [
+            2
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "Why is Lucy crying?\nClues: feel upset / lose her favourite dog",
+          "points": 1,
+          "options": [
+            {
+              "text": "She is crying because she is upset about her lost dog."
+            },
+            {
+              "text": "She is crying because she are upset about her lost dog."
+            },
+            {
+              "text": "She is crying because she is upset about lost dog."
+            },
+            {
+              "text": "She is crying because she feeling upset about her lost dog."
+            }
+          ],
+          "answer": [
+            0
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "Does your teenage brother usually help your parents?\nClues: Yes / often help / do the housework",
+          "points": 1,
+          "options": [
+            {
+              "text": "Yes, he is. He often helps our parents do the housework."
+            },
+            {
+              "text": "Yes, he isn't. He often helps our parents do the housework."
+            },
+            {
+              "text": "Yes, he does. He often help our parents do the housework."
+            },
+            {
+              "text": "Yes, he does. He often helps our parents do the housework."
+            }
+          ],
+          "answer": [
+            3
+          ]
+        },
+        {
+          "number": 4,
+          "prompt": "What is your grandfather doing at the moment?\nClues: read a book / sit in the garden / now",
+          "points": 1,
+          "options": [
+            {
+              "text": "He sits in the garden and reads a book now."
+            },
+            {
+              "text": "He is sitting in the garden and reading a book now."
+            },
+            {
+              "text": "He is sitting in the garden and reads a book now."
+            },
+            {
+              "text": "He sits in the garden and reading a book now."
+            }
+          ],
+          "answer": [
+            1
+          ]
+        },
+        {
+          "number": 5,
+          "prompt": "Is your sister usually this quiet?\nClues: No / usually excited and talkative / feel worried today",
+          "points": 1,
+          "options": [
+            {
+              "text": "No, she doesn't. She is usually excited and talkative, but she is feeling worried today."
+            },
+            {
+              "text": "No, she doesn't. She is usually excited and talkative, and she is feeling worried today."
+            },
+            {
+              "text": "No, she isn't. She is usually excited and talkative, but she is feeling worried today."
+            },
+            {
+              "text": "No, she isn't. She usually excited and talkative, so she is feeling worried today."
+            }
+          ],
+          "answer": [
+            2
+          ]
+        },
+        {
+          "number": 6,
+          "prompt": "Why are the children laughing so loudly?\nClues: watch a funny video / enjoy it / now",
+          "points": 1,
+          "options": [
+            {
+              "text": "They are laughing because they are watching a funny video and enjoying it."
+            },
+            {
+              "text": "They are laughing but they are watching a funny video and enjoying it."
+            },
+            {
+              "text": "They is laughing because they is watching a funny video and enjoying it."
+            },
+            {
+              "text": "They laugh because they watch a funny video and enjoying it."
+            }
+          ],
+          "answer": [
+            0
+          ]
+        },
+        {
+          "number": 7,
+          "prompt": "Does your uncle live alone?\nClues: No / married / live with his wife and two children",
+          "points": 1,
+          "options": [
+            {
+              "text": "No, he isn't. He is married and living with his wife and two children."
+            },
+            {
+              "text": "No, he doesn't. He is married and live with his wife and two children."
+            },
+            {
+              "text": "No, he doesn't. He married and lives with his wife and two children."
+            },
+            {
+              "text": "No, he doesn't. He is married and lives with his wife and two children."
+            }
+          ],
+          "answer": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "type": "multiple_choice",
+      "title": "Grammar Challenge",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "My name is Oliver, and I live in a pleasant neighbourhood. Most people here are very kind and friendly. My neighbour, Mrs Green, (1) ______ alone in a small house next to ours. She is quite old, but she is still very strong.\nEvery morning, she (2) ______ for a walk around the park. She often stops to talk to her neighbours because she enjoys meeting people.\nToday is different. Mrs Green (3) ______ outside because it is raining heavily. Instead, she (4) ______ a book in her living room.\nMy teenage sister, Emma, usually (5) ______ Mrs Green with her shopping. However, at the moment, Emma (6) ______ for her school exams. She looks rather worried.\nMy parents and I (7) ______ some food to Mrs Green's house right now. We believe it's important to be kind and helpful to our neighbours.\n(1)",
+          "points": 1,
+          "options": [
+            {
+              "text": "is living"
+            },
+            {
+              "text": "live"
+            },
+            {
+              "text": "lives"
+            },
+            {
+              "text": "lived"
+            }
+          ],
+          "answer": [
+            2
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "My name is Oliver, and I live in a pleasant neighbourhood. Most people here are very kind and friendly. My neighbour, Mrs Green, lives alone in a small house next to ours. She is quite old, but she is still very strong.\nEvery morning, she (2) ______ for a walk around the park. She often stops to talk to her neighbours because she enjoys meeting people.\nToday is different. Mrs Green (3) ______ outside because it is raining heavily. Instead, she (4) ______ a book in her living room.\nMy teenage sister, Emma, usually (5) ______ Mrs Green with her shopping. However, at the moment, Emma (6) ______ for her school exams. She looks rather worried.\nMy parents and I (7) ______ some food to Mrs Green's house right now. We believe it's important to be kind and helpful to our neighbours.\n(2)",
+          "points": 1,
+          "options": [
+            {
+              "text": "goes"
+            },
+            {
+              "text": "is going"
+            },
+            {
+              "text": "go"
+            },
+            {
+              "text": "to go"
+            }
+          ],
+          "answer": [
+            0
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "My name is Oliver, and I live in a pleasant neighbourhood. Most people here are very kind and friendly. My neighbour, Mrs Green, lives alone in a small house next to ours. She is quite old, but she is still very strong.\nEvery morning, she goes for a walk around the park. She often stops to talk to her neighbours because she enjoys meeting people.\nToday is different. Mrs Green (3) ______ outside because it is raining heavily. Instead, she (4) ______ a book in her living room.\nMy teenage sister, Emma, usually (5) ______ Mrs Green with her shopping. However, at the moment, Emma (6) ______ for her school exams. She looks rather worried.\nMy parents and I (7) ______ some food to Mrs Green's house right now. We believe it's important to be kind and helpful to our neighbours.\n(3)",
+          "points": 1,
+          "options": [
+            {
+              "text": "doesn't walk"
+            },
+            {
+              "text": "isn't walking"
+            },
+            {
+              "text": "don't walk"
+            },
+            {
+              "text": "walks"
+            }
+          ],
+          "answer": [
+            1
+          ]
+        },
+        {
+          "number": 4,
+          "prompt": "My name is Oliver, and I live in a pleasant neighbourhood. Most people here are very kind and friendly. My neighbour, Mrs Green, lives alone in a small house next to ours. She is quite old, but she is still very strong.\nEvery morning, she goes for a walk around the park. She often stops to talk to her neighbours because she enjoys meeting people.\nToday is different. Mrs Green isn't walking outside because it is raining heavily. Instead, she (4) ______ a book in her living room.\nMy teenage sister, Emma, usually (5) ______ Mrs Green with her shopping. However, at the moment, Emma (6) ______ for her school exams. She looks rather worried.\nMy parents and I (7) ______ some food to Mrs Green's house right now. We believe it's important to be kind and helpful to our neighbours.\n(4)",
+          "points": 1,
+          "options": [
+            {
+              "text": "reads"
+            },
+            {
+              "text": "read"
+            },
+            {
+              "text": "is reading"
+            },
+            {
+              "text": "to read"
+            }
+          ],
+          "answer": [
+            2
+          ]
+        },
+        {
+          "number": 5,
+          "prompt": "My name is Oliver, and I live in a pleasant neighbourhood. Most people here are very kind and friendly. My neighbour, Mrs Green, lives alone in a small house next to ours. She is quite old, but she is still very strong.\nEvery morning, she goes for a walk around the park. She often stops to talk to her neighbours because she enjoys meeting people.\nToday is different. Mrs Green isn't walking outside because it is raining heavily. Instead, she is reading a book in her living room.\nMy teenage sister, Emma, usually (5) ______ Mrs Green with her shopping. However, at the moment, Emma (6) ______ for her school exams. She looks rather worried.\nMy parents and I (7) ______ some food to Mrs Green's house right now. We believe it's important to be kind and helpful to our neighbours.\n(5)",
+          "points": 1,
+          "options": [
+            {
+              "text": "helps"
+            },
+            {
+              "text": "is helping"
+            },
+            {
+              "text": "help"
+            },
+            {
+              "text": "to help"
+            }
+          ],
+          "answer": [
+            0
+          ]
+        },
+        {
+          "number": 6,
+          "prompt": "My name is Oliver, and I live in a pleasant neighbourhood. Most people here are very kind and friendly. My neighbour, Mrs Green, lives alone in a small house next to ours. She is quite old, but she is still very strong.\nEvery morning, she goes for a walk around the park. She often stops to talk to her neighbours because she enjoys meeting people.\nToday is different. Mrs Green isn't walking outside because it is raining heavily. Instead, she is reading a book in her living room.\nMy teenage sister, Emma, usually helps Mrs Green with her shopping. However, at the moment, Emma (6) ______ for her school exams. She looks rather worried.\nMy parents and I (7) ______ some food to Mrs Green's house right now. We believe it's important to be kind and helpful to our neighbours.\n(6)",
+          "points": 1,
+          "options": [
+            {
+              "text": "studies"
+            },
+            {
+              "text": "is studying"
+            },
+            {
+              "text": "study"
+            },
+            {
+              "text": "to study"
+            }
+          ],
+          "answer": [
+            1
+          ]
+        },
+        {
+          "number": 7,
+          "prompt": "My name is Oliver, and I live in a pleasant neighbourhood. Most people here are very kind and friendly. My neighbour, Mrs Green, lives alone in a small house next to ours. She is quite old, but she is still very strong.\nEvery morning, she goes for a walk around the park. She often stops to talk to her neighbours because she enjoys meeting people.\nToday is different. Mrs Green isn't walking outside because it is raining heavily. Instead, she is reading a book in her living room.\nMy teenage sister, Emma, usually helps Mrs Green with her shopping. However, at the moment, Emma is studying for her school exams. She looks rather worried.\nMy parents and I (7) ______ some food to Mrs Green's house right now. We believe it's important to be kind and helpful to our neighbours.\n(7)",
+          "points": 1,
+          "options": [
+            {
+              "text": "take"
+            },
+            {
+              "text": "takes"
+            },
+            {
+              "text": "are taking"
+            },
+            {
+              "text": "to take"
+            }
+          ],
+          "answer": [
+            2
+          ]
+        }
+      ]
+    }
+  ]
+}

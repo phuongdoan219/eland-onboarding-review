@@ -1,0 +1,960 @@
+{
+  "map": "pre-a1",
+  "unit": 1,
+  "lesson": 1,
+  "adminLessonId": 1,
+  "unitTitle": "Hello, friends!",
+  "title": "Khám phá",
+  "xp": 15,
+  "steps": [
+    {
+      "index": 1,
+      "type": "video",
+      "title": "Watch the Story",
+      "count": 1,
+      "media": {
+        "video": "https://youtu.be/i1SoJSZQ2ak"
+      },
+      "transcript": [
+        {
+          "line": 2,
+          "kind": "action",
+          "text": "Scene 1 — A new day"
+        },
+        {
+          "line": 3,
+          "kind": "action",
+          "text": "Ethan enters the classroom. Lily turns towards him. They smile and wave."
+        },
+        {
+          "line": 4,
+          "kind": "line",
+          "text": "It’s a new day. Here comes Ethan!"
+        },
+        {
+          "line": 5,
+          "kind": "line",
+          "text": "Hello!"
+        },
+        {
+          "line": 6,
+          "kind": "line",
+          "text": "Hello!"
+        },
+        {
+          "line": 7,
+          "kind": "line",
+          "text": "Ethan is a boy. Lily is a girl."
+        },
+        {
+          "line": 9,
+          "kind": "action",
+          "text": "Scene 2 — Two new friends"
+        },
+        {
+          "line": 10,
+          "kind": "action",
+          "text": "Ethan points to himself."
+        },
+        {
+          "line": 11,
+          "kind": "line",
+          "text": "I’m Ethan. And you?"
+        },
+        {
+          "line": 12,
+          "kind": "action",
+          "text": "Lily points to herself."
+        },
+        {
+          "line": 13,
+          "kind": "line",
+          "text": "I’m Lily."
+        },
+        {
+          "line": 14,
+          "kind": "line",
+          "text": "Lily?"
+        },
+        {
+          "line": 15,
+          "kind": "line",
+          "text": "Yes!"
+        },
+        {
+          "line": 16,
+          "kind": "line",
+          "text": "Ethan and Lily are new friends."
+        },
+        {
+          "line": 18,
+          "kind": "action",
+          "text": "Scene 3 — The name cards"
+        },
+        {
+          "line": 19,
+          "kind": "action",
+          "text": "Two name cards are on a table. Ethan picks up Lily’s card."
+        },
+        {
+          "line": 20,
+          "kind": "line",
+          "text": "Your name: Lily."
+        },
+        {
+          "line": 21,
+          "kind": "line",
+          "text": "Yes!"
+        },
+        {
+          "line": 22,
+          "kind": "action",
+          "text": "Lily gives Ethan his card."
+        },
+        {
+          "line": 23,
+          "kind": "line",
+          "text": "Your name card, Ethan."
+        },
+        {
+          "line": 24,
+          "kind": "line",
+          "text": "Thank you!"
+        },
+        {
+          "line": 25,
+          "kind": "line",
+          "text": "OK!"
+        },
+        {
+          "line": 27,
+          "kind": "action",
+          "text": "Scene 4 — A little accident"
+        },
+        {
+          "line": 28,
+          "kind": "action",
+          "text": "Lily’s name card falls to the floor. She looks sad."
+        },
+        {
+          "line": 29,
+          "kind": "line",
+          "text": "Oh no! My name card!"
+        },
+        {
+          "line": 30,
+          "kind": "action",
+          "text": "Ethan tries to pick it up but accidentally steps on it."
+        },
+        {
+          "line": 31,
+          "kind": "line",
+          "text": "No, Ethan!"
+        },
+        {
+          "line": 32,
+          "kind": "line",
+          "text": "Lily is angry."
+        },
+        {
+          "line": 33,
+          "kind": "action",
+          "text": "Ethan quickly picks up the card."
+        },
+        {
+          "line": 34,
+          "kind": "line",
+          "text": "Sorry, Lily!"
+        },
+        {
+          "line": 35,
+          "kind": "action",
+          "text": "Lily looks at Ethan and smiles."
+        },
+        {
+          "line": 36,
+          "kind": "line",
+          "text": "OK. Thank you!"
+        },
+        {
+          "line": 37,
+          "kind": "line",
+          "text": "Now Lily is happy again."
+        },
+        {
+          "line": 39,
+          "kind": "action",
+          "text": "Scene 5 — More friends"
+        },
+        {
+          "line": 40,
+          "kind": "action",
+          "text": "Leo and Ava go to the classroom and wave."
+        },
+        {
+          "line": 41,
+          "kind": "line",
+          "text": "Hello!"
+        },
+        {
+          "line": 42,
+          "kind": "line",
+          "text": "Hello!"
+        },
+        {
+          "line": 43,
+          "kind": "line",
+          "text": "Hello!"
+        },
+        {
+          "line": 44,
+          "kind": "line",
+          "text": "More children are coming to class."
+        },
+        {
+          "line": 46,
+          "kind": "action",
+          "text": "Scene 6 — The mystery backpack"
+        },
+        {
+          "line": 47,
+          "kind": "action",
+          "text": "Ethan notices a colourful backpack under a chair."
+        },
+        {
+          "line": 48,
+          "kind": "line",
+          "text": "Lily, look!"
+        },
+        {
+          "line": 49,
+          "kind": "line",
+          "text": "A bag?"
+        },
+        {
+          "line": 50,
+          "kind": "action",
+          "text": "Ethan picks it up. A name card is attached to the backpack, but the card is face down."
+        },
+        {
+          "line": 51,
+          "kind": "line",
+          "text": "There is a name card on the bag."
+        },
+        {
+          "line": 52,
+          "kind": "line",
+          "text": "Whose bag is it?"
+        },
+        {
+          "line": 53,
+          "kind": "action",
+          "text": "Ethan reaches for the name card."
+        },
+        {
+          "line": 54,
+          "kind": "action",
+          "text": "Suddenly, they hear footsteps outside the classroom."
+        },
+        {
+          "line": 55,
+          "kind": "sound",
+          "text": "Tap… tap… tap…"
+        },
+        {
+          "line": 56,
+          "kind": "action",
+          "text": "Ethan and Lily look at the door."
+        },
+        {
+          "line": 57,
+          "kind": "line",
+          "text": "Hello?"
+        },
+        {
+          "line": 58,
+          "kind": "action",
+          "text": "Ethan is about to turn over the name card."
+        },
+        {
+          "line": 59,
+          "kind": "action",
+          "text": "CUT TO BLACK."
+        },
+        {
+          "line": 60,
+          "kind": "action",
+          "text": "TEXT ON SCREEN:"
+        },
+        {
+          "line": 61,
+          "kind": "action",
+          "text": "THE MYSTERY BACKPACK"
+        },
+        {
+          "line": 62,
+          "kind": "action",
+          "text": "TO BE CONTINUED…"
+        }
+      ],
+      "missing": [
+        {
+          "field": "transcript.time",
+          "status": "thiếu"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "type": "multiple_choice",
+      "title": "Quick Check",
+      "instructions": "Con hãy đọc câu hỏi và chọn đáp án đúng nhé.",
+      "count": 3,
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "What do Ethan and Lily say when they first meet?",
+          "media": {
+            "review": "https://youtu.be/i1SoJSZQ2ak",
+            "start": 4,
+            "end": 10
+          },
+          "points": 1.25,
+          "options": [
+            {
+              "text": "Hello!"
+            },
+            {
+              "text": "Goodbye!"
+            },
+            {
+              "text": "Sorry!"
+            },
+            {
+              "text": "Thank you!"
+            }
+          ],
+          "answer": [
+            0
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "Lily gives Ethan his name card. What does Ethan say to thank her?",
+          "media": {
+            "review": "https://youtu.be/i1SoJSZQ2ak",
+            "start": 24,
+            "end": 32
+          },
+          "points": 1.25,
+          "options": [
+            {
+              "text": "Sorry!"
+            },
+            {
+              "text": "Please."
+            },
+            {
+              "text": "Thank you!"
+            },
+            {
+              "text": "Hello!"
+            }
+          ],
+          "answer": [
+            2
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "Ethan steps on Lily’s name card by accident. What does he say to apologise?",
+          "media": {
+            "review": "https://youtu.be/i1SoJSZQ2ak",
+            "start": 34,
+            "end": 44
+          },
+          "points": 1.25,
+          "options": [
+            {
+              "text": "Goodbye!"
+            },
+            {
+              "text": "Yes!"
+            },
+            {
+              "text": "OK!"
+            },
+            {
+              "text": "Sorry, Lily!"
+            }
+          ],
+          "answer": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "type": "vocabulary_board",
+      "title": "Word Bank",
+      "count": 10,
+      "cards": [
+        {
+          "word": "hello (interj./n)",
+          "phonetic": "/heˈləʊ/",
+          "meaning": "xin chào",
+          "example": "Hello. I am John.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/15/ecbab246-8a03-419c-aec5-121a9e778b44-300_300__1_.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/15/0a7573c6-a248-4274-9c97-6b1616f68546-Kayla-11362822.mp3"
+        },
+        {
+          "word": "goodbye  (interj./n)",
+          "phonetic": "/ɡʊdˈbaɪ/",
+          "meaning": "tạm biệt",
+          "example": "Goodbye, see you soon!",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/15/a489af4c-02fd-4011-9556-248090596f07-300_300__2_.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/15/c42c2a63-3268-43bb-81d1-051a501812c4-Kayla-11362833.mp3"
+        },
+        {
+          "word": "yes (adv. / interj.)",
+          "phonetic": "/jes/",
+          "meaning": "có",
+          "example": "Yes, I do.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/15/64f3c4ff-ca90-4361-a409-fda47ac06a96-300_300__3_.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/15/5ff80a0c-00f1-4534-a068-2c17c61b7102-Kayla-11362840.mp3"
+        },
+        {
+          "word": "no (adv. / interj.)",
+          "phonetic": "/nəʊ/",
+          "meaning": "không",
+          "example": "No, I don't.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/15/530a272b-ef0a-4edb-98fa-aad9961abb2d-300_300__4_.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/15/e7ca6d31-b47b-4bae-b5fb-4b11c962cb8b-Kayla-11362843.mp3"
+        },
+        {
+          "word": "happy (adj)",
+          "phonetic": "/ˈhæp.i/",
+          "meaning": "vui vẻ, hạnh phúc",
+          "example": "I'm happy.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/15/33152072-914b-4b85-a60f-1a6969938c59-300_300__5_.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/15/e807c2ce-fb9c-4a42-b4a1-403758ea729e-Kayla-11362851.mp3"
+        },
+        {
+          "word": "sad (adj)",
+          "phonetic": "/sæd/",
+          "meaning": "buồn",
+          "example": "I'm sad.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/15/fc9bde72-036b-4a66-a5ba-8ef3d0acadea-300_300__6_.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/15/f5b8bc29-7fe0-4c3e-b626-26513d1eadc1-Kayla-11362859.mp3"
+        },
+        {
+          "word": "smile (v)",
+          "phonetic": "/smaɪl/",
+          "meaning": "cười",
+          "example": "I smile.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/15/03d2940e-f251-4927-b072-e0715e1be338-300_300__7_.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/15/22741b23-6352-41a1-b289-1865bea4fbc7-Kayla-11362869.mp3"
+        },
+        {
+          "word": "boy (n)",
+          "phonetic": "/bɔɪ/",
+          "meaning": "con trai",
+          "example": "John is a little boy.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/15/33a6e04f-c0b3-4ac0-922e-8340faa7cf43-300_300__8_.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/15/369a78a3-61d9-4deb-8132-258e48dfa317-Kayla-11362876.mp3"
+        },
+        {
+          "word": "girl (n)",
+          "phonetic": "/ɡɜːl/",
+          "meaning": "cô gái",
+          "example": "Jane is a little girl.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/15/b956e83c-30e1-411a-b56d-0d4f0066eb0d-300_300__9_.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/15/0eeb7a71-84b8-4328-8204-7e6adee26c6b-Kayla-11362881.mp3"
+        },
+        {
+          "word": "thank you",
+          "phonetic": "/ˈθæŋk ˌjuː/",
+          "meaning": "cảm ơn",
+          "example": "Great, thank you!",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/23/57e2b9a8-e8e5-4cdc-b7ca-7e969e1f7b69-thank_you__1_.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/15/4cdadd2f-b410-4fde-b112-d64643b5d46c-Kayla-11362893.mp3"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "type": "listen_choose",
+      "title": "Word Discovery",
+      "instructions": "Con hãy nghe kĩ và chọn hình ảnh đúng nhé.",
+      "count": 5,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/12/04/a98cb63a-5125-456f-8b2c-1eea485858c2-kayla-11750932.mp3",
+            "review": "https://youtu.be/i1SoJSZQ2ak",
+            "start": 34,
+            "end": 44
+          },
+          "points": 1.25,
+          "hint": "Look at Lily’s smile!",
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/12/04/89e85b3f-016e-48b3-aeb3-dce4c7f7b4fd-6d7ae14a-0891-40bc-82b0-6ab6ad0faceb.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/12/04/3f87aa1d-14ad-408c-b446-8c6daee12873-9042eee7-1576-4d12-95ae-5d2ac588fee6.png"
+            }
+          ],
+          "answer": [
+            0
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/12/04/a943b634-de70-438c-a093-aacc0897a7f7-what-does-lily-say-when-he-meets-ethan.mp3",
+            "review": "https://youtu.be/i1SoJSZQ2ak",
+            "start": 4,
+            "end": 9
+          },
+          "points": 1.25,
+          "hint": "Lily smiles and waves to Ethan.",
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/12/04/592278c4-bd44-4427-8738-2ad622e4488f-ccb352fa-15cf-414d-b817-5961d70d2d89.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/12/04/fc315374-d953-4527-87a3-e020518183e1-604fe14a-b28d-4a31-a2e8-dd113ec8dcb6.png"
+            }
+          ],
+          "answer": [
+            1
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/12/04/fd709971-8234-40a6-a393-24d09821eed2-kayla-11751885.mp3"
+          },
+          "points": 1.25,
+          "hint": "You are not happy.",
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/23be4e33-ac8f-48f3-8599-1d6e16ea866d-sad-girl.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/15/33152072-914b-4b85-a60f-1a6969938c59-300_300__5_.png"
+            }
+          ],
+          "answer": [
+            0
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/12/04/8d119a82-4537-4789-b943-627547d94c97-kayla-11751894.mp3"
+          },
+          "points": 1.25,
+          "hint": "He is a boy.",
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/15/33a6e04f-c0b3-4ac0-922e-8340faa7cf43-300_300__8_.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/15/b956e83c-30e1-411a-b56d-0d4f0066eb0d-300_300__9_.png"
+            }
+          ],
+          "answer": [
+            0
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/12/04/ca31ce7e-2fe7-48f1-934c-01be1c996814-she-is-a-girl.mp3"
+          },
+          "points": 1.25,
+          "hint": "She is a girl.",
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/28/70e7320f-6a76-4165-8811-3b75fe750910-girl.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/28/b464aeab-6ed3-450f-a92d-f4de5530f407-boy.png"
+            }
+          ],
+          "answer": [
+            0
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "type": "vocabulary_board",
+      "title": "Word Bank",
+      "count": 10,
+      "cards": [
+        {
+          "word": "please (interj.)",
+          "phonetic": "/pliːz/",
+          "meaning": "xin/ hãy",
+          "example": "Please open the window.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/23/80be2614-a3d0-4a90-88ef-c834d69d8ebe-please.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/23/943d2876-a0d6-493b-8871-08e14d9fa4c9-please.mp3"
+        },
+        {
+          "word": "sorry (adj./ interj.)",
+          "phonetic": "/ˈsori/",
+          "meaning": "xin lỗi",
+          "example": "Sorry, teacher!",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/12/04/0749f8a4-eb1b-4aa5-bf1a-672a34641c40-sorry-1.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/12/04/41a83318-c4c0-44e0-a2bf-eb76ef6a8f59-sorry-2.mp3"
+        },
+        {
+          "word": "OK (adj. / adv. / interj.)",
+          "phonetic": "/ouˈkei/",
+          "meaning": "được; tốt",
+          "example": "That’s OK.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/23/48c1af8a-016e-40d1-9a8d-87ee80adbeb0-OK.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/23/98402cb3-4bf3-487e-9cd9-10860aac38b5-OK.mp3"
+        },
+        {
+          "word": "name (n)",
+          "phonetic": "/neim/",
+          "meaning": "tên",
+          "example": "My name is Zoe.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/23/4aadfed6-52db-4ec0-a400-32ae3210127e-name.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/23/75b7185d-dbe8-4777-b9d9-a62b17f6475b-name.mp3"
+        },
+        {
+          "word": "friend (n)",
+          "phonetic": "/frend/",
+          "meaning": "người bạn",
+          "example": "He is my friend.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/23/eac81c42-4446-465f-bf0f-d3754f5f7b3c-friend.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/23/59dadb0f-c934-4f4a-9ff5-0720c6cfdecd-friend.mp3"
+        },
+        {
+          "word": "I (pron.)",
+          "phonetic": "/ai/",
+          "meaning": "tôi",
+          "example": "I am a boy.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/23/78b5639a-89dd-4f65-8a1f-e3a9a47eed62-I.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/23/92fff899-53c0-4c2a-ae79-3c7faf83e159-I.mp3"
+        },
+        {
+          "word": "you (pron.)",
+          "phonetic": "/juː/",
+          "meaning": "bạn",
+          "example": "You are a girl.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/23/b8190154-7f77-4b02-817e-40a32ab8e5af-you.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/23/c8a52af0-e6a1-44f3-b25f-725f4f85e3a6-you.mp3"
+        },
+        {
+          "word": "my (adj)",
+          "phonetic": "/mai/",
+          "meaning": "của tôi",
+          "example": "This is my book.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/23/bfa37ec4-c416-4e7f-a24c-a3e9d62a1a7c-my.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/23/adaa449b-84e7-4671-86ac-fe94e285f03f-my.mp3"
+        },
+        {
+          "word": "your (adj)",
+          "phonetic": "/juər/",
+          "meaning": "của bạn",
+          "example": "This is your book.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/23/b921e9b4-a172-4c08-af55-02f11b806966-your.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/23/cf17a43e-e371-4424-a5a3-e4b54df05c14-your.mp3"
+        },
+        {
+          "word": "angry (adj)",
+          "phonetic": "/ˈæŋɡri/",
+          "meaning": "tức giận",
+          "example": "She is angry with him.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/23/e7663a26-b41b-459c-9cb5-f9b809113f48-angry.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/23/239da74a-970c-4f39-8ef1-68c14f4f6691-angry.mp3"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "type": "listen_choose",
+      "title": "Word Practice",
+      "instructions": "Con hãy nghe các câu sau đó chọn đáp án đúng nhé.",
+      "count": 5,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/12/04/7fa4bdb2-3af8-421d-83cf-e35e351bd0d9-who-is-a-girl.mp3",
+            "review": "https://youtu.be/i1SoJSZQ2ak",
+            "start": 4,
+            "end": 13
+          },
+          "points": 1.25,
+          "hint": "Look for the friend in a purple dress.",
+          "options": [
+            {
+              "text": "Ethan"
+            },
+            {
+              "text": "Leo"
+            },
+            {
+              "text": "Lily"
+            },
+            {
+              "text": "Ethan and Leo"
+            }
+          ],
+          "answer": [
+            2
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/12/04/39a18597-6c8f-4b58-9df4-22cc8410bca0-what-does-ethan-say-when-lily-gives-him-his-name-card.mp3",
+            "review": "https://youtu.be/i1SoJSZQ2ak",
+            "start": 23,
+            "end": 32
+          },
+          "points": 1.25,
+          "hint": "Lily gives Ethan something. Ethan is polite.",
+          "options": [
+            {
+              "text": "Hello!"
+            },
+            {
+              "text": "Thank you!"
+            },
+            {
+              "text": "Goodbye!"
+            },
+            {
+              "text": "Sorry!"
+            }
+          ],
+          "answer": [
+            1
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/2b0322ad-d430-48b9-8ce7-9036c4502d73-she-is-angrymp3"
+          },
+          "points": 1.25,
+          "hint": "She is angry.",
+          "options": [
+            {
+              "text": "She is sad."
+            },
+            {
+              "text": "She is angry."
+            },
+            {
+              "text": "She is happy."
+            },
+            {
+              "text": "She is a girl."
+            }
+          ],
+          "answer": [
+            1
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/12/04/08fe575a-2efd-4462-b2b4-6eb724b88aa0-kayla-11751939.mp3"
+          },
+          "points": 1.25,
+          "hint": "This is my friend.",
+          "options": [
+            {
+              "text": "goodbye"
+            },
+            {
+              "text": "ok"
+            },
+            {
+              "text": "hello"
+            },
+            {
+              "text": "friend"
+            }
+          ],
+          "answer": [
+            3
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/12/04/d7a62495-d10a-4de4-9ffb-4d09ad66c4b7-kayla-11751943.mp3"
+          },
+          "points": 1.25,
+          "hint": "It's OK!",
+          "options": [
+            {
+              "text": "OK"
+            },
+            {
+              "text": "cat"
+            },
+            {
+              "text": "sorry"
+            },
+            {
+              "text": "happy"
+            }
+          ],
+          "answer": [
+            0
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "type": "listen_choose_multi",
+      "title": "Word Challenge",
+      "instructions": "Con hãy nghe kĩ và chọn những từ con nghe được nhé.",
+      "count": 1,
+      "layout": "cloud",
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/12/04/9d1048bb-e3ed-479a-9d78-d12086385ee3-kayla-11751957.mp3"
+          },
+          "points": 7.25,
+          "options": [
+            {
+              "text": "hello"
+            },
+            {
+              "text": "car"
+            },
+            {
+              "text": "ball"
+            },
+            {
+              "text": "goodbye"
+            },
+            {
+              "text": "sorry"
+            },
+            {
+              "text": "please"
+            },
+            {
+              "text": "car"
+            },
+            {
+              "text": "thank you"
+            },
+            {
+              "text": "ok"
+            },
+            {
+              "text": "girl"
+            },
+            {
+              "text": "boy"
+            },
+            {
+              "text": "name"
+            },
+            {
+              "text": "old"
+            },
+            {
+              "text": "friend"
+            }
+          ],
+          "answer": [
+            0,
+            3,
+            4,
+            5,
+            7,
+            11,
+            13
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

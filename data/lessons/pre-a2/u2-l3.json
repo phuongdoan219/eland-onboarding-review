@@ -1,0 +1,629 @@
+{
+  "map": "pre-a2",
+  "unit": 2,
+  "lesson": 3,
+  "adminLessonId": 59,
+  "unitTitle": "Learning at School",
+  "title": "Rèn luyện",
+  "xp": 20,
+  "steps": [
+    {
+      "index": 1,
+      "type": "card_match",
+      "title": "Memory Boost",
+      "count": 8,
+      "pairs": [
+        [
+          {
+            "text": "math"
+          },
+          {
+            "text": "Toán"
+          }
+        ],
+        [
+          {
+            "text": "science"
+          },
+          {
+            "text": "Khoa học"
+          }
+        ],
+        [
+          {
+            "text": "history"
+          },
+          {
+            "text": "Lịch sử"
+          }
+        ],
+        [
+          {
+            "text": "geography"
+          },
+          {
+            "text": "Địa Lí"
+          }
+        ],
+        [
+          {
+            "text": "art"
+          },
+          {
+            "text": "Mỹ Thuật"
+          }
+        ],
+        [
+          {
+            "text": "subject"
+          },
+          {
+            "text": "môn học"
+          }
+        ],
+        [
+          {
+            "text": "S + V (s/es)"
+          },
+          {
+            "text": "Diễn tả thói quen, hoạt động học tập thường xuyên"
+          }
+        ],
+        [
+          {
+            "text": "S + don't/doesn't + V + ..."
+          },
+          {
+            "text": "Diễn tả hoạt động không thực hiện thường xuyên"
+          }
+        ]
+      ]
+    },
+    {
+      "index": 2,
+      "type": "listen_write",
+      "title": "Listen & Catch",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/4c58c8aa-73bd-4a6c-a243-5aa2b4b3e6b1-geography.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "geography"
+          ],
+          "prompt": "",
+          "hint": "",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/e246795f-9b12-4f20-a2c5-4338b77e69af-timetable.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "timetable"
+          ],
+          "prompt": "",
+          "hint": "",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/9a229a48-9b6f-42a7-b8fc-fa4dc03f00ed-dictionary.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "Dictionary"
+          ],
+          "prompt": "",
+          "hint": "",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/1e80e8cb-b44b-405d-b974-04b62073b338-homework.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "homework"
+          ],
+          "prompt": "",
+          "hint": "",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/ac1f0ebe-f518-4a67-90e6-7034d77aaa28-pencil-case.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "Pencil case"
+          ],
+          "prompt": "",
+          "hint": "",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/8420dc29-7bcd-46b7-a5f5-241588b3d7cc-school-uniform.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "School uniform"
+          ],
+          "prompt": "",
+          "hint": "",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/18260634-a5c8-4bbd-bad9-3754155d62fb-textbook.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "Textbook"
+          ],
+          "prompt": "",
+          "hint": "",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "type": "listen_fill_blank",
+      "title": "Listen & Complete",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/a95589d9-e397-478a-8ec6-4533e3b67c54-my-favourite-subject-is-art-because-i-love-drawingmp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            4
+          ],
+          "words": [
+            "My",
+            "favourite",
+            "subject",
+            "is",
+            "art",
+            "because",
+            "I",
+            "love",
+            "drawing."
+          ],
+          "answer": [
+            "art"
+          ],
+          "transcript": "My favourite subject is art because I love drawing.",
+          "distractors": []
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/f1b15e1d-ba32-4c91-9abb-e24f53842c2c-we-learn-about-the-past-in-history-lessonsmp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            6
+          ],
+          "words": [
+            "We",
+            "learn",
+            "about",
+            "the",
+            "past",
+            "in",
+            "history",
+            "lessons."
+          ],
+          "answer": [
+            "history"
+          ],
+          "transcript": "We learn about the past in history lessons.",
+          "distractors": []
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/986b779c-e03b-4b06-aad2-72b1b26d6f8a-i-check-my-timetable-to-see-which-lessons-i-have-todaymp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            3
+          ],
+          "words": [
+            "I",
+            "check",
+            "my",
+            "timetable",
+            "to",
+            "see",
+            "which",
+            "lessons",
+            "I",
+            "have",
+            "today."
+          ],
+          "answer": [
+            "timetable"
+          ],
+          "transcript": "I check my timetable to see which lessons I have today.",
+          "distractors": []
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/53100776-0173-46f4-831b-bc230c28de97-our-english-test-is-next-monday-so-i-need-to-studymp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            2
+          ],
+          "words": [
+            "Our",
+            "English",
+            "test",
+            "is",
+            "next",
+            "Monday,",
+            "so",
+            "I",
+            "need",
+            "to",
+            "study."
+          ],
+          "answer": [
+            "test"
+          ],
+          "transcript": "Our English test is next Monday, so I need to study.",
+          "distractors": []
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/91316c08-87b2-47c5-894a-3c03d804bc46-i-always-bring-a-notebook-to-write-down-important-informationmp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            4
+          ],
+          "words": [
+            "I",
+            "always",
+            "bring",
+            "a",
+            "notebook",
+            "to",
+            "write",
+            "down",
+            "important",
+            "information."
+          ],
+          "answer": [
+            "notebook"
+          ],
+          "transcript": "I always bring a notebook to write down important information.",
+          "distractors": []
+        },
+        {
+          "number": 6,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/a399a39b-4c4e-43cf-8079-d3ac9f3262c5-the-teacher-gives-us-a-mark-for-our-science-projectmp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            5
+          ],
+          "words": [
+            "The",
+            "teacher",
+            "gives",
+            "us",
+            "a",
+            "mark",
+            "for",
+            "our",
+            "science",
+            "project."
+          ],
+          "answer": [
+            "mark"
+          ],
+          "transcript": "The teacher gives us a mark for our science project.",
+          "distractors": []
+        },
+        {
+          "number": 7,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/d945d045-28d7-4780-8413-99772e3e3c90-every-student-in-our-class-wears-a-school-uniformmp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            1
+          ],
+          "words": [
+            "Every",
+            "student",
+            "in",
+            "our",
+            "class",
+            "wears",
+            "a",
+            "school",
+            "uniform."
+          ],
+          "answer": [
+            "student"
+          ],
+          "transcript": "Every student in our class wears a school uniform.",
+          "distractors": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "type": "listen_fill_blank",
+      "title": "Dictation Challenge",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/3e8260c6-d290-47f5-857c-34c90abe65ed-what-subjects-do-you-study-at-school-2.mp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            2,
+            3,
+            4
+          ],
+          "words": [
+            "What",
+            "subjects",
+            "do",
+            "you",
+            "study",
+            "at",
+            "school?"
+          ],
+          "answer": [
+            "do",
+            "you",
+            "study"
+          ],
+          "transcript": "What subjects do you study at school?",
+          "distractors": []
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/a49506f8-d740-43f4-baed-861bd85354bb-my-sister-studies-maths-every-saturday-morningmp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            2,
+            3
+          ],
+          "words": [
+            "My",
+            "sister",
+            "studies",
+            "maths",
+            "every",
+            "Saturday",
+            "morning."
+          ],
+          "answer": [
+            "studies",
+            "maths"
+          ],
+          "transcript": "My sister studies maths every Saturday morning.",
+          "distractors": []
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/a8f4f9ff-c37b-4b59-af74-83379dda28c6-does-your-brother-study-science-on-mondays.mp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "words": [
+            "Does",
+            "your",
+            "brother",
+            "study",
+            "science",
+            "on",
+            "Mondays?"
+          ],
+          "answer": [
+            "Does",
+            "your",
+            "brother",
+            "study"
+          ],
+          "transcript": "Does your brother study science on Mondays?",
+          "distractors": []
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/869e7c0d-a005-4280-8197-dd13879e281b-we-don-t-have-history-on-fridays.mp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            1,
+            2,
+            3
+          ],
+          "words": [
+            "We",
+            "don't",
+            "have",
+            "history",
+            "on",
+            "Fridays."
+          ],
+          "answer": [
+            "don't",
+            "have",
+            "history"
+          ],
+          "transcript": "We don't have history on Fridays.",
+          "distractors": []
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/866608c9-6c0b-48f9-afa1-b8bbac639543-i-usually-do-my-homework-before-dinnermp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            2,
+            3,
+            4
+          ],
+          "words": [
+            "I",
+            "usually",
+            "do",
+            "my",
+            "homework",
+            "before",
+            "dinner."
+          ],
+          "answer": [
+            "do",
+            "my",
+            "homework"
+          ],
+          "transcript": "I usually do my homework before dinner.",
+          "distractors": []
+        },
+        {
+          "number": 6,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/f4bf4256-429d-4604-81ca-3b495fe5901a-my-classmates-use-their-textbooks-to-study-for-the-geography-exammp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "words": [
+            "My",
+            "classmates",
+            "use",
+            "their",
+            "textbooks",
+            "to",
+            "study",
+            "for",
+            "the",
+            "geography",
+            "exam."
+          ],
+          "answer": [
+            "use",
+            "their",
+            "textbooks",
+            "to",
+            "study"
+          ],
+          "transcript": "My classmates use their textbooks to study for the geography exam.",
+          "distractors": []
+        },
+        {
+          "number": 7,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/b709c3ef-3de8-4c98-bf22-5c9f298cac57-what-time-does-your-english-lesson-start-on-tuesdays.mp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "words": [
+            "What",
+            "time",
+            "does",
+            "your",
+            "English",
+            "lesson",
+            "start",
+            "on",
+            "Tuesdays?"
+          ],
+          "answer": [
+            "does",
+            "your",
+            "English",
+            "lesson",
+            "start"
+          ],
+          "transcript": "What time does your English lesson start on Tuesdays?",
+          "distractors": []
+        }
+      ]
+    }
+  ]
+}

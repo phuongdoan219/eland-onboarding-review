@@ -1,0 +1,638 @@
+{
+  "map": "pre-a2",
+  "unit": 3,
+  "lesson": 3,
+  "adminLessonId": 71,
+  "unitTitle": "Dates and Daily Plans",
+  "title": "Rèn luyện",
+  "xp": 20,
+  "steps": [
+    {
+      "index": 1,
+      "type": "card_match",
+      "title": "Memory Boost",
+      "count": 8,
+      "pairs": [
+        [
+          {
+            "text": "January"
+          },
+          {
+            "text": "tháng Một"
+          }
+        ],
+        [
+          {
+            "text": "February"
+          },
+          {
+            "text": "tháng Hai"
+          }
+        ],
+        [
+          {
+            "text": "March"
+          },
+          {
+            "text": "tháng Ba"
+          }
+        ],
+        [
+          {
+            "text": "April"
+          },
+          {
+            "text": "tháng Tư"
+          }
+        ],
+        [
+          {
+            "text": "May"
+          },
+          {
+            "text": "tháng Năm"
+          }
+        ],
+        [
+          {
+            "text": "June"
+          },
+          {
+            "text": "tháng Sáu"
+          }
+        ],
+        [
+          {
+            "text": "What time + do/does + S + V?"
+          },
+          {
+            "text": "S + V(s/es) + at + giờ."
+          }
+        ],
+        [
+          {
+            "text": "When + do/does + S + V?"
+          },
+          {
+            "text": "S + V(s/es) + on/in + thời gian."
+          }
+        ]
+      ]
+    },
+    {
+      "index": 2,
+      "type": "listen_write",
+      "title": "Listen & Catch",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/b93df34f-fb04-44c9-bef9-2f82cac21faf-september.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "September"
+          ],
+          "prompt": "",
+          "hint": "",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/045adac7-105b-4439-a3ef-baebd4dd5d52-february.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "February"
+          ],
+          "prompt": "",
+          "hint": "",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/ecc529f1-b9a3-445b-a14f-2f665cb5a326-december.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "December"
+          ],
+          "prompt": "",
+          "hint": "",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/66c4cec2-285e-4476-8e4d-2ba7f5974862-autumn.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "Autumn"
+          ],
+          "prompt": "",
+          "hint": "",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/ee246686-fad5-40c4-8896-518aaf05484e-summer.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "Summer"
+          ],
+          "prompt": "",
+          "hint": "",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/368bb9f1-af4a-4ee1-b069-4e648b04e92f-early.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "Early"
+          ],
+          "prompt": "",
+          "hint": "",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/f2f409ea-6ec2-443e-bd3b-cfce9e044e37-month.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "Month"
+          ],
+          "prompt": "",
+          "hint": "",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "type": "listen_fill_blank",
+      "title": "Listen & Complete",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/94a0f664-e228-46e9-b82e-4839c5e74744-my-birthday-is-in-marchmp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            3
+          ],
+          "words": [
+            "My",
+            "birthday",
+            "is",
+            "in",
+            "March."
+          ],
+          "answer": [
+            "in"
+          ],
+          "transcript": "My birthday is in March.",
+          "distractors": []
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/d3229130-4a71-474a-82d5-0021c4af9523-our-school-trip-is-on-may-fifthmp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            4
+          ],
+          "words": [
+            "Our",
+            "school",
+            "trip",
+            "is",
+            "on",
+            "May",
+            "fifth."
+          ],
+          "answer": [
+            "on"
+          ],
+          "transcript": "Our school trip is on May fifth.",
+          "distractors": []
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/4a35fd07-57e6-47c9-bdf1-f1e7c24348d8-the-lesson-starts-at-eight-o-clockmp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            3
+          ],
+          "words": [
+            "The",
+            "lesson",
+            "starts",
+            "at",
+            "eight",
+            "o'clock."
+          ],
+          "answer": [
+            "at"
+          ],
+          "transcript": "The lesson starts at eight o'clock.",
+          "distractors": []
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/a65b5914-268b-41a8-b3b1-2ad3c1858b1a-when-is-your-birthday.mp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            0
+          ],
+          "words": [
+            "When",
+            "is",
+            "your",
+            "birthday?"
+          ],
+          "answer": [
+            "When"
+          ],
+          "transcript": "When is your birthday?",
+          "distractors": []
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/0008df47-5f5b-47f8-9ca7-104a4eea5f17-what-time-does-your-bus-leave.mp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            0
+          ],
+          "words": [
+            "What",
+            "time",
+            "does",
+            "your",
+            "bus",
+            "leave?"
+          ],
+          "answer": [
+            "What"
+          ],
+          "transcript": "What time does your bus leave?",
+          "distractors": []
+        },
+        {
+          "number": 6,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/b740fca9-9ba3-452d-848c-c79022d461da-my-brother-always-arrives-early-for-school.hislessonsstartateightbuthegetsthereatseventhirtymp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            4
+          ],
+          "words": [
+            "My",
+            "brother",
+            "always",
+            "arrives",
+            "early",
+            "for",
+            "school.",
+            "His",
+            "lessons",
+            "start",
+            "at",
+            "eight,",
+            "but",
+            "he",
+            "gets",
+            "there",
+            "at",
+            "seven",
+            "thirty."
+          ],
+          "answer": [
+            "early"
+          ],
+          "transcript": "My brother always arrives early for school. His lessons start at eight, but he gets there at seven thirty.",
+          "distractors": []
+        },
+        {
+          "number": 7,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/ad3aa589-487b-4d89-acf5-0ddb3c3e4828-jane-is-late-for-class-today.thelessonstartedtenminutesagomp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            2
+          ],
+          "words": [
+            "Jane",
+            "is",
+            "late",
+            "for",
+            "class",
+            "today.",
+            "The",
+            "lesson",
+            "started",
+            "ten",
+            "minutes",
+            "ago."
+          ],
+          "answer": [
+            "late"
+          ],
+          "transcript": "Jane is late for class today. The lesson started ten minutes ago.",
+          "distractors": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "type": "listen_fill_blank",
+      "title": "Dictation Challenge",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/c13c0754-395f-4c31-a685-7c93e5868e91-my-birthday-is-on-april-twelfthmp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            3,
+            4,
+            5
+          ],
+          "words": [
+            "My",
+            "birthday",
+            "is",
+            "on",
+            "April",
+            "twelfth."
+          ],
+          "answer": [
+            "on",
+            "April",
+            "twelfth."
+          ],
+          "transcript": "My birthday is on April twelfth.",
+          "distractors": []
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/61b20c95-dec5-4c52-8a74-ee1221186432-we-usually-have-a-picnic-in-springmp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "words": [
+            "We",
+            "usually",
+            "have",
+            "a",
+            "picnic",
+            "in",
+            "spring."
+          ],
+          "answer": [
+            "have",
+            "a",
+            "picnic",
+            "in",
+            "spring."
+          ],
+          "transcript": "We usually have a picnic in spring.",
+          "distractors": []
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/7f7b61ac-9123-4d75-b6c7-6e823d31677c-what-time-does-your-english-lesson-start.mp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            0,
+            1,
+            2
+          ],
+          "words": [
+            "What",
+            "time",
+            "does",
+            "your",
+            "English",
+            "lesson",
+            "start?"
+          ],
+          "answer": [
+            "What",
+            "time",
+            "does"
+          ],
+          "transcript": "What time does your English lesson start?",
+          "distractors": []
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/ba6ff778-32b8-4dbe-81d8-cbb6bc43a6bb-our-school-trip-is-on-june-twenty-thirdmp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "words": [
+            "Our",
+            "school",
+            "trip",
+            "is",
+            "on",
+            "June",
+            "twenty-third."
+          ],
+          "answer": [
+            "is",
+            "on",
+            "June",
+            "twenty-third."
+          ],
+          "transcript": "Our school trip is on June twenty-third.",
+          "distractors": []
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/a3c28b9b-2f20-465b-b86d-8a5445ee9a71-my-sister-gets-up-at-six-forty-five-every-morningmp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "words": [
+            "My",
+            "sister",
+            "gets",
+            "up",
+            "at",
+            "six",
+            "forty-five",
+            "every",
+            "morning."
+          ],
+          "answer": [
+            "gets",
+            "up",
+            "at",
+            "six",
+            "forty-five"
+          ],
+          "transcript": "My sister gets up at six forty-five every morning.",
+          "distractors": []
+        },
+        {
+          "number": 6,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/f0146ae4-ad8e-4865-b330-a8ce289af471-we-always-leave-home-early-because-we-don-t-want-to-be-latemp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            2,
+            3,
+            4
+          ],
+          "words": [
+            "We",
+            "always",
+            "leave",
+            "home",
+            "early",
+            "because",
+            "we",
+            "don't",
+            "want",
+            "to",
+            "be",
+            "late."
+          ],
+          "answer": [
+            "leave",
+            "home",
+            "early"
+          ],
+          "transcript": "We always leave home early because we don't want to be late.",
+          "distractors": []
+        },
+        {
+          "number": 7,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/afc520fa-d01e-4f40-a371-2bcffdae13fd-our-school-day-starts-at-eight-o-clock-and-it-finishes-at-half-past-threemp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "words": [
+            "Our",
+            "school",
+            "day",
+            "starts",
+            "at",
+            "eight",
+            "o'clock,",
+            "and",
+            "it",
+            "finishes",
+            "at",
+            "half",
+            "past",
+            "three."
+          ],
+          "answer": [
+            "Our",
+            "school",
+            "day",
+            "starts",
+            "at",
+            "eight",
+            "o'clock,"
+          ],
+          "transcript": "Our school day starts at eight o'clock, and it finishes at half past three.",
+          "distractors": []
+        }
+      ]
+    }
+  ]
+}

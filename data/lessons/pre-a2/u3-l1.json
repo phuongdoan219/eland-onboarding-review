@@ -1,0 +1,711 @@
+{
+  "map": "pre-a2",
+  "unit": 3,
+  "lesson": 1,
+  "adminLessonId": 69,
+  "unitTitle": "Dates and Daily Plans",
+  "title": "Khám phá",
+  "xp": 15,
+  "steps": [
+    {
+      "index": 1,
+      "type": "video",
+      "title": "Watch the Story",
+      "count": 1,
+      "media": {
+        "video": "https://youtu.be/7XHqxm6COH0"
+      },
+      "transcript": [
+        {
+          "text": "THE RED DATE"
+        },
+        {
+          "text": "Lucas, Dylan, Ryan, Emma and Zoe are in the classroom. A big calendar is on the wall."
+        },
+        {
+          "text": "Narrator: “The five friends are making plans for the year.”"
+        },
+        {
+          "text": "Emma: “January, February, March…”"
+        },
+        {
+          "text": "Ryan: “April and May!”"
+        },
+        {
+          "text": "Zoe: “Then June, July and August.”"
+        },
+        {
+          "text": "Lucas: “September, October, November and December!”"
+        },
+        {
+          "text": "The friends look at pictures of the four seasons."
+        },
+        {
+          "text": "Dylan: “Spring is nice.”"
+        },
+        {
+          "text": "Emma: “I like summer.”"
+        },
+        {
+          "text": "Ryan: “Autumn is cool.”"
+        },
+        {
+          "text": "Zoe: “And winter is cold.”"
+        },
+        {
+          "text": "Narrator: “There are twelve months and four seasons.”"
+        },
+        {
+          "text": "Lucas writes some activities on a small planner."
+        },
+        {
+          "text": "Lucas: “We have football on Monday.”"
+        },
+        {
+          "text": "Emma: “What time?”"
+        },
+        {
+          "text": "Lucas: “At four o’clock.”"
+        },
+        {
+          "text": "Zoe: “And our art club is on Friday.”"
+        },
+        {
+          "text": "Ryan: “When is the school trip?”"
+        },
+        {
+          "text": "Dylan: “It’s in May.”"
+        },
+        {
+          "text": "The friends check the time."
+        },
+        {
+          "text": "Emma: “It’s only three thirty. We’re early.”"
+        },
+        {
+          "text": "Ryan: “Good!”"
+        },
+        {
+          "text": "Dylan runs into the room."
+        },
+        {
+          "text": "Dylan: “Sorry! Am I late?”"
+        },
+        {
+          "text": "Zoe: “No, you’re not. You’re early too!”"
+        },
+        {
+          "text": "Everyone laughs."
+        },
+        {
+          "text": "Emma looks again at the calendar."
+        },
+        {
+          "text": "One date is circled in red."
+        },
+        {
+          "text": "Emma: “Wait. Look at this.”"
+        },
+        {
+          "text": "The others come closer."
+        },
+        {
+          "text": "Lucas: “The 18th of July.”"
+        },
+        {
+          "text": "Ryan: “Why is it red?”"
+        },
+        {
+          "text": "Zoe: “There’s no plan here.”"
+        },
+        {
+          "text": "Dylan: “Maybe someone forgot to write it.”"
+        },
+        {
+          "text": "Lucas lifts the calendar page slightly."
+        },
+        {
+          "text": "A small folded note is behind it."
+        },
+        {
+          "text": "Lucas: “There’s something here.”"
+        },
+        {
+          "text": "Zoe opens it."
+        },
+        {
+          "text": "The note says:"
+        },
+        {
+          "text": "“DON’T BE LATE. 5:00 PM.”"
+        },
+        {
+          "text": "Narrator: “A red date, a secret note, and one important time…”"
+        }
+      ],
+      "missing": [
+        {
+          "field": "transcript.time",
+          "status": "thiếu"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "type": "multiple_choice",
+      "title": "Quick Check",
+      "count": 3,
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "When is the school trip?",
+          "points": 1,
+          "options": [
+            {
+              "text": "In March"
+            },
+            {
+              "text": "In May"
+            },
+            {
+              "text": "In July"
+            },
+            {
+              "text": "In June"
+            }
+          ],
+          "answer": [
+            1
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "What date is circled in red?",
+          "points": 1,
+          "options": [
+            {
+              "text": "July 8th"
+            },
+            {
+              "text": "July 18th"
+            },
+            {
+              "text": "July 28th"
+            },
+            {
+              "text": "June 18th"
+            }
+          ],
+          "answer": [
+            1
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "What time is written on the secret note?",
+          "points": 1,
+          "options": [
+            {
+              "text": "4:00 PM"
+            },
+            {
+              "text": "5:00 PM"
+            },
+            {
+              "text": "6:00 PM"
+            },
+            {
+              "text": "7:00 PM"
+            }
+          ],
+          "answer": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "type": "vocabulary_board",
+      "title": "Word Bank",
+      "count": 20,
+      "cards": [
+        {
+          "word": "January (n)",
+          "phonetic": "/ˈdʒæn.ju.ə.ri/",
+          "meaning": "tháng Một",
+          "example": "My birthday is in January.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/e5696edf-efef-4e15-adf5-58e94293fc36-jan.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/60674281-f407-427e-9440-e47bba433a61-january.mp3"
+        },
+        {
+          "word": "February (n)",
+          "phonetic": "/ˈfeb.ru.ər.i/",
+          "meaning": "tháng Hai",
+          "example": "We have a school trip in February.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/19be05ac-8933-43bf-89dc-c3272303a46e-feb.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/045adac7-105b-4439-a3ef-baebd4dd5d52-february.mp3"
+        },
+        {
+          "word": "March (n)",
+          "phonetic": "/mɑːtʃ/",
+          "meaning": "tháng Ba",
+          "example": "My sister's birthday is on March 3rd.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/8a213f2e-e5e2-4574-99d9-e8a5b32ca7aa-mar.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/0efe9478-95fe-4b61-87bc-26b1d44c6bc9-march.mp3"
+        },
+        {
+          "word": "April (n)",
+          "phonetic": "/ˈeiprəl/",
+          "meaning": "tháng Tư",
+          "example": "We have an English test on April 10th.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/a13870f8-a574-40cf-b41f-dd60bebd8e28-apr.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/08b2a8d1-22a5-4d03-a139-b19ef100f60e-april.mp3"
+        },
+        {
+          "word": "May (n)",
+          "phonetic": "/meɪ/",
+          "meaning": "tháng Năm",
+          "example": "My school year ends in May.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/5f0357c7-f7e1-44b8-9119-610a0640b88f-may-3.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/fe9a45b6-a426-4393-a9a6-ac222f0699ad-may.mp3"
+        },
+        {
+          "word": "June (n)",
+          "phonetic": "/dʒuːn/",
+          "meaning": "tháng Sáu",
+          "example": "We have a big party in June.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/43628e9f-d3f3-4a7f-a72a-b48b1a1489e3-june.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/ac16e1dd-ce54-486b-9ed8-1a4c48b4195d-june.mp3"
+        },
+        {
+          "word": "July (n)",
+          "phonetic": "/dʒuˈlaɪ/",
+          "meaning": "tháng Bảy",
+          "example": "My family goes on holiday in July.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/4c1a2928-a80c-4161-a859-1f7ba781acf2-jul.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/3917a4a9-a2e9-4733-abc2-801e94e71fcb-july-2.mp3"
+        },
+        {
+          "word": "August (n)",
+          "phonetic": "/ˈɔː.ɡəst/",
+          "meaning": "tháng Tám",
+          "example": "My birthday is on August 15th.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/5ba956cb-2d03-4fb3-83a2-4a4be90cab08-aug.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/2a10e0b1-7e68-48a1-a596-8569b2e3318a-august.mp3"
+        },
+        {
+          "word": "September (n)",
+          "phonetic": "/sepˈtem.bər/",
+          "meaning": "tháng Chín",
+          "example": "We go back to school in September.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/73d4dd84-8402-428c-8364-6f25a8a035f9-sep.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/59608e01-7be9-45eb-991e-9fb601c48c87-september.mp3"
+        },
+        {
+          "word": "October (n)",
+          "phonetic": "/ɒkˈtəʊ.bər/",
+          "meaning": "tháng Mười",
+          "example": "Halloween is on October 31st.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/2b2715e9-03c7-483e-8ccc-9af9c13b3fb3-oct.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/4ab4efeb-c3d8-4691-8bbc-593a2d6fdb20-october.mp3"
+        },
+        {
+          "word": "November (n)",
+          "phonetic": "/nəʊˈvem.bər/",
+          "meaning": "tháng Mười một",
+          "example": "My brother's birthday is in November.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/0e2b63bd-e3d4-47de-ac6d-0fcb62306e5d-nov.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/6e302a83-f140-4faf-8040-f36c68caacce-november.mp3"
+        },
+        {
+          "word": "December (n)",
+          "phonetic": "/dɪˈsem.bər/",
+          "meaning": "tháng Mười hai",
+          "example": "Christmas is on December 25th.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/6ba2a8a7-92c9-4687-80d4-068b27f359a3-dec.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/ecc529f1-b9a3-445b-a14f-2f665cb5a326-december.mp3"
+        },
+        {
+          "word": "spring (n)",
+          "phonetic": "/sprɪŋ/",
+          "meaning": "mùa xuân",
+          "example": "The flowers are beautiful in spring.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/5b1bb7bc-54d2-4ab5-916b-e018476ba620-spring.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/e9d87c7e-3242-4921-9fda-76d5c5c0b8a6-spring.mp3"
+        },
+        {
+          "word": "summer (n)",
+          "phonetic": "/ˈsʌm.ər/",
+          "meaning": "mùa hè",
+          "example": "We go swimming in summer.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/72c2eb33-01d0-46ce-b570-1d398d5b8365-summer.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/ee246686-fad5-40c4-8896-518aaf05484e-summer.mp3"
+        },
+        {
+          "word": "autumn (n)",
+          "phonetic": "/ˈɔː.təm/",
+          "meaning": "mùa thu",
+          "example": "The leaves turn yellow in autumn.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/706c645e-7983-450b-9623-f89f736ee927-autumn.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/66c4cec2-285e-4476-8e4d-2ba7f5974862-autumn.mp3"
+        },
+        {
+          "word": "winter (n)",
+          "phonetic": "/ˈwɪn.tər/",
+          "meaning": "mùa đông",
+          "example": "It is very cold in winter.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/a867c7ea-87b7-47aa-8ec3-6c8c00ff86c9-winter-2.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/e789f01d-2b46-422c-bcf5-011a7a93f731-winter.mp3"
+        },
+        {
+          "word": "month (n)",
+          "phonetic": "/mʌnθ/",
+          "meaning": "tháng",
+          "example": "What month is your birthday in?",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/5b3d5c00-92fb-4672-91c9-02d48b7466f6-month.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/f2f409ea-6ec2-443e-bd3b-cfce9e044e37-month.mp3"
+        },
+        {
+          "word": "date (n)",
+          "phonetic": "/deɪt/",
+          "meaning": "ngày",
+          "example": "What is the date today?",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/31f4cd4c-9712-42ea-8818-963cec0629b3-date.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/8b6709d8-dfbc-48a0-b59d-31da0ea32a70-date.mp3"
+        },
+        {
+          "word": "early (adj/adv)",
+          "phonetic": "/ˈɜː.li/",
+          "meaning": "sớm",
+          "example": "I get up early every morning.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/18902f24-769c-45c7-b02a-7f5b70ee56bc-early.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/368bb9f1-af4a-4ee1-b069-4e648b04e92f-early.mp3"
+        },
+        {
+          "word": "late (adj/adv)",
+          "phonetic": "/leɪt/",
+          "meaning": "muộn / trễ",
+          "example": "He is late for school today.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/b9809112-1611-49d2-b778-8e89b411da9e-late.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/f3ffe2a7-7890-4b08-8aca-c2538362e4d3-late.mp3"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "type": "listen_choose",
+      "title": "Word Discovery",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/66a78c78-f9d4-49ee-9b5d-82d84d8080e3-the-first-month-of-the-year-is-januarymp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/fdd733cf-34d0-4631-965a-7b952cfcc806-interest-2026-10-31t071302.678.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/fbcc2978-73b0-4b10-9c08-680141f6b4bf-interest-2026-10-31t071433.480.png"
+            }
+          ],
+          "answer": [
+            0
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/97978a48-4c04-4a0c-9516-9eb2a8d63fde-it-s-summer.theweatherishotandthechildrenareswimmingmp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/4093167e-0891-438f-a3af-98c211bdbde8-interest-2026-10-31t071658.606.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/b4cfac7c-95fe-4df5-96a8-16aa046023ef-interest-2026-10-31t071843.105.png"
+            }
+          ],
+          "answer": [
+            1
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/71600624-6fe9-4f7d-8196-7cc9a71c0a79-in-autumn-the-leaves-turn-yellow-and-orangemp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/90e8c3b1-ac3a-4bce-92ee-957ec017ea72-spring.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/776e52b2-be1b-4a7a-a922-f7fab82c1551-autumn.png"
+            }
+          ],
+          "answer": [
+            1
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/f4d7b0e4-21e9-4eb2-9019-889c2f517e15-emma-is-early-for-school-todaymp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/0c4498cb-7c23-462c-957a-4c87435ba09a-interest-2026-10-31t072450.442.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/2c697321-7ac4-4bd6-9866-bfafe35a3ab2-interest-2026-10-31t072655.878.png"
+            }
+          ],
+          "answer": [
+            0
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/8c8ccc8b-eb2a-4be6-82d2-8aa7624418cc-october-is-the-tenth-month-of-the-yearmp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/11/02/cba2006c-48bc-4247-b252-6f40a8ea4b7f-feb-2.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/11/02/ee11dbba-2b15-4d37-a6a2-a58d80413fff-oct-2.png"
+            }
+          ],
+          "answer": [
+            1
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/7243d930-25df-43ec-8773-8867bf3b0f3e-the-family-is-enjoying-a-picnic-on-a-warm-spring-daymp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/11/02/c7dbaa1b-e02f-44d6-9c2d-28f511e5dce2-answer-25.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/11/02/7194703a-06f8-4b36-9ea7-4c0e763e6285-answer-26.png"
+            }
+          ],
+          "answer": [
+            1
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/889aa8c5-f8f7-4494-ad91-14cf2c2ec1bd-my-birthday-is-on-the-fifteenth-of-junemp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/11/02/7b09c6a5-7868-4cfc-a4ca-e68cf0c5dd06-answer-27.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/11/02/2cd4dc33-0ba9-4fdc-a7d5-f08fbbec9b19-answer-28.png"
+            }
+          ],
+          "answer": [
+            0
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "type": "listen_choose_multi",
+      "title": "Word Practice",
+      "count": 1,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/12/5ecf15b7-c4a0-4d83-a8a6-53525537b7dc-axel-11598718.mp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "text": "January"
+            },
+            {
+              "text": "summer"
+            },
+            {
+              "text": "October"
+            },
+            {
+              "text": "early"
+            },
+            {
+              "text": "March"
+            },
+            {
+              "text": "winter"
+            },
+            {
+              "text": "August"
+            },
+            {
+              "text": "date"
+            },
+            {
+              "text": "spring"
+            },
+            {
+              "text": "November"
+            },
+            {
+              "text": "late"
+            },
+            {
+              "text": "February"
+            },
+            {
+              "text": "autumn"
+            },
+            {
+              "text": "June"
+            },
+            {
+              "text": "December"
+            }
+          ],
+          "answer": [
+            3,
+            5,
+            6,
+            9,
+            11
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "type": "listen_collocation",
+      "title": "Word Challenge",
+      "count": 5,
+      "collocations": [
+        "Do homework",
+        "Study maths",
+        "Take an exam",
+        "Check the timetable",
+        "Use a dictionary"
+      ],
+      "pairs": [
+        [
+          {
+            "text": "Do"
+          },
+          {
+            "text": "homework"
+          }
+        ],
+        [
+          {
+            "text": "Study"
+          },
+          {
+            "text": "maths"
+          }
+        ],
+        [
+          {
+            "text": "Take"
+          },
+          {
+            "text": "an exam"
+          }
+        ],
+        [
+          {
+            "text": "Check"
+          },
+          {
+            "text": "the timetable"
+          }
+        ],
+        [
+          {
+            "text": "Use"
+          },
+          {
+            "text": "a dictionary"
+          }
+        ]
+      ],
+      "media": {
+        "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/22dbe49e-6f92-4575-a76d-0f01575ee91a-axel-11497164.mp3"
+      },
+      "missing": [
+        {
+          "field": "transcript",
+          "status": "thiếu"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,837 @@
+{
+  "map": "a2",
+  "unit": 3,
+  "lesson": 1,
+  "adminLessonId": 73,
+  "unitTitle": "Choosing an Activity",
+  "title": "Khám phá",
+  "xp": 15,
+  "steps": [
+    {
+      "index": 1,
+      "type": "video",
+      "title": "Watch the Story",
+      "count": 1,
+      "media": {
+        "video": "https://youtu.be/UrbCn1juCS4"
+      },
+      "transcript": [
+        {
+          "text": "WHICH ACTIVITY IS BEST?"
+        },
+        {
+          "text": "Aaron, Dylan, Marcus, Nora and Hazel are in the school hall. There are posters for different sports and clubs."
+        },
+        {
+          "text": "Narrator: “Today is Activity Day. The five friends want to choose something fun.”"
+        },
+        {
+          "text": "Aaron: “Look! Golf, cricket and skiing!”"
+        },
+        {
+          "text": "Nora: “And diving and windsurfing!”"
+        },
+        {
+          "text": "Marcus: “There are so many activities!”"
+        },
+        {
+          "text": "The friends look at another poster."
+        },
+        {
+          "text": "Dylan: “I like skateboarding.”"
+        },
+        {
+          "text": "Hazel: “Yoga is easier than skateboarding.”"
+        },
+        {
+          "text": "Aaron: “Judo is more exciting than yoga.”"
+        },
+        {
+          "text": "Nora: “What about karate?”"
+        },
+        {
+          "text": "Marcus: “For me, karate is the most exciting!”"
+        },
+        {
+          "text": "They walk to the club area."
+        },
+        {
+          "text": "Hazel: “There’s ballet and a dance class.”"
+        },
+        {
+          "text": "Nora: “The dance class is more interesting than ballet for me.”"
+        },
+        {
+          "text": "Aaron: “I prefer the art club.”"
+        },
+        {
+          "text": "Dylan: “The reading club looks quieter.”"
+        },
+        {
+          "text": "Marcus: “The cookery club looks more fun!”"
+        },
+        {
+          "text": "On another table, there are a video game, a quiz sheet, a stamp collection, a model-making kit, a chessboard and playing cards."
+        },
+        {
+          "text": "Dylan: “Video games are easier than chess.”"
+        },
+        {
+          "text": "Nora: “But chess is more interesting.”"
+        },
+        {
+          "text": "Hazel: “I like the stamp collection.”"
+        },
+        {
+          "text": "Aaron: “Model-making looks fun too.”"
+        },
+        {
+          "text": "Marcus: “And we can play cards!”"
+        },
+        {
+          "text": "The five friends sit together with activity cards."
+        },
+        {
+          "text": "Aaron: “Which activity is the best?”"
+        },
+        {
+          "text": "Dylan: “Skateboarding!”"
+        },
+        {
+          "text": "Nora: “Yoga!”"
+        },
+        {
+          "text": "Hazel: “Dance class!”"
+        },
+        {
+          "text": "Marcus: “Karate!”"
+        },
+        {
+          "text": "Everyone talks at the same time."
+        },
+        {
+          "text": "Narrator: “They all want something different.”"
+        },
+        {
+          "text": "A staff member puts a shiny golden card on the table."
+        },
+        {
+          "text": "It says:"
+        },
+        {
+          "text": "GOLDEN ACTIVITY PASS"
+        },
+        {
+          "text": "Staff member: “This pass is for one special activity.”"
+        },
+        {
+          "text": "Hazel: “Which activity?”"
+        },
+        {
+          "text": "The staff member smiles."
+        },
+        {
+          "text": "Staff member: “You’ll find out soon.”"
+        },
+        {
+          "text": "The five friends look excited."
+        },
+        {
+          "text": "Aaron turns the card over."
+        },
+        {
+          "text": "There is only one symbol on the back: ★"
+        },
+        {
+          "text": "Narrator: “One pass. One mystery activity.”"
+        }
+      ],
+      "missing": [
+        {
+          "field": "transcript.time",
+          "status": "thiếu"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "type": "multiple_choice",
+      "title": "Quick Check",
+      "count": 3,
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Which activity does Dylan like?",
+          "points": 1,
+          "options": [
+            {
+              "text": "Skateboarding"
+            },
+            {
+              "text": "Yoga"
+            },
+            {
+              "text": "Ballet"
+            },
+            {
+              "text": "Judo"
+            }
+          ],
+          "answer": [
+            0
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "Which activity does Marcus think is the most exciting?",
+          "points": 1,
+          "options": [
+            {
+              "text": "Golf"
+            },
+            {
+              "text": "Karate"
+            },
+            {
+              "text": "Reading club"
+            },
+            {
+              "text": "Running"
+            }
+          ],
+          "answer": [
+            1
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "What appears at the end of Video 1?",
+          "points": 1,
+          "options": [
+            {
+              "text": "A golden activity pass"
+            },
+            {
+              "text": "A new chessboard"
+            },
+            {
+              "text": "A sports bag"
+            },
+            {
+              "text": "A new board"
+            }
+          ],
+          "answer": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "type": "vocabulary_board",
+      "title": "Word Bank",
+      "count": 20,
+      "cards": [
+        {
+          "word": "golf (n)",
+          "phonetic": "/ɡɒlf/",
+          "meaning": "gôn",
+          "example": "I like golf.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/38eacc23-e449-493d-b636-a97655b3273a-golf.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/c271d1bf-f1d4-4826-8eea-292ea6824c4b-golf.mp3"
+        },
+        {
+          "word": "cricket (n)",
+          "phonetic": "/ˈkrɪk.ɪt/",
+          "meaning": "bóng gậy",
+          "example": "He plays cricket.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/b626b48e-d1e9-4e2a-8ad9-b7a91c2ad0cb-cricket.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/ed43f5f5-630b-4eb3-be9a-693e78083d87-cricket.mp3"
+        },
+        {
+          "word": "skiing (n)",
+          "phonetic": "/ˈskiː.ɪŋ/",
+          "meaning": "trượt tuyết",
+          "example": "Let's go skiing!",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/1a6bde0b-fa72-49b8-b698-6e71c1554d9c-skiing.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/aa085d38-f6f2-4a4b-80cd-cda47abd4fd0-skiing.mp3"
+        },
+        {
+          "word": "diving (n)",
+          "phonetic": "/ˈdaɪ.vɪŋ/",
+          "meaning": "lặn",
+          "example": "I like diving.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/573c10b7-ce96-469d-8aa6-29b7e7d9d5aa-diving.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/d9d33635-edac-4ce6-ad04-6e9b0beb0ea8-diving-2.mp3"
+        },
+        {
+          "word": "windsurfing (n)",
+          "phonetic": "/ˈwɪndˌsɜː.fɪŋ/",
+          "meaning": "lướt sóng",
+          "example": "I like windsurfing.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/5b7ae7f1-726a-4a00-a580-a0fab420eeb1-windsurfing.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/4f53bc70-9bd6-441c-b4d1-7398b0601ff7-windsurfing.mp3"
+        },
+        {
+          "word": "skateboarding (n)",
+          "phonetic": "/ˈskeɪtˌbɔː.dɪŋ/",
+          "meaning": "trượt ván",
+          "example": "I like skateboarding.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/c27555f5-03d2-4a2c-8bcd-354825c456c3-skateboarding.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/967051cc-0924-4aaf-b40d-510e579b1102-skateboarding.mp3"
+        },
+        {
+          "word": "yoga (n)",
+          "phonetic": "/ˈjəʊ.ɡə/",
+          "meaning": "yoga",
+          "example": "I like yoga.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/086b736c-d5a4-4ade-af18-05413714ad64-yoga.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/185814a6-0d2a-4034-8f81-fa27ba1a4dc3-yoga.mp3"
+        },
+        {
+          "word": "judo (n)",
+          "phonetic": "/ˈdʒuː.dəʊ",
+          "meaning": "võ judo",
+          "example": "Let's do judo!",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/4ab68738-89e9-4765-b648-f4079c684a14-judo.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/8b534819-8efd-4a58-86ec-1bad914930f4-judo.mp3"
+        },
+        {
+          "word": "karate (n)",
+          "phonetic": "/kəˈrɑː.ti/",
+          "meaning": "võ karate",
+          "example": "I like karate.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/dc2c5a87-a392-4c01-9052-92301deea742-karate-2.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/f4e03080-4a4a-4d8a-a483-1c425a913410-karate.mp3"
+        },
+        {
+          "word": "ballet (n)",
+          "phonetic": "/ˈbæl.eɪ/",
+          "meaning": "múa ba lê",
+          "example": "She does ballet.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/9075b2ea-780e-4ae8-b249-044479b3a3df-ballet.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/39668892-cb63-4208-9521-cdb5bcd83867-ballet.mp3"
+        },
+        {
+          "word": "art club",
+          "phonetic": "/ɑːt klʌb/",
+          "meaning": "câu lạc bộ mỹ thuật",
+          "example": "I like the art club.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/a02d7214-62df-4e4b-aed6-5ec6b6106bf3-art-club.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/e437b141-112a-4473-90a1-47ae1ef338f6-art-club.mp3"
+        },
+        {
+          "word": "dance class",
+          "phonetic": "/dɑːns klɑːs/",
+          "meaning": "lớp học nhảy",
+          "example": "I like dance class.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/e4f646a2-c0ae-462d-90c6-9980786a5070-dance-class.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/d67db4a1-39c3-40ef-935d-2bb3d9f7934f-dance-class.mp3"
+        },
+        {
+          "word": "reading club",
+          "phonetic": "/ˈriː.dɪŋ klʌb/",
+          "meaning": "câu lạc bộ đọc sách",
+          "example": "I like the reading club.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/55ee9866-8533-487d-8a10-0772a1362f0a-reading-club.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/4bb48dc6-ba48-4272-8026-8d5b50d6c4da-reading-club.mp3"
+        },
+        {
+          "word": "cookery club",
+          "phonetic": "/ˈkʊk.ər.i klʌb/",
+          "meaning": "câu lạc bộ nấu ăn",
+          "example": "I join the cookery club at school.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/2ae1f814-7576-4f4a-9efc-5400e21af8a6-cookery-club.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/482d7c6d-512b-49f3-ab3b-6fba6ac01905-cookery-club.mp3"
+        },
+        {
+          "word": "video game",
+          "phonetic": "/ˈvɪd.i.əʊ ɡeɪm/",
+          "meaning": "trò chơi điện tử",
+          "example": "I like video games.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/99b65a6f-5d31-4fc3-b7e6-21f72de2ba40-video-game.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/1d767e7d-5146-4aa0-b1b1-bf026ca739e9-video-game.mp3"
+        },
+        {
+          "word": "quiz (n)",
+          "phonetic": "/kwɪz/",
+          "meaning": "bài trắc nghiệm",
+          "example": "We have a quiz today.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/a77fd13f-2e51-4353-b374-b16707c8ea3f-quiz-2.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/67ebb678-b30c-4d94-be4b-28ce3c17640b-quiz.mp3"
+        },
+        {
+          "word": "stamp collection",
+          "phonetic": "/stæmp kəˈlek.ʃən/",
+          "meaning": "sưu tập tem",
+          "example": "I like stamp collecting.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/b7b51a89-c2b9-4ff5-8768-26e759c25c36-stamp-collection.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/8d40c1ab-e2c7-447b-a9e4-82cc44f3a783-stamp-collection.mp3"
+        },
+        {
+          "word": "model-making",
+          "phonetic": "/ˈmɒd.əl ˈmeɪ.kɪŋ/",
+          "meaning": "làm mô hình",
+          "example": "He likes model-making.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/fd555abf-67f7-4599-b23e-cac2167bf5b7-model-making.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/14d8f152-75ad-4fc5-9750-5a91103e4fb0-model-making.mp3"
+        },
+        {
+          "word": "chessboard (n)",
+          "phonetic": "/ˈtʃes.bɔːd/",
+          "meaning": "bàn cờ vua",
+          "example": "This is a chessboard.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/038cbff2-6d8a-4925-b224-8c98987a722d-chessboard.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/f7f7311a-99df-48da-b03c-3f6e8b6ba134-chessboard.mp3"
+        },
+        {
+          "word": "playing card",
+          "phonetic": "/ˈpleɪ.ɪŋ ˌkɑːd/",
+          "meaning": "bài",
+          "example": "I like playing cards with my friends.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/b0b3640b-66c5-47b5-989e-dd16962fa341-playing-card.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/b3b7453a-3788-452b-ad02-8b43e11f88af-playing-card.mp3"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "type": "listen_choose",
+      "title": "Word Discovery",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/a0ef82c8-d495-48b2-ae59-6fac142a4879-jack-loves-skiing-in-the-mountains-during-wintermp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/fb16fcb5-f254-4926-bdcf-b6c7ccbc2e8f-skateboarding-2.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/22177a76-928f-4bba-a4b5-e3f29e57bbe9-skiing-2.png"
+            }
+          ],
+          "answer": [
+            1
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/2532bf86-7b72-4149-862e-8a2d4d57befe-emma-does-yoga-every-morning-to-relaxmp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/6b590f1d-ca1d-4bad-bc05-df18c7f728ae-yoga-2.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/aaf02fb5-a785-4d77-b68d-28c1e3243248-do-karate.png"
+            }
+          ],
+          "answer": [
+            0
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/7405c076-823a-4494-a04f-51eecddcf840-tom-enjoys-diving-and-looking-at-fish-underwatermp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/d19ef095-53b7-4b00-adca-f934f0f8f59c-swim-4.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/b942fa2b-9cab-4c73-b32c-cb1092cdb847-diving-2.png"
+            }
+          ],
+          "answer": [
+            1
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/0ae816d8-54f9-49a5-9285-a1f970a99970-the-students-are-making-delicious-food-in-their-cookery-clubmp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/080039a7-fd0b-4a20-9414-b2a75bcd85f3-art-club.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/e82481ac-d01f-4dce-af2c-cfec7736eeb7-cookery-club-2.png"
+            }
+          ],
+          "answer": [
+            1
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/82737624-498b-4af8-b9ae-30ba11f9c075-lucy-is-learning-windsurfing-at-the-beachmp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/d6375323-634f-414f-92b2-b7b910ab945a-girl-holding-a-surfboard.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/19aa155b-4b9a-4f4f-a08b-4b6ddc88be4a-windsurfing-2.png"
+            }
+          ],
+          "answer": [
+            1
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/0c9d4ff0-d09a-4191-b2e2-5b3362fe2c90-the-children-are-playing-chess-on-a-chessboardmp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/e72ec5ae-10d0-45dc-ba5e-0ebcda8c7c86-play-chess-2.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/174b6bb0-2076-45ea-976a-2ebdb7d43780-playing-a-card-game.png"
+            }
+          ],
+          "answer": [
+            0
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/d3482893-0092-42d9-b235-bea95f562d3d-peter-enjoys-model-making-in-his-free-timemp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/b7b51a89-c2b9-4ff5-8768-26e759c25c36-stamp-collection.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/3348df5b-922c-48c0-aedb-dce51d7c2a87-model-making-2.png"
+            }
+          ],
+          "answer": [
+            1
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "type": "listen_choose_multi",
+      "title": "Word Practice",
+      "count": 1,
+      "layout": "cloud",
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/12/d393090b-f2d3-4abd-85d1-735b146832c4-axel-11599513.mp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "text": "golf"
+            },
+            {
+              "text": "yoga"
+            },
+            {
+              "text": "windsurfing"
+            },
+            {
+              "text": "cricket"
+            },
+            {
+              "text": "art club"
+            },
+            {
+              "text": "skateboarding"
+            },
+            {
+              "text": "diving"
+            },
+            {
+              "text": "dance class"
+            },
+            {
+              "text": "karate"
+            },
+            {
+              "text": "stamp collection"
+            },
+            {
+              "text": "ballet"
+            },
+            {
+              "text": "reading club"
+            },
+            {
+              "text": "model-making"
+            },
+            {
+              "text": "judo"
+            },
+            {
+              "text": "cookery club"
+            }
+          ],
+          "answer": [
+            2,
+            3,
+            4,
+            5,
+            9,
+            10,
+            13
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "type": "listen_choose",
+      "title": "Word Challenge",
+      "instructions": "Hãy nghe, so sánh audio và câu cho sẵn để xác định đúng/ sai.\nChọn \"True\" nếu ý nghĩa của audio và câu cho sẵn giống nhau.\nChọn \"False\" nếu ý nghĩa của audio và câu cho sẵn khác nhau.",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/c9d509ab-7deb-4d5a-81c1-4ae3e40a8f02-in-golf-players-use-clubs-to-hit-a-small-ball-into-holesmp3"
+          },
+          "points": 1,
+          "hint": "Golf is a sport in which players hit a small ball towards holes.",
+          "options": [
+            {
+              "text": "True"
+            },
+            {
+              "text": "False"
+            }
+          ],
+          "answer": [
+            0
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/4498ffde-aa5a-40f9-9709-d2603c731457-the-students-in-the-dance-class-are-learning-new-dance-movesmp3"
+          },
+          "points": 1,
+          "hint": "The students in the dance class are learning to cook.",
+          "options": [
+            {
+              "text": "True"
+            },
+            {
+              "text": "False"
+            }
+          ],
+          "answer": [
+            1
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/0df9231f-e1a8-45c7-9467-d35e023091aa-cricket-is-a-sport-in-which-players-use-bats-and-ballsmp3"
+          },
+          "points": 1,
+          "hint": "In cricket, players use bats and balls.",
+          "options": [
+            {
+              "text": "True"
+            },
+            {
+              "text": "False"
+            }
+          ],
+          "answer": [
+            0
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/bdb992ed-6c81-47dc-9e01-c120e8bad87f-in-a-reading-club-students-read-books-and-talk-about-storiesmp3"
+          },
+          "points": 1,
+          "hint": "A reading club is a place where students practise karate.",
+          "options": [
+            {
+              "text": "True"
+            },
+            {
+              "text": "False"
+            }
+          ],
+          "answer": [
+            1
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/367b8d93-2b7c-42ac-b40f-f138cf4d72fa-ballet-is-a-type-of-dance-that-requires-balance-and-practicemp3"
+          },
+          "points": 1,
+          "hint": "Ballet is a type of dance.",
+          "options": [
+            {
+              "text": "True"
+            },
+            {
+              "text": "False"
+            }
+          ],
+          "answer": [
+            0
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/fb59fd50-bb58-4ed4-b2ca-0b94596e7af1-a-stamp-collection-contains-stamps-from-different-places.mp3"
+          },
+          "points": 1,
+          "hint": "A stamp collection is made up of different playing cards.",
+          "options": [
+            {
+              "text": "True"
+            },
+            {
+              "text": "False"
+            }
+          ],
+          "answer": [
+            1
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/b12683c0-e7b1-44e5-9b6c-14ee2f5588b0-in-a-quiz-players-answer-questions-to-show-what-they-knowmp3"
+          },
+          "points": 1,
+          "hint": "A quiz is an activity in which people answer questions.",
+          "options": [
+            {
+              "text": "True"
+            },
+            {
+              "text": "False"
+            }
+          ],
+          "answer": [
+            0
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

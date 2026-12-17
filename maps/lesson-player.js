@@ -36,7 +36,7 @@
       (poster?'poster="'+esc(poster)+'" ':'')+'src="'+esc(media.href+fragment)+'"></video>';
   }
 
-  async function mount({journey,fields,mapUrl}) {
+  async function mount({journey,fields,mapUrl,showFallback}) {
     const root=document.querySelector('[data-study]');
     if(!root||!root.hidden)return;
     root.hidden=false;
@@ -46,11 +46,14 @@
     try {
       root.innerHTML='<p class="study-empty" role="status">Đang tải bài học…</p>';
       const res=await fetch('../data/lessons/'+fields.map+'/u'+fields.unit+'-l'+fields.lesson+'.json');
-      if(!res.ok)throw Error('Bài học chưa có trong bản xem trước này.');
+      if(!res.ok)throw Error('Không tải được bài học.');
       lesson=await res.json();
-      if(lesson.map!==fields.map||lesson.unit!==fields.unit||lesson.lesson!==fields.lesson||!lesson.steps?.length)throw Error('Dữ liệu không khớp với bài học.');
-    } catch(e) {
-      root.innerHTML='<section class="study-empty"><h1>Bài học chưa khả dụng</h1><p>'+esc(e.message)+'</p><a href="'+esc(mapUrl.href)+'">Về bản đồ</a></section>';
+      if(lesson?.map!==fields.map||lesson.unit!==fields.unit||lesson.lesson!==fields.lesson||
+        !Array.isArray(lesson.steps)||!lesson.steps.length||!lesson.steps.every(step=>typeof step?.type==='string'))throw Error('Dữ liệu không khớp với bài học.');
+    } catch {
+      root.hidden=true;
+      root.replaceChildren();
+      showFallback();
       return;
     }
     document.querySelector('.lesson-header').hidden=true;
@@ -93,14 +96,15 @@
       journey.completeLesson(fields.map,fields.unit,fields.lesson);
       journey.track('web_lesson_complete',{...fields,score});
       journey.write(key,'');
-      root.innerHTML='<section class="study-empty"><h1>Hoàn thành bài học!</h1><p>'+esc(lesson.unitTitle)+' · '+esc(lesson.title)+'</p><p>Điểm luyện tập <strong>'+score+'</strong></p><a class="study-primary" href="'+esc(mapUrl.href)+'">Về bản đồ</a></section>';
+      root.dataset.screen='lesson_complete';
+      root.innerHTML='<section class="study-empty"><h1>Hoàn thành bài học!</h1><p>'+esc(lesson.unitTitle)+' · '+esc(lesson.title)+'</p><p>Điểm luyện tập <strong>'+score+'</strong></p><a class="study-primary" data-track="lesson_complete_back_map" href="'+esc(mapUrl.href)+'">Về bản đồ</a></section>';
       if (journey.read(journey.zaloJoinedKey) !== '1') {
         const result = query('.study-empty');
         result.insertAdjacentHTML('beforeend', `
           <aside class="study-zalo-invite">
             <img src="../assets/zalo.svg" alt="" width="29" height="29">
             <p>Ba mẹ vào nhóm Zalo để được nhắc con học mỗi tối</p>
-            <a class="entry-action entry-share" target="_blank" rel="noopener noreferrer">Tham gia nhóm</a>
+            <a class="entry-action entry-share" data-track="lesson_complete_zalo_join" target="_blank" rel="noopener noreferrer">Tham gia nhóm</a>
           </aside>`);
         const invite = query('.study-zalo-invite');
         const join = invite.querySelector('a');

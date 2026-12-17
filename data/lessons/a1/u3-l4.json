@@ -1,0 +1,204 @@
+{
+  "map": "a1",
+  "unit": 3,
+  "lesson": 4,
+  "adminLessonId": 52,
+  "unitTitle": "My Morning Routine",
+  "title": "Tỏa sáng",
+  "xp": 25,
+  "steps": [
+    {
+      "index": 1,
+      "type": "card_match",
+      "title": "Memory Boost",
+      "count": 8,
+      "pairs": [
+        [
+          {
+            "text": "eat"
+          },
+          {
+            "text": "ăn"
+          }
+        ],
+        [
+          {
+            "text": "drink"
+          },
+          {
+            "text": "uống"
+          }
+        ],
+        [
+          {
+            "text": "milk"
+          },
+          {
+            "text": "sữa"
+          }
+        ],
+        [
+          {
+            "text": "water"
+          },
+          {
+            "text": "nước"
+          }
+        ],
+        [
+          {
+            "text": "clothes"
+          },
+          {
+            "text": "quần áo"
+          }
+        ],
+        [
+          {
+            "text": "shoe"
+          },
+          {
+            "text": "chiếc giày"
+          }
+        ],
+        [
+          {
+            "text": "I get up at 6 o'clock."
+          },
+          {
+            "text": "Tôi thức dậy vào lúc 6 giờ."
+          }
+        ],
+        [
+          {
+            "text": "She takes a shower in the morning.."
+          },
+          {
+            "text": "Cô ấy tắm vào buổi sáng."
+          }
+        ]
+      ]
+    },
+    {
+      "index": 2,
+      "type": "listen_repeat",
+      "title": "Listen & Repeat",
+      "instructions": "Học sinh lắng nghe  và lặp lại câu trong Audio.",
+      "count": 5,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/ea4da1ae-9afb-4edc-ae40-e3ca7d50bf62-i-wake-up-at-six-every-morningmp3"
+          },
+          "points": 1.25,
+          "transcript": "I wake up at six every morning.",
+          "hint": "I wake up at six every morning.",
+          "prompt": "I wake up at six every morning."
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/611caff4-14e0-499c-acc7-703ac481f44c-my-sister-gets-up-and-gets-dressedmp3"
+          },
+          "points": 1.25,
+          "transcript": "My sister gets up and gets dressed.",
+          "hint": "My sister gets up and gets dressed.",
+          "prompt": "My sister gets up and gets dressed."
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/7379880a-ee3b-4db9-9bba-e81f44bad7b5-he-washes-his-face-with-watermp3"
+          },
+          "points": 1.25,
+          "transcript": "He washes his face with water.",
+          "hint": "He washes his face with water.",
+          "prompt": "He washes his face with water."
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/6efc8718-44dd-47de-81ce-c3f03f025d9c-she-eats-breakfast-and-drinks-milkmp3"
+          },
+          "points": 1.25,
+          "transcript": "She eats breakfast and drinks milk.",
+          "hint": "She eats breakfast and drinks milk.",
+          "prompt": "She eats breakfast and drinks milk."
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/29088582-a5d1-4413-8779-82911c77da4b-after-he-gets-up-my-brother-takes-a-shower-and-puts-on-his-clothesmp3"
+          },
+          "points": 1,
+          "transcript": "After he gets up, my brother takes a shower and puts on his clothes.",
+          "hint": "After he gets up, my brother takes a shower and puts on his clothes.",
+          "prompt": "After he gets up, my brother takes a shower and puts on his clothes."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "type": "dubbing",
+      "title": "Shadowing Challenge",
+      "instructions": "Học sinh ấn vào biểu tượng \"Bắt đầu lồng tiếng\" để thu âm cho từng cảnh.",
+      "count": 5,
+      "media": {
+        "video": "https://youtu.be/-wi9jEHrCBA"
+      },
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "start": 14.4,
+            "end": 19
+          },
+          "points": 1.25,
+          "transcript": "Good morning! Morning, Oliver! Mason, wake up!",
+          "prompt": "Good morning! Morning, Oliver! Mason, wake up!"
+        },
+        {
+          "number": 2,
+          "media": {
+            "start": 31.2,
+            "end": 35.4
+          },
+          "points": 1.25,
+          "transcript": "My toothbrush and toothpaste!.",
+          "prompt": "My toothbrush and toothpaste!."
+        },
+        {
+          "number": 3,
+          "media": {
+            "start": 40.1,
+            "end": 44
+          },
+          "points": 1.25,
+          "transcript": "The shower is great! My turn!",
+          "prompt": "The shower is great! My turn!"
+        },
+        {
+          "number": 4,
+          "media": {
+            "start": 55.2,
+            "end": 61.6
+          },
+          "points": 1.25,
+          "transcript": "My clothes are ready. We’re almost ready!",
+          "prompt": "My clothes are ready. We’re almost ready!"
+        },
+        {
+          "number": 5,
+          "media": {
+            "start": 70.7,
+            "end": 74.1
+          },
+          "points": 1.25,
+          "transcript": "I drink milk in the morning. I drink water.",
+          "prompt": "I drink milk in the morning. I drink water."
+        }
+      ]
+    }
+  ]
+}

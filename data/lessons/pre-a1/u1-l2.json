@@ -1,0 +1,751 @@
+{
+  "map": "pre-a1",
+  "unit": 1,
+  "lesson": 2,
+  "adminLessonId": 2,
+  "unitTitle": "Hello, friends!",
+  "title": "Giải mã",
+  "xp": 15,
+  "steps": [
+    {
+      "index": 1,
+      "type": "multiple_choice",
+      "title": "Memory Boost",
+      "instructions": "Con hãy đọc câu hỏi và chọn đáp án đúng nhé.",
+      "count": 5,
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "What do children say when they enter the classroom?",
+          "media": {
+            "review": "https://youtu.be/i1SoJSZQ2ak",
+            "start": 48,
+            "end": 56
+          },
+          "points": 1.25,
+          "options": [
+            {
+              "text": "Hello!"
+            },
+            {
+              "text": "Good morning!"
+            },
+            {
+              "text": "Goodbye!"
+            },
+            {
+              "text": "Thank you!"
+            }
+          ],
+          "answer": [
+            0
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "Choose the correct word\n“Bé trai” in English is ______.",
+          "points": 1.25,
+          "options": [
+            {
+              "text": "Girl"
+            },
+            {
+              "text": "Friend"
+            },
+            {
+              "text": "Boy"
+            },
+            {
+              "text": "Name"
+            }
+          ],
+          "answer": [
+            2
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "Complete the dialogue\nAnna: Hello, Ben!\nBen: ______, Anna!",
+          "points": 1.25,
+          "options": [
+            {
+              "text": "Sorry"
+            },
+            {
+              "text": "Hello"
+            },
+            {
+              "text": "Goodbye"
+            },
+            {
+              "text": "No"
+            }
+          ],
+          "answer": [
+            1
+          ]
+        },
+        {
+          "number": 4,
+          "prompt": "Choose the opposite\nWhat is the opposite of “happy”?",
+          "points": 1.25,
+          "options": [
+            {
+              "text": "Smile"
+            },
+            {
+              "text": "Yes"
+            },
+            {
+              "text": "Friend"
+            },
+            {
+              "text": "Sad"
+            }
+          ],
+          "answer": [
+            3
+          ]
+        },
+        {
+          "number": 5,
+          "prompt": "Choose the correct answer\nDo you like ice cream?",
+          "points": 1.25,
+          "options": [
+            {
+              "text": "My"
+            },
+            {
+              "text": "Girl"
+            },
+            {
+              "text": "Yes"
+            },
+            {
+              "text": "Name"
+            }
+          ],
+          "answer": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "type": "video",
+      "title": "Watch What's Next",
+      "count": 1,
+      "media": {
+        "video": "https://youtu.be/6LZ-jnt4mJ4"
+      },
+      "transcript": [
+        {
+          "line": 2,
+          "kind": "action",
+          "text": "Scene 1 — The owner"
+        },
+        {
+          "line": 3,
+          "kind": "action",
+          "text": "The video begins with Ethan still holding the mystery backpack."
+        },
+        {
+          "line": 4,
+          "kind": "action",
+          "text": "The classroom door opens. Noah enters and looks around."
+        },
+        {
+          "line": 5,
+          "kind": "line",
+          "text": "Hello!"
+        },
+        {
+          "line": 6,
+          "kind": "line",
+          "text": "Hello!"
+        },
+        {
+          "line": 7,
+          "kind": "action",
+          "text": "Noah points to the backpack."
+        },
+        {
+          "line": 8,
+          "kind": "line",
+          "text": "My bag, please."
+        },
+        {
+          "line": 9,
+          "kind": "line",
+          "text": "Your bag?"
+        },
+        {
+          "line": 10,
+          "kind": "line",
+          "text": "Yes!"
+        },
+        {
+          "line": 11,
+          "kind": "action",
+          "text": "Ethan gives him the backpack."
+        },
+        {
+          "line": 12,
+          "kind": "line",
+          "text": "Thank you!"
+        },
+        {
+          "line": 13,
+          "kind": "line",
+          "text": "OK!"
+        },
+        {
+          "line": 14,
+          "kind": "line",
+          "text": "The mystery bag has an owner!"
+        },
+        {
+          "line": 16,
+          "kind": "action",
+          "text": "Scene 2 — What’s your name?"
+        },
+        {
+          "line": 17,
+          "kind": "action",
+          "text": "Lily smiles at the new boy."
+        },
+        {
+          "line": 18,
+          "kind": "line",
+          "text": "What’s your name?"
+        },
+        {
+          "line": 19,
+          "kind": "action",
+          "text": "Noah points to himself."
+        },
+        {
+          "line": 20,
+          "kind": "line",
+          "text": "I’m Noah."
+        },
+        {
+          "line": 21,
+          "kind": "action",
+          "text": "Lily turns over the name card on the backpack."
+        },
+        {
+          "line": 22,
+          "kind": "action",
+          "text": "It says NOAH."
+        },
+        {
+          "line": 23,
+          "kind": "line",
+          "text": "Noah!"
+        },
+        {
+          "line": 24,
+          "kind": "line",
+          "text": "Yes!"
+        },
+        {
+          "line": 25,
+          "kind": "line",
+          "text": "His name is Noah."
+        },
+        {
+          "line": 27,
+          "kind": "action",
+          "text": "Scene 3 — Noah meets new friends"
+        },
+        {
+          "line": 28,
+          "kind": "action",
+          "text": "Noah looks at Ethan."
+        },
+        {
+          "line": 29,
+          "kind": "line",
+          "text": "What’s your name?"
+        },
+        {
+          "line": 30,
+          "kind": "line",
+          "text": "I’m Ethan."
+        },
+        {
+          "line": 31,
+          "kind": "action",
+          "text": "Noah looks at Lily."
+        },
+        {
+          "line": 32,
+          "kind": "line",
+          "text": "And you?"
+        },
+        {
+          "line": 33,
+          "kind": "line",
+          "text": "I’m Lily."
+        },
+        {
+          "line": 34,
+          "kind": "action",
+          "text": "Noah looks at Leo."
+        },
+        {
+          "line": 35,
+          "kind": "line",
+          "text": "What’s your name?"
+        },
+        {
+          "line": 36,
+          "kind": "line",
+          "text": "I’m Leo."
+        },
+        {
+          "line": 37,
+          "kind": "action",
+          "text": "Ava points to herself."
+        },
+        {
+          "line": 38,
+          "kind": "line",
+          "text": "I’m Ava."
+        },
+        {
+          "line": 39,
+          "kind": "line",
+          "text": "Hello, Ethan. Hello, Lily. Hello, Leo. Helloe, Ava"
+        },
+        {
+          "line": 40,
+          "kind": "line",
+          "text": "Hello, Noah!"
+        },
+        {
+          "line": 42,
+          "kind": "action",
+          "text": "Scene 4 — Five friends"
+        },
+        {
+          "line": 43,
+          "kind": "action",
+          "text": "The five children stand together with their name cards."
+        },
+        {
+          "line": 44,
+          "kind": "line",
+          "text": "Noah, you are my friend!"
+        },
+        {
+          "line": 45,
+          "kind": "line",
+          "text": "Yes!"
+        },
+        {
+          "line": 46,
+          "kind": "line",
+          "text": "Leo and Lily are my friends, too!"
+        },
+        {
+          "line": 47,
+          "kind": "action",
+          "text": "Everyone smiles."
+        },
+        {
+          "line": 48,
+          "kind": "line",
+          "text": "Five names. Five smiles. Five happy friends!"
+        },
+        {
+          "line": 50,
+          "kind": "action",
+          "text": "Scene 5 — Goodbye!"
+        },
+        {
+          "line": 51,
+          "kind": "action",
+          "text": "The school day ends. The children pick up their bags."
+        },
+        {
+          "line": 52,
+          "kind": "line",
+          "text": "Goodbye!"
+        },
+        {
+          "line": 53,
+          "kind": "line",
+          "text": "Goodbye, friends!"
+        },
+        {
+          "line": 54,
+          "kind": "line",
+          "text": "Goodbye!"
+        },
+        {
+          "line": 55,
+          "kind": "line",
+          "text": "Goodbye, Noah!"
+        },
+        {
+          "line": 56,
+          "kind": "line",
+          "text": "Goodbye!"
+        },
+        {
+          "line": 57,
+          "kind": "action",
+          "text": "Everyone waves and smiles."
+        },
+        {
+          "line": 58,
+          "kind": "line",
+          "text": "A new name. A new friend."
+        },
+        {
+          "line": 59,
+          "kind": "action",
+          "text": "TEXT ON SCREEN:"
+        },
+        {
+          "line": 60,
+          "kind": "action",
+          "text": "WHAT’S YOUR NAME?"
+        }
+      ],
+      "missing": [
+        {
+          "field": "transcript.time",
+          "status": "thiếu"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "type": "multiple_choice",
+      "title": "Quick Check",
+      "instructions": "Con hãy đọc câu hỏi và chọn đáp án đúng nhé.",
+      "count": 5,
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "What does Lily ask Noah?",
+          "media": {
+            "review": "https://youtu.be/6LZ-jnt4mJ4",
+            "start": 23,
+            "end": 30
+          },
+          "points": 1.25,
+          "options": [
+            {
+              "text": "How are you?"
+            },
+            {
+              "text": "What’s your name?"
+            },
+            {
+              "text": "How old are you?"
+            },
+            {
+              "text": "Goodbye, Noah!"
+            }
+          ],
+          "answer": [
+            1
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "What does Noah say when Lily asks his name?",
+          "media": {
+            "review": "https://youtu.be/6LZ-jnt4mJ4",
+            "start": 23,
+            "end": 30
+          },
+          "points": 1.25,
+          "options": [
+            {
+              "text": "I’m Ethan."
+            },
+            {
+              "text": "I’m Leo."
+            },
+            {
+              "text": "I’m Noah."
+            },
+            {
+              "text": "I’m Lily."
+            }
+          ],
+          "answer": [
+            2
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "What does Noah ask Ethan?",
+          "media": {
+            "review": "https://youtu.be/6LZ-jnt4mJ4",
+            "start": 35,
+            "end": 40
+          },
+          "points": 1.25,
+          "options": [
+            {
+              "text": "What’s your name?"
+            },
+            {
+              "text": "What’s this?"
+            },
+            {
+              "text": "How are you?"
+            },
+            {
+              "text": "Is this your bag?"
+            }
+          ],
+          "answer": [
+            0
+          ]
+        },
+        {
+          "number": 4,
+          "prompt": "What does Ethan say when Noah asks his name?",
+          "media": {
+            "review": "https://youtu.be/6LZ-jnt4mJ4",
+            "start": 35,
+            "end": 40
+          },
+          "points": 1.25,
+          "options": [
+            {
+              "text": "I’m Leo."
+            },
+            {
+              "text": "I’m Noah."
+            },
+            {
+              "text": "I’m Ava."
+            },
+            {
+              "text": "I’m Ethan."
+            }
+          ],
+          "answer": [
+            3
+          ]
+        },
+        {
+          "number": 5,
+          "prompt": "What does Leo say when Noah asks his name?",
+          "media": {
+            "review": "https://youtu.be/6LZ-jnt4mJ4",
+            "start": 44,
+            "end": 48
+          },
+          "points": 1.25,
+          "options": [
+            {
+              "text": "I’m Noah."
+            },
+            {
+              "text": "I’m Leo."
+            },
+            {
+              "text": "I’m Ethan."
+            },
+            {
+              "text": "I’m Lily."
+            }
+          ],
+          "answer": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "type": "grammar_board",
+      "title": "Grammar Box",
+      "count": 1,
+      "content": [],
+      "images": [
+        {
+          "src": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/4e4e70d0-e38f-4e9a-b240-7ef429954d60-22e1ca25-0d87-4ace-bbfd-6485a433d685.png",
+          "alt": "22e1ca25-0d87-4ace-bbfd-6485a433d685.png"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "type": "listen_arrange",
+      "title": "Grammar Discovery",
+      "instructions": "Con hãy nghe và sắp xếp các từ theo đúng thứ tự để tạo thành câu nhé",
+      "count": 5,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/26/c0cfc551-2ac6-460f-9b27-db8fb189eeaa-Hello__Bob_.mp3"
+          },
+          "points": 1.25,
+          "answer": [
+            "Hello,",
+            "Bob!"
+          ],
+          "transcript": "Hello, Bob!"
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/26/4e2d8bed-08c9-40b7-8ae9-8d3a4b22ef26-I_m_Benmp3"
+          },
+          "points": 1.25,
+          "answer": [
+            "I'm",
+            "Ben."
+          ],
+          "transcript": "I'm Ben."
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/26/8794c641-014d-49dd-9e45-40633b669af4-What_s_your_name.mp3"
+          },
+          "points": 1.25,
+          "answer": [
+            "What's",
+            "your",
+            "name?"
+          ],
+          "transcript": "What's your name?"
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/26/a37efac7-9bbc-4120-b383-6fb39014fdf0-My_name_is_Lilymp3"
+          },
+          "points": 1.25,
+          "answer": [
+            "My",
+            "name",
+            "is",
+            "Lily."
+          ],
+          "transcript": "My name is Lily."
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/26/634fe85b-e456-4d90-a85b-32b291436732-Hello__I_m_Emmamp3"
+          },
+          "points": 1.25,
+          "answer": [
+            "Hello,",
+            "I'm",
+            "Emma."
+          ],
+          "transcript": "Hello, I'm Emma."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "type": "listen_find_error",
+      "title": "Grammar Practice",
+      "instructions": "Con hãy nghe và đọc câu sau đó tìm lỗi sai nhé. Chỉ nhập từ đúng (từ đã sửa) vào ô trống con nhé.",
+      "count": 5,
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "My name are Leo.",
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/16/3f3009e3-93e8-4d55-937b-948295eaf680-My_name_is_Leo.mp3"
+          },
+          "points": 1.25,
+          "answer": [
+            "is"
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "What's my name?",
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/26/5cf6a2f4-ed8a-49e5-b3c5-23ae52620420-What_s_your_name.mp3"
+          },
+          "points": 1.25,
+          "answer": [
+            "your"
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "Hello, You are Ethan.",
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/26/11086189-654a-4ecb-9789-1daef9323b67-Hello__I_m_Ethanmp3"
+          },
+          "points": 1.25,
+          "answer": [
+            "I'm"
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "prompt": "My name is Emma.",
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/26/b3b493bf-3e68-465e-a9be-7dc899607a52-Your_name_is_Emmamp3"
+          },
+          "points": 1.25,
+          "answer": [
+            "Your"
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "prompt": "Hello, my friend is Leo.",
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/26/768eaa0e-6f12-491a-801d-c3f718c3e0c5-Hello__my_name_is_Leomp3"
+          },
+          "points": 1.25,
+          "answer": [
+            "name"
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

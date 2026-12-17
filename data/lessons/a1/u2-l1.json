@@ -1,0 +1,1002 @@
+{
+  "map": "a1",
+  "unit": 2,
+  "lesson": 1,
+  "adminLessonId": 45,
+  "unitTitle": "What Do They Look Like?",
+  "title": "Khám phá",
+  "xp": 15,
+  "steps": [
+    {
+      "index": 1,
+      "type": "video",
+      "title": "Watch the Story",
+      "count": 1,
+      "media": {
+        "video": "https://youtu.be/YNds1Dnopak"
+      },
+      "transcript": [
+        {
+          "line": 2,
+          "kind": "action",
+          "text": "Oliver, Ben, Mason, Sophie and Chloe are in the classroom. There is a camera and some costume props on a table."
+        },
+        {
+          "line": 3,
+          "kind": "line",
+          "text": "It is Photo Day. The five friends are taking funny pictures."
+        },
+        {
+          "line": 4,
+          "kind": "line",
+          "text": "Let’s take some photos!"
+        },
+        {
+          "line": 5,
+          "kind": "line",
+          "text": "Great!"
+        },
+        {
+          "line": 6,
+          "kind": "line",
+          "text": "This is going to be fun!"
+        },
+        {
+          "line": 8,
+          "kind": "action",
+          "text": "Sophie and Chloe stand in front of the camera."
+        },
+        {
+          "line": 9,
+          "kind": "action",
+          "text": "Sophie has got long, straight black hair. Chloe has got short brown hair with a purple flower clip."
+        },
+        {
+          "line": 10,
+          "kind": "line",
+          "text": "Who’s the girl who has got long, straight hair?"
+        },
+        {
+          "line": 11,
+          "kind": "line",
+          "text": "That’s Sophie."
+        },
+        {
+          "line": 12,
+          "kind": "line",
+          "text": "Sophie has got long, straight hair. She is quiet and pretty."
+        },
+        {
+          "line": 13,
+          "kind": "action",
+          "text": "Sophie smiles gently."
+        },
+        {
+          "line": 14,
+          "kind": "action",
+          "text": "Mason points to Chloe."
+        },
+        {
+          "line": 15,
+          "kind": "line",
+          "text": "And Chloe has got short brown hair."
+        },
+        {
+          "line": 16,
+          "kind": "line",
+          "text": "She has got a happy face and a lovely smile."
+        },
+        {
+          "line": 17,
+          "kind": "line",
+          "text": "Thank you!"
+        },
+        {
+          "line": 19,
+          "kind": "action",
+          "text": "Oliver, Ben and Mason stand together."
+        },
+        {
+          "line": 20,
+          "kind": "line",
+          "text": "The three boys look different."
+        },
+        {
+          "line": 21,
+          "kind": "action",
+          "text": "Sophie points to Oliver."
+        },
+        {
+          "line": 22,
+          "kind": "line",
+          "text": "Oliver is tall and thin. He has got brown hair."
+        },
+        {
+          "line": 23,
+          "kind": "action",
+          "text": "Chloe points to Ben."
+        },
+        {
+          "line": 24,
+          "kind": "line",
+          "text": "Ben has got black hair and glasses."
+        },
+        {
+          "line": 25,
+          "kind": "action",
+          "text": "Ben points to his face."
+        },
+        {
+          "line": 26,
+          "kind": "line",
+          "text": "I’ve got two eyes, one nose and one mouth!"
+        },
+        {
+          "line": 27,
+          "kind": "action",
+          "text": "Everyone laughs."
+        },
+        {
+          "line": 28,
+          "kind": "action",
+          "text": "Sophie looks at Mason."
+        },
+        {
+          "line": 29,
+          "kind": "line",
+          "text": "Mason has got curly black hair."
+        },
+        {
+          "line": 30,
+          "kind": "line",
+          "text": "That’s me!"
+        },
+        {
+          "line": 32,
+          "kind": "action",
+          "text": "The friends look at the costume props on the table."
+        },
+        {
+          "line": 33,
+          "kind": "action",
+          "text": "Mason picks up a fake moustache."
+        },
+        {
+          "line": 34,
+          "kind": "line",
+          "text": "Look at this!"
+        },
+        {
+          "line": 35,
+          "kind": "action",
+          "text": "He puts the moustache under his nose."
+        },
+        {
+          "line": 36,
+          "kind": "line",
+          "text": "A moustache!"
+        },
+        {
+          "line": 37,
+          "kind": "action",
+          "text": "Ben picks up a blond wig."
+        },
+        {
+          "line": 38,
+          "kind": "line",
+          "text": "And blond hair!"
+        },
+        {
+          "line": 39,
+          "kind": "action",
+          "text": "Mason puts on the blond wig too."
+        },
+        {
+          "line": 40,
+          "kind": "line",
+          "text": "You look very different!"
+        },
+        {
+          "line": 41,
+          "kind": "line",
+          "text": "Mason is feeling naughty today."
+        },
+        {
+          "line": 42,
+          "kind": "action",
+          "text": "Mason makes a silly face."
+        },
+        {
+          "line": 43,
+          "kind": "line",
+          "text": "Do I look young?"
+        },
+        {
+          "line": 44,
+          "kind": "line",
+          "text": "No! You look funny!"
+        },
+        {
+          "line": 45,
+          "kind": "action",
+          "text": "Everyone laughs."
+        },
+        {
+          "line": 47,
+          "kind": "action",
+          "text": "The friends draw a funny face on a large sheet of paper."
+        },
+        {
+          "line": 48,
+          "kind": "line",
+          "text": "A big head!"
+        },
+        {
+          "line": 49,
+          "kind": "line",
+          "text": "Two big eyes!"
+        },
+        {
+          "line": 50,
+          "kind": "line",
+          "text": "A small nose!"
+        },
+        {
+          "line": 51,
+          "kind": "line",
+          "text": "And a big mouth!"
+        },
+        {
+          "line": 52,
+          "kind": "action",
+          "text": "Mason draws the hair."
+        },
+        {
+          "line": 53,
+          "kind": "line",
+          "text": "Curly hair!"
+        },
+        {
+          "line": 54,
+          "kind": "action",
+          "text": "Ben adds a moustache."
+        },
+        {
+          "line": 55,
+          "kind": "line",
+          "text": "And a moustache!"
+        },
+        {
+          "line": 56,
+          "kind": "line",
+          "text": "The friends are making a funny face."
+        },
+        {
+          "line": 58,
+          "kind": "action",
+          "text": "The instant camera suddenly makes a sound."
+        },
+        {
+          "line": 59,
+          "kind": "sound",
+          "text": "Bzzzz…"
+        },
+        {
+          "line": 60,
+          "kind": "action",
+          "text": "A photo comes out."
+        },
+        {
+          "line": 61,
+          "kind": "action",
+          "text": "Oliver picks it up."
+        },
+        {
+          "line": 62,
+          "kind": "line",
+          "text": "What’s this?"
+        },
+        {
+          "line": 63,
+          "kind": "action",
+          "text": "The photo shows only part of a person’s face."
+        },
+        {
+          "line": 64,
+          "kind": "action",
+          "text": "The person in the photo has got curly blond hair, glasses and a moustache."
+        },
+        {
+          "line": 65,
+          "kind": "line",
+          "text": "He has got glasses!"
+        },
+        {
+          "line": 66,
+          "kind": "line",
+          "text": "And curly blond hair!"
+        },
+        {
+          "line": 67,
+          "kind": "line",
+          "text": "He has got a moustache too!"
+        },
+        {
+          "line": 68,
+          "kind": "action",
+          "text": "Mason looks at the photo and tries not to smile."
+        },
+        {
+          "line": 69,
+          "kind": "line",
+          "text": "Who is it?"
+        },
+        {
+          "line": 70,
+          "kind": "action",
+          "text": "The photo slowly turns towards the camera, but part of the face is still hidden."
+        },
+        {
+          "line": 71,
+          "kind": "line",
+          "text": "A mystery photo! Who is in the picture?"
+        }
+      ],
+      "missing": [
+        {
+          "field": "transcript.time",
+          "status": "thiếu"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "type": "multiple_choice",
+      "title": "Quick Check",
+      "count": 3,
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Who has got long, straight black hair?",
+          "media": {
+            "review": "https://youtu.be/YNds1Dnopak",
+            "start": 15,
+            "end": 23
+          },
+          "points": 1.25,
+          "options": [
+            {
+              "text": "Sophie"
+            },
+            {
+              "text": "Chloe"
+            },
+            {
+              "text": "Mason"
+            },
+            {
+              "text": "Ben"
+            }
+          ],
+          "answer": [
+            0
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "What has Ben got?",
+          "media": {
+            "review": "https://youtu.be/YNds1Dnopak",
+            "start": 35,
+            "end": 43
+          },
+          "points": 1.25,
+          "options": [
+            {
+              "text": "A moustache"
+            },
+            {
+              "text": "Glasses"
+            },
+            {
+              "text": "Curly hair"
+            },
+            {
+              "text": "A hat"
+            }
+          ],
+          "answer": [
+            1
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "What does Mason put on?",
+          "media": {
+            "review": "https://youtu.be/YNds1Dnopak",
+            "start": 50,
+            "end": 57
+          },
+          "points": 1.25,
+          "options": [
+            {
+              "text": "A fake moustache"
+            },
+            {
+              "text": "A red hat"
+            },
+            {
+              "text": "A new jacket"
+            },
+            {
+              "text": "A new phone"
+            }
+          ],
+          "answer": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "type": "vocabulary_board",
+      "title": "Word Bank",
+      "count": 10,
+      "cards": [
+        {
+          "word": "moustache (n)",
+          "phonetic": "/məˈstɑːʃ/",
+          "meaning": "râu mép",
+          "example": "My dad has a big moustache.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/28/88f715d8-7751-4122-9a5c-695f30f5cacb-moustache.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/2fe50079-0ca6-44ab-ab7f-8800cbe5596d-moustache.mp3"
+        },
+        {
+          "word": "curly (adj)",
+          "phonetic": "/ˈkɜː.li/",
+          "meaning": "xoăn",
+          "example": "My sister has curly hair.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/b918a150-69f0-466d-9a5a-5bb55a35ba18-curly-hair.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/109a0dc1-c7d7-41da-9311-ca7cde216ed5-curly.mp3"
+        },
+        {
+          "word": "straight (adj)",
+          "phonetic": "/streɪt/",
+          "meaning": "thẳng",
+          "example": "My mum has straight hair.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/d48f251b-e43c-4466-8a4b-c1c9b784a583-straight.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/a6c31271-c9e6-4578-9584-b5ba260ee4c1-straight.mp3"
+        },
+        {
+          "word": "blond (adj)",
+          "phonetic": "/blɒnd/",
+          "meaning": "vàng hoe",
+          "example": "She has long blond hair.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/9918f46c-dba6-4fb9-90a0-f11f1cd63341-blond.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/a816b877-6f6c-40f4-b3f5-9c8e4766b319-blond.mp3"
+        },
+        {
+          "word": "clever (adj)",
+          "phonetic": "/ˈklev.ər/",
+          "meaning": "thông minh",
+          "example": "My brother is very clever.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/1b600354-f2b3-4708-b74e-ec0863e098aa-clever-3.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/957a56b4-c4ae-41f3-92a5-94569ddecf71-clever-axel.mp3"
+        },
+        {
+          "word": "naughty (adj)",
+          "phonetic": "/ˈnɔː.ti/",
+          "meaning": "nghịch ngợm",
+          "example": "The boy is very naughty.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/11799748-6606-430a-a8d4-44d404a8101a-naughty.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/d838dbd0-2749-4069-abfe-28e6c25b95fb-naughty.mp3"
+        },
+        {
+          "word": "quiet (adj)",
+          "phonetic": "/ˈkwaɪ.ət/",
+          "meaning": "yên tĩnh",
+          "example": "My sister is very quiet.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/97afeac8-9b4c-46c3-bedf-8f0b145c8f0f-quiet.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/11306dd9-a901-4e43-96e1-e892cbdb2db8-quiet.mp3"
+        },
+        {
+          "word": "pretty (adj)",
+          "phonetic": "/ˈprɪt.i/",
+          "meaning": "xinh đẹp",
+          "example": "The girl is very pretty.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/80c873f2-19fd-44b9-be7c-790674e07fe9-pretty.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/bba2d4ff-32da-4621-92e3-ccddacce5195-pretty-axel.mp3"
+        },
+        {
+          "word": "thin (adj)",
+          "phonetic": "/θɪn/",
+          "meaning": "ốm / gầy",
+          "example": "The man is tall and thin.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/1e641842-b2e3-4934-a95a-5996c49afbbf-thin.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/e5a09b77-5104-4247-b7b8-25d6e0a5a886-thin-axel.mp3"
+        },
+        {
+          "word": "fat (adj)",
+          "phonetic": "/fæt/",
+          "meaning": "mập / béo",
+          "example": "The cat is fat.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/3c0d04f9-7550-4388-a9cb-42ad1bf1e9b6-fat.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/4c8b9790-1c3b-4ba9-a422-b27768e1cb0a-fat-axel.mp3"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "type": "listen_choose",
+      "title": "Word Discovery",
+      "instructions": "Học sinh lắng nghe Audio và chọn hình ảnh tương ứng.",
+      "count": 5,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/12/09/1c7c2093-4bde-4279-9e06-1f52658e8470-sophie-has-got-long-straight-hairmp3"
+          },
+          "points": 1.25,
+          "transcript": "Sophie has got long, straight hair.",
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/12/09/0d213c5c-67b6-41c0-af38-4002b65adb9c-cau-1-a.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/12/09/890ddfe7-e926-44c8-9faa-563653d8b274-cau-1-b.png"
+            }
+          ],
+          "answer": [
+            1
+          ]
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/12/09/f5ae7cae-e3cf-4ca9-8bc2-22a84687d85f-ben-is-fatmp3"
+          },
+          "points": 1.25,
+          "transcript": "Ben is fat.",
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/12/09/ad8ee426-2f78-4bc0-803a-018fdd4344b9-cau-2-moi-b.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/12/09/4cff4b99-4492-406e-8bfd-3e21a5a4de30-cau-2-moi-a.png"
+            }
+          ],
+          "answer": [
+            0
+          ]
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/12/09/897dcb07-a7bf-4bcb-b204-facf3be97e88-mason-has-got-curly-black-hairmp3"
+          },
+          "points": 1.25,
+          "transcript": "Mason has got curly black hair.",
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/12/09/78dcd9c7-0bfe-4248-b4fb-a9a1df68ccee-cau-3-a.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/12/09/2759c2df-0f44-4c48-ada7-109209c248ee-cau-3-b.png"
+            }
+          ],
+          "answer": [
+            0
+          ]
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/12/09/02f4379c-4259-43eb-b133-face6f594831-mason-has-got-a-moustachemp3"
+          },
+          "points": 1.25,
+          "transcript": "Mason has got a moustache.",
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/12/09/4788d003-cdd3-41f1-88f7-16171ba94d50-cau-4-a.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/12/09/3582b7ab-78c2-4ebc-8fea-6a5dfec281bd-cau-4-b.png"
+            }
+          ],
+          "answer": [
+            1
+          ]
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/12/09/480093c8-16cf-45e4-9a32-b53682f910e1-the-person-has-got-curly-blond-hairmp3"
+          },
+          "points": 1.25,
+          "transcript": "The person has got curly blond hair.",
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/12/09/f9e1363c-76c3-471d-af5c-d2b408192c5a-cau-5-c.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/12/09/83997f78-2a0c-409f-b63d-bd9cf26a4860-cau-5-a.png"
+            }
+          ],
+          "answer": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "type": "vocabulary_board",
+      "title": "Word Bank",
+      "count": 10,
+      "cards": [
+        {
+          "word": "hair (n)",
+          "phonetic": "/heər/",
+          "meaning": "tóc",
+          "example": "My sister has long hair.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/2cd527b0-408f-49f8-89d8-1701be6917ea-hair.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/f807264a-e03e-4564-bd66-dcef8fe69f89-hair-axel.mp3"
+        },
+        {
+          "word": "face (n)",
+          "phonetic": "/feɪs/",
+          "meaning": "mặt",
+          "example": "She has a beautiful face.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/837d5280-51da-44cc-a005-bdeefdbb8ee7-face.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/79188b1d-3633-43c5-9b2a-d4276ceedf57-face-axel.mp3"
+        },
+        {
+          "word": "eye (n)",
+          "phonetic": "/aɪ/",
+          "meaning": "mắt",
+          "example": "I have two big eyes.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/908e4923-6479-4b7f-b5b2-4d4b8dd79b91-eye.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/cb9121aa-643a-4f1a-9228-85939a7287de-eye-axel.mp3"
+        },
+        {
+          "word": "nose (n)",
+          "phonetic": "/nəʊz/",
+          "meaning": "mũi",
+          "example": "I have a small nose.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/7fe4b167-ab31-4bdf-a6d5-08f02d76befb-nose.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/ac0ee1fa-8306-4258-bbc2-0b6576d7ef6d-nose-axel.mp3"
+        },
+        {
+          "word": "mouth (n)",
+          "phonetic": "/maʊθ/",
+          "meaning": "miệng",
+          "example": "Open your mouth, please.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/391db531-7e09-4bfb-88fc-2842b857d1b0-mouth.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/0f76f843-3af9-4fa5-ac75-94a89a6634d7-mouth-axel.mp3"
+        },
+        {
+          "word": "head (n)",
+          "phonetic": "/hed/",
+          "meaning": "đầu",
+          "example": "I have a big head.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/612fefda-9be8-4c9f-9691-9e023be8b918-head-2.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/6b61a923-87a6-44c4-ba61-6adceb63c0cc-head-axel.mp3"
+        },
+        {
+          "word": "glasses (n)",
+          "phonetic": "/ˈɡlæs·əz/",
+          "meaning": "mắt kính",
+          "example": "I wear glasses.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/3fec6f1a-9eed-4fe8-bc14-01d036f59358-glasses.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/9106e363-4e1f-4341-81b9-cd5687819104-glasses.mp3"
+        },
+        {
+          "word": "happy (adj)",
+          "phonetic": "/ˈhæp.i/",
+          "meaning": "vui vẻ",
+          "example": "I am happy today.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/10338523-13a3-42d2-8b31-4ab30a2683ee-happy-2.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/0f6f7f16-e141-433f-ae46-a49dcd5e79f6-happy-axel.mp3"
+        },
+        {
+          "word": "sad (adj)",
+          "phonetic": "/sæd/",
+          "meaning": "buồn",
+          "example": "I am sad today.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/8c0ce4c5-d27a-4583-9a24-6b170e4e18c1-sad.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/dcea304a-5ed6-48d0-8e8b-76d9f40d6d54-sad-axel.mp3"
+        },
+        {
+          "word": "young (adj)",
+          "phonetic": "/jʌŋ/",
+          "meaning": "trẻ",
+          "example": "She is young.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/91cbf35e-9a1b-4b9d-8946-108978ebc532-young.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/f3ffec90-df16-4774-b1c0-2ea8e36686a6-young-axel.mp3"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "type": "listen_choose",
+      "title": "Word Practice",
+      "instructions": "Học sinh lắng nghe và lựa chọn từ tương ứng.",
+      "count": 5,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/12/09/f0b78c68-5b34-44d5-a080-5c3c0165e39c-mouth.mp3"
+          },
+          "points": 1.25,
+          "transcript": "mouth",
+          "options": [
+            {
+              "text": "eye"
+            },
+            {
+              "text": "mouth"
+            },
+            {
+              "text": "nose"
+            },
+            {
+              "text": "head"
+            }
+          ],
+          "answer": [
+            1
+          ]
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/12/09/cccdd887-7b93-4f93-9f06-22131e42f6be-glasses.mp3"
+          },
+          "points": 1.25,
+          "options": [
+            {
+              "text": "happy"
+            },
+            {
+              "text": "young"
+            },
+            {
+              "text": "glasses"
+            },
+            {
+              "text": "sad"
+            }
+          ],
+          "answer": [
+            2
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/7ae0ee31-2466-493c-9ffc-ff3781421d6a-face.mp3"
+          },
+          "points": 1.25,
+          "options": [
+            {
+              "text": "head"
+            },
+            {
+              "text": "face"
+            },
+            {
+              "text": "hair"
+            }
+          ],
+          "answer": [
+            1
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/12/09/ffc2e559-6a2f-493d-9c43-7753f91d024a-thin.mp3"
+          },
+          "points": 1.25,
+          "transcript": "thin",
+          "options": [
+            {
+              "text": "thin"
+            },
+            {
+              "text": "sad"
+            },
+            {
+              "text": "fat"
+            },
+            {
+              "text": "happy"
+            }
+          ],
+          "answer": [
+            0
+          ]
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/2c58607d-9781-4c9e-a2b7-eef681db5c64-eye.mp3"
+          },
+          "points": 1.25,
+          "options": [
+            {
+              "text": "glasses"
+            },
+            {
+              "text": "mouth"
+            },
+            {
+              "text": "eye"
+            },
+            {
+              "text": "head"
+            }
+          ],
+          "answer": [
+            2
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "type": "listen_choose",
+      "title": "Word Challenge",
+      "instructions": "Hãy nghe, so sánh audio và câu cho sẵn để xác định đúng/ sai.\nChọn \"True\" nếu ý nghĩa của audio và câu cho sẵn giống nhau.\nChọn \"False\" nếu ý nghĩa của audio và câu cho sẵn khác nhau.",
+      "count": 5,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/28/94e2ef72-ebb9-449e-a852-631d15f4f92e-brown-hair-2.png",
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/11/6ddb1aa2-726a-46e7-a0c8-db7b8baffa84-she-has-got-curly-hair.-2.mp3"
+          },
+          "points": 1.25,
+          "options": [
+            {
+              "text": "True"
+            },
+            {
+              "text": "False"
+            }
+          ],
+          "answer": [
+            0
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "media": {
+            "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/28/e9668148-4875-4e79-9fc7-6c86234accba-wearing-glasses.png",
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/11/7c4ce982-95d3-41cc-89e2-e3085f526643-he-has-got-a-moustache.-2.mp3"
+          },
+          "points": 1.25,
+          "options": [
+            {
+              "text": "True"
+            },
+            {
+              "text": "False"
+            }
+          ],
+          "answer": [
+            1
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "media": {
+            "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/28/312c43aa-8472-4847-b677-6730935ee8df-happy-2.png",
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/e876a137-9f22-4493-bfa8-601aa58261f7-she-is-happymp3"
+          },
+          "points": 1.25,
+          "options": [
+            {
+              "text": "True"
+            },
+            {
+              "text": "False"
+            }
+          ],
+          "answer": [
+            0
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "media": {
+            "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/28/04e24ee8-1c13-4dac-bdb7-ab1eb69c9ef8-straight-blond-hair.png",
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/11/fe175a11-9f8f-4dac-9ce2-1fa07dbc972d-he-has-got-curly-hair.-2.mp3"
+          },
+          "points": 1.25,
+          "options": [
+            {
+              "text": "True"
+            },
+            {
+              "text": "False"
+            }
+          ],
+          "answer": [
+            1
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "media": {
+            "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/23be4e33-ac8f-48f3-8599-1d6e16ea866d-sad-girl.png",
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/12/09/0e2adc63-10d1-499b-9d14-66349595dd8a-she-is-pretty-and-happymp3"
+          },
+          "points": 1.25,
+          "options": [
+            {
+              "text": "True"
+            },
+            {
+              "text": "False"
+            }
+          ],
+          "answer": [
+            1
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

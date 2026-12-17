@@ -28,22 +28,31 @@
   const outfit = gift.querySelector('.gift-outfit');
   const start = document.querySelector('.lesson-started');
   const companion = document.querySelector('.lesson-companion');
+  const lessonArea = document.querySelector('.lesson-area');
+  const fallback = document.querySelector('.lesson-fallback');
+  fallback.querySelector('a').href = mapUrl.href;
+
+  function showFallback() {
+    fallback.hidden = false;
+    lessonArea.hidden = false;
+    start.focus();
+  }
 
   function begin() {
     companion.hidden = false;
     if (journey.knownLesson(map, unit, lesson)) {
-      document.querySelector('.lesson-area').hidden = true;
-      window.ELandLessonPlayer.mount({ journey, fields, mapUrl });
+      lessonArea.hidden = true;
+      window.ELandLessonPlayer.mount({ journey, fields, mapUrl, showFallback });
     } else {
-      start.hidden = false;
-      start.textContent = 'Bài học chưa có trong bản xem trước này.';
-      start.focus();
+      showFallback();
     }
   }
 
   function openGift() {
     if (stage.dataset.giftStage !== 'closed') return;
     stage.dataset.giftStage = 'open';
+    stage.dataset.screen = 'gift_open';
+    journey.track('web_lesson_gift_open', fields);
     gift.querySelector('#gift-heading').textContent = 'Bộ trang phục cơ bản';
     gift.querySelector('.gift-instruction').textContent = 'Mặc vào và cùng phiêu lưu nào!';
     gift.querySelector('.gift-kicker').hidden = false;

@@ -245,6 +245,8 @@
 .lesson-area h1 { margin: 4px 0 0; font-size: clamp(38px, 8vw, 64px); }
 .lesson-started { margin: 17px 0 0; font-size: clamp(20px, 5vw, 26px); font-weight: 800; }
 .lesson-started:focus { outline: none; }
+.lesson-fallback small { display: block; margin: 8px 0 16px; }
+.lesson-fallback .entry-game { display: inline-block; text-decoration: none; }
 .entry-game:focus-visible { outline: 2px solid #5038bc; outline-offset: 3px; }
 .lesson-companion {
   position: fixed;

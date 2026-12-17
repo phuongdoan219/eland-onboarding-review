@@ -1,0 +1,574 @@
+{
+  "map": "pre-a1",
+  "unit": 3,
+  "lesson": 3,
+  "adminLessonId": 23,
+  "unitTitle": "Colour and Compare",
+  "title": "Rèn luyện",
+  "xp": 20,
+  "steps": [
+    {
+      "index": 1,
+      "type": "card_match",
+      "title": "Memory Boost",
+      "count": 8,
+      "pairs": [
+        [
+          {
+            "text": "red"
+          },
+          {
+            "text": "màu đỏ"
+          }
+        ],
+        [
+          {
+            "text": "blue"
+          },
+          {
+            "text": "màu xanh dương"
+          }
+        ],
+        [
+          {
+            "text": "yellow"
+          },
+          {
+            "text": "màu vàng"
+          }
+        ],
+        [
+          {
+            "text": "green"
+          },
+          {
+            "text": "màu xanh lá"
+          }
+        ],
+        [
+          {
+            "text": "pink"
+          },
+          {
+            "text": "màu hồng"
+          }
+        ],
+        [
+          {
+            "text": "purple"
+          },
+          {
+            "text": "màu tím"
+          }
+        ],
+        [
+          {
+            "text": "What colour is it?"
+          },
+          {
+            "text": "Nó có màu gì?"
+          }
+        ],
+        [
+          {
+            "text": "It's grey."
+          },
+          {
+            "text": "Nó có màu xám."
+          }
+        ]
+      ]
+    },
+    {
+      "index": 2,
+      "type": "listen_fill_blank",
+      "title": "Listen & Catch",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/9e7d2701-e4a8-45c7-bd58-0aa97a4908eb-it-s-purplemp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            1
+          ],
+          "words": [
+            "It's",
+            "purple",
+            "."
+          ],
+          "answer": [
+            "purple"
+          ],
+          "transcript": "It's purple .",
+          "distractors": []
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/91ab2fa1-b2ff-4701-94df-5da6594ee1a3-my-bag-is-brownmp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            3
+          ],
+          "words": [
+            "My",
+            "bag",
+            "is",
+            "brown",
+            "."
+          ],
+          "answer": [
+            "brown"
+          ],
+          "transcript": "My bag is brown .",
+          "distractors": []
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/f349eba3-2444-453e-8ad6-5832ea10b488-it-s-a-small-ballmp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            2
+          ],
+          "words": [
+            "It's",
+            "a",
+            "small",
+            "ball."
+          ],
+          "answer": [
+            "small"
+          ],
+          "transcript": "It's a small ball.",
+          "distractors": []
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/fb339ea0-a482-4a08-9bbe-d678a1ad5e7e-the-pencil-is-shortmp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            3
+          ],
+          "words": [
+            "The",
+            "pencil",
+            "is",
+            "short",
+            "."
+          ],
+          "answer": [
+            "short"
+          ],
+          "transcript": "The pencil is short .",
+          "distractors": []
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/01/2314e79c-6e7d-45f7-be51-08e19f16cf34-my-shirt-is-dirtymp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            3
+          ],
+          "words": [
+            "My",
+            "shirt",
+            "is",
+            "dirty",
+            "."
+          ],
+          "answer": [
+            "dirty"
+          ],
+          "transcript": "My shirt is dirty .",
+          "distractors": []
+        },
+        {
+          "number": 6,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/01/ac71b12b-d0bd-47c7-86c6-eb82d1549c60-it-s-a-new-toymp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            2
+          ],
+          "words": [
+            "It's",
+            "a",
+            "new",
+            "toy."
+          ],
+          "answer": [
+            "new"
+          ],
+          "transcript": "It's a new toy.",
+          "distractors": []
+        },
+        {
+          "number": 7,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/01/56aa4b40-e7f7-450a-b92c-a6640d6abf45-the-flower-is-beautifulmp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            3
+          ],
+          "words": [
+            "The",
+            "flower",
+            "is",
+            "beautiful",
+            "."
+          ],
+          "answer": [
+            "beautiful"
+          ],
+          "transcript": "The flower is beautiful .",
+          "distractors": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "type": "listen_fill_blank",
+      "title": "Listen & Complete",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/28/0d192ebb-488a-4511-8eff-26b50ee80cf8-red-ball.png",
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/aa58c9ab-2ec0-4d23-89c3-37ad8e990a36-it-s-big-and-redmp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            1,
+            2,
+            3
+          ],
+          "words": [
+            "It's",
+            "big",
+            "and",
+            "red",
+            "."
+          ],
+          "answer": [
+            "big",
+            "and",
+            "red"
+          ],
+          "transcript": "It's big and red .",
+          "distractors": []
+        },
+        {
+          "number": 2,
+          "media": {
+            "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/28/5099f423-ba8f-4b1f-83ff-e95813af21f5-small-blue-bag.png",
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/3bc893ff-7f17-4ee3-809a-46782afb96c6-it-s-a-small-blue-bagmp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            2,
+            3,
+            4
+          ],
+          "words": [
+            "It's",
+            "a",
+            "small",
+            "blue",
+            "bag",
+            "."
+          ],
+          "answer": [
+            "small",
+            "blue",
+            "bag"
+          ],
+          "transcript": "It's a small blue bag .",
+          "distractors": []
+        },
+        {
+          "number": 3,
+          "media": {
+            "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/28/35f091fd-601e-4c83-adce-725e7eff781d-old-brown-teddy-bear.png",
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/12/fa565806-f55b-4993-b156-cef9dbe6d5f3-imani-11598878.mp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            1,
+            2,
+            3
+          ],
+          "words": [
+            "It's",
+            "old",
+            "and",
+            "brown",
+            "."
+          ],
+          "answer": [
+            "old",
+            "and",
+            "brown"
+          ],
+          "transcript": "It's old and brown .",
+          "distractors": []
+        },
+        {
+          "number": 4,
+          "media": {
+            "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/28/59c80aae-8d4b-4418-ac9f-ce61a943b0ac-white-shirt.png",
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/8b63559e-e9b1-4920-874b-a0f00f5b20df-it-s-a-clean-white-shirtmp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            2,
+            3,
+            4
+          ],
+          "words": [
+            "It's",
+            "a",
+            "clean",
+            "white",
+            "shirt",
+            "."
+          ],
+          "answer": [
+            "clean",
+            "white",
+            "shirt"
+          ],
+          "transcript": "It's a clean white shirt .",
+          "distractors": []
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/01/6ea591d4-d50a-4f3f-862b-37e5a9a0d0fa-it-s-long-and-yellowmp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            1,
+            2,
+            3
+          ],
+          "words": [
+            "It's",
+            "long",
+            "and",
+            "yellow",
+            "."
+          ],
+          "answer": [
+            "long",
+            "and",
+            "yellow"
+          ],
+          "transcript": "It's long and yellow .",
+          "distractors": []
+        },
+        {
+          "number": 6,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/01/8b811377-479c-44a8-bd1c-c94abc83d59b-it-s-a-dirty-grey-shoemp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            2,
+            3,
+            4
+          ],
+          "words": [
+            "It's",
+            "a",
+            "dirty",
+            "grey",
+            "shoe",
+            "."
+          ],
+          "answer": [
+            "dirty",
+            "grey",
+            "shoe"
+          ],
+          "transcript": "It's a dirty grey shoe .",
+          "distractors": []
+        },
+        {
+          "number": 7,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/01/80ccecd2-c584-4ad3-9410-b96bb7c874f5-it-s-beautiful-and-pinkmp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            1,
+            2,
+            3
+          ],
+          "words": [
+            "It's",
+            "beautiful",
+            "and",
+            "pink",
+            "."
+          ],
+          "answer": [
+            "beautiful",
+            "and",
+            "pink"
+          ],
+          "transcript": "It's beautiful and pink .",
+          "distractors": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "type": "listen_write",
+      "title": "Dictation Challenge",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/4074a690-c004-4b89-bd65-36be31c1f9ac-it-s-a-big-green-ball.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "It's a big green ball.",
+            "It's a big green ball"
+          ],
+          "prompt": "",
+          "hint": "green · ball",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/3bbbdaa7-806a-416c-94a8-efba586f2d9e-my-bag-is-blue-and-whitemp3"
+          },
+          "points": 1,
+          "answer": [
+            "My bag is blue and white.",
+            "My bag is blue and white"
+          ],
+          "prompt": "",
+          "hint": "bag · blue · white",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/48b39d10-b336-4757-8c15-a24dfcf39c97-is-it-a-new-toy.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "Is it a new toy?"
+          ],
+          "prompt": "",
+          "hint": "Is · new · toy",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/882ed8a5-97db-4e3b-a851-122cc44d4974-no-it-isn-t.itsoldmp3"
+          },
+          "points": 1,
+          "answer": [
+            "No, it isn't. It's old."
+          ],
+          "prompt": "",
+          "hint": "No · old",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/01/a9169860-b383-49d8-b0f2-c8c8a931be3a-look-at-the-flower.itsverybeautifulmp3"
+          },
+          "points": 1,
+          "answer": [
+            "Look at the flower. It's very beautiful."
+          ],
+          "prompt": "",
+          "hint": "look · flower · beautiful",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/01/7f327971-3191-40f5-9ac4-3ae65944dbfa-it-s-not-dirty.itscleanmp3"
+          },
+          "points": 1,
+          "answer": [
+            "It's not dirty. It's clean."
+          ],
+          "prompt": "",
+          "hint": "not · dirty · clean",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/01/881bcc63-7343-4aac-ba44-bdbfe20b8b63-the-pencil-is-long-and-yellowmp3"
+          },
+          "points": 1,
+          "answer": [
+            "The pencil is long and yellow."
+          ],
+          "prompt": "",
+          "hint": "pencil · long · yellow",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

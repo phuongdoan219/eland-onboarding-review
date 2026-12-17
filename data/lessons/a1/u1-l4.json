@@ -1,0 +1,204 @@
+{
+  "map": "a1",
+  "unit": 1,
+  "lesson": 4,
+  "adminLessonId": 44,
+  "unitTitle": "My Family and Me",
+  "title": "Tỏa sáng",
+  "xp": 25,
+  "steps": [
+    {
+      "index": 1,
+      "type": "card_match",
+      "title": "Memory Boost",
+      "count": 8,
+      "pairs": [
+        [
+          {
+            "text": "grandson"
+          },
+          {
+            "text": "cháu trai"
+          }
+        ],
+        [
+          {
+            "text": "granddaughter"
+          },
+          {
+            "text": "cháu gái"
+          }
+        ],
+        [
+          {
+            "text": "grown-up"
+          },
+          {
+            "text": "lớn lên / phát triển"
+          }
+        ],
+        [
+          {
+            "text": "beard"
+          },
+          {
+            "text": "râu"
+          }
+        ],
+        [
+          {
+            "text": "family"
+          },
+          {
+            "text": "gia đình"
+          }
+        ],
+        [
+          {
+            "text": "baby"
+          },
+          {
+            "text": "em bé"
+          }
+        ],
+        [
+          {
+            "text": "This is my + ..."
+          },
+          {
+            "text": "dùng để nói về người hoặc đồ vật của mình"
+          }
+        ],
+        [
+          {
+            "text": "This is + name's + ..."
+          },
+          {
+            "text": "dùng để chỉ sự sở hữu"
+          }
+        ]
+      ]
+    },
+    {
+      "index": 2,
+      "type": "listen_repeat",
+      "title": "Listen & Repeat",
+      "instructions": "Học sinh lắng nghe và nhắc lại cả câu.",
+      "count": 5,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/a2557917-8eff-4d0e-9971-fce201b1c51e-this-is-my-familymp3"
+          },
+          "points": 1.25,
+          "transcript": "This is my family.",
+          "hint": "This is my family.",
+          "prompt": "This is my family."
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/7a2b3593-5c5a-4af8-8b6b-ef378c6b422b-my-dad-has-got-a-black-beardmp3"
+          },
+          "points": 1.25,
+          "transcript": "My dad has got a black beard.",
+          "hint": "My dad has got a black beard.",
+          "prompt": "My dad has got a black beard."
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/b3ce6b8b-501a-4d34-81b5-649bf9e23bf6-she-is-my-aunt-annamp3"
+          },
+          "points": 1.25,
+          "transcript": "She is my aunt Anna.",
+          "hint": "My dad has got a black beard.",
+          "prompt": "She is my aunt Anna."
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/2ca5cef9-b669-4446-967e-b5f7bd9d0ec1-my-brother-and-sister-are-happymp3"
+          },
+          "points": 1.25,
+          "transcript": "My brother and sister are happy.",
+          "hint": "My dad has got a black beard.",
+          "prompt": "My brother and sister are happy."
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/5ae9e786-53fb-4141-a4fc-9fede384801b-my-uncle-has-got-a-brown-beard-and-he-is-very-funnymp3"
+          },
+          "points": 1.25,
+          "transcript": "My uncle has got a brown beard, and he is very funny.",
+          "hint": "My uncle has got a brown beard, and he is very funny.",
+          "prompt": "My uncle has got a brown beard, and he is very funny."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "type": "dubbing",
+      "title": "Shadowing Challenge",
+      "instructions": "Học sinh ấn vào biểu tượng \"Bắt đầu lồng tiếng\" để thu âm cho từng cảnh.",
+      "count": 5,
+      "media": {
+        "video": "https://youtu.be/AR-J--vD-fg"
+      },
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "start": 2,
+            "end": 7
+          },
+          "points": 1.25,
+          "transcript": "Hi, everyone! Hi, Oliver! Hello! Come in!",
+          "prompt": "Hi, everyone! Hi, Oliver! Hello! Come in!"
+        },
+        {
+          "number": 2,
+          "media": {
+            "start": 10.8,
+            "end": 13.9
+          },
+          "points": 1.25,
+          "transcript": "This is my mum, and this is my dad.",
+          "prompt": "This is my mum, and this is my dad."
+        },
+        {
+          "number": 3,
+          "media": {
+            "start": 14,
+            "end": 16.1
+          },
+          "points": 1.25,
+          "transcript": "Hello! Hello, children!",
+          "prompt": "Hello! Hello, children!"
+        },
+        {
+          "number": 4,
+          "media": {
+            "start": 17,
+            "end": 22
+          },
+          "points": 1.25,
+          "transcript": "Your dad has got a beard! Yes. He has got a black beard.",
+          "prompt": "Your dad has got a beard! Yes. He has got a black beard."
+        },
+        {
+          "number": 5,
+          "media": {
+            "start": 22.5,
+            "end": 27.3
+          },
+          "points": 1.25,
+          "transcript": "Are they your parents? Yes, they are.",
+          "prompt": "Are they your parents? Yes, they are."
+        }
+      ]
+    }
+  ]
+}

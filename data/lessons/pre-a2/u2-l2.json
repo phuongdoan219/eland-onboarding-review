@@ -1,0 +1,746 @@
+{
+  "map": "pre-a2",
+  "unit": 2,
+  "lesson": 2,
+  "adminLessonId": 58,
+  "unitTitle": "Learning at School",
+  "title": "Giải mã",
+  "xp": 15,
+  "steps": [
+    {
+      "index": 1,
+      "type": "multiple_choice",
+      "title": "Memory Boost",
+      "count": 1,
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "What is strange about the timetable?",
+          "points": 1,
+          "options": [
+            {
+              "text": "It has no art lesson."
+            },
+            {
+              "text": "It has no science lesson."
+            },
+            {
+              "text": "One subject appears twice."
+            },
+            {
+              "text": "One space on it is blank."
+            }
+          ],
+          "answer": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "type": "video",
+      "title": "Watch What's Next",
+      "count": 1,
+      "media": {
+        "video": "https://youtu.be/l9FJFOIstO0"
+      },
+      "transcript": [
+        {
+          "text": "THE SECRET SCHOOL PROJECT"
+        },
+        {
+          "text": "The video begins with Dylan holding the red envelope. He slowly pulls out the paper."
+        },
+        {
+          "text": "Dylan: “Look!”"
+        },
+        {
+          "text": "The paper says:"
+        },
+        {
+          "text": "SCHOOL PROJECT: MY FAVOURITE SUBJECT"
+        },
+        {
+          "text": "Emma: “Oh! It’s a project!”"
+        },
+        {
+          "text": "Narrator: “Now the students know what the secret paper is.”"
+        },
+        {
+          "text": "Lucas: “Does everyone do the project?”"
+        },
+        {
+          "text": "Zoe: “Yes, everyone does!”"
+        },
+        {
+          "text": "The students find different subject cards inside the envelope. They put the cards on the table."
+        },
+        {
+          "text": "Emma: “My project is about art.”"
+        },
+        {
+          "text": "Ryan: “Mine is about geography.”"
+        },
+        {
+          "text": "Lucas: “I choose science.”"
+        },
+        {
+          "text": "Dylan: “I choose history.”"
+        },
+        {
+          "text": "Zoe picks up a PE card."
+        },
+        {
+          "text": "Dylan: “Zoe, What subject do you choose?”"
+        },
+        {
+          "text": "Zoe: “I choose PE!”"
+        },
+        {
+          "text": "The five friends sit together. There are notebooks, textbooks, dictionaries and pencil cases on the table."
+        },
+        {
+          "text": "Narrator: “The students are working on their projects.”"
+        },
+        {
+          "text": "Ryan opens a dictionary."
+        },
+        {
+          "text": "Ryan: “I need this word.”"
+        },
+        {
+          "text": "Emma writes in her notebook."
+        },
+        {
+          "text": "Emma: “I’m writing about art.”"
+        },
+        {
+          "text": "Lucas reads his science textbook."
+        },
+        {
+          "text": "Lucas: “This textbook helps me.”"
+        },
+        {
+          "text": "Dylan looks at his history notes."
+        },
+        {
+          "text": "Dylan: “My project is almost ready!”"
+        },
+        {
+          "text": "The teacher walks into the classroom. She sees the students working on their projects."
+        },
+        {
+          "text": "Teacher: “Good morning, everyone!”"
+        },
+        {
+          "text": "All: “Good morning!”"
+        },
+        {
+          "text": "Teacher: “Remember! Your science test is on Friday.”"
+        },
+        {
+          "text": "Ben: [Not in this story — remove]"
+        },
+        {
+          "text": "Ryan: “Oh! We have a test!”"
+        },
+        {
+          "text": "Emma: “And we have homework too!”"
+        },
+        {
+          "text": "Teacher: “Yes. But today, finish your projects first.”"
+        },
+        {
+          "text": "Zoe: “We can study together for the test!”"
+        },
+        {
+          "text": "Teacher: “Good idea!”"
+        },
+        {
+          "text": "The five students stand in front of the class with their finished projects."
+        },
+        {
+          "text": "Narrator: “The students are ready to show their projects.”"
+        },
+        {
+          "text": "Lucas holds up his science project."
+        },
+        {
+          "text": "Lucas: “My favourite subject is science.”"
+        },
+        {
+          "text": "Emma shows her colourful art project."
+        },
+        {
+          "text": "Emma: “I like art!”"
+        },
+        {
+          "text": "Ryan: “I like geography.”"
+        },
+        {
+          "text": "Dylan: “History is my favourite!”"
+        },
+        {
+          "text": "Zoe holds up her PE project."
+        },
+        {
+          "text": "Zoe: “And I love PE!”"
+        },
+        {
+          "text": "The teacher smiles."
+        },
+        {
+          "text": "Teacher: “Great work, everyone!”"
+        },
+        {
+          "text": "Emma looks at the timetable again. The space is still blank."
+        },
+        {
+          "text": "Emma: “Look! The missing subject!”"
+        },
+        {
+          "text": "Lucas: “What goes here?”"
+        },
+        {
+          "text": "The teacher smiles and takes out a card."
+        },
+        {
+          "text": "Teacher: “It was a surprise!”"
+        },
+        {
+          "text": "She puts the card into the blank space."
+        },
+        {
+          "text": "The card says:"
+        },
+        {
+          "text": "PROJECT TIME"
+        },
+        {
+          "text": "Zoe: “It’s project time!”"
+        },
+        {
+          "text": "Dylan: “Now the timetable is complete!”"
+        },
+        {
+          "text": "Narrator: “The mystery is solved!”"
+        },
+        {
+          "text": "The five students hold up their projects and smile."
+        },
+        {
+          "text": "All: “We love learning!”"
+        }
+      ],
+      "missing": [
+        {
+          "field": "transcript.time",
+          "status": "thiếu"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "type": "multiple_choice",
+      "title": "Quick Check",
+      "count": 3,
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "What is the secret project about?",
+          "points": 1,
+          "options": [
+            {
+              "text": "My Favourite Subject"
+            },
+            {
+              "text": "My School Uniform"
+            },
+            {
+              "text": "My Best Friend"
+            },
+            {
+              "text": "My Favourite Sport"
+            }
+          ],
+          "answer": [
+            0
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "Which subject does Lucas choose for his project?",
+          "points": 1,
+          "options": [
+            {
+              "text": "History"
+            },
+            {
+              "text": "Science"
+            },
+            {
+              "text": "PE"
+            },
+            {
+              "text": "Music"
+            }
+          ],
+          "answer": [
+            1
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "What does the blank space on the timetable become at the end?",
+          "points": 1,
+          "options": [
+            {
+              "text": "Test Time"
+            },
+            {
+              "text": "Homework Time"
+            },
+            {
+              "text": "Project Time"
+            },
+            {
+              "text": "Study Time"
+            }
+          ],
+          "answer": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "type": "grammar_board",
+      "title": "Grammar Box",
+      "count": 1,
+      "content": [],
+      "images": [
+        {
+          "alt": "26d70ea5-7b75-490a-9be8-1419685f00b5.png",
+          "src": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/11/02/62472ee6-356d-4074-ac78-9baa0b11dc7d-26d70ea5-7b75-490a-9be8-1419685f00b5.png"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "type": "listen_arrange",
+      "title": "Grammar Discovery",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/5fb3149e-670d-40fa-8028-aecd95b9569a-what-subjects-do-you-study-at-school.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "What",
+            "subjects",
+            "do",
+            "you",
+            "study",
+            "at",
+            "school?"
+          ],
+          "transcript": "What subjects do you study at school?"
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/99f8b40a-4d18-4245-b10d-67eb232da6ac-i-study-maths-and-science-on-mondaysmp3"
+          },
+          "points": 1,
+          "answer": [
+            "I",
+            "study",
+            "maths",
+            "and",
+            "science",
+            "on",
+            "Mondays."
+          ],
+          "transcript": "I study maths and science on Mondays."
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/e706601d-d1f5-4d73-953d-cc74f997c923-does-your-sister-like-history.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "Does",
+            "your",
+            "sister",
+            "like",
+            "history?"
+          ],
+          "transcript": "Does your sister like history?"
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/591a546e-7301-4a5d-8185-212fb50be26d-we-don-t-have-pe-on-fridaysmp3"
+          },
+          "points": 1,
+          "answer": [
+            "We",
+            "don't",
+            "have",
+            "PE",
+            "on",
+            "Fridays."
+          ],
+          "transcript": "We don't have PE on Fridays."
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/fdc8420b-7589-4eff-88e6-6948108391a9-my-brother-does-his-homework-after-dinner.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "My",
+            "brother",
+            "does",
+            "his",
+            "homework",
+            "after",
+            "dinner"
+          ],
+          "transcript": "My brother does his homework after dinner"
+        },
+        {
+          "number": 6,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/cd143f83-a80a-4871-92fd-bf7453b1e749-do-the-students-use-dictionaries-in-english-lessons.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "Do",
+            "the",
+            "students",
+            "use",
+            "dictionaries",
+            "in",
+            "English",
+            "lessons?"
+          ],
+          "transcript": "Do the students use dictionaries in English lessons?"
+        },
+        {
+          "number": 7,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/75eff6ea-3614-4378-bf35-4af0dd7940ff-what-time-does-your-science-lesson-start.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "What",
+            "time",
+            "does",
+            "your",
+            "science",
+            "lesson",
+            "start?"
+          ],
+          "transcript": "What time does your science lesson start?"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "type": "multiple_choice",
+      "title": "Grammar Practice",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "What subjects do you study on Mondays?\nClues: Maths / Science / English",
+          "points": 1,
+          "options": [
+            {
+              "text": "I study Maths, Science and English on Fridays."
+            },
+            {
+              "text": "I study Maths, Science and English on Mondays."
+            },
+            {
+              "text": "I study Maths, History and English on Mondays."
+            },
+            {
+              "text": "I study Geography, Science and English on Mondays."
+            }
+          ],
+          "answer": [
+            1
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "Does your brother enjoy geography?\nClues: Yes / like learning about different countries",
+          "points": 1,
+          "options": [
+            {
+              "text": "Yes, he does. He likes learning about different countries."
+            },
+            {
+              "text": "No, he doesn't. He likes learning about different countries."
+            },
+            {
+              "text": "Yes, he is. He likes learning about different countries."
+            },
+            {
+              "text": "Yes, he does. He like learning about different countries."
+            }
+          ],
+          "answer": [
+            0
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "When do you usually do your homework?\nClues: usually / after dinner / every evening",
+          "points": 1,
+          "options": [
+            {
+              "text": "I usually do my homework before dinner every evening."
+            },
+            {
+              "text": "I usually do my homework after breakfast every morning."
+            },
+            {
+              "text": "I usually do my homework after dinner every evening."
+            },
+            {
+              "text": "I usually does my homework after dinner every evening."
+            }
+          ],
+          "answer": [
+            2
+          ]
+        },
+        {
+          "number": 4,
+          "prompt": "Does your best friend study history on Fridays?\nClues: No / she / study history on Wednesdays",
+          "points": 1,
+          "options": [
+            {
+              "text": "Yes, she does. She studies history on Fridays."
+            },
+            {
+              "text": "No, she isn't. She studies history on Wednesdays."
+            },
+            {
+              "text": "No, she doesn't. She study history on Wednesdays."
+            },
+            {
+              "text": "No, she doesn't. She studies history on Wednesdays."
+            }
+          ],
+          "answer": [
+            3
+          ]
+        },
+        {
+          "number": 5,
+          "prompt": "Why do you like science?\nClues: interesting / enjoy doing experiments",
+          "points": 1,
+          "options": [
+            {
+              "text": "I like science because it is interesting and I enjoy doing experiments."
+            },
+            {
+              "text": "I like science because it is interested and I enjoy doing experiments."
+            },
+            {
+              "text": "I like science because it is interesting and I enjoy do experiments."
+            },
+            {
+              "text": "I like science because it is interesting and I enjoys doing experiments."
+            }
+          ],
+          "answer": [
+            0
+          ]
+        },
+        {
+          "number": 6,
+          "prompt": "How does your sister prepare for a test?\nClues: review lessons / use textbook / make notes",
+          "points": 1,
+          "options": [
+            {
+              "text": "She review her lessons, use her textbook and make notes."
+            },
+            {
+              "text": "She reviews her lessons, uses her textbook and makes notes."
+            },
+            {
+              "text": "She reviewing her lessons, using her textbook and making notes."
+            },
+            {
+              "text": "She reviews her lessons, use her textbook and makes notes."
+            }
+          ],
+          "answer": [
+            1
+          ]
+        },
+        {
+          "number": 7,
+          "prompt": "What do you usually do when you don't understand a new English word?\nClues: use dictionary / ask teacher for help",
+          "points": 1,
+          "options": [
+            {
+              "text": "I usually uses a dictionary or ask my teacher for help."
+            },
+            {
+              "text": "I usually use a textbook or ask my friend for help."
+            },
+            {
+              "text": "I usually use a dictionary or ask my teacher for help."
+            },
+            {
+              "text": "I usually use a dictionary or asks my teacher for help."
+            }
+          ],
+          "answer": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "type": "listen_find_error",
+      "title": "Grammar Challenge",
+      "instructions": "Hãy nghe audio, tìm ra lỗi sai và sửa lỗi. Chỉ nhập từ đúng (từ đã sửa) vào ô trống.",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "My sister study maths every evening.",
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/eb4a55fa-7e51-4065-906c-adf1f1b4111e-my-sister-studies-maths-every-eveningmp3"
+          },
+          "points": 1,
+          "answer": [
+            "studies"
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "Do your brother like history?",
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/1eaaa15e-a2f0-4e33-8165-82080b71d4f5-does-your-brother-like-history.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "Does"
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "We doesn't have geography on Tuesdays.",
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/d7c4a076-f14f-416a-8566-bfae97312d30-we-don-t-have-geography-on-tuesdaysmp3"
+          },
+          "points": 1,
+          "answer": [
+            "don't"
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "prompt": "What subjects does you study at school?",
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/a3be1892-0a21-4474-a5d8-607c93b12691-what-subjects-do-you-study-at-school-2.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "do"
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "prompt": "Tom usually do his homework before dinner.",
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/5760bc72-3051-43a1-8af7-8282e4292155-tom-usually-does-his-homework-before-dinnermp3"
+          },
+          "points": 1,
+          "answer": [
+            "does"
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "prompt": "The students uses dictionaries in English lessons.",
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/eca07eac-c9ba-4b0c-8af8-d4756441e67f-the-students-use-dictionaries-in-english-lessonsmp3"
+          },
+          "points": 1,
+          "answer": [
+            "use"
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "prompt": "What time do your art lesson start?",
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/c95706cb-801c-4fdd-9a14-205b0d3c7a0a-what-time-does-your-art-lesson-start.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "does"
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

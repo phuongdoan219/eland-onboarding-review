@@ -109,6 +109,8 @@
   function track(name, fields = {}) {
     window.gtag?.('event', name, fields);
     console.info('[track]', name, fields);
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({ event: name, ...fields });
   }
 
   window.ELandJourney = {

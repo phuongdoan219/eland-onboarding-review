@@ -1,0 +1,664 @@
+{
+  "map": "a2",
+  "unit": 1,
+  "lesson": 3,
+  "adminLessonId": 63,
+  "unitTitle": "People and Feelings",
+  "title": "Rèn luyện",
+  "xp": 20,
+  "steps": [
+    {
+      "index": 1,
+      "type": "card_match",
+      "title": "Memory Boost",
+      "count": 8,
+      "pairs": [
+        [
+          {
+            "text": "friendly"
+          },
+          {
+            "text": "thân thiện"
+          }
+        ],
+        [
+          {
+            "text": "kind"
+          },
+          {
+            "text": "tốt bụng"
+          }
+        ],
+        [
+          {
+            "text": "brave"
+          },
+          {
+            "text": "dũng cảm"
+          }
+        ],
+        [
+          {
+            "text": "lovely"
+          },
+          {
+            "text": "đáng yêu"
+          }
+        ],
+        [
+          {
+            "text": "pleasant"
+          },
+          {
+            "text": "dễ chịu"
+          }
+        ],
+        [
+          {
+            "text": "polite"
+          },
+          {
+            "text": "lịch sự"
+          }
+        ],
+        [
+          {
+            "text": "Hiện tại đơn"
+          },
+          {
+            "text": "Diễn tả thói quen"
+          }
+        ],
+        [
+          {
+            "text": "Hiện tại tiếp diễn"
+          },
+          {
+            "text": "Diễn tả hành động đang xảy ra tại thời điểm nói"
+          }
+        ]
+      ]
+    },
+    {
+      "index": 2,
+      "type": "listen_fill_blank",
+      "title": "Listen & Catch",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/3ef824cd-8f05-4c8e-a6c2-0678ffb61658-my-new-neighbour-is-very-friendly-and-always-smiles-at-everyonemp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            5
+          ],
+          "words": [
+            "My",
+            "new",
+            "neighbour",
+            "is",
+            "very",
+            "friendly",
+            "and",
+            "always",
+            "smiles",
+            "at",
+            "everyone."
+          ],
+          "answer": [
+            "friendly"
+          ],
+          "transcript": "My new neighbour is very friendly and always smiles at everyone.",
+          "distractors": []
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/2a8542aa-da63-4db1-aece-17d5945429d9-although-tom-is-only-thirteen-he-is-very-brave-and-isn-t-afraid-to-help-othersmp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            8
+          ],
+          "words": [
+            "Although",
+            "Tom",
+            "is",
+            "only",
+            "thirteen,",
+            "he",
+            "is",
+            "very",
+            "brave",
+            "and",
+            "isn't",
+            "afraid",
+            "to",
+            "help",
+            "others."
+          ],
+          "answer": [
+            "brave"
+          ],
+          "transcript": "Although Tom is only thirteen, he is very brave and isn't afraid to help others.",
+          "distractors": []
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/e9d8d66d-d01c-47a7-a4c3-99e22f4c4153-lucy-feels-unhappy-because-her-best-friend-is-moving-to-another-citymp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            2
+          ],
+          "words": [
+            "Lucy",
+            "feels",
+            "unhappy",
+            "because",
+            "her",
+            "best",
+            "friend",
+            "is",
+            "moving",
+            "to",
+            "another",
+            "city."
+          ],
+          "answer": [
+            "unhappy"
+          ],
+          "transcript": "Lucy feels unhappy because her best friend is moving to another city.",
+          "distractors": []
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/adf5ceea-76e1-4797-8667-9ecd91c8944b-my-sister-is-interested-in-learning-about-different-culturesmp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            3
+          ],
+          "words": [
+            "My",
+            "sister",
+            "is",
+            "interested",
+            "in",
+            "learning",
+            "about",
+            "different",
+            "cultures."
+          ],
+          "answer": [
+            "interested"
+          ],
+          "transcript": "My sister is interested in learning about different cultures.",
+          "distractors": []
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/9e1ed699-0098-4aeb-9b8a-43769409f237-the-little-boy-is-very-worried-because-he-cannot-find-his-mothermp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            5
+          ],
+          "words": [
+            "The",
+            "little",
+            "boy",
+            "is",
+            "very",
+            "worried",
+            "because",
+            "he",
+            "cannot",
+            "find",
+            "his",
+            "mother."
+          ],
+          "answer": [
+            "worried"
+          ],
+          "transcript": "The little boy is very worried because he cannot find his mother.",
+          "distractors": []
+        },
+        {
+          "number": 6,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/d5e54f5d-4b2a-461b-8877-45a19afd7701-my-grandparents-aren-t-rich-but-they-have-enough-money-to-live-comfortablymp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            3
+          ],
+          "words": [
+            "My",
+            "grandparents",
+            "aren't",
+            "rich,",
+            "but",
+            "they",
+            "have",
+            "enough",
+            "money",
+            "to",
+            "live",
+            "comfortably."
+          ],
+          "answer": [
+            "rich,"
+          ],
+          "transcript": "My grandparents aren't rich, but they have enough money to live comfortably.",
+          "distractors": []
+        },
+        {
+          "number": 7,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/263b642d-d7f5-439f-8b27-4d132d46b352-mr-brown-lives-alone-because-his-children-work-in-other-citiesmp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            3
+          ],
+          "words": [
+            "Mr.",
+            "Brown",
+            "lives",
+            "alone",
+            "because",
+            "his",
+            "children",
+            "work",
+            "in",
+            "other",
+            "cities."
+          ],
+          "answer": [
+            "alone"
+          ],
+          "transcript": "Mr. Brown lives alone because his children work in other cities.",
+          "distractors": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "type": "listen_fill_blank",
+      "title": "Listen & Complete",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/f7a66425-01d3-4b3e-ab19-ffe8dbfcb909-my-new-neighbour-is-very-kind.sheoftenbringsushomemadecakesmp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            3,
+            4,
+            5
+          ],
+          "words": [
+            "My",
+            "new",
+            "neighbour",
+            "is",
+            "very",
+            "kind.",
+            "She",
+            "often",
+            "brings",
+            "us",
+            "homemade",
+            "cakes."
+          ],
+          "answer": [
+            "is",
+            "very",
+            "kind."
+          ],
+          "transcript": "My new neighbour is very kind. She often brings us homemade cakes.",
+          "distractors": []
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/0538fa8c-fad3-4a00-9e04-3d10d54e208f-look-the-brave-teenager-is-helping-a-child-across-the-roadmp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "words": [
+            "Look!",
+            "The",
+            "brave",
+            "teenager",
+            "is",
+            "helping",
+            "a",
+            "child",
+            "across",
+            "the",
+            "road."
+          ],
+          "answer": [
+            "is",
+            "helping",
+            "a",
+            "child"
+          ],
+          "transcript": "Look! The brave teenager is helping a child across the road.",
+          "distractors": []
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/0593a4ba-f09d-4884-9959-2fab525fd4d6-mr-and-mrs-brown-are-happily-married-and-have-two-lovely-childrenmp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            4,
+            5,
+            6
+          ],
+          "words": [
+            "Mr",
+            "and",
+            "Mrs.",
+            "Brown",
+            "are",
+            "happily",
+            "married",
+            "and",
+            "have",
+            "two",
+            "lovely",
+            "children."
+          ],
+          "answer": [
+            "are",
+            "happily",
+            "married"
+          ],
+          "transcript": "Mr and Mrs. Brown are happily married and have two lovely children.",
+          "distractors": []
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/5787fcc8-ad08-4110-a96e-71679e58a5b5-my-younger-brother-is-feeling-upset-because-he-lost-his-favourite-toymp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            3,
+            4,
+            5
+          ],
+          "words": [
+            "My",
+            "younger",
+            "brother",
+            "is",
+            "feeling",
+            "upset",
+            "because",
+            "he",
+            "lost",
+            "his",
+            "favourite",
+            "toy."
+          ],
+          "answer": [
+            "is",
+            "feeling",
+            "upset"
+          ],
+          "transcript": "My younger brother is feeling upset because he lost his favourite toy.",
+          "distractors": []
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/ab1fea40-c47a-4521-94a6-361094e3bd60-emma-always-speaks-politely-to-her-grandparents-even-when-she-disagrees-with-themmp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            1,
+            2,
+            3
+          ],
+          "words": [
+            "Emma",
+            "always",
+            "speaks",
+            "politely",
+            "to",
+            "her",
+            "grandparents,",
+            "even",
+            "when",
+            "she",
+            "disagrees",
+            "with",
+            "them."
+          ],
+          "answer": [
+            "always",
+            "speaks",
+            "politely"
+          ],
+          "transcript": "Emma always speaks politely to her grandparents, even when she disagrees with them.",
+          "distractors": []
+        },
+        {
+          "number": 6,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/0cb28983-75c4-4633-8d88-9d04dcd0e310-although-my-grandfather-is-old-he-is-still-strongmp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            6,
+            7,
+            8
+          ],
+          "words": [
+            "Although",
+            "my",
+            "grandfather",
+            "is",
+            "old,",
+            "he",
+            "is",
+            "still",
+            "strong."
+          ],
+          "answer": [
+            "is",
+            "still",
+            "strong."
+          ],
+          "transcript": "Although my grandfather is old, he is still strong.",
+          "distractors": []
+        },
+        {
+          "number": 7,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/71f4baad-09b6-4bbe-b1e6-d7d468a282f0-my-classmates-are-talking-excitedly-about-the-school-trip-at-the-momentmp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            2,
+            3,
+            4
+          ],
+          "words": [
+            "My",
+            "classmates",
+            "are",
+            "talking",
+            "excitedly",
+            "about",
+            "the",
+            "school",
+            "trip",
+            "at",
+            "the",
+            "moment."
+          ],
+          "answer": [
+            "are",
+            "talking",
+            "excitedly"
+          ],
+          "transcript": "My classmates are talking excitedly about the school trip at the moment.",
+          "distractors": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "type": "listen_write",
+      "title": "Dictation Challenge",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/cfebec89-cf07-4cd6-b4b9-3c543333ac7d-my-neighbour-is-usually-friendly-but-she-is-looking-rather-upset-todaymp3"
+          },
+          "points": 1,
+          "answer": [
+            "My neighbour is usually friendly, but she is looking rather upset today."
+          ],
+          "prompt": "",
+          "hint": "neighbour · friendly · rather · upset",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/00445091-cfe0-4680-834d-a7e2e4a2d1e7-my-sister-often-helps-poor-people-and-she-is-visiting-a-family-nowmp3"
+          },
+          "points": 1,
+          "answer": [
+            "My sister often helps poor people, and she is visiting a family now."
+          ],
+          "prompt": "",
+          "hint": "often · helps · people · visiting",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/5f42765e-57a8-4a92-b376-14f0f3a701a7-the-teenagers-usually-play-football-after-school-but-they-are-studying-for-an-exam-todaymp3"
+          },
+          "points": 1,
+          "answer": [
+            "The teenagers usually play football after school, but they are studying for an exam today."
+          ],
+          "prompt": "",
+          "hint": "teenagers · usually · studying · for an exam",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/9db28d4e-92ca-4246-9031-c0f1b6d87cc2-my-grandmother-lives-alone-but-she-is-staying-with-us-this-weekmp3"
+          },
+          "points": 1,
+          "answer": [
+            "My grandmother lives alone, but she is staying with us this week."
+          ],
+          "prompt": "",
+          "hint": "grandmother · alone · staying · this week",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/19dc12c7-5cac-4786-b2a2-b068d3cd9285-jack-doesn-t-usually-get-upset-easily-but-he-is-feeling-very-unhappy-todaymp3"
+          },
+          "points": 1,
+          "answer": [
+            "Jack doesn't usually get upset easily, but he is feeling very unhappy today."
+          ],
+          "prompt": "",
+          "hint": "get upset easily · unhappy",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/0dca7f83-7cd1-4589-a36a-5b1c013c5ddf-although-mr-wilson-is-rich-he-always-treats-poor-people-kindlymp3"
+          },
+          "points": 1,
+          "answer": [
+            "Although Mr. Wilson is rich, he always treats poor people kindly."
+          ],
+          "prompt": "",
+          "hint": "Although · treats · kindly",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/4e27a122-40b2-461f-96ca-d39823d4341e-emma-is-normally-a-polite-girl-but-she-is-being-rude-to-her-brother-todaymp3"
+          },
+          "points": 1,
+          "answer": [
+            "Emma is normally a polite girl, but she is being rude to her brother today."
+          ],
+          "prompt": "",
+          "hint": "normally · polite · being rude",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

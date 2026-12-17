@@ -1,0 +1,685 @@
+{
+  "map": "pre-a2",
+  "unit": 3,
+  "lesson": 2,
+  "adminLessonId": 70,
+  "unitTitle": "Dates and Daily Plans",
+  "title": "Giải mã",
+  "xp": 15,
+  "steps": [
+    {
+      "index": 1,
+      "type": "multiple_choice",
+      "title": "Memory Boost",
+      "count": 1,
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "What do the friends find behind the calendar?",
+          "points": 1,
+          "options": [
+            {
+              "text": "A school timetable"
+            },
+            {
+              "text": "A secret note"
+            },
+            {
+              "text": "A picture of winter"
+            },
+            {
+              "text": "A football ticket"
+            }
+          ],
+          "answer": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "type": "video",
+      "title": "Watch What's Next",
+      "count": 1,
+      "media": {
+        "video": "https://youtu.be/z2DHP67_n2I"
+      },
+      "transcript": [
+        {
+          "text": "THE SECRET PLAN"
+        },
+        {
+          "text": "The video begins with the same note."
+        },
+        {
+          "text": "Narrator: “The friends are trying to understand the secret plan.”"
+        },
+        {
+          "text": "Ryan: “What happens then?”"
+        },
+        {
+          "text": "Zoe: “Let’s check.”"
+        },
+        {
+          "text": "Zoe turns the paper."
+        },
+        {
+          "text": "It says:"
+        },
+        {
+          "text": "“SUMMER GARDEN — COME EARLY.”"
+        },
+        {
+          "text": "Dylan: “Summer garden?”"
+        },
+        {
+          "text": "Emma: “So it’s in summer.”"
+        },
+        {
+          "text": "Lucas: “And we must come early.”"
+        },
+        {
+          "text": "Ryan: “At five o’clock?”"
+        },
+        {
+          "text": "Zoe: “Yes!”"
+        },
+        {
+          "text": "The friends go to the school garden later that day."
+        },
+        {
+          "text": "There are balloons and a banner hidden behind a tree."
+        },
+        {
+          "text": "Emma: “Oh!”"
+        },
+        {
+          "text": "Lucas: “A party?”"
+        },
+        {
+          "text": "A teacher steps out."
+        },
+        {
+          "text": "Teacher: “Shh! It’s a surprise birthday party.”"
+        },
+        {
+          "text": "Ryan: “Whose birthday?”"
+        },
+        {
+          "text": "The teacher points to a card."
+        },
+        {
+          "text": "Teacher: “Zoe’s.”"
+        },
+        {
+          "text": "Zoe looks surprised."
+        },
+        {
+          "text": "Emma smiles at Zoe."
+        },
+        {
+          "text": "Emma: “Zoe, when is your birthday?”"
+        },
+        {
+          "text": "Zoe: “It’s on July 18th!”"
+        },
+        {
+          "text": "Dylan: “So that’s the red date!”"
+        },
+        {
+          "text": "Lucas: “And the party is at five o’clock.”"
+        },
+        {
+          "text": "Ryan: “Now we understand!”"
+        },
+        {
+          "text": "The friends decorate the garden."
+        },
+        {
+          "text": "Narrator: “July is a summer month, and today is Zoe’s special date.”"
+        },
+        {
+          "text": "Emma: “We’re early!”"
+        },
+        {
+          "text": "Lucas: “Good. We have time.”"
+        },
+        {
+          "text": "Dylan: “The party starts at five.”"
+        },
+        {
+          "text": "Ryan: “Don’t be late!”"
+        },
+        {
+          "text": "Everyone laughs."
+        },
+        {
+          "text": "The clock shows five o’clock."
+        },
+        {
+          "text": "The lights turn on."
+        },
+        {
+          "text": "All: “Surprise!”"
+        },
+        {
+          "text": "Zoe smiles."
+        },
+        {
+          "text": "Zoe: “Thank you!”"
+        },
+        {
+          "text": "Narrator: “A month, a date and a time can make a very special plan.”"
+        }
+      ],
+      "missing": [
+        {
+          "field": "transcript.time",
+          "status": "thiếu"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "type": "multiple_choice",
+      "title": "Quick Check",
+      "count": 3,
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "What is the secret plan?",
+          "points": 1,
+          "options": [
+            {
+              "text": "A school trip"
+            },
+            {
+              "text": "A surprise birthday party"
+            },
+            {
+              "text": "A football game"
+            },
+            {
+              "text": "A trip plan"
+            }
+          ],
+          "answer": [
+            1
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "Whose birthday is on July 18th?",
+          "points": 1,
+          "options": [
+            {
+              "text": "Emma’s"
+            },
+            {
+              "text": "Ryan’s"
+            },
+            {
+              "text": "Zoe’s"
+            },
+            {
+              "text": "Rose's"
+            }
+          ],
+          "answer": [
+            2
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "What time does the party start?",
+          "points": 1,
+          "options": [
+            {
+              "text": "At four o’clock"
+            },
+            {
+              "text": "At five o’clock"
+            },
+            {
+              "text": "At six o’clock"
+            },
+            {
+              "text": "At eight o'clock"
+            }
+          ],
+          "answer": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "type": "grammar_board",
+      "title": "Grammar Box",
+      "count": 1,
+      "content": [],
+      "images": [
+        {
+          "alt": "ccced8ad-c130-472e-a986-ce0adde9b83b.png",
+          "src": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/11/02/3173d260-7f7d-429b-a12b-1022e77e5bf2-ccced8ad-c130-472e-a986-ce0adde9b83b.png"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "type": "listen_arrange",
+      "title": "Grammar Discovery",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/1351ca75-5653-4da1-9c72-e09f472e6d7e-my-birthday-is-in-septembermp3"
+          },
+          "points": 1,
+          "answer": [
+            "My",
+            "birthday",
+            "is",
+            "in",
+            "September."
+          ],
+          "transcript": "My birthday is in September."
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/7f7b61ac-9123-4d75-b6c7-6e823d31677c-what-time-does-your-english-lesson-start.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "What",
+            "time",
+            "does",
+            "your",
+            "English",
+            "lesson",
+            "start?"
+          ],
+          "transcript": "What time does your English lesson start?"
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/10085ef8-507b-4542-be03-f80a6dc108f4-we-have-a-school-trip-on-may-tenthmp3"
+          },
+          "points": 1,
+          "answer": [
+            "We",
+            "have",
+            "a",
+            "school",
+            "trip",
+            "on",
+            "May",
+            "tenth."
+          ],
+          "transcript": "We have a school trip on May tenth."
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/6f00cfd0-5c4d-495b-b8eb-84e857c270a0-my-brother-gets-up-at-six-thirtymp3"
+          },
+          "points": 1,
+          "answer": [
+            "My",
+            "brother",
+            "gets",
+            "up",
+            "at",
+            "six",
+            "thirty."
+          ],
+          "transcript": "My brother gets up at six thirty."
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/3c7bc7aa-1813-43f2-ac00-d0ce1f99d85a-when-is-your-next-maths-test.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "When",
+            "is",
+            "your",
+            "next",
+            "maths",
+            "test?"
+          ],
+          "transcript": "When is your next maths test?"
+        },
+        {
+          "number": 6,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/c2f74d83-1f17-4e8c-91dc-bade566506fd-our-summer-holiday-starts-in-junemp3"
+          },
+          "points": 1,
+          "answer": [
+            "Our",
+            "summer",
+            "holiday",
+            "starts",
+            "in",
+            "June."
+          ],
+          "transcript": "Our summer holiday starts in June."
+        },
+        {
+          "number": 7,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/b2f73e8f-a878-45c7-a4a6-1b173379c770-the-school-concert-is-on-december-twenty-firstmp3"
+          },
+          "points": 1,
+          "answer": [
+            "The",
+            "school",
+            "concert",
+            "is",
+            "on",
+            "December",
+            "twenty-first."
+          ],
+          "transcript": "The school concert is on December twenty-first."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "type": "multiple_choice",
+      "title": "Grammar Practice",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "When is your birthday?\nClues: 12th / April",
+          "points": 1,
+          "options": [
+            {
+              "text": "My birthday is on April twentieth."
+            },
+            {
+              "text": "My birthday is on April twelfth."
+            },
+            {
+              "text": "My birthday is on August twelfth."
+            },
+            {
+              "text": "My birthday is on April second."
+            }
+          ],
+          "answer": [
+            1
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "What time do you usually get up on school days?\nClues: 6:30 a.m. / every morning",
+          "points": 1,
+          "options": [
+            {
+              "text": "I usually get up at six thirteen every morning."
+            },
+            {
+              "text": "I usually get up at seven thirty every morning."
+            },
+            {
+              "text": "I usually get up at six thirty every evening."
+            },
+            {
+              "text": "I usually get up at six thirty every morning."
+            }
+          ],
+          "answer": [
+            3
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "When do you usually go swimming?\nClues: summer / hot weather",
+          "points": 1,
+          "options": [
+            {
+              "text": "I usually go swimming in summer when the weather is hot."
+            },
+            {
+              "text": "I usually go swimming in winter when the weather is cold."
+            },
+            {
+              "text": "I usually go swimming in autumn when the weather is cool."
+            },
+            {
+              "text": "I usually go swimming in spring when the weather is warm."
+            }
+          ],
+          "answer": [
+            0
+          ]
+        },
+        {
+          "number": 4,
+          "prompt": "What time does your English lesson start?\nClues: 8:15 a.m. / morning",
+          "points": 1,
+          "options": [
+            {
+              "text": "My English lesson start at eight fifty in the morning."
+            },
+            {
+              "text": "My English lesson starts at eight fifteen in the evening."
+            },
+            {
+              "text": "My English lesson starts at eight fifteen in the morning."
+            },
+            {
+              "text": "My English lesson starts at nine fifteen in the morning."
+            }
+          ],
+          "answer": [
+            2
+          ]
+        },
+        {
+          "number": 5,
+          "prompt": "When is your next school trip?\nClues: 21st / November",
+          "points": 1,
+          "options": [
+            {
+              "text": "Our next school trip is on November twelfth."
+            },
+            {
+              "text": "Our next school trip is on November twenty-first."
+            },
+            {
+              "text": "Our next school trip is on December twenty-first."
+            },
+            {
+              "text": "Our next school trip is on November thirty-first."
+            }
+          ],
+          "answer": [
+            1
+          ]
+        },
+        {
+          "number": 6,
+          "prompt": "When do the students have their final exam?\nClues: June / 18th",
+          "points": 1,
+          "options": [
+            {
+              "text": "The students have their final exam on July eighteenth."
+            },
+            {
+              "text": "The students have their final exam on June eighth."
+            },
+            {
+              "text": "The students have their final exam on June eightieth."
+            },
+            {
+              "text": "The students have their final exam on June eighteenth."
+            }
+          ],
+          "answer": [
+            3
+          ]
+        },
+        {
+          "number": 7,
+          "prompt": "What time do you leave home, and when do you arrive at school?\nClues: leave / 7:00 a.m. / arrive / 7:20 a.m.",
+          "points": 1,
+          "options": [
+            {
+              "text": "I leave home at seven twenty and arrive at school at seven forty in the morning."
+            },
+            {
+              "text": "I leave home at seven o’clock and arrive at school at seven twelve in the morning."
+            },
+            {
+              "text": "I leave home at six o’clock and arrive at school at six twenty in the morning."
+            },
+            {
+              "text": "I leave home at seven o’clock and arrive at school at seven twenty in the morning."
+            }
+          ],
+          "answer": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "type": "listen_find_error",
+      "title": "Grammar Challenge",
+      "instructions": "Hãy nghe audio, tìm ra lỗi sai và sửa lỗi. Chỉ nhập từ đúng (từ đã sửa) vào ô trống.",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "My birthday is on October.",
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/e9f4e634-4911-4240-a1ff-80237a33630d-my-birthday-is-in-octobermp3"
+          },
+          "points": 1,
+          "answer": [
+            "in"
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "Our English lesson starts in eight o'clock.",
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/11/c10e0369-8129-4b3b-a25c-56dedfce965f-axel-11590513.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "at"
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "We have a school trip in June fifteenth.",
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/640e1eac-ccac-4c67-82eb-b16a3ff4f50d-we-have-a-school-trip-on-june-fifteenthmp3"
+          },
+          "points": 1,
+          "answer": [
+            "on"
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "prompt": "What is your birthday?",
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/a65b5914-268b-41a8-b3b1-2ad3c1858b1a-when-is-your-birthday.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "When"
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "prompt": "My sister gets up on six thirty every morning.",
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/8637583c-0b6f-4176-aa2e-ac39d763ad0d-my-sister-gets-up-at-six-thirty-every-morningmp3"
+          },
+          "points": 1,
+          "answer": [
+            "at"
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "prompt": "The school year starts on September.",
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/9fb7524d-c6f3-41ca-b1e6-d56bf1e30bd1-the-school-year-starts-in-septembermp3"
+          },
+          "points": 1,
+          "answer": [
+            "in"
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "prompt": "Our final exam is on December twentieth.",
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/11/171a6f47-5a60-41cd-be63-2a1e274b5b0b-axel-11590555.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "twenty-first"
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

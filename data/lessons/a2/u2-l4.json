@@ -1,0 +1,235 @@
+{
+  "map": "a2",
+  "unit": 2,
+  "lesson": 4,
+  "adminLessonId": 68,
+  "unitTitle": "Learning and Practising",
+  "title": "Tỏa sáng",
+  "xp": 25,
+  "steps": [
+    {
+      "index": 1,
+      "type": "card_match",
+      "title": "Memory Boost",
+      "count": 8,
+      "pairs": [
+        [
+          {
+            "text": "break time"
+          },
+          {
+            "text": "giờ giải lao"
+          }
+        ],
+        [
+          {
+            "text": "lesson plan"
+          },
+          {
+            "text": "kế hoạch bài học"
+          }
+        ],
+        [
+          {
+            "text": "revision"
+          },
+          {
+            "text": "sự ôn lại"
+          }
+        ],
+        [
+          {
+            "text": "notes"
+          },
+          {
+            "text": "những điều lưu ý"
+          }
+        ],
+        [
+          {
+            "text": "instruction"
+          },
+          {
+            "text": "hướng dẫn"
+          }
+        ],
+        [
+          {
+            "text": "task"
+          },
+          {
+            "text": "nhiệm vụ"
+          }
+        ],
+        [
+          {
+            "text": "want + to V"
+          },
+          {
+            "text": "muốn làm gì"
+          }
+        ],
+        [
+          {
+            "text": "decide + to V"
+          },
+          {
+            "text": "quyết định làm gì"
+          }
+        ]
+      ]
+    },
+    {
+      "index": 2,
+      "type": "listen_repeat",
+      "title": "Listen & Repeat",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/b71111bd-9f3a-4df0-a1fb-178954de988a-i-enjoy-learning-new-languages-at-schoolmp3"
+          },
+          "points": 1,
+          "transcript": "I enjoy learning new languages at school.",
+          "prompt": "I enjoy learning new languages at school."
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/844179cf-7808-400b-b011-fed384586c1b-my-sister-wants-to-study-biology-at-universitymp3"
+          },
+          "points": 1,
+          "transcript": "My sister wants to study biology at university.",
+          "prompt": "My sister wants to study biology at university."
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/90989683-2fe7-4f5f-877a-9ad7fe0de01a-we-finished-doing-our-revision-before-the-exammp3"
+          },
+          "points": 1,
+          "transcript": "We finished doing our revision before the exam.",
+          "prompt": "We finished doing our revision before the exam."
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/39da906f-1cab-424a-8df7-81b6a84dffad-tom-decided-to-join-a-chemistry-course-this-termmp3"
+          },
+          "points": 1,
+          "transcript": "Tom decided to join a chemistry course this term.",
+          "prompt": "Tom decided to join a chemistry course this term."
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/ed722b4f-8a43-41c0-b99a-55a88ffdc154-i-enjoy-taking-notes-during-physics-lessons-because-they-help-me-remember-important-informationmp3"
+          },
+          "points": 1,
+          "transcript": "I enjoy taking notes during physics lessons because they help me remember important information.",
+          "prompt": "I enjoy taking notes during physics lessons because they help me remember important information."
+        },
+        {
+          "number": 6,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/0482e1ae-ecfa-446e-b8a2-278284cb7c79-my-brother-failed-his-maths-exam-last-term-so-he-decided-to-do-more-revision-and-ask-his-teacher-for-helpmp3"
+          },
+          "points": 1,
+          "transcript": "My brother failed his maths exam last term, so he decided to do more revision and ask his teacher for help.",
+          "prompt": "My brother failed his maths exam last term, so he decided to do more revision and ask his teacher for help."
+        },
+        {
+          "number": 7,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/83788067-8088-4d78-9ab6-dc252deb917d-after-finishing-our-group-project-we-wanted-to-check-the-results-but-our-teacher-asked-us-to-wait-until-the-next-lessonmp3"
+          },
+          "points": 1,
+          "transcript": "After finishing our group project, we wanted to check the results, but our teacher asked us to wait until the next lesson.",
+          "prompt": "After finishing our group project, we wanted to check the results, but our teacher asked us to wait until the next lesson."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "type": "dubbing",
+      "title": "Shadowing Challenge",
+      "count": 7,
+      "media": {
+        "video": "https://youtu.be/7jgL7fsgelA"
+      },
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "start": 0,
+            "end": 6.8
+          },
+          "points": 1,
+          "transcript": "The five friends are studying for an important exam. I enjoy studying biology.",
+          "prompt": "The five friends are studying for an important exam. I enjoy studying biology."
+        },
+        {
+          "number": 2,
+          "media": {
+            "start": 6.8,
+            "end": 13.5
+          },
+          "points": 1,
+          "transcript": "I prefer chemistry. Physics is difficult for me.",
+          "prompt": "I prefer chemistry. Physics is difficult for me."
+        },
+        {
+          "number": 3,
+          "media": {
+            "start": 13.5,
+            "end": 16
+          },
+          "points": 1,
+          "transcript": "Don’t worry. We can practise together.",
+          "prompt": "Don’t worry. We can practise together."
+        },
+        {
+          "number": 4,
+          "media": {
+            "start": 16,
+            "end": 23.6
+          },
+          "points": 1,
+          "transcript": "I want to study a language course at university. I want to study chemistry at college.",
+          "prompt": "I want to study a language course at university. I want to study chemistry at college."
+        },
+        {
+          "number": 5,
+          "media": {
+            "start": 23.6,
+            "end": 28.3
+          },
+          "points": 1,
+          "transcript": "And I want to study biology.They have different plans, but they all want to learn.",
+          "prompt": "And I want to study biology.They have different plans, but they all want to learn."
+        },
+        {
+          "number": 6,
+          "media": {
+            "start": 28.3,
+            "end": 35.6
+          },
+          "points": 1,
+          "transcript": "Let’s start our revision. Good idea. I finished writing my notes.",
+          "prompt": "Let’s start our revision. Good idea. I finished writing my notes."
+        },
+        {
+          "number": 7,
+          "media": {
+            "start": 35.6,
+            "end": 43.9
+          },
+          "points": 1,
+          "transcript": "I enjoy making notes. It helps me remember. The instruction says: finish three tasks.",
+          "prompt": "I enjoy making notes. It helps me remember. The instruction says: finish three tasks."
+        }
+      ]
+    }
+  ]
+}

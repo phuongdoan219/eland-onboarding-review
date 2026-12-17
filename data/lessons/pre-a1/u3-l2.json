@@ -1,0 +1,806 @@
+{
+  "map": "pre-a1",
+  "unit": 3,
+  "lesson": 2,
+  "adminLessonId": 22,
+  "unitTitle": "Colour and Compare",
+  "title": "Giải mã",
+  "xp": 15,
+  "steps": [
+    {
+      "index": 1,
+      "type": "multiple_choice",
+      "title": "Memory Boost",
+      "count": 1,
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "What colour is the handle on the magic door?",
+          "points": 1,
+          "options": [
+            {
+              "text": "It's red."
+            },
+            {
+              "text": "It's yellow."
+            },
+            {
+              "text": "It's orange."
+            },
+            {
+              "text": "It's pink."
+            }
+          ],
+          "answer": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "type": "video",
+      "title": "Watch What's Next",
+      "count": 1,
+      "media": {
+        "video": "https://youtu.be/39z8BaDYwps"
+      },
+      "transcript": [
+        {
+          "text": "BEHIND THE PAINTED DOOR"
+        },
+        {
+          "text": "The video begins with the small door open."
+        },
+        {
+          "text": "The five friends look inside."
+        },
+        {
+          "text": "Narrator: “Behind the painted door is a colourful little room.”"
+        },
+        {
+          "text": "Ethan: “Wow!”"
+        },
+        {
+          "text": "Lily: “It’s beautiful!”"
+        },
+        {
+          "text": "They crawled inside."
+        },
+        {
+          "text": "There are toys, ribbons, balls and pictures everywhere."
+        },
+        {
+          "text": "Noah points to a red ball."
+        },
+        {
+          "text": "Noah: “It’s red.”"
+        },
+        {
+          "text": "Ava sees a blue chair."
+        },
+        {
+          "text": "Ava: “It’s blue.”"
+        },
+        {
+          "text": "Leo points to a yellow star."
+        },
+        {
+          "text": "Leo: “It’s yellow.”"
+        },
+        {
+          "text": "Lily sees a green bag."
+        },
+        {
+          "text": "Lily: “It’s green.”"
+        },
+        {
+          "text": "Ethan points to a pink flower."
+        },
+        {
+          "text": "Ethan: “It’s pink.”"
+        },
+        {
+          "text": "The friends look around."
+        },
+        {
+          "text": "Ava: “A purple ribbon!”"
+        },
+        {
+          "text": "Leo: “An orange ball!”"
+        },
+        {
+          "text": "Noah: “A brown bear!”"
+        },
+        {
+          "text": "Ethan points to a black-and-white picture."
+        },
+        {
+          "text": "Ethan: “Black and white.”"
+        },
+        {
+          "text": "Lily finds a grey toy elephant."
+        },
+        {
+          "text": "Lily: “It’s grey!”"
+        },
+        {
+          "text": "There are two toy trains."
+        },
+        {
+          "text": "One is big and one is small."
+        },
+        {
+          "text": "Leo: “This train is big.”"
+        },
+        {
+          "text": "Noah: “This train is small.”"
+        },
+        {
+          "text": "Ava finds two ribbons."
+        },
+        {
+          "text": "Ava: “This ribbon is long.”"
+        },
+        {
+          "text": "Lily: “This one is short.”"
+        },
+        {
+          "text": "Ethan sees two teddy bears."
+        },
+        {
+          "text": "One looks old and dusty. The other looks new."
+        },
+        {
+          "text": "Ethan: “This bear is old.”"
+        },
+        {
+          "text": "Ava: “And dirty.”"
+        },
+        {
+          "text": "Lily points to the other bear."
+        },
+        {
+          "text": "Lily: “This one is new.”"
+        },
+        {
+          "text": "Noah wipes it with a cloth."
+        },
+        {
+          "text": "Noah: “And clean!”"
+        },
+        {
+          "text": "The little door starts to glow again."
+        },
+        {
+          "text": "Narrator: “It is time to go back.”"
+        },
+        {
+          "text": "The friends return to the art room."
+        },
+        {
+          "text": "The small door slowly becomes part of the painting again."
+        },
+        {
+          "text": "Leo: “Where is the door?”"
+        },
+        {
+          "text": "Ethan: “It’s gone!”"
+        },
+        {
+          "text": "The children look at their wall and smile."
+        },
+        {
+          "text": "Ava: “Our picture is beautiful.”"
+        },
+        {
+          "text": "Lily: “Very beautiful!”"
+        },
+        {
+          "text": "Narrator: “Colours can make wonderful surprises.”"
+        }
+      ],
+      "missing": [
+        {
+          "field": "transcript.time",
+          "status": "thiếu"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "type": "multiple_choice",
+      "title": "Quick Check",
+      "count": 3,
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "What colour is the toy elephant?",
+          "points": 1,
+          "options": [
+            {
+              "text": "Brown"
+            },
+            {
+              "text": "Black"
+            },
+            {
+              "text": "Grey"
+            },
+            {
+              "text": "White"
+            }
+          ],
+          "answer": [
+            2
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "What does Ava say about the ribbon?",
+          "points": 1,
+          "options": [
+            {
+              "text": "It's long."
+            },
+            {
+              "text": "It's short."
+            },
+            {
+              "text": "It's dirty."
+            },
+            {
+              "text": "It's new."
+            }
+          ],
+          "answer": [
+            0
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "What happens to the little door at the end of the video?",
+          "points": 1,
+          "options": [
+            {
+              "text": "It becomes bigger."
+            },
+            {
+              "text": "It becomes part of the painting again."
+            },
+            {
+              "text": "It changes colour."
+            },
+            {
+              "text": "It opens to another room."
+            }
+          ],
+          "answer": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "type": "grammar_board",
+      "title": "Grammar Box",
+      "count": 1,
+      "content": [],
+      "images": [
+        {
+          "alt": "afe5363a-223d-4b1c-8596-24cbb433b3ad.png",
+          "src": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/523acc78-7694-4c58-b0e9-3b4dffeaa20d-afe5363a-223d-4b1c-8596-24cbb433b3ad.png"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "type": "listen_arrange",
+      "title": "Grammar Discovery",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/fb74d3ec-e2cd-40ef-ab78-dcc538e9ee7e-it-s-redmp3"
+          },
+          "points": 1,
+          "answer": [
+            "It's",
+            "red."
+          ],
+          "transcript": "It's red."
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/e014a304-22c0-4710-b958-c17f18f016db-it-s-bigmp3"
+          },
+          "points": 1,
+          "answer": [
+            "It's",
+            "big."
+          ],
+          "transcript": "It's big."
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/05019674-169c-4fba-9861-43e34d0de5c9-it-s-not-bluemp3"
+          },
+          "points": 1,
+          "answer": [
+            "It's",
+            "not",
+            "blue."
+          ],
+          "transcript": "It's not blue."
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/8de41ac6-0226-405c-8859-9b5a7d916608-is-it-green.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "Is",
+            "it",
+            "green?"
+          ],
+          "transcript": "Is it green?"
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/01/37303d32-978e-4cd4-98a5-63fae2e5d919-it-s-small-and-yellowmp3"
+          },
+          "points": 1,
+          "answer": [
+            "It's",
+            "small",
+            "and",
+            "yellow."
+          ],
+          "transcript": "It's small and yellow."
+        },
+        {
+          "number": 6,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/01/682b4197-37fa-457d-bd93-dda0eadffea7-it-s-a-new-bagmp3"
+          },
+          "points": 1,
+          "answer": [
+            "It's",
+            "a",
+            "new",
+            "bag."
+          ],
+          "transcript": "It's a new bag."
+        },
+        {
+          "number": 7,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/01/c399cafd-5e3d-41f6-9b58-db8118cf2c35-is-it-dirty.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "Is",
+            "it",
+            "dirty?"
+          ],
+          "transcript": "Is it dirty?"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "type": "listen_choose",
+      "title": "Grammar Practice",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/53081253-f919-4b3e-b230-fb9133c7a590-red-ball.png",
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/b0f44f22-0cbf-4d1c-94ae-fc661028a6d3-what-colour-is-it.mp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "text": "It’s blue."
+            },
+            {
+              "text": "It’s red."
+            },
+            {
+              "text": "It’s yellow."
+            }
+          ],
+          "answer": [
+            1
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "media": {
+            "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/fdcda3c9-ea30-4c0d-989b-9f283b4f72cd-a-big-elephant.png",
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/912bde71-9ce2-417a-a3db-ebe6a69de483-is-it-big.mp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "text": "Yes, it is."
+            },
+            {
+              "text": "No, it isn’t."
+            },
+            {
+              "text": "It’s purple."
+            }
+          ],
+          "answer": [
+            0
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "media": {
+            "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/7c9b34e3-0b05-403d-b2b8-beb1253d892c-a-blue-bag.png",
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/774af224-739c-47eb-ab2b-e07529100a99-is-it-yellow.mp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "text": "It’s big."
+            },
+            {
+              "text": "Yes, it is."
+            },
+            {
+              "text": "No, it isn’t."
+            }
+          ],
+          "answer": [
+            2
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "media": {
+            "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/81bcba31-ed7d-464e-9f9d-55cad44c8aa3-a-small-mouse.png",
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/c1fc9a84-cd5e-449d-a05a-a10a994477e9-it-s-smallmp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "text": "It's small."
+            },
+            {
+              "text": "It's big."
+            },
+            {
+              "text": "It's short."
+            }
+          ],
+          "answer": [
+            0
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "media": {
+            "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/7b533781-2ca6-4cbf-b46e-fa0239c2e4a9-a-dirty-t-shirt.png",
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/bb15cbc8-638e-4976-98cc-ae0e7a71ae4c-is-it-dirty-yes-it-is.mp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "text": "It's dirty."
+            },
+            {
+              "text": "It's beautiful."
+            },
+            {
+              "text": "It's clean."
+            }
+          ],
+          "answer": [
+            0
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "media": {
+            "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/c1c5b53b-3bb2-44ac-b39b-75473d20b56b-a-purple-kite.png",
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/b0f44f22-0cbf-4d1c-94ae-fc661028a6d3-what-colour-is-it.mp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "text": "It’s green."
+            },
+            {
+              "text": "It’s pink."
+            },
+            {
+              "text": "It’s purple."
+            }
+          ],
+          "answer": [
+            2
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "media": {
+            "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/392401a0-4aac-4cd8-83b4-2fb701b3a84b-a-new-toy-car.png",
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/d87f1c93-a47c-4c72-97f3-1fcb2108aa10-it-s-newmp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "text": "It's long."
+            },
+            {
+              "text": "It's big."
+            },
+            {
+              "text": "It's new."
+            }
+          ],
+          "answer": [
+            2
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "type": "listen_choose",
+      "title": "Grammar Challenge",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/28/f792f730-c2f4-4c05-8f0d-da0dc73d1a37-green-apple.png",
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/b0f44f22-0cbf-4d1c-94ae-fc661028a6d3-what-colour-is-it.mp3"
+          },
+          "points": 1,
+          "transcript": "What colour is it?",
+          "options": [
+            {
+              "text": "It's red."
+            },
+            {
+              "text": "It's yellow."
+            },
+            {
+              "text": "It's green."
+            },
+            {
+              "text": "It's blue."
+            }
+          ],
+          "answer": [
+            2
+          ]
+        },
+        {
+          "number": 2,
+          "media": {
+            "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/28/b768e6b8-3682-463e-abce-d5bee3e408cd-brown-bear-2.png",
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/64526a14-b5ad-4728-9541-41371e093174-is-it-small.mp3"
+          },
+          "points": 1,
+          "transcript": "Is it small?",
+          "options": [
+            {
+              "text": "Yes, it is."
+            },
+            {
+              "text": "No, it isn't."
+            },
+            {
+              "text": "Yes, I am."
+            },
+            {
+              "text": "No, I'm not."
+            }
+          ],
+          "answer": [
+            1
+          ]
+        },
+        {
+          "number": 3,
+          "media": {
+            "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/28/9dfd81de-6bc2-4924-9aa9-ddc30f71716e-long-pencil.png",
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/c8f62f8a-80f9-4670-8b37-5a6948488d3c-is-it-long.mp3"
+          },
+          "points": 1,
+          "transcript": "Is it long?",
+          "options": [
+            {
+              "text": "Yes, it is."
+            },
+            {
+              "text": "No, it isn't."
+            },
+            {
+              "text": "Yes, he is."
+            },
+            {
+              "text": "No, she isn't."
+            }
+          ],
+          "answer": [
+            0
+          ]
+        },
+        {
+          "number": 4,
+          "media": {
+            "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/28/f7e07cbc-9795-4c9f-887d-6f11b356c1d9-white-t-shirt.png",
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/c3a498e2-d9fd-41cd-a1e3-2aa14af5984c-what-is-the-shirt-like.mp3"
+          },
+          "points": 1,
+          "transcript": "What is the shirt like?",
+          "options": [
+            {
+              "text": "It's old."
+            },
+            {
+              "text": "It's dirty."
+            },
+            {
+              "text": "It's big."
+            },
+            {
+              "text": "It's clean."
+            }
+          ],
+          "answer": [
+            3
+          ]
+        },
+        {
+          "number": 5,
+          "media": {
+            "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/11/01/ed59b274-2663-49c0-8b1e-a28233696f42-pink-flower.png",
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/01/bdc15f75-f3cb-463b-a170-944623c5f955-is-it-purple.mp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "text": "Yes, it is."
+            },
+            {
+              "text": "It's purple."
+            },
+            {
+              "text": "No, it isn't."
+            },
+            {
+              "text": "No, I'm not."
+            }
+          ],
+          "answer": [
+            2
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "media": {
+            "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/11/01/5612d3c3-a116-4250-b82a-6ba0b445f5e9-interest-2026-11-01t210400.145.png",
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/01/61cfa706-4085-4dba-ad28-4fb25e626603-is-it-big-or-small.mp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "text": "It's small."
+            },
+            {
+              "text": "It's big."
+            },
+            {
+              "text": "It's beautiful."
+            },
+            {
+              "text": "It's old."
+            }
+          ],
+          "answer": [
+            0
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "media": {
+            "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/11/01/28e9b12a-7ed2-4f21-bf2c-75930d2e1cb8-black-bag.png",
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/01/50d17403-ffd7-4083-b6e1-0a97f47b9fb3-is-the-bag-new.mp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "text": "No, it isn't."
+            },
+            {
+              "text": "It's old."
+            },
+            {
+              "text": "It's dirty."
+            },
+            {
+              "text": "Yes, it is."
+            }
+          ],
+          "answer": [
+            3
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

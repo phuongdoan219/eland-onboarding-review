@@ -1,0 +1,204 @@
+{
+  "map": "a1",
+  "unit": 2,
+  "lesson": 4,
+  "adminLessonId": 48,
+  "unitTitle": "What Do They Look Like?",
+  "title": "Tỏa sáng",
+  "xp": 25,
+  "steps": [
+    {
+      "index": 1,
+      "type": "card_match",
+      "title": "Memory Boost",
+      "count": 8,
+      "pairs": [
+        [
+          {
+            "text": "quiet"
+          },
+          {
+            "text": "yên tĩnh"
+          }
+        ],
+        [
+          {
+            "text": "pretty"
+          },
+          {
+            "text": "xinh đẹp"
+          }
+        ],
+        [
+          {
+            "text": "thin"
+          },
+          {
+            "text": "ốm / gầy"
+          }
+        ],
+        [
+          {
+            "text": "fat"
+          },
+          {
+            "text": "mập / béo"
+          }
+        ],
+        [
+          {
+            "text": "nose"
+          },
+          {
+            "text": "mũi"
+          }
+        ],
+        [
+          {
+            "text": "eye"
+          },
+          {
+            "text": "mắt"
+          }
+        ],
+        [
+          {
+            "text": "He/She is the + noun + who has got + noun"
+          },
+          {
+            "text": "dùng để nhận diện một người trong nhóm"
+          }
+        ],
+        [
+          {
+            "text": "He/She is the + noun + who is + adjective"
+          },
+          {
+            "text": "dùng để mhận diện một người trong nhóm"
+          }
+        ]
+      ]
+    },
+    {
+      "index": 2,
+      "type": "listen_repeat",
+      "title": "Listen & Repeat",
+      "instructions": "Học sinh lắng nghe  và lặp lại câu trong Audio.",
+      "count": 5,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/c091a64a-bce9-489f-bc88-f9db444ba7e4-she-is-young-and-prettymp3"
+          },
+          "points": 1.25,
+          "transcript": "She is young and pretty.",
+          "hint": "She is young and pretty.",
+          "prompt": "She is young and pretty."
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/64fb0c77-79b7-4fe6-b27d-97f7e7ea490a-he-has-got-short-curly-hairmp3"
+          },
+          "points": 1.25,
+          "transcript": "He has got short, curly hair.",
+          "hint": "He has got short, curly hair.",
+          "prompt": "He has got short, curly hair."
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/67a56541-c8a3-4d2c-ad21-75916f5a5511-my-brother-is-clever-but-naughtymp3"
+          },
+          "points": 1.25,
+          "transcript": "My brother is clever but naughty.",
+          "hint": "My brother is clever but naughty.",
+          "prompt": "My brother is clever but naughty."
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/4c60619c-7df4-40f6-a7fd-4eee1c433204-the-girl-has-got-straight-blond-hairmp3"
+          },
+          "points": 1.25,
+          "transcript": "The girl has got straight, blond hair.",
+          "hint": "The girl has got straight, blond hair.",
+          "prompt": "The girl has got straight, blond hair."
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/ede8d2e0-dddd-4d03-9ad7-9a03825d3db0-kayla-11500201.mp3"
+          },
+          "points": 1.25,
+          "transcript": "My grandpa has got a moustache and glasses, but he looks young.",
+          "hint": "My grandpa has got a moustache and glasses, but he looks young.",
+          "prompt": "My grandpa has got a moustache and glasses, but he looks young."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "type": "dubbing",
+      "title": "Shadowing Challenge",
+      "instructions": "Học sinh ấn vào biểu tượng \"Bắt đầu lồng tiếng\" để thu âm cho từng cảnh.",
+      "count": 5,
+      "media": {
+        "video": "https://youtu.be/H03t9kWkclo"
+      },
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "start": 5.6,
+            "end": 11
+          },
+          "points": 1,
+          "transcript": "Let’s take some photos! Great! This is going to be fun!",
+          "prompt": "Let’s take some photos! Great! This is going to be fun!"
+        },
+        {
+          "number": 2,
+          "media": {
+            "start": 13.4,
+            "end": 17
+          },
+          "points": 1,
+          "transcript": "Who’s the girl who has got long, straight hair? That’s Sophie.",
+          "prompt": "Who’s the girl who has got long, straight hair? That’s Sophie."
+        },
+        {
+          "number": 3,
+          "media": {
+            "start": 22.5,
+            "end": 28.6
+          },
+          "points": 1,
+          "transcript": "And Chloe has got short brown hair. She has got a happy face and a lovely smile. Thank you!",
+          "prompt": "And Chloe has got short brown hair. She has got a happy face and a lovely smile. Thank you!"
+        },
+        {
+          "number": 4,
+          "media": {
+            "start": 31.4,
+            "end": 35.6
+          },
+          "points": 1,
+          "transcript": "Oliver is tall and thin. He has got brown hair. Ben has got black hair and glasses.",
+          "prompt": "Oliver is tall and thin. He has got brown hair. Ben has got black hair and glasses."
+        },
+        {
+          "number": 5,
+          "media": {
+            "start": 35.6,
+            "end": 39.4
+          },
+          "points": 1,
+          "transcript": "I’ve got two eyes, one nose and one mouth!",
+          "prompt": "I’ve got two eyes, one nose and one mouth!"
+        }
+      ]
+    }
+  ]
+}

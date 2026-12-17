@@ -1,0 +1,1063 @@
+{
+  "map": "pre-a1",
+  "unit": 2,
+  "lesson": 1,
+  "adminLessonId": 17,
+  "unitTitle": "Let’s count!",
+  "title": "Khám phá",
+  "xp": 15,
+  "steps": [
+    {
+      "index": 1,
+      "type": "video",
+      "title": "Watch the Story",
+      "count": 1,
+      "media": {
+        "video": "https://youtu.be/kMbQABzSTt8"
+      },
+      "transcript": [
+        {
+          "line": 2,
+          "kind": "action",
+          "text": "Scene 1 — A counting game"
+        },
+        {
+          "line": 3,
+          "kind": "action",
+          "text": "Ethan, Leo, Noah, Lily and Ava are in the classroom. There are colourful number cards on a table."
+        },
+        {
+          "line": 4,
+          "kind": "line",
+          "text": "Today, the five friends are playing a counting game."
+        },
+        {
+          "line": 5,
+          "kind": "line",
+          "text": "Look! Number cards!"
+        },
+        {
+          "line": 6,
+          "kind": "line",
+          "text": "Let’s count!"
+        },
+        {
+          "line": 7,
+          "kind": "action",
+          "text": "The children point to the cards together."
+        },
+        {
+          "line": 8,
+          "kind": "line",
+          "text": "One, two, three, four, five!"
+        },
+        {
+          "line": 10,
+          "kind": "action",
+          "text": "Scene 2 — Keep counting"
+        },
+        {
+          "line": 11,
+          "kind": "action",
+          "text": "Leo puts five more cards on the table."
+        },
+        {
+          "line": 12,
+          "kind": "line",
+          "text": "More numbers!"
+        },
+        {
+          "line": 13,
+          "kind": "line",
+          "text": "Let’s count again!"
+        },
+        {
+          "line": 14,
+          "kind": "line",
+          "text": "Six, seven, eight, nine, ten!"
+        },
+        {
+          "line": 15,
+          "kind": "line",
+          "text": "Ten!"
+        },
+        {
+          "line": 16,
+          "kind": "action",
+          "text": "Everyone smiles and claps."
+        },
+        {
+          "line": 17,
+          "kind": "line",
+          "text": "Great! They can count from one to ten."
+        },
+        {
+          "line": 19,
+          "kind": "action",
+          "text": "Scene 3 — How old are you?"
+        },
+        {
+          "line": 20,
+          "kind": "action",
+          "text": "The children now have small birthday cards."
+        },
+        {
+          "line": 21,
+          "kind": "action",
+          "text": "Ethan looks at Lily."
+        },
+        {
+          "line": 22,
+          "kind": "line",
+          "text": "How old are you?"
+        },
+        {
+          "line": 23,
+          "kind": "line",
+          "text": "I’m seven."
+        },
+        {
+          "line": 24,
+          "kind": "action",
+          "text": "Lily looks at Noah."
+        },
+        {
+          "line": 25,
+          "kind": "line",
+          "text": "How old are you?"
+        },
+        {
+          "line": 26,
+          "kind": "line",
+          "text": "I’m eight."
+        },
+        {
+          "line": 27,
+          "kind": "line",
+          "text": "I’m nine!"
+        },
+        {
+          "line": 28,
+          "kind": "line",
+          "text": "I’m six!"
+        },
+        {
+          "line": 29,
+          "kind": "line",
+          "text": "And I’m ten!"
+        },
+        {
+          "line": 31,
+          "kind": "action",
+          "text": "Scene 4 — Count the balloons"
+        },
+        {
+          "line": 32,
+          "kind": "action",
+          "text": "There are balloons near the classroom window."
+        },
+        {
+          "line": 33,
+          "kind": "line",
+          "text": "Now the friends count the balloons."
+        },
+        {
+          "line": 34,
+          "kind": "line",
+          "text": "One, two, three…"
+        },
+        {
+          "line": 35,
+          "kind": "line",
+          "text": "Four, five, six!"
+        },
+        {
+          "line": 36,
+          "kind": "line",
+          "text": "Seven, eight, nine, ten!"
+        },
+        {
+          "line": 37,
+          "kind": "line",
+          "text": "Ten balloons!"
+        },
+        {
+          "line": 39,
+          "kind": "action",
+          "text": "Scene 5 — A strange box"
+        },
+        {
+          "line": 40,
+          "kind": "action",
+          "text": "While the children are tidying the classroom, Ava notices a small colourful box under the teacher’s desk."
+        },
+        {
+          "line": 41,
+          "kind": "line",
+          "text": "Look! A box!"
+        },
+        {
+          "line": 42,
+          "kind": "action",
+          "text": "The friends walk over."
+        },
+        {
+          "line": 43,
+          "kind": "action",
+          "text": "There are number stickers on the box: 11, 12, 13…"
+        },
+        {
+          "line": 44,
+          "kind": "line",
+          "text": "Hmm… new numbers!"
+        },
+        {
+          "line": 45,
+          "kind": "line",
+          "text": "What’s inside?"
+        },
+        {
+          "line": 46,
+          "kind": "action",
+          "text": "Leo tries to open the box."
+        },
+        {
+          "line": 47,
+          "kind": "line",
+          "text": "It’s locked!"
+        },
+        {
+          "line": 49,
+          "kind": "action",
+          "text": "Scene 6 — The mystery number box"
+        },
+        {
+          "line": 50,
+          "kind": "action",
+          "text": "The box suddenly makes a soft sound."
+        },
+        {
+          "line": 51,
+          "kind": "sound",
+          "text": "Beep… beep…"
+        },
+        {
+          "line": 52,
+          "kind": "action",
+          "text": "A small light flashes beside the number 11."
+        },
+        {
+          "line": 53,
+          "kind": "action",
+          "text": "The children look surprised."
+        },
+        {
+          "line": 54,
+          "kind": "line",
+          "text": "Eleven?"
+        },
+        {
+          "line": 55,
+          "kind": "action",
+          "text": "The light flashes again."
+        },
+        {
+          "line": 56,
+          "kind": "line",
+          "text": "The friends know numbers one to ten… but what comes next?"
+        },
+        {
+          "line": 57,
+          "kind": "action",
+          "text": "Ethan reaches towards the box."
+        },
+        {
+          "line": 58,
+          "kind": "action",
+          "text": "Suddenly, the screen goes dark."
+        },
+        {
+          "line": 59,
+          "kind": "action",
+          "text": "CUT TO BLACK."
+        },
+        {
+          "line": 60,
+          "kind": "action",
+          "text": "TEXT ON SCREEN:"
+        },
+        {
+          "line": 61,
+          "kind": "action",
+          "text": "THE MYSTERY NUMBER BOX"
+        },
+        {
+          "line": 62,
+          "kind": "action",
+          "text": "TO BE CONTINUED…"
+        }
+      ],
+      "missing": [
+        {
+          "field": "transcript.time",
+          "status": "thiếu"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "type": "multiple_choice",
+      "title": "Quick Check",
+      "instructions": "Con hãy đọc câu hỏi và chọn đáp án đúng nhé.",
+      "count": 3,
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "How old is Lily?",
+          "media": {
+            "review": "https://youtu.be/kMbQABzSTt8",
+            "start": 30,
+            "end": 34
+          },
+          "points": 1.25,
+          "options": [
+            {
+              "text": "Six"
+            },
+            {
+              "text": "Seven"
+            },
+            {
+              "text": "Eight"
+            },
+            {
+              "text": "Nine"
+            }
+          ],
+          "answer": [
+            1
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "How many balloons are there?",
+          "media": {
+            "review": "https://youtu.be/kMbQABzSTt8",
+            "start": 47,
+            "end": 59
+          },
+          "points": 1.25,
+          "options": [
+            {
+              "text": "Eight"
+            },
+            {
+              "text": "Nine"
+            },
+            {
+              "text": "Ten"
+            },
+            {
+              "text": "Eleven"
+            }
+          ],
+          "answer": [
+            2
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "How old is Ethan?",
+          "media": {
+            "review": "https://youtu.be/kMbQABzSTt8",
+            "start": 37,
+            "end": 44
+          },
+          "points": 1.25,
+          "options": [
+            {
+              "text": "Ten"
+            },
+            {
+              "text": "Seven"
+            },
+            {
+              "text": "Nine"
+            },
+            {
+              "text": "Eight"
+            }
+          ],
+          "answer": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "type": "vocabulary_board",
+      "title": "Word Bank",
+      "count": 10,
+      "cards": [
+        {
+          "word": "one",
+          "phonetic": "wʌn",
+          "meaning": "một",
+          "example": "I have one cat.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/26/55327fb9-f728-4631-afb4-cf2bd491b321-one.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/26/3652e467-7949-44c1-9bda-d44983738af7-one.mp3"
+        },
+        {
+          "word": "two",
+          "phonetic": "/tuː/",
+          "meaning": "hai",
+          "example": "I have two pens.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/26/8b34ef03-9a41-436a-8ef0-e7de50a02bdb-two.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/26/70cbb71c-653b-4991-ab2e-9bcd1d929286-two.mp3"
+        },
+        {
+          "word": "three",
+          "phonetic": "/θriː/",
+          "meaning": "ba",
+          "example": "I have three books.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/26/dea087e6-a55c-4e10-8599-324417b58ef2-three.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/26/5a24b15c-ce0b-48f0-aabb-8874bfac03c5-three.mp3"
+        },
+        {
+          "word": "four",
+          "phonetic": "/fɔːr/",
+          "meaning": "bốn",
+          "example": "I have four pencils.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/26/8c22f20a-d99a-4871-b9cc-40be33898eb6-four.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/26/e418f68c-e7f2-43c1-b5e3-e13b28b7cd7a-four.mp3"
+        },
+        {
+          "word": "five",
+          "phonetic": "/faɪv/",
+          "meaning": "năm",
+          "example": "I am five years old.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/26/ab73bc8b-8d8c-4703-a2ce-ef14c3113d7e-five.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/26/1632f730-2e38-4229-9d9e-495eb802c75d-five.mp3"
+        },
+        {
+          "word": "six",
+          "phonetic": "/sɪks/",
+          "meaning": "sáu",
+          "example": "I have six toys.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/26/dc463a97-ae2f-4909-b8df-fefe4464b3cd-six.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/26/463b61c8-45be-4349-8b96-3c49ba4a7647-six__2_.mp3"
+        },
+        {
+          "word": "seven",
+          "phonetic": "/ˈsev.ən/",
+          "meaning": "bảy",
+          "example": "I am seven years old.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/26/dca1b440-23bf-4b7f-9219-423ea2ba9aea-seven.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/26/84add05e-d4a2-4594-b507-7fb8bed5914b-seven.mp3"
+        },
+        {
+          "word": "eight",
+          "phonetic": "/eɪt/",
+          "meaning": "tám",
+          "example": "I have eight balls.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/26/6db394a0-9ff7-4ae7-9a6d-8e1f3b40fff8-eight__2_.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/26/35110abd-073d-423a-bffb-81205d539f25-eight.mp3"
+        },
+        {
+          "word": "nine",
+          "phonetic": "/naɪn/",
+          "meaning": "chín",
+          "example": "I am nine years old.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/26/d22553c6-02f8-4e63-988b-26aeb355ea18-nine__2_.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/26/3abf898d-c1bf-49ae-86d6-515470f90d8c-nine.mp3"
+        },
+        {
+          "word": "ten",
+          "phonetic": "/ten/",
+          "meaning": "mười",
+          "example": "I have ten crayons.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/26/800b213f-0f38-4c74-8884-4b0245778ed6-ten.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/26/b1666aa8-846d-40f9-b7c2-9b1901c2d89d-ten.mp3"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "type": "listen_choose",
+      "title": "Word Discovery",
+      "instructions": "Con hãy nghe/nhìn kĩ và chọn Đúng hoặc Sai nhé.",
+      "count": 5,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/12/10/76a48f8a-7677-4ce5-bd8f-a82639368503-e6a40e05-5e97-43ec-8e66-18df9651fd31.png",
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/12/10/def0a28a-2324-4dae-b4ed-4813f0f7dd24-there-are-five-friends-in-the-classroom.mp3",
+            "review": "https://youtu.be/kMbQABzSTt8",
+            "start": 3,
+            "end": 15
+          },
+          "points": 1.25,
+          "hint": "Count the friends: Ethan, Leo, Noah, Lily and Ava.",
+          "options": [
+            {
+              "text": "True"
+            },
+            {
+              "text": "False"
+            }
+          ],
+          "answer": [
+            0
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "media": {
+            "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/12/10/b369d4fc-ff3e-4416-b922-8262a8b5f059-a27fcee7-5629-428b-ad2e-eecda257f8a4.png",
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/12/10/211bf3b8-60b5-48af-82f3-386c7f1198b5-kayla-11789561.mp3",
+            "review": "https://youtu.be/kMbQABzSTt8",
+            "start": 31,
+            "end": 45
+          },
+          "points": 1.25,
+          "hint": "Ava is one year younger than Lily.",
+          "options": [
+            {
+              "text": "True"
+            },
+            {
+              "text": "False"
+            }
+          ],
+          "answer": [
+            1
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "media": {
+            "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/12/10/90939ae0-d882-49ad-a0ed-71235d6d4b3a-c37676fa-32c0-40c6-8c2e-f0b26f248164.png",
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/12/10/006bc02a-3bab-416a-a245-8e48f3cc6a31-kayla-11789700.mp3"
+          },
+          "points": 1.25,
+          "hint": "Let's count: one, two, three!",
+          "options": [
+            {
+              "text": "True"
+            },
+            {
+              "text": "False"
+            }
+          ],
+          "answer": [
+            0
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "media": {
+            "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/12/10/3b88b228-8490-4e20-981a-898dc98309ca-53d19ec3-5dc4-4997-906e-f073e308b8c0.png",
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/12/10/24329651-0ac1-4b09-8fe4-8f16fdbb6f65-kayla-11789706.mp3"
+          },
+          "points": 1.25,
+          "hint": "Count the pencils. Four or five?",
+          "options": [
+            {
+              "text": "True"
+            },
+            {
+              "text": "False"
+            }
+          ],
+          "answer": [
+            1
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "media": {
+            "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/12/10/f9abcb67-91f8-4bd9-be72-b107b91b6dff-a3ef3870-2467-4b0c-8acb-d9a064581acb.png",
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/12/10/9ece2b07-c0ed-4c2e-bdcb-8adbbe51bcb1-kayla-11789724.mp3"
+          },
+          "points": 1.25,
+          "hint": "Let's count the balloons together!",
+          "options": [
+            {
+              "text": "True"
+            },
+            {
+              "text": "False"
+            }
+          ],
+          "answer": [
+            0
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "type": "vocabulary_board",
+      "title": "Word Bank",
+      "count": 10,
+      "cards": [
+        {
+          "word": "eleven",
+          "phonetic": "/ɪˈlev.ən/",
+          "meaning": "mười một",
+          "example": "I have eleven stickers.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/26/b4081fbc-89d9-4011-bb54-0f5337605b00-eleven.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/26/9953534f-d43a-46a4-979b-54d03283a873-eleven.mp3"
+        },
+        {
+          "word": "twelve",
+          "phonetic": "/twelv/",
+          "meaning": "mười hai",
+          "example": "I have twelve pencils.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/26/104e3f42-2e76-45b3-98a5-b4d97bb9d35e-twelve.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/26/e5e0e32d-2e08-4643-bb63-53a24a4a9d90-twelve.mp3"
+        },
+        {
+          "word": "thirteen",
+          "phonetic": "/θɝːˈtiːn/",
+          "meaning": "mười ba",
+          "example": "I have thirteen books.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/26/da7b1a74-5cb8-4db0-b93c-37fe48202f1a-thirteen.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/26/ac1f1f2f-eaaa-4bc9-90f5-267f9a5c0307-thirteen.mp3"
+        },
+        {
+          "word": "fourteen",
+          "phonetic": "/ˌfɔːrˈtiːn/",
+          "meaning": "mười bốn",
+          "example": "I have fourteen toys.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/26/9c11882d-170b-458b-a5d2-c548aaece91f-fourteen.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/26/20724ac0-1c8d-46b0-aab8-61e469be42d9-fourteen__2_.mp3"
+        },
+        {
+          "word": "fifteen",
+          "phonetic": "/ˌfɪfˈtiːn/",
+          "meaning": "mười lăm",
+          "example": "I have fifteen balloons.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/26/ba4270e6-118d-4317-bdf0-032ad93df966-fifteen__2_.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/26/36c6154f-f149-4d48-a8ab-2078b75fa5a0-fifteen.mp3"
+        },
+        {
+          "word": "sixteen",
+          "phonetic": "/ˌsɪkˈstiːn/",
+          "meaning": "mười sáu",
+          "example": "I have sixteen crayons.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/26/bd255794-f55c-4410-b100-840f4c2a4da3-sixteen.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/26/e1f551f7-5555-4472-86cc-537d1c7fa208-sixteen.mp3"
+        },
+        {
+          "word": "seventeen",
+          "phonetic": "/ˌsev.ənˈtiːn/",
+          "meaning": "mười bảy",
+          "example": "I have seventeen stickers.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/26/ed02921a-7f9e-4b2b-b873-9a5b576b8044-interest_-_2026-10-26T222648.694.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/26/3d02b3d9-4afb-4d88-98ba-1e7fe926ea79-seventeen.mp3"
+        },
+        {
+          "word": "eighteen",
+          "phonetic": "/ˌeɪˈtiːn/",
+          "meaning": "mười tám",
+          "example": "I have eighteen pencils.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/26/56f191b4-37e8-4de8-b609-ed1c4fe9e19c-interest_-_2026-10-26T222706.965.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/26/2e4a9a31-1a9b-466c-8631-1104943e0d55-eighteen__2_.mp3"
+        },
+        {
+          "word": "nineteen",
+          "phonetic": "/ˌnaɪnˈtiːn/",
+          "meaning": "mười chín",
+          "example": "I have nineteen balls.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/26/4386908f-b6af-4986-a56a-d3387e53aa45-nineteen.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/26/b02ee610-5b23-4b1b-b523-a0a49e2d50d0-nineteen__2_.mp3"
+        },
+        {
+          "word": "twenty",
+          "phonetic": "/ˈtwen.t̬i/",
+          "meaning": "hai mươi",
+          "example": "I have twenty books.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/26/a8de9b70-d469-4583-af8d-140ed210bce4-twenty.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/26/a9a119e1-0e66-4be3-90b6-406ad6f781d7-twenty__2_.mp3"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "type": "listen_choose",
+      "title": "Word Practice",
+      "instructions": "Con hãy nghe kĩ và chọn từ đúng nhé.",
+      "count": 5,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/12/11/300e3552-c0dc-45d0-9f5f-113e3c8411e1-bowie-11798555.mp3",
+            "review": "https://youtu.be/kMbQABzSTt8",
+            "start": 76,
+            "end": 86
+          },
+          "points": 1.25,
+          "hint": "This number comes right after 10.",
+          "options": [
+            {
+              "text": "11"
+            },
+            {
+              "text": "12"
+            },
+            {
+              "text": "13"
+            },
+            {
+              "text": "14"
+            }
+          ],
+          "answer": [
+            0
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/12/11/23a3b3d9-33f6-490b-9c80-204561515171-bowie-11798582.mp3"
+          },
+          "points": 1.25,
+          "hint": "Listen and count along. What comes after thirteen?",
+          "options": [
+            {
+              "text": "16"
+            },
+            {
+              "text": "15"
+            },
+            {
+              "text": "14"
+            },
+            {
+              "text": "13"
+            }
+          ],
+          "answer": [
+            2
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/12/11/9f14f5af-5846-4e53-a144-6e22ee6fdfad-bowie-11798589.mp3"
+          },
+          "points": 1.25,
+          "hint": "Listen again. The first number is eighteen.",
+          "options": [
+            {
+              "text": "16-17-18"
+            },
+            {
+              "text": "18 – 19 – 20"
+            },
+            {
+              "text": "15-16-17"
+            },
+            {
+              "text": "27-18-19"
+            }
+          ],
+          "answer": [
+            1
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/12/11/f3c19b61-89db-4fdd-be6d-74629d5a481a-bowie-11798597.mp3"
+          },
+          "points": 1.25,
+          "hint": "Listen and count along. What comes after eighteen?",
+          "options": [
+            {
+              "text": "14"
+            },
+            {
+              "text": "10"
+            },
+            {
+              "text": "15"
+            },
+            {
+              "text": "19"
+            }
+          ],
+          "answer": [
+            3
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/12/11/4664cf60-0cda-4a4e-bcd3-9c237388906a-bowie-11798606.mp3"
+          },
+          "points": 1.25,
+          "hint": "Listen and count along. What comes after twelve?",
+          "options": [
+            {
+              "text": "12"
+            },
+            {
+              "text": "13"
+            },
+            {
+              "text": "11"
+            },
+            {
+              "text": "10"
+            }
+          ],
+          "answer": [
+            1
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "type": "listen_choose",
+      "title": "Word Challenge",
+      "instructions": "Con hãy nghe kĩ và chọn hình ảnh đúng nhé.",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/26/956eea2f-e5c3-423a-8f20-253f650eeb40-five.mp3"
+          },
+          "points": 1.25,
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/26/35739621-7dfa-4be3-a3fb-8e036eaf0081-3_apples.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/26/f2be95cb-92cd-4311-94de-245f8e68a53c-5_apples.png"
+            }
+          ],
+          "answer": [
+            1
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/26/462a6748-4e4e-43b4-973b-b83c609a1d4f-seven.mp3"
+          },
+          "points": 1.25,
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/26/56cf0e49-44d5-4c6d-8cfd-4adc98c47ac5-7_stars.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/26/20d426b7-f5d5-404e-ba96-d00b112117d8-4_stars.png"
+            }
+          ],
+          "answer": [
+            0
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/26/fa5050ce-38ad-40e6-81bc-1ab92de803d3-nine.mp3"
+          },
+          "points": 1.25,
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/26/a35adee2-6826-4b0a-8563-8b450c03e29e-6_balls.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/26/819a757d-6333-4864-ba32-d5e0377b981f-9_balls.png"
+            }
+          ],
+          "answer": [
+            1
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/26/fc637e74-ae50-4c36-ac70-b5a296edf932-ten.mp3"
+          },
+          "points": 1.25,
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/26/4e2dc937-8dd6-4134-98e4-2cd45fc70ddd-10_pencils.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/26/6900a114-a187-40ac-a9a8-805e4f768565-8_pencils.png"
+            }
+          ],
+          "answer": [
+            0
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/01/07d60aac-cde1-4798-824c-a7c10c5795aa-eleven.mp3"
+          },
+          "points": 1.25,
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/11/01/a84c3833-9b52-40b0-a229-efb919596072-12-flowers.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/11/01/d010f778-4089-4516-8f1f-680663938048-11-flowers.png"
+            }
+          ],
+          "answer": [
+            1
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/01/09cfea3b-be9f-4201-b8b0-6565db121709-fifteen-2.mp3"
+          },
+          "points": 1.25,
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/11/01/2a93c575-32a9-4764-940e-f9d37ef405ff-15-balloons.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/11/01/4797feec-abd7-40de-8985-6a87f19af560-13-balloons.png"
+            }
+          ],
+          "answer": [
+            0
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/01/2095a1e8-b6bd-4fd8-a380-ce8dbf7356d1-twenty-2.mp3"
+          },
+          "points": 1.25,
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/11/01/7e340057-dd0a-42d2-93a1-9d762b7dab25-18-butterflies.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/11/01/1d7fe370-ab3d-4545-adb8-1abcaf93180e-20-butterflies.png"
+            }
+          ],
+          "answer": [
+            1
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,791 @@
+{
+  "map": "pre-a1",
+  "unit": 2,
+  "lesson": 2,
+  "adminLessonId": 18,
+  "unitTitle": "Let’s count!",
+  "title": "Giải mã",
+  "xp": 15,
+  "steps": [
+    {
+      "index": 1,
+      "type": "multiple_choice",
+      "title": "Memory Boost",
+      "instructions": "Con hãy đọc câu hỏi và chọn đáp án đúng nhé.",
+      "count": 5,
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "What number is flashing on the mystery box?",
+          "media": {
+            "review": "https://youtu.be/kMbQABzSTt8",
+            "start": 75,
+            "end": 86
+          },
+          "points": 1.25,
+          "options": [
+            {
+              "text": "Eleven"
+            },
+            {
+              "text": "Twelve"
+            },
+            {
+              "text": "Thirteen"
+            },
+            {
+              "text": "Fourteen"
+            }
+          ],
+          "answer": [
+            0
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "Choose the correct word\n“Mười lăm” in English is ______.",
+          "points": 1.25,
+          "options": [
+            {
+              "text": "Ten"
+            },
+            {
+              "text": "One"
+            },
+            {
+              "text": "Seventeen"
+            },
+            {
+              "text": "Fifteen"
+            }
+          ],
+          "answer": [
+            3
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "What number is missing?\nOne - Two - ...... - Four",
+          "points": 1.25,
+          "options": [
+            {
+              "text": "Nine"
+            },
+            {
+              "text": "Sĩix"
+            },
+            {
+              "text": "Three"
+            },
+            {
+              "text": "Two"
+            }
+          ],
+          "answer": [
+            2
+          ]
+        },
+        {
+          "number": 4,
+          "prompt": "Which word is correct?",
+          "points": 1.25,
+          "options": [
+            {
+              "text": "Nineteen"
+            },
+            {
+              "text": "Ninetean"
+            },
+            {
+              "text": "Ninteen"
+            },
+            {
+              "text": "Nineteent"
+            }
+          ],
+          "answer": [
+            0
+          ]
+        },
+        {
+          "number": 5,
+          "prompt": "It comes after thirteen.",
+          "points": 1.25,
+          "options": [
+            {
+              "text": "three"
+            },
+            {
+              "text": "five"
+            },
+            {
+              "text": "fourteen"
+            },
+            {
+              "text": "twenty"
+            }
+          ],
+          "answer": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "type": "video",
+      "title": "Watch What's Next",
+      "count": 1,
+      "media": {
+        "video": "https://youtu.be/PU7-YVIz2i4"
+      },
+      "transcript": [
+        {
+          "line": 2,
+          "kind": "action",
+          "text": "Scene 1 — The box opens"
+        },
+        {
+          "line": 3,
+          "kind": "action",
+          "text": "The video begins with the same mystery box from the end of Part 1."
+        },
+        {
+          "line": 4,
+          "kind": "action",
+          "text": "The light next to 11 is still flashing."
+        },
+        {
+          "line": 5,
+          "kind": "line",
+          "text": "The mystery number box is still here."
+        },
+        {
+          "line": 6,
+          "kind": "action",
+          "text": "Ethan presses the button."
+        },
+        {
+          "line": 7,
+          "kind": "sound",
+          "text": "Click!"
+        },
+        {
+          "line": 8,
+          "kind": "action",
+          "text": "The box opens."
+        },
+        {
+          "line": 9,
+          "kind": "action",
+          "text": "Inside are colourful number cards."
+        },
+        {
+          "line": 10,
+          "kind": "line",
+          "text": "Wow!"
+        },
+        {
+          "line": 11,
+          "kind": "line",
+          "text": "More numbers!"
+        },
+        {
+          "line": 13,
+          "kind": "action",
+          "text": "Scene 2 — Eleven to fifteen"
+        },
+        {
+          "line": 14,
+          "kind": "action",
+          "text": "Lily takes out the first five cards."
+        },
+        {
+          "line": 15,
+          "kind": "line",
+          "text": "Eleven."
+        },
+        {
+          "line": 16,
+          "kind": "line",
+          "text": "Twelve."
+        },
+        {
+          "line": 17,
+          "kind": "line",
+          "text": "Thirteen."
+        },
+        {
+          "line": 18,
+          "kind": "line",
+          "text": "Fourteen."
+        },
+        {
+          "line": 19,
+          "kind": "line",
+          "text": "Fifteen!"
+        },
+        {
+          "line": 20,
+          "kind": "line",
+          "text": "The friends are learning new numbers."
+        },
+        {
+          "line": 22,
+          "kind": "action",
+          "text": "Scene 3 — Sixteen to twenty"
+        },
+        {
+          "line": 23,
+          "kind": "action",
+          "text": "Noah finds five more cards inside the box."
+        },
+        {
+          "line": 24,
+          "kind": "line",
+          "text": "Look! More!"
+        },
+        {
+          "line": 25,
+          "kind": "action",
+          "text": "The friends hold up the cards one by one."
+        },
+        {
+          "line": 26,
+          "kind": "line",
+          "text": "Sixteen!"
+        },
+        {
+          "line": 27,
+          "kind": "line",
+          "text": "Seventeen!"
+        },
+        {
+          "line": 28,
+          "kind": "line",
+          "text": "Eighteen!"
+        },
+        {
+          "line": 29,
+          "kind": "line",
+          "text": "Nineteen!"
+        },
+        {
+          "line": 30,
+          "kind": "line",
+          "text": "Twenty!"
+        },
+        {
+          "line": 31,
+          "kind": "line",
+          "text": "Twenty!"
+        },
+        {
+          "line": 33,
+          "kind": "action",
+          "text": "Scene 4 — Count everything"
+        },
+        {
+          "line": 34,
+          "kind": "action",
+          "text": "The children put all the number cards from 1 to 20 in a long line on the floor."
+        },
+        {
+          "line": 35,
+          "kind": "line",
+          "text": "Now they count all the numbers."
+        },
+        {
+          "line": 36,
+          "kind": "action",
+          "text": "All:"
+        },
+        {
+          "line": 37,
+          "kind": "action",
+          "text": "“One, two, three, four, five,"
+        },
+        {
+          "line": 38,
+          "kind": "action",
+          "text": "six, seven, eight, nine, ten,"
+        },
+        {
+          "line": 39,
+          "kind": "action",
+          "text": "eleven, twelve, thirteen, fourteen, fifteen,"
+        },
+        {
+          "line": 40,
+          "kind": "action",
+          "text": "sixteen, seventeen, eighteen, nineteen, twenty!”"
+        },
+        {
+          "line": 41,
+          "kind": "action",
+          "text": "Everyone cheers."
+        },
+        {
+          "line": 43,
+          "kind": "action",
+          "text": "Scene 5 — A birthday badge"
+        },
+        {
+          "line": 44,
+          "kind": "action",
+          "text": "Inside the box, Ethan finds a birthday badge with the number 8 on it."
+        },
+        {
+          "line": 45,
+          "kind": "line",
+          "text": "Look!"
+        },
+        {
+          "line": 46,
+          "kind": "action",
+          "text": "He gives it to Noah."
+        },
+        {
+          "line": 47,
+          "kind": "line",
+          "text": "How old are you?"
+        },
+        {
+          "line": 48,
+          "kind": "line",
+          "text": "I’m eight!"
+        },
+        {
+          "line": 49,
+          "kind": "line",
+          "text": "Eight!"
+        },
+        {
+          "line": 50,
+          "kind": "line",
+          "text": "Happy birthday, Noah!"
+        },
+        {
+          "line": 51,
+          "kind": "action",
+          "text": "Noah smiles."
+        },
+        {
+          "line": 53,
+          "kind": "action",
+          "text": "Scene 6 — Twenty numbers!"
+        },
+        {
+          "line": 54,
+          "kind": "action",
+          "text": "The five friends stand beside the number cards."
+        },
+        {
+          "line": 55,
+          "kind": "line",
+          "text": "Yesterday, they counted to ten. Now they can count to twenty!"
+        },
+        {
+          "line": 56,
+          "kind": "line",
+          "text": "One to ten!"
+        },
+        {
+          "line": 57,
+          "kind": "line",
+          "text": "Eleven to twenty!"
+        },
+        {
+          "line": 58,
+          "kind": "line",
+          "text": "Let’s count!"
+        },
+        {
+          "line": 59,
+          "kind": "line",
+          "text": "One to twenty!"
+        },
+        {
+          "line": 60,
+          "kind": "action",
+          "text": "Everyone smiles and gives a thumbs-up."
+        },
+        {
+          "line": 61,
+          "kind": "action",
+          "text": "TEXT ON SCREEN:"
+        },
+        {
+          "line": 62,
+          "kind": "action",
+          "text": "LET’S COUNT! 1–20"
+        }
+      ],
+      "missing": [
+        {
+          "field": "transcript.time",
+          "status": "thiếu"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "type": "multiple_choice",
+      "title": "Quick Check",
+      "instructions": "Con hãy đọc câu hỏi và chọn đáp án đúng nhé.",
+      "count": 5,
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "What does Ethan ask Noah?",
+          "media": {
+            "review": "https://youtu.be/PU7-YVIz2i4",
+            "start": 62,
+            "end": 68
+          },
+          "points": 1.25,
+          "hint": "How old …?",
+          "options": [
+            {
+              "text": "How are you?"
+            },
+            {
+              "text": "How old are you?"
+            },
+            {
+              "text": "What’s your name?"
+            },
+            {
+              "text": "What is it?"
+            }
+          ],
+          "answer": [
+            1
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "What does Noah say?",
+          "media": {
+            "review": "https://youtu.be/PU7-YVIz2i4",
+            "start": 65,
+            "end": 69
+          },
+          "points": 1.25,
+          "hint": "Look! Number 8.",
+          "options": [
+            {
+              "text": "I’m eight."
+            },
+            {
+              "text": "I’m Noah."
+            },
+            {
+              "text": "Twenty"
+            },
+            {
+              "text": "I’m fine."
+            },
+            {
+              "text": "I’m ten."
+            }
+          ],
+          "answer": [
+            0
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "Choose the missing word.\nEthan: How _____ are you?",
+          "media": {
+            "review": "https://youtu.be/PU7-YVIz2i4",
+            "start": 65,
+            "end": 69
+          },
+          "points": 1.25,
+          "hint": "The word starts with “o”.",
+          "options": [
+            {
+              "text": "many"
+            },
+            {
+              "text": "fine"
+            },
+            {
+              "text": "old"
+            },
+            {
+              "text": "nice"
+            }
+          ],
+          "answer": [
+            2
+          ]
+        },
+        {
+          "number": 4,
+          "prompt": "Choose the missing word.\nNoah: _____ eight.",
+          "media": {
+            "review": "https://youtu.be/PU7-YVIz2i4",
+            "start": 66,
+            "end": 68
+          },
+          "points": 1.25,
+          "hint": "I am = …?",
+          "options": [
+            {
+              "text": "You’re"
+            },
+            {
+              "text": "It’s"
+            },
+            {
+              "text": "He’s"
+            },
+            {
+              "text": "I’m"
+            }
+          ],
+          "answer": [
+            3
+          ]
+        },
+        {
+          "number": 5,
+          "prompt": "Choose the correct dialogue.",
+          "media": {
+            "review": "https://youtu.be/PU7-YVIz2i4",
+            "start": 61,
+            "end": 68
+          },
+          "points": 1.25,
+          "hint": "How old …? - I’m 8.",
+          "options": [
+            {
+              "text": "Ethan: How old are you?\nNoah: I’m fine."
+            },
+            {
+              "text": "Ethan: How old are you?\nNoah: I’m eight."
+            },
+            {
+              "text": "Ethan: What’s your name?\nNoah: I’m eight."
+            },
+            {
+              "text": "Ethan: How are you?\nNoah: I’m eight."
+            }
+          ],
+          "answer": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "type": "grammar_board",
+      "title": "Grammar Box",
+      "count": 1,
+      "content": [],
+      "images": [
+        {
+          "alt": "def72136-e2ee-4b7b-b67c-006f69d4bbd5.png",
+          "src": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/31/df2c9d64-c70f-4c82-b913-14bea21e030a-def72136-e2ee-4b7b-b67c-006f69d4bbd5.png"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "type": "listen_arrange",
+      "title": "Grammar Discovery",
+      "instructions": "Con hãy nghe và sắp xếp các từ theo đúng thứ tự để tạo thành câu nhé",
+      "count": 5,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/27/6d778346-e0b0-42b4-8faf-e019a2aa980f-how-old-are-you.mp3"
+          },
+          "points": 1.25,
+          "answer": [
+            "How",
+            "old",
+            "are",
+            "you?"
+          ],
+          "transcript": "How old are you?"
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/27/584391c7-9f65-48d1-a901-17cc09c09872-i-m-sevenmp3"
+          },
+          "points": 1.25,
+          "answer": [
+            "I'm",
+            "seven."
+          ],
+          "transcript": "I'm seven."
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/27/357bc953-16ba-4f77-a949-966cac526011-are-you-ten.mp3"
+          },
+          "points": 1.25,
+          "answer": [
+            "Are",
+            "you",
+            "ten?"
+          ],
+          "transcript": "Are you ten?"
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/27/e42cb0f6-912f-4d61-ad9b-42764b70c2d8-i-m-not-ninemp3"
+          },
+          "points": 1.25,
+          "answer": [
+            "I'm",
+            "not",
+            "nine."
+          ],
+          "transcript": "I'm not nine."
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/01/32ebba33-0162-4a58-9171-31d3792c8bf1-i-m-twelve-years-oldmp3"
+          },
+          "points": 1.25,
+          "answer": [
+            "I'm",
+            "twelve",
+            "years",
+            "old."
+          ],
+          "transcript": "I'm twelve years old."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "type": "multiple_choice",
+      "title": "Grammar Practice",
+      "instructions": "Con hãy đọc câu hỏi và chọn đáp án đúng nhé.",
+      "count": 5,
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Tom has five candles on his birthday cake. How old is he?",
+          "points": 1.25,
+          "options": [
+            {
+              "text": "He is three."
+            },
+            {
+              "text": "He is four."
+            },
+            {
+              "text": "He is five."
+            },
+            {
+              "text": "He is six."
+            }
+          ],
+          "answer": [
+            2
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "Lucy is 12 years old. How old is Lucy?",
+          "points": 1.25,
+          "options": [
+            {
+              "text": "She is eleven."
+            },
+            {
+              "text": "She is thirteen."
+            },
+            {
+              "text": "She is fourteen."
+            },
+            {
+              "text": "She is twelve."
+            }
+          ],
+          "answer": [
+            3
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "Anna is nine years old. Is Anna eight?",
+          "points": 1.25,
+          "options": [
+            {
+              "text": "Yes, she is."
+            },
+            {
+              "text": "No, she isn't."
+            },
+            {
+              "text": "Yes, I am."
+            },
+            {
+              "text": "No, I'm not."
+            }
+          ],
+          "answer": [
+            1
+          ]
+        },
+        {
+          "number": 4,
+          "prompt": "Choose the correct sentence.\nMax is 19 years old.",
+          "points": 1.25,
+          "options": [
+            {
+              "text": "He is ten."
+            },
+            {
+              "text": "He is nine."
+            },
+            {
+              "text": "He is sixteen."
+            },
+            {
+              "text": "He is nineteen."
+            }
+          ],
+          "answer": [
+            3
+          ]
+        },
+        {
+          "number": 5,
+          "prompt": "Leo is seventeen years old. Is he seventeen?",
+          "points": 1.25,
+          "options": [
+            {
+              "text": "Yes, he is."
+            },
+            {
+              "text": "No, he isn't."
+            },
+            {
+              "text": "Yes, I am."
+            },
+            {
+              "text": "No, they aren't."
+            }
+          ],
+          "answer": [
+            0
+          ]
+        }
+      ]
+    }
+  ]
+}

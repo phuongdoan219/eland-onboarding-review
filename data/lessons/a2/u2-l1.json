@@ -1,0 +1,802 @@
+{
+  "map": "a2",
+  "unit": 2,
+  "lesson": 1,
+  "adminLessonId": 65,
+  "unitTitle": "Learning and Practising",
+  "title": "Khám phá",
+  "xp": 15,
+  "steps": [
+    {
+      "index": 1,
+      "type": "video",
+      "title": "Watch the Story",
+      "count": 1,
+      "media": {
+        "video": "https://youtu.be/fSTZnjoLNyY?si=-IS0xxq90NbjtHzm"
+      },
+      "transcript": [
+        {
+          "text": "THE FINAL TASK"
+        },
+        {
+          "text": "Aaron, Dylan, Marcus, Nora and Hazel are studying together after class. Books, notes and a lesson plan are on the table."
+        },
+        {
+          "text": "Narrator: “The five friends are studying for an important exam.”"
+        },
+        {
+          "text": "Aaron: “I enjoy studying biology.”"
+        },
+        {
+          "text": "Nora: “I prefer chemistry.”"
+        },
+        {
+          "text": "Marcus: “Physics is difficult for me.”"
+        },
+        {
+          "text": "Hazel: “Don’t worry. We can practise together.”"
+        },
+        {
+          "text": "The friends look at their course books."
+        },
+        {
+          "text": "Dylan: “I want to study a language course at university.”"
+        },
+        {
+          "text": "Hazel: “I want to study chemistry at college.”"
+        },
+        {
+          "text": "Aaron: “And I want to study biology.”"
+        },
+        {
+          "text": "Narrator: “They have different plans, but they all want to learn.”"
+        },
+        {
+          "text": "Nora opens her notebook."
+        },
+        {
+          "text": "Nora: “Let’s start our revision.”"
+        },
+        {
+          "text": "Marcus: “Good idea. I finished writing my notes.”"
+        },
+        {
+          "text": "Dylan: “I enjoy making notes. It helps me remember.”"
+        },
+        {
+          "text": "Aaron reads the instructions."
+        },
+        {
+          "text": "Aaron: “The instruction says: finish three tasks.”"
+        },
+        {
+          "text": "The friends finish the first two tasks."
+        },
+        {
+          "text": "Marcus: “Can we have a break?”"
+        },
+        {
+          "text": "Hazel: “Yes. It’s break time.”"
+        },
+        {
+          "text": "Dylan: “But we still have one task.”"
+        },
+        {
+          "text": "Nora: “Let’s finish it first.”"
+        },
+        {
+          "text": "Aaron: “I agree. Then we can rest.”"
+        },
+        {
+          "text": "The final task is on the table."
+        },
+        {
+          "text": "Narrator: “The last task is the hardest one.”"
+        },
+        {
+          "text": "Hazel: “What level is this?”"
+        },
+        {
+          "text": "Aaron: “Not beginner level!”"
+        },
+        {
+          "text": "Marcus: “I want to give up.”"
+        },
+        {
+          "text": "Nora: “No! Let’s try.”"
+        },
+        {
+          "text": "The five friends work together."
+        },
+        {
+          "text": "Dylan: “Finished!”"
+        },
+        {
+          "text": "A teacher enters and places a sealed envelope on the table."
+        },
+        {
+          "text": "On the front, it says:"
+        },
+        {
+          "text": "RESULT"
+        },
+        {
+          "text": "Teacher: “You’ve finished the task. Your result is inside.”"
+        },
+        {
+          "text": "The teacher leaves."
+        },
+        {
+          "text": "The friends stare at the envelope."
+        },
+        {
+          "text": "Marcus: “Did we pass?”"
+        },
+        {
+          "text": "Hazel: “Or did we fail?”"
+        },
+        {
+          "text": "Aaron slowly reaches for the envelope."
+        },
+        {
+          "text": "Narrator: “One envelope. One result…”"
+        },
+        {
+          "text": "Aaron starts to open it."
+        }
+      ],
+      "missing": [
+        {
+          "field": "transcript.time",
+          "status": "thiếu"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "type": "multiple_choice",
+      "title": "Quick Check",
+      "count": 3,
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Which subject does Aaron enjoy studying?",
+          "points": 1,
+          "options": [
+            {
+              "text": "Biology"
+            },
+            {
+              "text": "Physics"
+            },
+            {
+              "text": "Language"
+            },
+            {
+              "text": "Arts"
+            }
+          ],
+          "answer": [
+            0
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "What does Marcus say about physics?",
+          "points": 1,
+          "options": [
+            {
+              "text": "It is easy."
+            },
+            {
+              "text": "It is difficult."
+            },
+            {
+              "text": "It is boring."
+            },
+            {
+              "text": "It is interesting."
+            }
+          ],
+          "answer": [
+            1
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "What is written on the envelope?",
+          "points": 1,
+          "options": [
+            {
+              "text": "TASK"
+            },
+            {
+              "text": "RESULT"
+            },
+            {
+              "text": "COURSE"
+            },
+            {
+              "text": "BOARD"
+            }
+          ],
+          "answer": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "type": "vocabulary_board",
+      "title": "Word Bank",
+      "count": 20,
+      "cards": [
+        {
+          "word": "biology (n)",
+          "phonetic": "/baiˈolədʒi/",
+          "meaning": "môn sinh học",
+          "example": "She studied biology at university.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/5895e867-160b-405a-8fbe-f0b93205591d-biology.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/1585757b-c91a-4312-b4aa-c87aee55604e-biology.mp3"
+        },
+        {
+          "word": "chemistry (n)",
+          "phonetic": "/ˈkem.ɪ.stri/",
+          "meaning": "môn hoá học",
+          "example": "She studied chemistry and physics at college.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/c07c2d43-03f9-4321-bffe-cdb40dd884d6-chemistry.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/c37b50a1-0741-407f-94ab-f4a2b303e0ab-chemistry.mp3"
+        },
+        {
+          "word": "physics (n)",
+          "phonetic": "/ˈfɪz.ɪks/",
+          "meaning": "môn vật lý",
+          "example": "Our physics teacher showed us how light travels.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/6947a82e-661e-4365-a158-af59f3cd1437-physics.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/c891e971-5b48-46a9-a2f1-8574dde64947-physics.mp3"
+        },
+        {
+          "word": "language (n)",
+          "phonetic": "/ˈlæŋ.ɡwɪdʒ/",
+          "meaning": "ngôn ngữ",
+          "example": "I want to learn a new language next year.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/ac9ee015-db91-4220-bab2-e384f15e525b-language.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/5bf06a39-a0f1-4dd4-9427-8f313bfd31b9-language.mp3"
+        },
+        {
+          "word": "course (n)",
+          "phonetic": "/kɔːs/",
+          "meaning": "khoá học",
+          "example": "I’m taking an English course this summer.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/1d3683ba-f3ad-4e25-a218-1942a0d70e6d-course.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/fbd353c7-b370-4299-b916-2fa9091bc684-course.mp3"
+        },
+        {
+          "word": "college (n)",
+          "phonetic": "/ˈkolidʒ/",
+          "meaning": "trường cao đẳng",
+          "example": "My sister studies art at college.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/ea7a5ee9-7777-48f5-b002-1e5fd3af0dba-college.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/2e1dd9f2-3c6e-4d01-b3d0-baa10a6b6b55-college.mp3"
+        },
+        {
+          "word": "university (n)",
+          "phonetic": "/juːniˈvəːsəti/",
+          "meaning": "trường đại học",
+          "example": "My brother wants to study medicine at university.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/bffd4659-9a0f-40fb-abe4-cfbccc1fae16-university.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/a1410223-efc5-415f-b29c-6da33486a9d8-university.mp3"
+        },
+        {
+          "word": "term (n)",
+          "phonetic": "/təːm/",
+          "meaning": "kỳ học",
+          "example": "Our school term starts in September.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/4d5b7da5-8133-4d7b-8039-0c3e404e8976-term.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/418c8021-30df-436e-9f72-02bf15285d22-term.mp3"
+        },
+        {
+          "word": "break time (n)",
+          "phonetic": "/ˈbreɪk ˌtaɪm/",
+          "meaning": "giờ giải lao",
+          "example": "We usually play outside at break time.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/13c39612-7d47-4cb3-a0e1-0b6e16e0e4de-break-time.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/03baddf2-50d0-4b53-9c5e-ba82e3a8abea-break-time.mp3"
+        },
+        {
+          "word": "lesson plan (n)",
+          "phonetic": "/ˈles.ən plæn/",
+          "meaning": "kế hoạch bài học",
+          "example": "The teacher’s lesson plan includes a game and a reading task.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/5c393be2-732f-4752-bfeb-9b470f54649e-lesson-plan.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/ef53c446-0e93-4452-b551-9c69e26272b2-lesson-plan.mp3"
+        },
+        {
+          "word": "revision (n)",
+          "phonetic": "/rɪˈvɪʒ.ən/",
+          "meaning": "sự ôn lại",
+          "example": "I do some revision every evening before my exams.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/8157daff-7ee8-4cbd-899d-f821551d48ce-revision.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/d86ae1ed-dcbd-4623-8677-5a9a92fa13e6-revision.mp3"
+        },
+        {
+          "word": "notes (n)",
+          "phonetic": "/nəuts/",
+          "meaning": "những điều lưu ý",
+          "example": "I always take notes when my teacher explains something.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/c0ffd77c-9d46-47e6-9c13-1757220613e7-notes.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/34ff2946-2903-4c2b-b273-7560096dda27-notes.mp3"
+        },
+        {
+          "word": "instruction (n)",
+          "phonetic": "/ɪnˈstrʌkʃᵊn/",
+          "meaning": "hướng dẫn",
+          "example": "The first instruction says, “Write your name at the top.”",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/6d876ed3-b500-440b-98dd-914cdf37d620-instruction.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/8b12e56e-fbfa-4a93-9b08-5a2b307e2674-instruction.mp3"
+        },
+        {
+          "word": "task (n)",
+          "phonetic": "/taːsk/",
+          "meaning": "nhiệm vụ",
+          "example": "We worked in pairs to finish the task.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/96e77310-743e-4d70-b51b-ac9dd7a814b0-instruction-1.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/16de49ca-4c6c-4c73-a557-e9d8b2e2e2f2-task.mp3"
+        },
+        {
+          "word": "result (n)",
+          "phonetic": "/rəˈzalt/",
+          "meaning": "kết quả",
+          "example": "I was happy with my test result.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/8004fa19-a363-4820-9514-c65d116af73e-result.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/7f6e9985-c320-410e-9a2f-9867187c43ca-result.mp3"
+        },
+        {
+          "word": "level (n)",
+          "phonetic": "/ˈlevl/",
+          "meaning": "mức độ",
+          "example": "This book is too difficult for my English level.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/094d9a9c-12de-43d0-95be-087d2c4971f3-level.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/dd05d209-b381-4e18-b6ed-ef73e12e2390-level.mp3"
+        },
+        {
+          "word": "beginner (n)",
+          "phonetic": "/bɪˈɡɪnə/",
+          "meaning": "người mới bắt đầu",
+          "example": "This swimming class is for anyone who is a beginner.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/ce9cc27f-c625-4c03-b1bb-8555776a5d7c-beginner.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/2369cc74-1fba-46dc-986b-53baf69160c8-beginner.mp3"
+        },
+        {
+          "word": "pupil (n)",
+          "phonetic": "/ˈpjuːpl/",
+          "meaning": "học sinh",
+          "example": "Each pupil has a book and a pencil.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/cf1bcc5c-0887-4b96-875b-2625559b0a48-pupil.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/4b14b99c-0815-43c5-aa34-4fb4c7439578-pupil.mp3"
+        },
+        {
+          "word": "pass an exam",
+          "phonetic": "/pɑːs ən ɪɡˈzæm/",
+          "meaning": "thi đỗ",
+          "example": "You need to study hard to pass an exam.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/32bff379-88dd-4a15-a2b9-060da060eaf2-pass-an-exam.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/9873e92f-e636-46ae-a469-6987473c2c9e-pass-an-exam.mp3"
+        },
+        {
+          "word": "fail an exam",
+          "phonetic": "/feɪl ən ɪɡˈzæm/",
+          "meaning": "thi trượt",
+          "example": "If you fail an exam, you can try again.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/e69947b7-ae6e-409a-ba13-343eb8da5f64-fail-an-exam.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/4ca75cdb-7148-4127-9e02-e00ffa777c5b-fail-an-exam.mp3"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "type": "listen_choose",
+      "title": "Word Discovery",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/691e47e1-29b9-4d6d-8fd2-a4bc0aeb14ff-the-students-are-learning-about-plants-in-their-biology-lesson.mp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/6a2002da-d581-421a-8576-e1a0994345fe-thiet-ke-chua-co-ten-11.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/eb8fe70d-ab03-4753-8fe2-8d3fa5629b58-thiet-ke-chua-co-ten-12.png"
+            }
+          ],
+          "answer": [
+            0
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/8494b690-fa9d-48db-83da-7ac66efb8bc7-our-physics-teacher-is-showing-us-how-magnets-work.mp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/2be41c5c-bc5b-4944-ad73-d97f988abcbf-thiet-ke-chua-co-ten-13.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/72a22125-9b82-4e56-9f26-9a9e18ae5de0-thiet-ke-chua-co-ten-14.png"
+            }
+          ],
+          "answer": [
+            0
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/b368ae23-b47a-436d-b510-7aeecb5259d0-the-pupils-are-enjoying-their-break-time-outside.mp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/d2bc20c2-982a-49c1-b3ed-7a7e3891e277-thiet-ke-chua-co-ten-15.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/c0402b7b-8a05-40b9-bed6-ec561d897f0a-thiet-ke-chua-co-ten-16.png"
+            }
+          ],
+          "answer": [
+            1
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/e069779a-049b-4972-bbfa-8591b2fb15e4-tom-is-happy-because-he-passed-his-exam.mp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/ca422343-78e1-461a-8613-43e542375c52-thiet-ke-chua-co-ten-17.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/642ce5e3-4b9e-47a4-88ac-ea9570f11d64-thiet-ke-chua-co-ten-18.png"
+            }
+          ],
+          "answer": [
+            0
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/55f87f80-30f0-4ab6-addf-8e6e6d706b2b-the-teacher-is-preparing-a-lesson-plan-for-tomorrow.mp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/0b805bb7-3794-4296-84c4-ebbf6ce128a5-thiet-ke-chua-co-ten-22.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/d6b1292e-d6ab-432f-a751-123332ff41da-thiet-ke-chua-co-ten-21.png"
+            }
+          ],
+          "answer": [
+            0
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/0899cb7e-e341-4df7-93af-f4225e63cb87-anna-is-a-university-student.mp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/e656a7fa-95c1-45ca-8258-376fa1c3f308-thiet-ke-chua-co-ten-24.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/b267ba21-8583-4fc3-8ea4-c7e4243a766a-thiet-ke-chua-co-ten-23.png"
+            }
+          ],
+          "answer": [
+            1
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/17454336-9d4d-41c1-9ae5-e1e0bfcc5454-lucy-takes-notes-during-her-lessons.mp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/76086567-5593-4f48-a31a-1ca6c753d1f5-thiet-ke-chua-co-ten-19.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/95f86590-d424-4eb7-be4c-6b9b6da0a098-thiet-ke-chua-co-ten-20.png"
+            }
+          ],
+          "answer": [
+            1
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "type": "listen_choose_multi",
+      "title": "Word Practice",
+      "count": 1,
+      "layout": "cloud",
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/11/ce8b8752-a985-4676-847b-335bd23ce1c6-bowie-11592516.mp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "text": "biology"
+            },
+            {
+              "text": "result"
+            },
+            {
+              "text": "college"
+            },
+            {
+              "text": "chemistry"
+            },
+            {
+              "text": "revision"
+            },
+            {
+              "text": "beginner"
+            },
+            {
+              "text": "lesson plan"
+            },
+            {
+              "text": "physics"
+            },
+            {
+              "text": "break time"
+            },
+            {
+              "text": "language"
+            },
+            {
+              "text": "instruction"
+            },
+            {
+              "text": "university"
+            },
+            {
+              "text": "task"
+            },
+            {
+              "text": "course"
+            },
+            {
+              "text": "pupil"
+            }
+          ],
+          "answer": [
+            3,
+            4,
+            5,
+            7,
+            8,
+            10,
+            11
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "type": "listen_choose",
+      "title": "Word Challenge",
+      "instructions": "Hãy nghe, so sánh audio và câu cho sẵn để xác định đúng/ sai.\nChọn \"True\" nếu ý nghĩa của audio và câu cho sẵn giống nhau.\nChọn \"False\" nếu ý nghĩa của audio và câu cho sẵn khác nhau.",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/a88feb80-c031-4caa-9b8e-c962ec0a1bb4-biology-is-the-study-of-living-things-such-as-plants-and-animals.mp3"
+          },
+          "points": 1,
+          "transcript": "Biology is the study of living things, such as plants and animals.",
+          "hint": "Biology is the study of living things.",
+          "options": [
+            {
+              "text": "True"
+            },
+            {
+              "text": "False"
+            }
+          ],
+          "answer": [
+            0
+          ]
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/61a94c77-a52f-4253-8036-2015722b46d4-in-physics-lessons-students-learn-about-forces-and-movement.mp3"
+          },
+          "points": 1,
+          "transcript": "In physics lessons, students learn about forces and movement.",
+          "hint": "Chemistry lessons help students learn about forces and movement.",
+          "options": [
+            {
+              "text": "True"
+            },
+            {
+              "text": "False"
+            }
+          ],
+          "answer": [
+            1
+          ]
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/6fe74027-f160-4a0a-b0ed-f3a0e24ef80f-a-beginner-is-a-person-who-is-new-to-an-activity-or-subject.mp3"
+          },
+          "points": 1,
+          "transcript": "A beginner is a person who is new to an activity or subject.",
+          "hint": "A beginner is someone who has just started learning something.",
+          "options": [
+            {
+              "text": "True"
+            },
+            {
+              "text": "False"
+            }
+          ],
+          "answer": [
+            0
+          ]
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/3c7073d9-595a-42dd-99ab-6e3f9779d166-kayla-11491934.mp3"
+          },
+          "points": 1,
+          "transcript": "At break time, pupils stop studying for a short time to relax.",
+          "hint": "Pupils usually take a break during their lessons without stopping.",
+          "options": [
+            {
+              "text": "True"
+            },
+            {
+              "text": "False"
+            }
+          ],
+          "answer": [
+            1
+          ]
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/3ae2084c-5507-4bd1-98cb-be41b5b5d150-kayla-11491941.mp3"
+          },
+          "points": 1,
+          "transcript": "Doing revision before an exam helps students remember what they have learned.",
+          "hint": "Revision helps students prepare for exams.",
+          "options": [
+            {
+              "text": "True"
+            },
+            {
+              "text": "False"
+            }
+          ],
+          "answer": [
+            0
+          ]
+        },
+        {
+          "number": 6,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/dded7820-c7dc-4d7d-87ef-265dc22f824f-kayla-11491944.mp3"
+          },
+          "points": 1,
+          "transcript": "A lesson plan helps teachers prepare the activities they will teach in class.",
+          "hint": "A lesson plan is a document that students receive after an exam.",
+          "options": [
+            {
+              "text": "True"
+            },
+            {
+              "text": "False"
+            }
+          ],
+          "answer": [
+            1
+          ]
+        },
+        {
+          "number": 7,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/05f79179-0733-4e79-8d57-204b9b4e7fc1-kayla-11491950.mp3"
+          },
+          "points": 1,
+          "transcript": "After the exam, students receive their results and find out how well they did.",
+          "hint": "The result of an exam tells students how well they did.",
+          "options": [
+            {
+              "text": "True"
+            },
+            {
+              "text": "False"
+            }
+          ],
+          "answer": [
+            0
+          ]
+        }
+      ]
+    }
+  ]
+}

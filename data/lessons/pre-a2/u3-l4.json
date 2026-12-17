@@ -1,0 +1,215 @@
+{
+  "map": "pre-a2",
+  "unit": 3,
+  "lesson": 4,
+  "adminLessonId": 72,
+  "unitTitle": "Dates and Daily Plans",
+  "title": "Tỏa sáng",
+  "xp": 25,
+  "steps": [
+    {
+      "index": 1,
+      "type": "card_match",
+      "title": "Memory Boost",
+      "count": 8,
+      "pairs": [
+        [
+          {
+            "text": "late"
+          },
+          {
+            "text": "muộn / trễ"
+          }
+        ],
+        [
+          {
+            "text": "early"
+          },
+          {
+            "text": "sớm"
+          }
+        ],
+        [
+          {
+            "text": "month"
+          },
+          {
+            "text": "tháng"
+          }
+        ],
+        [
+          {
+            "text": "date"
+          },
+          {
+            "text": "ngày"
+          }
+        ],
+        [
+          {
+            "text": "winter"
+          },
+          {
+            "text": "mùa đông"
+          }
+        ],
+        [
+          {
+            "text": "autumn"
+          },
+          {
+            "text": "mùa thu"
+          }
+        ],
+        [
+          {
+            "text": "What time + do/does + S + V? S + V(s/es) + at + giờ"
+          },
+          {
+            "text": "Hỏi và trả lời về thời gian (giờ) diễn ra một hoạt động trong thói quen hằng ngày"
+          }
+        ],
+        [
+          {
+            "text": "The + số thứ tự + of + tháng"
+          },
+          {
+            "text": "Dùng để đọc ngày tháng trong năm"
+          }
+        ]
+      ]
+    },
+    {
+      "index": 2,
+      "type": "listen_repeat",
+      "title": "Listen & Repeat",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/e9f4e634-4911-4240-a1ff-80237a33630d-my-birthday-is-in-octobermp3"
+          },
+          "points": 1,
+          "transcript": "My birthday is in October.",
+          "prompt": "My birthday is in October."
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/731ab985-4877-4445-99e1-177e17af51cb-i-usually-get-up-at-seven-o-clockmp3"
+          },
+          "points": 1,
+          "transcript": "I usually get up at seven o'clock.",
+          "prompt": "I usually get up at seven o'clock."
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/7f7b61ac-9123-4d75-b6c7-6e823d31677c-what-time-does-your-english-lesson-start.mp3"
+          },
+          "points": 1,
+          "transcript": "What time does your English lesson start?",
+          "prompt": "What time does your English lesson start?"
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/296a5e44-0483-4651-bb65-b3efb30683b5-our-school-trip-is-on-march-fifteenthmp3"
+          },
+          "points": 1,
+          "transcript": "Our school trip is on March fifteenth.",
+          "prompt": "Our school trip is on March fifteenth."
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/11c230b3-e8bd-41dd-9c73-3769cc9a65a6-i-love-spring-because-the-weather-is-warm-and-i-can-play-outside-with-my-friends.mp3"
+          },
+          "points": 1,
+          "transcript": "I love spring because the weather is warm, and I can play outside with my friends.",
+          "prompt": "I love spring because the weather is warm, and I can play outside with my friends."
+        },
+        {
+          "number": 6,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/9783d060-90aa-4068-91eb-1318f2af1c7a-my-brother-always-gets-up-early-but-i-sometimes-get-up-late-at-the-weekend.mp3"
+          },
+          "points": 1,
+          "transcript": "My brother always gets up early, but I sometimes get up late at the weekend.",
+          "prompt": "My brother always gets up early, but I sometimes get up late at the weekend."
+        },
+        {
+          "number": 7,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/30f55792-b81a-4f92-bf49-cc1e0a70d9ec-our-english-exam-is-on-november-twenty-second-so-i-study-for-thirty-minutes-every-evening.mp3"
+          },
+          "points": 1,
+          "transcript": "Our English exam is on November twenty-second, so I study for thirty minutes every evening.",
+          "prompt": "Our English exam is on November twenty-second, so I study for thirty minutes every evening."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "type": "dubbing",
+      "title": "Shadowing Challenge",
+      "count": 5,
+      "media": {
+        "video": "https://youtu.be/IokdNORhOGM"
+      },
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "start": 0,
+            "end": 8.4
+          },
+          "points": 1,
+          "transcript": "The five friends are making plans for the year. January, February, March… April and May!",
+          "prompt": "The five friends are making plans for the year. January, February, March… April and May!"
+        },
+        {
+          "number": 2,
+          "media": {
+            "start": 8.4,
+            "end": 16.4
+          },
+          "points": 1,
+          "transcript": "Then June, July and August. September, October, November and December!",
+          "prompt": "Then June, July and August. September, October, November and December!"
+        },
+        {
+          "number": 3,
+          "media": {
+            "start": 16.4,
+            "end": 19.4
+          },
+          "points": 1,
+          "transcript": "The friends look at pictures of the four seasons. Spring is nice. I like summer.",
+          "prompt": "The friends look at pictures of the four seasons. Spring is nice. I like summer."
+        },
+        {
+          "number": 4,
+          "media": {
+            "start": 19.4,
+            "end": 25.7
+          },
+          "points": 1,
+          "transcript": "Autumn is cool. And winter is cold.",
+          "prompt": "Autumn is cool. And winter is cold."
+        },
+        {
+          "number": 5,
+          "media": {
+            "start": 25.7,
+            "end": 34.3
+          },
+          "points": 1,
+          "transcript": "There are twelve months and four seasons.",
+          "prompt": "There are twelve months and four seasons."
+        }
+      ]
+    }
+  ]
+}

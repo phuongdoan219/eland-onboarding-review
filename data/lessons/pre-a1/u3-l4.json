@@ -1,0 +1,225 @@
+{
+  "map": "pre-a1",
+  "unit": 3,
+  "lesson": 4,
+  "adminLessonId": 24,
+  "unitTitle": "Colour and Compare",
+  "title": "Tỏa sáng",
+  "xp": 25,
+  "steps": [
+    {
+      "index": 1,
+      "type": "card_match",
+      "title": "Memory Boost",
+      "count": 8,
+      "pairs": [
+        [
+          {
+            "text": "old"
+          },
+          {
+            "text": "già / cũ"
+          }
+        ],
+        [
+          {
+            "text": "new"
+          },
+          {
+            "text": "mới"
+          }
+        ],
+        [
+          {
+            "text": "white"
+          },
+          {
+            "text": "màu trắng"
+          }
+        ],
+        [
+          {
+            "text": "small"
+          },
+          {
+            "text": "nhỏ / bé"
+          }
+        ],
+        [
+          {
+            "text": "brown"
+          },
+          {
+            "text": "màu nâu"
+          }
+        ],
+        [
+          {
+            "text": "black"
+          },
+          {
+            "text": "màu đen"
+          }
+        ],
+        [
+          {
+            "text": "Is it short?"
+          },
+          {
+            "text": "Yes, it is. It's short."
+          }
+        ],
+        [
+          {
+            "text": "Is it orange?"
+          },
+          {
+            "text": "No, it isn't. It's pink."
+          }
+        ]
+      ]
+    },
+    {
+      "index": 2,
+      "type": "listen_repeat",
+      "title": "Listen & Repeat",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/96dcae83-9981-40ca-8b7f-5d7fb23a5149-look-it-s-a-beautiful-red-flowermp3"
+          },
+          "points": 1,
+          "transcript": "Look! It's a beautiful red flower.",
+          "prompt": "Look! It's a beautiful red flower."
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/6d2d277a-4c1a-4734-b186-5744f1ee51f2-i-have-a-small-yellow-ballmp3"
+          },
+          "points": 1,
+          "transcript": "I have a small, yellow ball.",
+          "prompt": "I have a small, yellow ball."
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/48d36b74-87af-4845-80bd-7da9219fda51-my-school-bag-is-blue-and-whitemp3"
+          },
+          "points": 1,
+          "transcript": "My school bag is blue and white.",
+          "prompt": "My school bag is blue and white."
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/622111c6-1a47-4a45-bc5a-dfb9fce48f97-this-is-my-new-bike.-it-s-green.mp3"
+          },
+          "points": 1,
+          "transcript": "This is my new bike. It's green!",
+          "prompt": "This is my new bike. It's green!"
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/61717469-30a5-4ad0-93a7-1148e8a28309-look-at-the-elephant-it-s-big-and-greymp3"
+          },
+          "points": 1,
+          "transcript": "Look at the elephant! It's big and grey.",
+          "prompt": "Look at the elephant! It's big and grey."
+        },
+        {
+          "number": 6,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/16e16bf9-b14d-4eb4-ad32-62a7f5c810e6-my-shoes-are-old-and-dirtymp3"
+          },
+          "points": 1,
+          "transcript": "My shoes are old and dirty.",
+          "prompt": "My shoes are old and dirty."
+        },
+        {
+          "number": 7,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/05502363-a99c-483c-9835-2b0832f310a9-this-is-my-teddy-bear.-it-s-brown-and-very-beautiful.mp3"
+          },
+          "points": 1,
+          "transcript": "This is my teddy bear. It's brown and very beautiful!",
+          "prompt": "This is my teddy bear. It's brown and very beautiful!"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "type": "dubbing",
+      "title": "Shadowing Challenge",
+      "count": 6,
+      "media": {
+        "video": "https://youtu.be/BDJsJxzohco"
+      },
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "start": 3.5,
+            "end": 6.4
+          },
+          "points": 1,
+          "transcript": "It’s red. It’s blue.",
+          "prompt": "It’s red. It’s blue."
+        },
+        {
+          "number": 2,
+          "media": {
+            "start": 7,
+            "end": 11.4
+          },
+          "points": 1,
+          "transcript": "Yellow and green! And pink!",
+          "prompt": "Yellow and green! And pink!"
+        },
+        {
+          "number": 3,
+          "media": {
+            "start": 14.2,
+            "end": 21.4
+          },
+          "points": 1,
+          "transcript": "Purple, orange and brown! Black and white. Grey!",
+          "prompt": "Purple, orange and brown! Black and white. Grey!"
+        },
+        {
+          "number": 4,
+          "media": {
+            "start": 21.7,
+            "end": 24.3
+          },
+          "points": 1,
+          "transcript": "So many colours!",
+          "prompt": "So many colours!"
+        },
+        {
+          "number": 5,
+          "media": {
+            "start": 27.4,
+            "end": 31
+          },
+          "points": 1,
+          "transcript": "It’s big. It’s small.",
+          "prompt": "It’s big. It’s small."
+        },
+        {
+          "number": 6,
+          "media": {
+            "start": 32.1,
+            "end": 36
+          },
+          "points": 1,
+          "transcript": "It’s long. It’s short.",
+          "prompt": "It’s long. It’s short."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,950 @@
+{
+  "map": "a1",
+  "unit": 1,
+  "lesson": 1,
+  "adminLessonId": 41,
+  "unitTitle": "My Family and Me",
+  "title": "Khám phá",
+  "xp": 15,
+  "steps": [
+    {
+      "index": 1,
+      "type": "video",
+      "title": "Watch the Story",
+      "count": 1,
+      "media": {
+        "video": "https://youtu.be/mMJS4KdKAZ0"
+      },
+      "transcript": [
+        {
+          "line": 2,
+          "kind": "action",
+          "text": "Oliver opens the front door. Ben, Mason, Sophie and Chloe are standing outside. Oliver smiles and waves."
+        },
+        {
+          "line": 3,
+          "kind": "line",
+          "text": "It’s Saturday. Oliver’s friends are at his house."
+        },
+        {
+          "line": 4,
+          "kind": "line",
+          "text": "Hi, everyone!"
+        },
+        {
+          "line": 5,
+          "kind": "line",
+          "text": "Hi, Oliver!"
+        },
+        {
+          "line": 6,
+          "kind": "line",
+          "text": "Hello!"
+        },
+        {
+          "line": 7,
+          "kind": "line",
+          "text": "Come in!"
+        },
+        {
+          "line": 9,
+          "kind": "action",
+          "text": "The friends walk into the living room. Oliver’s mum and dad are there. Dad has a black beard."
+        },
+        {
+          "line": 10,
+          "kind": "line",
+          "text": "Oliver’s mum and dad are in the living room."
+        },
+        {
+          "line": 11,
+          "kind": "line",
+          "text": "This is my mum, and this is my dad."
+        },
+        {
+          "line": 12,
+          "kind": "line",
+          "text": "Hello!"
+        },
+        {
+          "line": 13,
+          "kind": "line",
+          "text": "Hello, children!"
+        },
+        {
+          "line": 14,
+          "kind": "line",
+          "text": "Your dad has got a beard!"
+        },
+        {
+          "line": 15,
+          "kind": "line",
+          "text": "Yes. He has got a black beard."
+        },
+        {
+          "line": 17,
+          "kind": "action",
+          "text": "Oliver stands beside his mum and dad. Mason looks at them."
+        },
+        {
+          "line": 18,
+          "kind": "line",
+          "text": "Are they your parents?"
+        },
+        {
+          "line": 19,
+          "kind": "line",
+          "text": "Yes, they are."
+        },
+        {
+          "line": 20,
+          "kind": "line",
+          "text": "Oliver’s mum and dad are his parents."
+        },
+        {
+          "line": 21,
+          "kind": "line",
+          "text": "Your family is nice!"
+        },
+        {
+          "line": 22,
+          "kind": "line",
+          "text": "Thank you!"
+        },
+        {
+          "line": 24,
+          "kind": "action",
+          "text": "A boy and a girl enter the room. The boy is holding a toy car. The girl has got a book."
+        },
+        {
+          "line": 25,
+          "kind": "line",
+          "text": "Here come two more children."
+        },
+        {
+          "line": 26,
+          "kind": "line",
+          "text": "Who are they?"
+        },
+        {
+          "line": 27,
+          "kind": "line",
+          "text": "Tom is my brother. Lucy is my sister."
+        },
+        {
+          "line": 28,
+          "kind": "line",
+          "text": "Is Tom your mum’s son?"
+        },
+        {
+          "line": 29,
+          "kind": "line",
+          "text": "Yes, he is."
+        },
+        {
+          "line": 30,
+          "kind": "line",
+          "text": "And Lucy is her daughter!"
+        },
+        {
+          "line": 31,
+          "kind": "line",
+          "text": "That’s right!"
+        },
+        {
+          "line": 33,
+          "kind": "action",
+          "text": "Grandma and Grandpa walk into the room. Grandpa smiles and waves."
+        },
+        {
+          "line": 34,
+          "kind": "line",
+          "text": "Now Oliver’s grandparents are here."
+        },
+        {
+          "line": 35,
+          "kind": "line",
+          "text": "Who are they?"
+        },
+        {
+          "line": 36,
+          "kind": "line",
+          "text": "They are my grandma and grandpa."
+        },
+        {
+          "line": 37,
+          "kind": "line",
+          "text": "Hello, everyone!"
+        },
+        {
+          "line": 38,
+          "kind": "line",
+          "text": "Hello!"
+        },
+        {
+          "line": 39,
+          "kind": "line",
+          "text": "Oliver, you have got a big family!"
+        },
+        {
+          "line": 40,
+          "kind": "line",
+          "text": "Yes, I have!"
+        },
+        {
+          "line": 42,
+          "kind": "action",
+          "text": "Everyone is talking in the living room. Suddenly, the doorbell rings. Oliver turns towards the door."
+        },
+        {
+          "line": 43,
+          "kind": "sound",
+          "text": "Ding-dong!"
+        },
+        {
+          "line": 44,
+          "kind": "line",
+          "text": "Who is at the door?"
+        },
+        {
+          "line": 45,
+          "kind": "line",
+          "text": "I don’t know!"
+        },
+        {
+          "line": 46,
+          "kind": "line",
+          "text": "Is it another person in your family?"
+        },
+        {
+          "line": 47,
+          "kind": "line",
+          "text": "Maybe!"
+        },
+        {
+          "line": 48,
+          "kind": "action",
+          "text": "Oliver walks slowly towards the door."
+        },
+        {
+          "line": 49,
+          "kind": "line",
+          "text": "Who is at Oliver’s door?"
+        },
+        {
+          "line": 51,
+          "kind": "action",
+          "text": "Oliver stops just before opening the door. The screen freezes."
+        },
+        {
+          "line": 52,
+          "kind": "action",
+          "text": "Question on screen:"
+        },
+        {
+          "line": 53,
+          "kind": "action",
+          "text": "Who do you think is at the door?"
+        },
+        {
+          "line": 54,
+          "kind": "action",
+          "text": "A. Oliver’s aunt"
+        },
+        {
+          "line": 55,
+          "kind": "action",
+          "text": "B. Oliver’s teacher"
+        },
+        {
+          "line": 56,
+          "kind": "action",
+          "text": "C. Oliver’s friend"
+        },
+        {
+          "line": 57,
+          "kind": "line",
+          "text": "Make your guess! Let’s find out in Part 2!"
+        },
+        {
+          "line": 58,
+          "kind": "action",
+          "text": "Text on screen:"
+        },
+        {
+          "line": 59,
+          "kind": "action",
+          "text": "WHO IS IT? SEE YOU IN PART 2!"
+        }
+      ],
+      "missing": [
+        {
+          "field": "transcript.time",
+          "status": "thiếu"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "type": "multiple_choice",
+      "title": "Quick Check",
+      "instructions": "Học sinh dựa vào các thông tin trong video để chọn đáp án phù hợp.",
+      "count": 3,
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Who is Tom?",
+          "points": 1.25,
+          "options": [
+            {
+              "text": "Oliver’s uncle"
+            },
+            {
+              "text": "Oliver’s dad"
+            },
+            {
+              "text": "Oliver’s brother"
+            },
+            {
+              "text": "Oliver’s grandpa"
+            }
+          ],
+          "answer": [
+            2
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "Who has got a black beard?",
+          "points": 1.25,
+          "options": [
+            {
+              "text": "Oliver’s brother"
+            },
+            {
+              "text": "Oliver’s grandpa"
+            },
+            {
+              "text": "Oliver’s dad"
+            },
+            {
+              "text": "Oliver’s friend Ben"
+            }
+          ],
+          "answer": [
+            2
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "Who is Lucy?",
+          "points": 1.25,
+          "options": [
+            {
+              "text": "Oliver’s sister"
+            },
+            {
+              "text": "Oliver’s aunt"
+            },
+            {
+              "text": "Oliver’s mum"
+            },
+            {
+              "text": "Oliver’s grandma"
+            }
+          ],
+          "answer": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "type": "vocabulary_board",
+      "title": "Word Bank",
+      "count": 10,
+      "cards": [
+        {
+          "word": "aunt (n)",
+          "phonetic": "/ɑːnt/",
+          "meaning": "cô / dì",
+          "example": "My aunt is very kind.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/28/3c494e37-0e5d-4b9c-b30f-3cff1b26dcb7-aunt.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/1e883183-1a46-4cad-b2e6-55289351a6ee-aunt.mp3"
+        },
+        {
+          "word": "uncle (n)",
+          "phonetic": "/ˈʌŋ.kəl/",
+          "meaning": "chú / cậu",
+          "example": "My uncle is a teacher.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/28/1c4f4701-9136-4eb6-93ff-e77905a746a1-uncle-2.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/1cac2cd9-0540-4e73-a19d-05e52c085432-uncle.mp3"
+        },
+        {
+          "word": "parent (n)",
+          "phonetic": "/ˈpeə.rənt/",
+          "meaning": "ba mẹ",
+          "example": "My parents are very kind.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/28/6a761688-2521-4bfd-8506-6de9dbce3641-parent.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/8ea7e12d-cd62-4648-ac42-e931b2891fc5-parent.mp3"
+        },
+        {
+          "word": "grandparent (n)",
+          "phonetic": "/ˈɡræn.peə.rənt/",
+          "meaning": "ông bà",
+          "example": "My grandparents live with me.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/28/0aac031b-431d-40c1-995d-d647820b7fbc-grandparent.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/c39b8f78-31c8-433a-9579-f58a17991b76-grandparent.mp3"
+        },
+        {
+          "word": "daughter (n)",
+          "phonetic": "/ˈdɔː.tər/",
+          "meaning": "con gái",
+          "example": "She is my daughter.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/28/025265f1-0da7-4e6f-86ed-641d43cfc30b-daughter-2.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/30787f3d-c637-408a-9947-649c3b5144ef-daughter.mp3"
+        },
+        {
+          "word": "son (n)",
+          "phonetic": "/sʌn/",
+          "meaning": "con trai",
+          "example": "He is my son.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/28/e27d4624-e410-4664-b10f-d1201aec5c9b-son.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/95abf852-7018-4e4f-b80a-9a9088ae60c8-son.mp3"
+        },
+        {
+          "word": "grandson (n)",
+          "phonetic": "/ˈɡræn.sʌn/",
+          "meaning": "cháu trai",
+          "example": "My grandson is five years old.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/28/c4d1c2ba-d16c-41c8-8011-0c882bc10b84-grandson.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/89fa925c-4424-4a23-90e1-37cd8f22046d-grandson.mp3"
+        },
+        {
+          "word": "granddaughter (n)",
+          "phonetic": "/ˈɡræn.dɔː.tər/",
+          "meaning": "cháu gái",
+          "example": "My granddaughter is very cute.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/28/a6138281-4a44-4905-869b-2526c59f6d9d-granddaughter.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/0f8c6b48-7007-4001-a303-e7ebd76c7ecd-granddaughter.mp3"
+        },
+        {
+          "word": "grown-up (adj)",
+          "phonetic": "/ˌɡrəʊn ˈʌp/",
+          "meaning": "lớn lên / phát triển",
+          "example": "I want to be a grown-up.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/28/5765ee3f-3e43-4481-b10b-56f5f5a5695f-grown-up.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/69c799a5-a300-46f5-8d97-ff9082eccb69-grown-up.mp3"
+        },
+        {
+          "word": "beard (n)",
+          "phonetic": "/bɪəd/",
+          "meaning": "râu",
+          "example": "My uncle has a long beard.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/b3b5f7bb-b7d0-4b28-a323-b426607099db-beard-2.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/3108e919-1d45-4f47-9b55-c68e714c81ed-beard.mp3"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "type": "listen_choose",
+      "title": "Word Discovery",
+      "instructions": "Học sinh lắng nghe audio và chọn hình ảnh tương ứng với mô tả trong audio.",
+      "count": 5,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/12/03/2cb4e635-74c2-4734-81a2-5c6db49e5f25-he-has-got-a-black-beardmp3"
+          },
+          "points": 1,
+          "transcript": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/1c80e352-c95b-4d3a-8df0-53a5d3993a8c-aunt.mp3",
+          "hint": "Look at his face. Black hair on his face.",
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/12/03/6339a3ee-8716-492e-b7b9-48b9348e62c0-thay-giao-vui-ve-truoc-cong-truong.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/12/03/c850a870-aaa2-4c40-aa86-1f54c466f080-unit-1-ex-1-1b.png"
+            }
+          ],
+          "answer": [
+            1
+          ]
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/12/03/48286973-26e0-426c-9737-4860c2b7e0ef-they-are-oliver-s-parentsmp3"
+          },
+          "points": 1,
+          "transcript": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/aa1468e9-c2ac-4560-a60d-34344a467852-grandfather-and-grandmother.mp3",
+          "hint": "Think about Oliver’s mum and dad.",
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/12/03/3b8aa067-6b15-491a-a9c8-7a6361f7fde2-unit-1-ex-1-2a.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/12/03/dc38982f-eab6-46cb-bc25-67ba12a6dfb9-unit-1-ex1-2b.png"
+            }
+          ],
+          "answer": [
+            0
+          ]
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/12/03/c1b065e8-f9af-482d-96b7-d90774d6cfc3-ben-is-his-mum-s-sonmp3"
+          },
+          "points": 1,
+          "transcript": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/63874604-0508-4735-9d4d-d41836765f7d-son.mp3",
+          "hint": "Mum’s boy.",
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/12/03/fba347c1-d9af-4617-ab24-c4a12c0c0fb4-sophie-va-me-trong-san-truong.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/12/03/e12e22bc-b295-4012-882f-111d31e4b286-me-va-ben-truoc-cong-truong.png"
+            }
+          ],
+          "answer": [
+            1
+          ]
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/12/03/ab68a404-7ab4-47f3-b743-911ea4fe5c99-sophie-is-her-daughtermp3"
+          },
+          "points": 1,
+          "transcript": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/d811dd63-62fa-40f2-a29f-1fa4ec520834-granddaughter.mp3",
+          "hint": "Mum’s girl.",
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/12/03/2ab3234f-e84d-4ec3-b620-aa99e78e96a0-sophie-va-me-trong-san-truong.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/12/03/b61793df-c199-45cd-b80f-23f356ba4bf2-me-va-ben-truoc-cong-truong.png"
+            }
+          ],
+          "answer": [
+            0
+          ]
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/12/03/b57c80f8-43b3-4980-9cc4-13905c8970f6-they-are-oliver-s-grandparentsmp3"
+          },
+          "points": 1,
+          "transcript": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/12/03/b57c80f8-43b3-4980-9cc4-13905c8970f6-they-are-oliver-s-grandparentsmp3",
+          "hint": "Grandma and grandpa.",
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/12/03/63cb2b5b-e2a1-4d7f-94ed-86215c9286a2-unit-1-ex-1-2a.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/12/03/4317552b-6278-4e4b-aa9b-f3f4a0692871-unit-1-ex1-2b.png"
+            }
+          ],
+          "answer": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "type": "vocabulary_board",
+      "title": "Word Bank",
+      "count": 10,
+      "cards": [
+        {
+          "word": "family (n)",
+          "phonetic": "/ˈfæm.əl.i/",
+          "meaning": "gia đình",
+          "example": "I love my family.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/28/d94de854-e68a-4320-b2c6-683571ca72bb-family-5-people.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/f8974412-d41b-4c70-8d36-ef94381fbd5c-family.mp3"
+        },
+        {
+          "word": "mum (n)",
+          "phonetic": "/mʌm/",
+          "meaning": "mẹ",
+          "example": "My mum is a doctor.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/28/562a2d22-a5ac-404a-ab13-2caef8062a45-mum.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/8fa4cc64-b8db-466d-9baa-3fa2fe9b0117-mum.mp3"
+        },
+        {
+          "word": "dad (n)",
+          "phonetic": "/dæd/",
+          "meaning": "ba",
+          "example": "My dad is very funny.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/28/c4e69f5a-cdbd-4c47-ac55-3a7d1602bddf-dad.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/48da3ff1-cbe7-4ece-b127-eef28afc79d7-dad.mp3"
+        },
+        {
+          "word": "brother (n)",
+          "phonetic": "/ˈbrʌð.ər/",
+          "meaning": "anh trai / em trai",
+          "example": "I have one brother.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/28/abddf574-1c63-4bf7-8232-2112db4a09ee-brother-3.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/abc1292a-8b2c-47d2-b780-883e80a87275-brother.mp3"
+        },
+        {
+          "word": "sister (n)",
+          "phonetic": "/ˈsɪs.tər/",
+          "meaning": "chị gái / em gái",
+          "example": "I have one sister.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/28/d00aa52b-2725-4531-92a9-5d62e9a5cb8e-sister-2.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/c4f2586c-93ca-4524-8b3b-da3a694fdb58-sister.mp3"
+        },
+        {
+          "word": "baby (n)",
+          "phonetic": "/ˈbeɪ.bi/",
+          "meaning": "em bé",
+          "example": "The baby is sleeping.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/28/2d1a6050-3721-45ab-99b3-4b2522be61f9-baby.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/2007e486-ba6d-42aa-8da2-d1b52bc46c28-baby.mp3"
+        },
+        {
+          "word": "man (n)",
+          "phonetic": "/mæn/",
+          "meaning": "đàn ông",
+          "example": "The man is tall.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/28/55d3b833-3b5c-485b-a5f0-6ab90c678c80-man-2.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/9ede54cb-3a16-4d5c-9d63-a25ab9ae66da-man.mp3"
+        },
+        {
+          "word": "woman (n)",
+          "phonetic": "/ˈwʊm.ən/",
+          "meaning": "phụ nữ",
+          "example": "The woman is beautiful.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/28/633055fc-a03f-4401-a61a-35b9de491566-woman-2.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/e3d430cf-a581-4a6c-adaa-f9f901013970-woman.mp3"
+        },
+        {
+          "word": "child (n)",
+          "phonetic": "/tʃaɪld/",
+          "meaning": "đứa trẻ",
+          "example": "The child is playing in the garden.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/28/70e7320f-6a76-4165-8811-3b75fe750910-girl.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/2ff07312-086b-4fa9-aa1c-387a38289f34-child.mp3"
+        },
+        {
+          "word": "person (n)",
+          "phonetic": "/ˈpɜː.sən/",
+          "meaning": "người",
+          "example": "She is a kind person.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/28/2649f92b-b822-42df-b9c0-9ee45b03e7da-person.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/0632efa1-191d-44b4-a11f-2999a019948c-person.mp3"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "type": "listen_choose",
+      "title": "Word Practice",
+      "instructions": "Học sinh nghe và chọn đáp án phù hợp để hoàn thiện câu.",
+      "count": 5,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/d30e1d2e-e08c-473c-b2ac-df103aa3186a-aunt.mp3"
+          },
+          "points": 1.25,
+          "transcript": "This is my mum.",
+          "hint": "Mother",
+          "options": [
+            {
+              "text": "sister"
+            },
+            {
+              "text": "mum"
+            },
+            {
+              "text": "dad"
+            },
+            {
+              "text": "brother"
+            }
+          ],
+          "answer": [
+            1
+          ]
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/12/04/1a408030-8f29-4a4f-a537-f4c23dcefc3c-this-is-my-dadmp3"
+          },
+          "points": 1.25,
+          "transcript": "This is my dad.",
+          "hint": "father",
+          "options": [
+            {
+              "text": "brother"
+            },
+            {
+              "text": "baby"
+            },
+            {
+              "text": "mum"
+            },
+            {
+              "text": "dad"
+            }
+          ],
+          "answer": [
+            3
+          ]
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/12/04/f3733904-15de-444f-8ec4-daa3c45cd85b-tom-is-my-brothermp3"
+          },
+          "points": 1.25,
+          "transcript": "Tom is my brother.",
+          "hint": "A boy in the family.",
+          "options": [
+            {
+              "text": "brother"
+            },
+            {
+              "text": "sister"
+            },
+            {
+              "text": "dad"
+            },
+            {
+              "text": "mom"
+            }
+          ],
+          "answer": [
+            0
+          ]
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/12/04/e3b66a3c-5d10-44eb-b098-d6aa29c9b0f0-lucy-is-my-sistermp3"
+          },
+          "points": 1.25,
+          "transcript": "Lucy is my sister.",
+          "hint": "A girl in the family.",
+          "options": [
+            {
+              "text": "mom"
+            },
+            {
+              "text": "brother"
+            },
+            {
+              "text": "sister"
+            },
+            {
+              "text": "dad"
+            }
+          ],
+          "answer": [
+            2
+          ]
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/12/04/5c3c73ac-dea9-4d62-b6aa-cfd5fac27507-you-have-got-a-big-family.mp3"
+          },
+          "points": 1.24,
+          "transcript": "You have got a big family!",
+          "hint": "Mum, dad and children.",
+          "options": [
+            {
+              "text": "baby"
+            },
+            {
+              "text": "family"
+            },
+            {
+              "text": "child"
+            },
+            {
+              "text": "person"
+            }
+          ],
+          "answer": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "type": "multiple_choice",
+      "title": "Word Challenge",
+      "instructions": "Học sinh đọc câu và chọn đáp án phù hợp để hoàn thiện câu.",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "My mum’s sister is my ___.",
+          "points": 1.25,
+          "options": [
+            {
+              "text": "grandma"
+            },
+            {
+              "text": "aunt"
+            },
+            {
+              "text": "daughter"
+            },
+            {
+              "text": "mom"
+            }
+          ],
+          "answer": [
+            1
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "My dad’s brother is my ___.",
+          "points": 1.25,
+          "options": [
+            {
+              "text": "grandpa"
+            },
+            {
+              "text": "son"
+            },
+            {
+              "text": "brother"
+            },
+            {
+              "text": "uncle"
+            }
+          ],
+          "answer": [
+            3
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "My mum and dad are my ___.",
+          "points": 1.25,
+          "options": [
+            {
+              "text": "parents"
+            },
+            {
+              "text": "grandparents"
+            },
+            {
+              "text": "children"
+            },
+            {
+              "text": "friends"
+            }
+          ],
+          "answer": [
+            0
+          ]
+        },
+        {
+          "number": 4,
+          "prompt": "My grandma and grandpa are my ___.",
+          "points": 1.25,
+          "options": [
+            {
+              "text": "parents"
+            },
+            {
+              "text": "children"
+            },
+            {
+              "text": "grandparents"
+            },
+            {
+              "text": "friends"
+            }
+          ],
+          "answer": [
+            2
+          ]
+        },
+        {
+          "number": 5,
+          "prompt": "A very young child is a ___.",
+          "points": 1.25,
+          "options": [
+            {
+              "text": "man"
+            },
+            {
+              "text": "woman"
+            },
+            {
+              "text": "baby"
+            },
+            {
+              "text": "grown-up"
+            }
+          ],
+          "answer": [
+            1
+          ]
+        },
+        {
+          "number": 6,
+          "prompt": "I am a girl. I am my grandma’s ___.",
+          "points": 1.25,
+          "options": [
+            {
+              "text": "daughter"
+            },
+            {
+              "text": "sister"
+            },
+            {
+              "text": "granddaughter"
+            },
+            {
+              "text": "grandson"
+            }
+          ],
+          "answer": [
+            2
+          ]
+        },
+        {
+          "number": 7,
+          "prompt": "Hair on a man’s face is called a ___.",
+          "points": 1.25,
+          "options": [
+            {
+              "text": "beard"
+            },
+            {
+              "text": "nose"
+            },
+            {
+              "text": "mouth"
+            },
+            {
+              "text": "ear"
+            }
+          ],
+          "answer": [
+            0
+          ]
+        }
+      ]
+    }
+  ]
+}

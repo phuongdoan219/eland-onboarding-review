@@ -1,0 +1,1026 @@
+{
+  "map": "a1",
+  "unit": 3,
+  "lesson": 1,
+  "adminLessonId": 49,
+  "unitTitle": "My Morning Routine",
+  "title": "Khám phá",
+  "xp": 15,
+  "steps": [
+    {
+      "index": 1,
+      "type": "video",
+      "title": "Watch the Story",
+      "count": 1,
+      "media": {
+        "video": "https://youtu.be/t2KK0lVpno8"
+      },
+      "transcript": [
+        {
+          "line": 2,
+          "kind": "action",
+          "text": "Oliver, Ben and Mason are sleeping in beds. An alarm clock rings."
+        },
+        {
+          "line": 3,
+          "kind": "sound",
+          "text": "Ring! Ring!"
+        },
+        {
+          "line": 4,
+          "kind": "line",
+          "text": "It is morning. Oliver wakes up first."
+        },
+        {
+          "line": 5,
+          "kind": "action",
+          "text": "Oliver opens his eyes."
+        },
+        {
+          "line": 6,
+          "kind": "line",
+          "text": "Good morning!"
+        },
+        {
+          "line": 7,
+          "kind": "action",
+          "text": "Ben sits up."
+        },
+        {
+          "line": 8,
+          "kind": "line",
+          "text": "Ben wakes up and gets up."
+        },
+        {
+          "line": 9,
+          "kind": "line",
+          "text": "Morning, Oliver!"
+        },
+        {
+          "line": 10,
+          "kind": "action",
+          "text": "Mason is still asleep."
+        },
+        {
+          "line": 11,
+          "kind": "line",
+          "text": "Mason, wake up!"
+        },
+        {
+          "line": 13,
+          "kind": "action",
+          "text": "The five friends take turns in the bathroom."
+        },
+        {
+          "line": 14,
+          "kind": "action",
+          "text": "Sophie washes her face with water."
+        },
+        {
+          "line": 15,
+          "kind": "line",
+          "text": "Sophie washes her face."
+        },
+        {
+          "line": 16,
+          "kind": "action",
+          "text": "Chloe holds a toothbrush and toothpaste."
+        },
+        {
+          "line": 17,
+          "kind": "line",
+          "text": "My toothbrush and toothpaste!"
+        },
+        {
+          "line": 18,
+          "kind": "line",
+          "text": "Chloe brushes each tooth carefully."
+        },
+        {
+          "line": 19,
+          "kind": "action",
+          "text": "Ben comes out of the shower with a towel."
+        },
+        {
+          "line": 20,
+          "kind": "line",
+          "text": "The shower is great!"
+        },
+        {
+          "line": 21,
+          "kind": "line",
+          "text": "My turn!"
+        },
+        {
+          "line": 23,
+          "kind": "action",
+          "text": "The friends get ready in their rooms."
+        },
+        {
+          "line": 24,
+          "kind": "line",
+          "text": "After the shower, Mason gets dressed."
+        },
+        {
+          "line": 25,
+          "kind": "action",
+          "text": "Mason puts on his clothes."
+        },
+        {
+          "line": 26,
+          "kind": "action",
+          "text": "Sophie holds up her clothes."
+        },
+        {
+          "line": 27,
+          "kind": "line",
+          "text": "My clothes are ready."
+        },
+        {
+          "line": 28,
+          "kind": "action",
+          "text": "Chloe puts on one shoe, then the other."
+        },
+        {
+          "line": 29,
+          "kind": "line",
+          "text": "Chloe gets dressed and puts on her shoes."
+        },
+        {
+          "line": 30,
+          "kind": "action",
+          "text": "Oliver picks up his shirt."
+        },
+        {
+          "line": 31,
+          "kind": "line",
+          "text": "We’re almost ready!"
+        },
+        {
+          "line": 33,
+          "kind": "action",
+          "text": "The five friends sit at the breakfast table."
+        },
+        {
+          "line": 34,
+          "kind": "action",
+          "text": "There is bread, milk and water."
+        },
+        {
+          "line": 35,
+          "kind": "line",
+          "text": "The friends eat breakfast together."
+        },
+        {
+          "line": 36,
+          "kind": "line",
+          "text": "I drink milk in the morning."
+        },
+        {
+          "line": 37,
+          "kind": "line",
+          "text": "I drink water."
+        },
+        {
+          "line": 38,
+          "kind": "action",
+          "text": "Mason eats some bread."
+        },
+        {
+          "line": 39,
+          "kind": "line",
+          "text": "Mason eats a big breakfast."
+        },
+        {
+          "line": 40,
+          "kind": "line",
+          "text": "Yummy!"
+        },
+        {
+          "line": 42,
+          "kind": "action",
+          "text": "The children return to the bedroom to get their bags."
+        },
+        {
+          "line": 43,
+          "kind": "action",
+          "text": "Mason looks under his bed."
+        },
+        {
+          "line": 44,
+          "kind": "line",
+          "text": "Where is my shoe?"
+        },
+        {
+          "line": 45,
+          "kind": "action",
+          "text": "He is wearing only one shoe."
+        },
+        {
+          "line": 46,
+          "kind": "line",
+          "text": "Your shoe?"
+        },
+        {
+          "line": 47,
+          "kind": "action",
+          "text": "Everyone starts looking."
+        },
+        {
+          "line": 48,
+          "kind": "line",
+          "text": "It isn’t under the bed."
+        },
+        {
+          "line": 49,
+          "kind": "action",
+          "text": "Mason looks worried."
+        },
+        {
+          "line": 51,
+          "kind": "action",
+          "text": "Chloe and Sophie enter the boys’ room."
+        },
+        {
+          "line": 52,
+          "kind": "line",
+          "text": "What’s wrong?"
+        },
+        {
+          "line": 53,
+          "kind": "line",
+          "text": "My shoe is missing!"
+        },
+        {
+          "line": 54,
+          "kind": "line",
+          "text": "Where is it?"
+        },
+        {
+          "line": 55,
+          "kind": "action",
+          "text": "Chloe suddenly points to the floor."
+        },
+        {
+          "line": 56,
+          "kind": "action",
+          "text": "There are small wet marks leading from the bathroom to the hallway."
+        },
+        {
+          "line": 57,
+          "kind": "line",
+          "text": "Look!"
+        },
+        {
+          "line": 58,
+          "kind": "line",
+          "text": "Water!"
+        },
+        {
+          "line": 59,
+          "kind": "action",
+          "text": "The wet marks continue down the hall. Something moves around the corner."
+        },
+        {
+          "line": 60,
+          "kind": "line",
+          "text": "My shoe?"
+        },
+        {
+          "line": 61,
+          "kind": "action",
+          "text": "The five friends stare at each other."
+        },
+        {
+          "line": 62,
+          "kind": "line",
+          "text": "Mason’s shoe is gone… and something is moving!"
+        },
+        {
+          "line": 63,
+          "kind": "line",
+          "text": "Let’s follow it."
+        },
+        {
+          "line": 64,
+          "kind": "action",
+          "text": "They slowly follow the wet marks."
+        },
+        {
+          "line": 65,
+          "kind": "action",
+          "text": "CUT TO BLACK."
+        },
+        {
+          "line": 66,
+          "kind": "action",
+          "text": "TEXT ON SCREEN:"
+        },
+        {
+          "line": 67,
+          "kind": "action",
+          "text": "THE MISSING SHOE"
+        },
+        {
+          "line": 68,
+          "kind": "action",
+          "text": "TO BE CONTINUED…"
+        }
+      ],
+      "missing": [
+        {
+          "field": "transcript.time",
+          "status": "thiếu"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "type": "multiple_choice",
+      "title": "Quick Check",
+      "instructions": "Học sinh trả lời các câu hỏi dựa vào video.",
+      "count": 3,
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Who wakes up first?",
+          "media": {
+            "review": "https://youtu.be/t2KK0lVpno8",
+            "start": 9,
+            "end": 17
+          },
+          "points": 1.25,
+          "options": [
+            {
+              "text": "Oliver"
+            },
+            {
+              "text": "Ben"
+            },
+            {
+              "text": "Mason"
+            },
+            {
+              "text": "Sophia"
+            }
+          ],
+          "answer": [
+            0
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "What does Chloe use to brush her teeth?",
+          "media": {
+            "review": "https://youtu.be/t2KK0lVpno8",
+            "start": 35,
+            "end": 39
+          },
+          "points": 1.25,
+          "options": [
+            {
+              "text": "A towel"
+            },
+            {
+              "text": "A toothbrush and toothpaste"
+            },
+            {
+              "text": "A shoe"
+            },
+            {
+              "text": "A hat"
+            }
+          ],
+          "answer": [
+            1
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "What does Mason eat in the morning?",
+          "media": {
+            "review": "https://youtu.be/t2KK0lVpno8",
+            "start": 76,
+            "end": 95
+          },
+          "points": 1.25,
+          "options": [
+            {
+              "text": "Breakfast"
+            },
+            {
+              "text": "Lunch"
+            },
+            {
+              "text": "Dinner"
+            },
+            {
+              "text": "Afternoon"
+            }
+          ],
+          "answer": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "type": "vocabulary_board",
+      "title": "Word Bank",
+      "count": 10,
+      "cards": [
+        {
+          "word": "wake up (v)",
+          "phonetic": "/ˈweɪk.ʌp/",
+          "meaning": "thức dậy",
+          "example": "I wake up at seven o’clock.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/28/11fcceb0-c3b9-4b4d-8f03-514f0106d957-wake-up.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/48d6b0b7-a29c-4c0f-b5ec-c4bae880f88e-wake-up.mp3"
+        },
+        {
+          "word": "get up (v)",
+          "phonetic": "/ɡet ʌp/",
+          "meaning": "thức dậy, rời khỏi giường sau khi ngủ",
+          "example": "I get up at six o’clock.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/5f123c32-8ac4-40a6-b6cb-cbaf2aae82eb-get-up-6.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/f4cb8489-316a-429b-9860-f54b1a2eaf98-get-up-2.mp3"
+        },
+        {
+          "word": "get dressed (v)",
+          "phonetic": "/ɡet drest/",
+          "meaning": "mặc quần áo",
+          "example": "I get dressed every morning.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/870c47df-f13c-4812-9f3c-e507d05ba364-get-dressed.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/a0926886-181b-47a5-b547-b3179693bc89-get-dressed.mp3"
+        },
+        {
+          "word": "get undressed (v)",
+          "phonetic": "/ɡet ʌnˈdrest/",
+          "meaning": "cởi quần áo",
+          "example": "I get undressed before bed.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/cd854ca1-571c-4ae9-a149-5169c4e36b86-get-undressed.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/13783cab-0de6-4762-8f82-99dbf3e07070-get-undressed.mp3"
+        },
+        {
+          "word": "wash (v)",
+          "phonetic": "/wɒʃ/",
+          "meaning": "rửa",
+          "example": "I wash my face every morning.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/f774a276-8326-4bb9-a3c1-ac2a90ed2daa-wash.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/105d6118-444c-42b3-8483-33f986d5945c-wash-2.mp3"
+        },
+        {
+          "word": "toothbrush (n)",
+          "phonetic": "/ˈtuːθ.brʌʃ/",
+          "meaning": "bàn chải đánh răng",
+          "example": "This is my toothbrush.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/c82d23c2-b933-49fb-8f9d-80c7b4f1fa9c-toothbrush.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/ac71c6f3-49e5-4b70-9cb6-1a947f7aed6d-toothbrush.mp3"
+        },
+        {
+          "word": "toothpaste (n)",
+          "phonetic": "/ˈtuːθ.peɪst/",
+          "meaning": "kem đánh răng",
+          "example": "I need some toothpaste.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/6e8867b1-e31a-42cd-b3ff-1a1324dff411-toothpaste.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/3fac9448-f1f5-4b0e-a097-42b5caf7d7d6-toothpaste.mp3"
+        },
+        {
+          "word": "towel (n)",
+          "phonetic": "/taʊəl/",
+          "meaning": "khăn",
+          "example": "I use a towel after a shower.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/3de07e4d-a845-4efb-ac61-651248056490-towel-2.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/fdb5e9cf-e4ff-485c-bafe-5e6574070caf-towel-axel.mp3"
+        },
+        {
+          "word": "shower (n)",
+          "phonetic": "/ʃaʊər/",
+          "meaning": "vòi sen / vòi tắm",
+          "example": "I take a shower every morning.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/cdf3eea2-c4fa-4682-8d82-9027b0f93431-shower.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/8fed692d-278d-4fc2-8ca1-3ae9cf7b4d24-shower.mp3"
+        },
+        {
+          "word": "tooth (n)",
+          "phonetic": "/tuːθ/",
+          "meaning": "răng",
+          "example": "I have a white tooth.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/b8402582-b181-439a-aae2-310436d43381-tooth.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/be6cbfd3-4325-4182-8f8c-0eac34cb8d5d-tooth-axel.mp3"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "type": "listen_choose",
+      "title": "Word Discovery",
+      "instructions": "Học sinh lắng nghe Audio và chọn hình ảnh tương ứng.",
+      "count": 5,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/12/16/33a34867-7ba7-43de-ac48-d3269793cecd-oliver-wakes-upmp3"
+          },
+          "points": 1.25,
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/12/16/0e508a61-cd8b-472a-b593-0ac98f94d051-1a.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/12/16/fe2e9fba-313f-499c-bf33-7169e93aaad1-1b.png"
+            }
+          ],
+          "answer": [
+            1
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/12/16/5040a708-b38a-4983-b96c-54e21b2ac36e-sophie-washes-her-facemp3"
+          },
+          "points": 1.25,
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/12/16/6cade386-f579-4b68-9078-837a35c5be34-2b.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/12/16/40c67712-acaa-462f-a368-8b7e190304c6-2a.png"
+            }
+          ],
+          "answer": [
+            1
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/12/16/63b2145a-109c-4e1a-b7e3-1c80feabf887-chloe-has-a-toothbrush-and-toothpastemp3"
+          },
+          "points": 1.25,
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/12/16/67dbca54-96c4-442c-81ce-40ee38641b61-3c.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/12/16/46a786b0-4b18-4653-97af-5f81857e7776-3a.png"
+            }
+          ],
+          "answer": [
+            0
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/12/16/b564db5a-5d2b-437b-8a7a-28ec2cc1ecb3-ben-has-a-towelmp3"
+          },
+          "points": 1.25,
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/12/16/91931e2a-1db7-4e74-8dc6-8d10c6d2999e-4c.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/12/16/4f15442f-5e2b-4577-96d4-21d1ef163d36-4b.png"
+            }
+          ],
+          "answer": [
+            1
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/12/16/22e7b3fb-dc83-4c74-829e-10fd60b18a3b-mason-gets-dressedmp3"
+          },
+          "points": 1.25,
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/12/16/2c98cdb4-604c-415d-b54c-511a2bd97539-5a.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/12/16/eea78c30-1e8e-4179-a41a-79d75e887970-5b.png"
+            }
+          ],
+          "answer": [
+            0
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "type": "vocabulary_board",
+      "title": "Word Bank",
+      "count": 10,
+      "cards": [
+        {
+          "word": "morning (n)",
+          "phonetic": "/ˈmɔː.nɪŋ/",
+          "meaning": "buổi sáng",
+          "example": "I have breakfast in the morning.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/7f983f3a-61f3-44e2-9f68-74bb15628cb0-morning-2.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/abf7b9b3-576d-4dff-b297-86bf4ee3da87-morning.mp3"
+        },
+        {
+          "word": "breakfast (n)",
+          "phonetic": "/ˈbrek.fəst/",
+          "meaning": "bữa sáng",
+          "example": "I have breakfast at seven o’clock.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/6a492ed3-cd60-489b-9774-ff206ddc9c1c-breakfast.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/cace5239-f6ec-43e1-a7ad-a78002366d5b-breakfast-axel.mp3"
+        },
+        {
+          "word": "eat (v)",
+          "phonetic": "/iːt/",
+          "meaning": "ăn",
+          "example": "I eat an apple every day.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/db1b5651-de6d-4645-917d-c9168547bc34-eat.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/a33c8da3-4eb0-4397-a96b-db7356527581-eat-axel.mp3"
+        },
+        {
+          "word": "drink (v)",
+          "phonetic": "/drɪŋk/",
+          "meaning": "uống",
+          "example": "I drink milk every morning.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/5f15b90b-e590-456f-b00e-9bc3b4fa16d8-drink.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/44c4befd-7f30-4427-9458-c88edfd9bf57-drink-axel.mp3"
+        },
+        {
+          "word": "milk (n)",
+          "phonetic": "/mɪlk/",
+          "meaning": "sữa",
+          "example": "I drink a glass of milk every day.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/c9346419-a25a-4e1a-b029-565ad388733c-milk-2.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/df9dc60e-da39-4474-959d-149a06842afc-milk-axel.mp3"
+        },
+        {
+          "word": "water (n)",
+          "phonetic": "/ˈwɔː.tər/",
+          "meaning": "nước",
+          "example": "I drink water every day.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/b4088482-30d8-417b-8f28-8b544ab970ef-water.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/0a8b4ee2-0d42-47c7-b790-eb97c613ff2b-water-axel.mp3"
+        },
+        {
+          "word": "clothes (n)",
+          "phonetic": "/kləʊðz/",
+          "meaning": "quần áo",
+          "example": "These are my clothes.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/3b2de1fe-5ffd-4247-ad4c-0296ef0c29e2-clothes.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/c177bdb9-a472-43fb-afd5-52ce1503f09c-clothes-axel.mp3"
+        },
+        {
+          "word": "shoe (n)",
+          "phonetic": "/ʃuː/",
+          "meaning": "chiếc giày",
+          "example": "This is my shoe.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/4f376138-060a-4381-8752-11d8342fd3a3-shoe.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/d25e86f3-0ed3-4663-9d45-0e5234470975-shoe-axel.mp3"
+        },
+        {
+          "word": "bed (n)",
+          "phonetic": "/bed/",
+          "meaning": "giường",
+          "example": "This is my bed.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/e86212be-d00d-47a6-ba9b-dec43de7e6ba-bed-4.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/8e6db8a7-6f8f-4f0f-ae88-88081be38634-bed-axel.mp3"
+        },
+        {
+          "word": "sleep (v)",
+          "phonetic": "/sliːp/",
+          "meaning": "ngủ",
+          "example": "I sleep at night.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/37287c16-6555-42d2-9ddd-40ea0619f934-go-to-bed-2.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/f5ab82e6-9f0f-41b4-871f-130ea7dd64af-sleep.mp3"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "type": "listen_choose",
+      "title": "Word Practice",
+      "instructions": "Học sinh lắng nghe và lựa chọn từ tương ứng.",
+      "count": 5,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/4a60e7f6-e6d3-471a-aa80-ef25966445d4-breakfast-axel.mp3"
+          },
+          "points": 1.25,
+          "options": [
+            {
+              "text": "clothes"
+            },
+            {
+              "text": "shower"
+            },
+            {
+              "text": "breakfast"
+            },
+            {
+              "text": "get undressed"
+            }
+          ],
+          "answer": [
+            2
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/dba0144c-9147-4f26-ad47-ff30783547d4-drink.mp3"
+          },
+          "points": 1.25,
+          "options": [
+            {
+              "text": "drink"
+            },
+            {
+              "text": "eat"
+            },
+            {
+              "text": "wash"
+            },
+            {
+              "text": "milk"
+            }
+          ],
+          "answer": [
+            0
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/d25e86f3-0ed3-4663-9d45-0e5234470975-shoe-axel.mp3"
+          },
+          "points": 1.25,
+          "options": [
+            {
+              "text": "bed"
+            },
+            {
+              "text": "shoe"
+            },
+            {
+              "text": "morning"
+            },
+            {
+              "text": "wash"
+            }
+          ],
+          "answer": [
+            1
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/12/16/f53b1359-5c2c-47ef-8b19-0ee11111a4fc-sleep.mp3"
+          },
+          "points": 1.25,
+          "options": [
+            {
+              "text": "sleep"
+            },
+            {
+              "text": "shoe"
+            },
+            {
+              "text": "shower"
+            },
+            {
+              "text": "toothpaste"
+            }
+          ],
+          "answer": [
+            0
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/12/16/96cae0d6-614c-4a89-999a-4c4f2fdf1e6f-morning.mp3"
+          },
+          "points": 1.25,
+          "options": [
+            {
+              "text": "breakfast"
+            },
+            {
+              "text": "water"
+            },
+            {
+              "text": "clothes"
+            },
+            {
+              "text": "morning"
+            }
+          ],
+          "answer": [
+            0
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "type": "listen_choose",
+      "title": "Word Challenge",
+      "instructions": "Hãy nghe, so sánh audio và câu cho sẵn để xác định đúng/ sai.\nChọn \"True\" nếu ý nghĩa của audio và câu cho sẵn giống nhau.\nChọn \"False\" nếu ý nghĩa của audio và câu cho sẵn khác nhau.",
+      "count": 5,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/3101a805-9c78-4cc7-8fd9-01cad0705f97-get-up-6.png",
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/2650c3f0-e9fd-44ed-bf89-359ef7b56454-he-gets-upmp3"
+          },
+          "points": 1.25,
+          "options": [
+            {
+              "text": "True"
+            },
+            {
+              "text": "False"
+            }
+          ],
+          "answer": [
+            0
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "media": {
+            "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/2a3d51f5-5f3a-4885-aec1-7b3da403987d-drink-water-2.png",
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/ad7ccfeb-708c-4a97-a357-3ae6658c0755-she-drinks-milkmp3"
+          },
+          "points": 1.25,
+          "options": [
+            {
+              "text": "True"
+            },
+            {
+              "text": "False"
+            }
+          ],
+          "answer": [
+            1
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "media": {
+            "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/68f09a41-5ba4-4e60-96a6-6179a4658a13-get-dressed-2.png",
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/4a0cb714-ef64-4df0-84b5-fd00999546ac-he-gets-dressedmp3"
+          },
+          "points": 1.25,
+          "options": [
+            {
+              "text": "True"
+            },
+            {
+              "text": "False"
+            }
+          ],
+          "answer": [
+            0
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "media": {
+            "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/29/7d8c77ab-fa74-4cd4-b8d9-8588ca29b5c5-brush-the-teeth.png",
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/29/2915703d-954c-4bd4-9ad9-4cebbcc537cc-it-s-a-towelmp3"
+          },
+          "points": 1.25,
+          "options": [
+            {
+              "text": "True"
+            },
+            {
+              "text": "False"
+            }
+          ],
+          "answer": [
+            1
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "media": {
+            "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/11/02/cdfd0663-0a35-47ee-9068-fc99a032bd1e-wash-face.png",
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/b1d47e7e-c491-4e14-bcd1-3bfe02958853-she-washes-her-facemp3"
+          },
+          "points": 1.25,
+          "options": [
+            {
+              "text": "True"
+            },
+            {
+              "text": "False"
+            }
+          ],
+          "answer": [
+            0
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

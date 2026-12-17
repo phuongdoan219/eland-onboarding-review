@@ -1,0 +1,176 @@
+{
+  "map": "pre-a1",
+  "unit": 2,
+  "lesson": 4,
+  "adminLessonId": 20,
+  "unitTitle": "Let’s count!",
+  "title": "Tỏa sáng",
+  "xp": 25,
+  "steps": [
+    {
+      "index": 1,
+      "type": "card_match",
+      "title": "Memory Boost",
+      "instructions": "Con hãy lật thẻ và ghép đùng từ Tiếng Anh và Tiếng sao cho đúng nhất. Với phần ngữ pháp thì sẽ nối câu hỏi và câu trả lời tương ứng con nhé.",
+      "count": 5,
+      "pairs": [
+        [
+          {
+            "text": "twenty"
+          },
+          {
+            "text": "hai mươi"
+          }
+        ],
+        [
+          {
+            "text": "nineteen"
+          },
+          {
+            "text": "mười chín"
+          }
+        ],
+        [
+          {
+            "text": "eighteen"
+          },
+          {
+            "text": "mười tám"
+          }
+        ],
+        [
+          {
+            "text": "seventeen"
+          },
+          {
+            "text": "mười bảy"
+          }
+        ],
+        [
+          {
+            "text": "How old are you?"
+          },
+          {
+            "text": "I'm eleven."
+          }
+        ]
+      ]
+    },
+    {
+      "index": 2,
+      "type": "listen_repeat",
+      "title": "Listen & Repeat",
+      "instructions": "Con hãy nghe thật kĩ và nhắc lại cho đúng nhé.",
+      "count": 5,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/108098bc-ba6a-46f4-904d-a14e49ddd402-one-two-three-four-fivemp3"
+          },
+          "points": 1.25,
+          "transcript": "One, two, three, four, five.",
+          "prompt": "One, two, three, four, five."
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/b1a48cdc-14d9-449c-a131-1999eecfb46a-eleven-twelve-thirteen-fourteen-fifteenmp3"
+          },
+          "points": 1.25,
+          "transcript": "Eleven, twelve, thirteen, fourteen, fifteen.",
+          "prompt": "Eleven, twelve, thirteen, fourteen, fifteen."
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/3e964504-83ba-498c-ac5d-b1233b4aa9de-how-old-are-you.mp3"
+          },
+          "points": 1.25,
+          "transcript": "How old are you?",
+          "prompt": "How old are you?"
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/b2d023b4-95d2-4425-a769-669b3cb4cb20-i-m-eight-years-oldmp3"
+          },
+          "points": 1.25,
+          "transcript": "I'm eight years old.",
+          "prompt": "I'm eight years old."
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/d4236227-6e94-43f1-930e-f170d0817be5-i-m-not-nine.imtenmp3"
+          },
+          "points": 1.25,
+          "transcript": "I'm not nine. I'm ten.",
+          "prompt": "I'm not nine. I'm ten."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "type": "dubbing",
+      "title": "Shadowing Challenge",
+      "instructions": "Con hãy thử đóng vai là các nhân vật và nói theo nhé.",
+      "count": 5,
+      "media": {
+        "video": "https://youtu.be/py2cxbhqG30"
+      },
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "start": 2.9,
+            "end": 12
+          },
+          "points": 1.25,
+          "transcript": "Look! Number cards! Let’s count! One, two, three, four, five!",
+          "prompt": "Look! Number cards! Let’s count! One, two, three, four, five!"
+        },
+        {
+          "number": 2,
+          "media": {
+            "start": 13.5,
+            "end": 24.2
+          },
+          "points": 1.25,
+          "transcript": "More numbers! Let’s count again! Six, seven, eight, nine, ten!",
+          "prompt": "More numbers! Let’s count again! Six, seven, eight, nine, ten!"
+        },
+        {
+          "number": 3,
+          "media": {
+            "start": 29.3,
+            "end": 31.4
+          },
+          "points": 1.25,
+          "transcript": "How old are you? I’m seven.",
+          "prompt": "How old are you? I’m seven."
+        },
+        {
+          "number": 4,
+          "media": {
+            "start": 31.9,
+            "end": 33.7
+          },
+          "points": 1.25,
+          "transcript": "How old are you? I’m eight.",
+          "prompt": "How old are you? I’m eight."
+        },
+        {
+          "number": 5,
+          "media": {
+            "start": 34.4,
+            "end": 40.3
+          },
+          "points": 1.25,
+          "transcript": "I’m nine! I’m six! And I’m ten!",
+          "prompt": "I’m nine! I’m six! And I’m ten!"
+        }
+      ]
+    }
+  ]
+}

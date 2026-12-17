@@ -1,0 +1,667 @@
+{
+  "map": "a2",
+  "unit": 2,
+  "lesson": 2,
+  "adminLessonId": 66,
+  "unitTitle": "Learning and Practising",
+  "title": "Giải mã",
+  "xp": 15,
+  "steps": [
+    {
+      "index": 1,
+      "type": "multiple_choice",
+      "title": "Memory Boost",
+      "count": 1,
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "What do the five friends do before they get the result?",
+          "points": 1,
+          "options": [
+            {
+              "text": "They ask their teacher for help."
+            },
+            {
+              "text": "They finish the final task together."
+            },
+            {
+              "text": "They take a break outside."
+            },
+            {
+              "text": "They check their answers at home."
+            }
+          ],
+          "answer": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "type": "video",
+      "title": "Watch What's Next",
+      "count": 1,
+      "media": {
+        "video": "https://youtu.be/A3a2O5cDyAg"
+      },
+      "transcript": [
+        {
+          "text": "DID THEY PASS?"
+        },
+        {
+          "text": "The video begins with Aaron holding the envelope."
+        },
+        {
+          "text": "Narrator: “The friends are waiting for their result.”"
+        },
+        {
+          "text": "Aaron opens the envelope."
+        },
+        {
+          "text": "Aaron: “Here it is!”"
+        },
+        {
+          "text": "He reads the paper."
+        },
+        {
+          "text": "Aaron: “We passed!”"
+        },
+        {
+          "text": "All: “Yes!”"
+        },
+        {
+          "text": "Marcus: “We didn’t fail!”"
+        },
+        {
+          "text": "The paper shows their marks."
+        },
+        {
+          "text": "Hazel: “Look at the marks!”"
+        },
+        {
+          "text": "Nora: “Our result is good.”"
+        },
+        {
+          "text": "Dylan: “Revision really helped.”"
+        },
+        {
+          "text": "Marcus: “And your notes helped me too.”"
+        },
+        {
+          "text": "Narrator: “Good revision can lead to a good result.”"
+        },
+        {
+          "text": "There is another card inside the envelope."
+        },
+        {
+          "text": "Aaron picks it up."
+        },
+        {
+          "text": "Aaron: “There’s another message.”"
+        },
+        {
+          "text": "The card says:"
+        },
+        {
+          "text": "NEXT LEVEL COURSE"
+        },
+        {
+          "text": "Hazel: “A new course?”"
+        },
+        {
+          "text": "Dylan: “What level?”"
+        },
+        {
+          "text": "Aaron: “Level two.”"
+        },
+        {
+          "text": "Marcus: “So we’re not beginners now!”"
+        },
+        {
+          "text": "The friends look at each other."
+        },
+        {
+          "text": "Nora: “Do you want to join the course?”"
+        },
+        {
+          "text": "Aaron: “Yes. I want to do it.”"
+        },
+        {
+          "text": "Hazel: “Me too.”"
+        },
+        {
+          "text": "Dylan: “I’ve decided to join.”"
+        },
+        {
+          "text": "Marcus: “I’ve decided to join too.”"
+        },
+        {
+          "text": "The teacher returns with a new lesson plan."
+        },
+        {
+          "text": "Teacher: “Welcome to the next course.”"
+        },
+        {
+          "text": "She gives them the plan."
+        },
+        {
+          "text": "Nora: “Biology, chemistry, physics and language!”"
+        },
+        {
+          "text": "Hazel: “More tasks!”"
+        },
+        {
+          "text": "Marcus: “And more revision!”"
+        },
+        {
+          "text": "Everyone laughs."
+        },
+        {
+          "text": "The five friends pack their notebooks and course books."
+        },
+        {
+          "text": "Narrator: “They passed one exam, but learning continues.”"
+        },
+        {
+          "text": "Aaron: “I enjoy learning new things.”"
+        },
+        {
+          "text": "Nora: “I enjoy studying with my friends.”"
+        },
+        {
+          "text": "Dylan: “We want to learn more.”"
+        },
+        {
+          "text": "Hazel: “And we’re ready!”"
+        },
+        {
+          "text": "Marcus: “Let’s start!”"
+        }
+      ],
+      "missing": [
+        {
+          "field": "transcript.time",
+          "status": "thiếu"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "type": "multiple_choice",
+      "title": "Quick Check",
+      "count": 3,
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "What is the result of the exam?",
+          "points": 1,
+          "options": [
+            {
+              "text": "They pass."
+            },
+            {
+              "text": "They fail."
+            },
+            {
+              "text": "They do not know."
+            },
+            {
+              "text": "They take the exam again."
+            }
+          ],
+          "answer": [
+            0
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "What is inside the envelope besides the result?",
+          "points": 1,
+          "options": [
+            {
+              "text": "A new dictionary"
+            },
+            {
+              "text": "A Next Level Course card"
+            },
+            {
+              "text": "A homework sheet"
+            },
+            {
+              "text": "A book's title"
+            }
+          ],
+          "answer": [
+            1
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "What do the friends decide to do?",
+          "points": 1,
+          "options": [
+            {
+              "text": "Leave the course"
+            },
+            {
+              "text": "Join the next course"
+            },
+            {
+              "text": "Stop studying"
+            },
+            {
+              "text": "Don't join the next course"
+            }
+          ],
+          "answer": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "type": "grammar_board",
+      "title": "Grammar Box",
+      "count": 1,
+      "content": [],
+      "images": [
+        {
+          "alt": "5054acae-5c0f-4751-b236-c59a085ddca0.png",
+          "src": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/3420f60c-9b7d-42ff-a1e7-12cb65db580a-5054acae-5c0f-4751-b236-c59a085ddca0.png"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "type": "listen_arrange",
+      "title": "Grammar Discovery",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/8b7a9a95-9f4b-40a1-a488-3b57eae048e8-kayla-11492217.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "I",
+            "enjoy",
+            "learning",
+            "new",
+            "languages",
+            "at",
+            "school."
+          ],
+          "transcript": "I enjoy learning new languages at school."
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/3d971140-b2b9-41b3-a33a-d79b35e3db0a-kayla-11492231.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "My",
+            "sister",
+            "wants",
+            "to",
+            "study",
+            "biology",
+            "at",
+            "university."
+          ],
+          "transcript": "My sister wants to study biology at university."
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/651cead9-c6c7-44e2-a634-aea4fc969fa8-kayla-11492234.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "Tom",
+            "finished",
+            "doing",
+            "his",
+            "revision",
+            "before",
+            "dinner."
+          ],
+          "transcript": "Tom finished doing his revision before dinner."
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/440e1f9c-b33a-4a14-b390-8e3e2321ec30-kayla-11492237.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "We",
+            "decided",
+            "to",
+            "join",
+            "a",
+            "chemistry",
+            "course."
+          ],
+          "transcript": "We decided to join a chemistry course."
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/c179eba6-34ef-4a61-9a0d-c8893be8d2db-kayla-11492240.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "The",
+            "pupils",
+            "enjoy",
+            "working",
+            "together",
+            "on",
+            "difficult",
+            "tasks."
+          ],
+          "transcript": "The pupils enjoy working together on difficult tasks."
+        },
+        {
+          "number": 6,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/5c9ea86f-ab4d-47ea-bc4a-5c821e1f78b2-kayla-11492247.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "Anna",
+            "wants",
+            "to",
+            "improve",
+            "her",
+            "English",
+            "level",
+            "this",
+            "term."
+          ],
+          "transcript": "Anna wants to improve her English level this term."
+        },
+        {
+          "number": 7,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/65b81678-925b-43ba-bf91-6269459837f2-kayla-11492250.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "After",
+            "finishing",
+            "her",
+            "notes,",
+            "Lucy",
+            "decided",
+            "to",
+            "take",
+            "a",
+            "break."
+          ],
+          "transcript": "After finishing her notes, Lucy decided to take a break."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "type": "multiple_choice",
+      "title": "Grammar Practice",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "What subject do you enjoy studying the most?",
+          "points": 1,
+          "options": [
+            {
+              "text": "I enjoy studying biology because I like learning about living things."
+            },
+            {
+              "text": "I enjoy study chemistry because I like mixing different liquids."
+            },
+            {
+              "text": "You enjoy studying physics because I like learning about light."
+            },
+            {
+              "text": "I enjoys studying English because I like learning languages."
+            }
+          ],
+          "answer": [
+            0
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "What do you want to study at university?",
+          "points": 1,
+          "options": [
+            {
+              "text": "I studied chemistry at school yesterday."
+            },
+            {
+              "text": "I usually study chemistry with my friends."
+            },
+            {
+              "text": "I want to study chemistry at university."
+            },
+            {
+              "text": "I have finished my chemistry homework."
+            }
+          ],
+          "answer": [
+            2
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "Have you written your revision notes?",
+          "points": 1,
+          "options": [
+            {
+              "text": "Yes, I do. I write notes in every lesson."
+            },
+            {
+              "text": "Yes, I have. Do you want to check again?"
+            },
+            {
+              "text": "No, I hasn't. I’m still writing them."
+            },
+            {
+              "text": "No, I didn’t. I forgot my notebook."
+            }
+          ],
+          "answer": [
+            1
+          ]
+        },
+        {
+          "number": 4,
+          "prompt": "Why did your brother decide to join an English course?",
+          "points": 1,
+          "options": [
+            {
+              "text": "Because he joined the course last month."
+            },
+            {
+              "text": "Because he studies English three times a week."
+            },
+            {
+              "text": "Because he decided to join a course near his house."
+            },
+            {
+              "text": "Because he wants to improve his English."
+            }
+          ],
+          "answer": [
+            3
+          ]
+        },
+        {
+          "number": 5,
+          "prompt": "What do you enjoy doing during break time?",
+          "points": 1,
+          "options": [
+            {
+              "text": "I like talking to my friends and relaxing."
+            },
+            {
+              "text": "Our break time starts at half past ten."
+            },
+            {
+              "text": "We have two breaks every school day."
+            },
+            {
+              "text": "Our break time is fifteen minutes long."
+            }
+          ],
+          "answer": [
+            0
+          ]
+        },
+        {
+          "number": 6,
+          "prompt": "What does your sister want to do after college?",
+          "points": 1,
+          "options": [
+            {
+              "text": "She went to college to study science."
+            },
+            {
+              "text": "She enjoys studying physics at college."
+            },
+            {
+              "text": "She wants to go to university to study physics."
+            },
+            {
+              "text": "She has finished her physics homework."
+            }
+          ],
+          "answer": [
+            2
+          ]
+        },
+        {
+          "number": 7,
+          "prompt": "What did you decide to do after failing your maths exam?",
+          "points": 1,
+          "options": [
+            {
+              "text": "I decided to stop studying maths at home."
+            },
+            {
+              "text": "I decided to do more revision and ask my teacher for help."
+            },
+            {
+              "text": "I decided to spend less time preparing for exams."
+            },
+            {
+              "text": "I decided to put my revision notes away."
+            }
+          ],
+          "answer": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "type": "listen_find_error",
+      "title": "Grammar Challenge",
+      "instructions": "Hãy nghe audio, tìm ra lỗi sai và sửa lỗi. Chỉ nhập từ đúng (từ đã sửa) vào ô trống.",
+      "count": 5,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/12/415ea101-327d-4b10-a905-6708e54f40fe-kayla-11598996.mp3"
+          },
+          "points": 1,
+          "hint": "V_ing",
+          "answer": [
+            "learning"
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/12/df47555c-5f18-4fef-8f51-94b4c15a29af-kayla-11599008.mp3"
+          },
+          "points": 1,
+          "hint": "to V_infinitive",
+          "answer": [
+            "to study"
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/12/c5a7f936-a5aa-4398-958d-b8c7692b70eb-kayla-11599014.mp3"
+          },
+          "points": 1,
+          "hint": "V_ing",
+          "answer": [
+            "writing"
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/12/deb37217-687d-426c-aa53-abe7362f1a40-kayla-11599018.mp3"
+          },
+          "points": 1,
+          "hint": "to V_infinitive",
+          "answer": [
+            "to join"
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/12/13c2a348-4d34-450a-878b-8caf2fb64673-kayla-11599023.mp3"
+          },
+          "points": 1,
+          "hint": "V_ing",
+          "answer": [
+            "working"
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,836 @@
+{
+  "map": "pre-a2",
+  "unit": 2,
+  "lesson": 1,
+  "adminLessonId": 57,
+  "unitTitle": "Learning at School",
+  "title": "Khám phá",
+  "xp": 15,
+  "steps": [
+    {
+      "index": 1,
+      "type": "video",
+      "title": "Watch the Story",
+      "count": 1,
+      "media": {
+        "video": "https://youtu.be/PESgqjsx25Q?si=MfAYmPOcyyDm9YTS"
+      },
+      "transcript": [
+        {
+          "text": "THE MISSING SUBJECT"
+        },
+        {
+          "text": "Lucas, Dylan, Ryan, Emma and Zoe are in their school uniforms. They are looking at a timetable on the classroom wall."
+        },
+        {
+          "text": "Narrator: “It is Monday morning. The five students are checking their timetable.”"
+        },
+        {
+          "text": "Lucas: “What subjects do we study today?”"
+        },
+        {
+          "text": "Emma: “Maths, science and history.”"
+        },
+        {
+          "text": "Zoe: “And geography!”"
+        },
+        {
+          "text": "Ryan: “Do we have art today?”"
+        },
+        {
+          "text": "Emma: “Yes, we do.”"
+        },
+        {
+          "text": "The friends sit at their desks with their notebooks and textbooks."
+        },
+        {
+          "text": "Dylan: “Lucas, what subjects do you study?”"
+        },
+        {
+          "text": "Lucas: “I study maths, science and PE.”"
+        },
+        {
+          "text": "Zoe: “Do you like science?”"
+        },
+        {
+          "text": "Lucas: “Yes, I do.”"
+        },
+        {
+          "text": "Emma: “Ryan, does he like history?”"
+        },
+        {
+          "text": "Ryan: “No, he doesn’t. He likes PE!”"
+        },
+        {
+          "text": "Everyone laughs."
+        },
+        {
+          "text": "The students prepare for class."
+        },
+        {
+          "text": "Zoe opens her pencil case."
+        },
+        {
+          "text": "Zoe: “My pencils are here.”"
+        },
+        {
+          "text": "Ryan puts a dictionary and a notebook on his desk."
+        },
+        {
+          "text": "Ryan: “I’ve got my dictionary and notebook.”"
+        },
+        {
+          "text": "Dylan holds up a textbook."
+        },
+        {
+          "text": "Dylan: “And this is our science textbook.”"
+        },
+        {
+          "text": "Narrator: “The students are ready to study.”"
+        },
+        {
+          "text": "The teacher writes on the board: HOMEWORK – SCIENCE / TEST – FRIDAY"
+        },
+        {
+          "text": "Emma: “Do we have homework?”"
+        },
+        {
+          "text": "Lucas: “Yes, we do. Science homework.”"
+        },
+        {
+          "text": "Ryan: “And we have a test on Friday.”"
+        },
+        {
+          "text": "Dylan: “A test?”"
+        },
+        {
+          "text": "Zoe: “Don’t worry. We can study together.”"
+        },
+        {
+          "text": "Emma looks at the timetable again."
+        },
+        {
+          "text": "Emma: “Wait. There is something strange.”"
+        },
+        {
+          "text": "The others walk over."
+        },
+        {
+          "text": "One space on the timetable is blank."
+        },
+        {
+          "text": "Lucas: “What subject is missing?”"
+        },
+        {
+          "text": "Lucas: “Maths is here. Science is here…”"
+        },
+        {
+          "text": "Lucas: “History, geography, art and PE are here too.”"
+        },
+        {
+          "text": "Dylan: “So what is this blank space?”"
+        },
+        {
+          "text": "Lucas notices a red envelope behind the timetable."
+        },
+        {
+          "text": "On it are the words:"
+        },
+        {
+          "text": "SECRET PROJECT"
+        },
+        {
+          "text": "Lucas: “Look!”"
+        },
+        {
+          "text": "Emma: “A letter?”"
+        },
+        {
+          "text": "Dylan takes it down."
+        },
+        {
+          "text": "Dylan: “It says ‘Secret Project’.”"
+        },
+        {
+          "text": "Zoe: “What project?”"
+        },
+        {
+          "text": "Dylan slowly opens the flap."
+        },
+        {
+          "text": "A corner of a paper appears."
+        },
+        {
+          "text": "Narrator: “The missing subject and the secret project are connected…”"
+        },
+        {
+          "text": "Just before Dylan pulls the paper out—"
+        }
+      ],
+      "missing": [
+        {
+          "field": "transcript.time",
+          "status": "thiếu"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "type": "multiple_choice",
+      "title": "Quick Check",
+      "count": 3,
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "What subjects do the students study on Monday?",
+          "points": 1,
+          "options": [
+            {
+              "text": "Maths, Science, History, Geography and Art"
+            },
+            {
+              "text": "Maths, English, Music and PE"
+            },
+            {
+              "text": "Science, Art, Music and English"
+            },
+            {
+              "text": "Maths, English, Music and Art"
+            }
+          ],
+          "answer": [
+            0
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "What school things does Ryan put on his desk?",
+          "points": 1,
+          "options": [
+            {
+              "text": "A dictionary and a notebook"
+            },
+            {
+              "text": "A pencil case and a ruler"
+            },
+            {
+              "text": "A textbook and a bag"
+            },
+            {
+              "text": "A dictionary and a bag"
+            }
+          ],
+          "answer": [
+            0
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "What is written on the red envelope?",
+          "points": 1,
+          "options": [
+            {
+              "text": "School Test"
+            },
+            {
+              "text": "Secret Project"
+            },
+            {
+              "text": "New Timetable"
+            },
+            {
+              "text": "School Project"
+            }
+          ],
+          "answer": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "type": "vocabulary_board",
+      "title": "Word Bank",
+      "count": 20,
+      "cards": [
+        {
+          "word": "Math (n)",
+          "phonetic": "/mæθs/",
+          "meaning": "Toán",
+          "example": "I study Maths every Monday.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/340865f7-c599-47c0-ad91-0ef5cdd6c312-maths.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/19a07a25-1848-4a05-a946-98a3e53547be-maths.mp3"
+        },
+        {
+          "word": "Science (n)",
+          "phonetic": "/ˈsaɪ.əns/",
+          "meaning": "Khoa học",
+          "example": "Do you like Science?",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/4c59f9b1-f42b-45ed-8c20-da56214af92d-science.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/00619c65-e5cf-4bc4-b031-45912160f100-science.mp3"
+        },
+        {
+          "word": "History (n)",
+          "phonetic": "/ˈhɪs.tər.i/",
+          "meaning": "Lịch sử",
+          "example": "We study History on Tuesday.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/8b8f2e8e-2e95-434c-a9c2-13d4b44aeee8-history.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/ca14f3d7-8473-48bc-b538-4d705163dcbb-history.mp3"
+        },
+        {
+          "word": "Geography (n)",
+          "phonetic": "/dʒiˈɒɡ.rə.fi/",
+          "meaning": "Địa Lí",
+          "example": "Does she like Geography?",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/0cd48685-11a2-4cbd-8e29-e5b54a518565-geography.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/de5bf08b-ad1b-42b8-ad31-71d6d722a15a-geography.mp3"
+        },
+        {
+          "word": "Art (n)",
+          "phonetic": "/ɑːt/",
+          "meaning": "Mỹ Thuật",
+          "example": "My favourite subject is Art.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/e0504e3b-84b2-4043-8b2e-8540bb1adbd2-art.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/03507d49-ebca-408a-8197-8f0e8e034f4e-art.mp3"
+        },
+        {
+          "word": "subject (n)",
+          "phonetic": "/ˈsʌb.dʒekt/",
+          "meaning": "môn học",
+          "example": "What subject do you like best?",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/95ffd9c2-ce1b-45fa-9e64-b816424527a8-subject-2.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/3bef2bbf-18d1-4562-ba02-88abacb2ccc3-subject.mp3"
+        },
+        {
+          "word": "timetable (n)",
+          "phonetic": "/ˈtaɪmˌteɪ.bəl/",
+          "meaning": "thời khóa biểu",
+          "example": "I check my timetable every morning.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/4d089a59-c297-417b-a0b6-bb2275e3e7b1-school-timetable.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/8ca78957-0268-4aeb-a91d-4b04f44104cd-timetable.mp3"
+        },
+        {
+          "word": "homework (n)",
+          "phonetic": "/ˈhəʊm.wɜːk/",
+          "meaning": "bài tập về nhà",
+          "example": "I do my homework after school.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/6db27675-d9e0-4a3d-878d-697ef574ba3c-homework.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/9c980d45-d286-41c3-9473-4d9220f244bd-homework.mp3"
+        },
+        {
+          "word": "exam (n)",
+          "phonetic": "/ɪɡˈzæm/",
+          "meaning": "kiểm tra",
+          "example": "Do you have an English exam today?",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/bc6ff69f-d6bc-4d92-a3cb-79809f638a5b-interest-2026-10-30t231838.199.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/359341ab-6886-4706-ad17-cfdf1df8e0b1-exam.mp3"
+        },
+        {
+          "word": "test (n/v)",
+          "phonetic": "/test/",
+          "meaning": "kiểm tra",
+          "example": "We have a maths test on Friday.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/71bf0faf-ac7c-4463-b193-92e3934e3a62-interest-2026-10-30t231850.374.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/45898aa7-6a24-4078-9b53-a96c07643e0c-test.mp3"
+        },
+        {
+          "word": "mark (n/v)",
+          "phonetic": "/mɑːk/",
+          "meaning": "dấu / đánh dấu",
+          "example": "She gets a good mark in English.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/58bb6f03-715c-4c4f-96b6-09e0b9663827-m-rk.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/450baa11-dedd-46c5-b79c-157d9ab7d3c9-mark.mp3"
+        },
+        {
+          "word": "project (n)",
+          "phonetic": "/ˈprɒdʒ.ekt/",
+          "meaning": "dự án",
+          "example": "We do a science project at school.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/f999eb49-ee0b-4cc7-a87f-42e40af7cb54-project.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/11/e1d68cb3-60f1-4df3-a0e4-fb86e3a862ed-project.mp3"
+        },
+        {
+          "word": "dictionary (n)",
+          "phonetic": "/ˈdɪk.ʃən.ər.i/",
+          "meaning": "từ điển",
+          "example": "Do you use a dictionary in English class?",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/dac3154c-22c8-430a-8e57-9016d3bf2ddb-dictionary.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/bc94c281-a041-4024-ada6-c496c5d5c60f-dictionary.mp3"
+        },
+        {
+          "word": "notebook (n)",
+          "phonetic": "/ˈnəʊt.bʊk/",
+          "meaning": "vở",
+          "example": "I write new words in my notebook.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/0a59c3d3-c646-4528-9ca0-41a65226569b-notebook.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/e248b6f2-7201-4f46-83fa-a5f350947980-notebook.mp3"
+        },
+        {
+          "word": "textbook (n)",
+          "phonetic": "/ˈtekst.bʊk/",
+          "meaning": "sách giáo khoa",
+          "example": "Does he bring his textbook to school?",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/2e0b4df3-649b-464f-a117-aa0b11498ad8-textbook.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/18260634-a5c8-4bbd-bad9-3754155d62fb-textbook.mp3"
+        },
+        {
+          "word": "pencil case (n)",
+          "phonetic": "/ˈpen.səl ˌkeɪs/",
+          "meaning": "hộp bút",
+          "example": "My pencil case is on the desk.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/1211fd72-f153-47db-b206-ea7b8cc438b8-pencil-case.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/ac1f0ebe-f518-4a67-90e6-7034d77aaa28-pencil-case.mp3"
+        },
+        {
+          "word": "school uniform (n)",
+          "phonetic": "/skuːl ˈjuː.nɪ.fɔːm/",
+          "meaning": "đồng phục",
+          "example": "We wear our school uniform every day.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/d804a3ec-c3cd-4707-a00f-24e86e270902-school-uniform.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/8420dc29-7bcd-46b7-a5f5-241588b3d7cc-school-uniform.mp3"
+        },
+        {
+          "word": "student (n)",
+          "phonetic": "/ˈstjuː.dənt/",
+          "meaning": "học sinh / sinh viên",
+          "example": "She is a good student.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/55fd5d47-38e2-4dbd-a6c7-be0b700d68b2-student.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/e7745d8c-5e76-4081-958d-bfd73e733159-student.mp3"
+        },
+        {
+          "word": "study (v)",
+          "phonetic": "/ˈstʌd.i/",
+          "meaning": "học",
+          "example": "I study English every evening.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/df35ad08-8fe8-47eb-93a1-9f80c4acc455-study.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/e04b7bf5-bb74-4667-b6a9-2951cd89d0bc-study.mp3"
+        },
+        {
+          "word": "PE (n)",
+          "phonetic": "/ˌpiːˈiː/",
+          "meaning": "giáo dục thể chất",
+          "example": "We have PE every Friday.",
+          "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/58285b0c-6f04-4d79-9bb8-098b98c72bf3-pe.png",
+          "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/ce911404-f655-488d-b8bc-e032df4b8f10-pe.mp3"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "type": "listen_choose",
+      "title": "Word Discovery",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/c4bbe29e-a451-4e37-8253-ebb0478cb99b-we-have-pe-in-the-school-gymmp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/47b7d4b1-d01d-4263-abd7-e3ae1f5dc7ab-play-basketball.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/a03e792a-70ab-4fd9-93c6-e370a0739986-painting.png"
+            }
+          ],
+          "answer": [
+            0
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/56168cdc-78a1-4ead-bdba-0b4e48557d4f-lucy-enjoys-doing-experiments-in-her-science-lessonsmp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/8919abe2-4191-42f3-b3f3-ed91f7a0bdc1-interest-2026-10-30t215000.310.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/d2fcd0dc-327a-4dac-8ab6-a1f444d20419-interest-2026-10-30t215315.981.png"
+            }
+          ],
+          "answer": [
+            1
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/42b01705-ff2c-47a3-aab9-b88f7dff4ad1-i-check-my-timetable-to-see-which-subjects-i-have-today.mp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/c540f8f2-ad27-4143-bfc7-74e11ea78f95-school-timetable.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/bebbb54d-02e8-4043-a7d8-997e5ce4ec98-to-do-list.png"
+            }
+          ],
+          "answer": [
+            0
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/e66c2f4e-0fa2-412c-8737-abf3331e251c-tom-uses-a-dictionary-to-find-the-meaning-of-a-new-wordmp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/eb67949b-4f7c-4f4c-8eb5-67c24bcb11e9-interest-2026-10-30t220127.349.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/10/30/a7cad46a-f12a-457a-aef5-e0fa85d1013c-look-up.png"
+            }
+          ],
+          "answer": [
+            1
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/01dafe51-2ed4-45c5-9dc7-d98ea7122e42-the-teacher-gives-anna-her-test-markmp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/11/02/dc724972-6fc4-4871-b3b0-ba403fb91608-answer-7.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/11/02/a34f9b7e-c3d7-4e38-92bc-747d9310437f-answer-8.png"
+            }
+          ],
+          "answer": [
+            0
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/25635398-8a05-4c5b-9afe-2c5f0d7ead40-the-students-are-working-together-on-a-geography-projectmp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/11/02/c8ddaa83-9c24-48d0-b9ca-6df80c6550b2-answer-9.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/11/02/a7a1aa02-d94a-467f-a8ac-f14dfc53b34f-answer-10.png"
+            }
+          ],
+          "answer": [
+            1
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/32efc98d-1055-4bb4-8b91-354defa7c3c4-peter-wears-his-school-uniform-every-school-daymp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/11/02/9ecdd8aa-0fbd-4f79-a81c-22d430dcd25a-answer-11.png"
+            },
+            {
+              "image": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/11/02/17846016-ebdd-46a4-aeea-7fbf3947b7d2-answer-12.png"
+            }
+          ],
+          "answer": [
+            1
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "type": "listen_choose_multi",
+      "title": "Word Practice",
+      "count": 1,
+      "layout": "cloud",
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/11/392d1d17-3d19-40db-ad23-acc7176595f0-bowie-11592487.mp3"
+          },
+          "points": 1,
+          "options": [
+            {
+              "text": "maths"
+            },
+            {
+              "text": "dictionary"
+            },
+            {
+              "text": "art"
+            },
+            {
+              "text": "homework"
+            },
+            {
+              "text": "textbook"
+            },
+            {
+              "text": "science"
+            },
+            {
+              "text": "timetable"
+            },
+            {
+              "text": "exam"
+            },
+            {
+              "text": "notebook"
+            },
+            {
+              "text": "history"
+            },
+            {
+              "text": "school uniform"
+            },
+            {
+              "text": "geography"
+            },
+            {
+              "text": "project"
+            },
+            {
+              "text": "pencil case"
+            },
+            {
+              "text": "test"
+            }
+          ],
+          "answer": [
+            1,
+            3,
+            5,
+            6,
+            7,
+            11,
+            13
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "type": "multiple_choice",
+      "title": "Word Challenge",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "We learn about countries, rivers and mountains in ______.",
+          "points": 1,
+          "options": [
+            {
+              "text": "history"
+            },
+            {
+              "text": "art"
+            },
+            {
+              "text": "geography"
+            },
+            {
+              "text": "PE"
+            }
+          ],
+          "answer": [
+            2
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "You can use a ______ to find the meaning of an English word.",
+          "points": 1,
+          "options": [
+            {
+              "text": "dictionary"
+            },
+            {
+              "text": "pencil case"
+            },
+            {
+              "text": "timetable"
+            },
+            {
+              "text": "school uniform"
+            }
+          ],
+          "answer": [
+            0
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "Our teacher gives us ______ to complete at home after school.",
+          "points": 1,
+          "options": [
+            {
+              "text": "marks"
+            },
+            {
+              "text": "subjects"
+            },
+            {
+              "text": "uniforms"
+            },
+            {
+              "text": "homework"
+            }
+          ],
+          "answer": [
+            3
+          ]
+        },
+        {
+          "number": 4,
+          "prompt": "We are making a model of a volcano for our science ______.",
+          "points": 1,
+          "options": [
+            {
+              "text": "notebook"
+            },
+            {
+              "text": "project"
+            },
+            {
+              "text": "timetable"
+            },
+            {
+              "text": "exam"
+            }
+          ],
+          "answer": [
+            1
+          ]
+        },
+        {
+          "number": 5,
+          "prompt": "I keep my pens, pencils and eraser in my ______.",
+          "points": 1,
+          "options": [
+            {
+              "text": "textbook"
+            },
+            {
+              "text": "dictionary"
+            },
+            {
+              "text": "pencil case"
+            },
+            {
+              "text": "school uniform"
+            }
+          ],
+          "answer": [
+            2
+          ]
+        },
+        {
+          "number": 6,
+          "prompt": "We use numbers and solve problems in ______ lessons.",
+          "points": 1,
+          "options": [
+            {
+              "text": "maths"
+            },
+            {
+              "text": "art"
+            },
+            {
+              "text": "history"
+            },
+            {
+              "text": "PE"
+            }
+          ],
+          "answer": [
+            0
+          ]
+        },
+        {
+          "number": 7,
+          "prompt": "Our teacher gave me a good ______ because I answered most of the questions correctly.",
+          "points": 1,
+          "options": [
+            {
+              "text": "subject"
+            },
+            {
+              "text": "mark"
+            },
+            {
+              "text": "notebook"
+            },
+            {
+              "text": "project"
+            }
+          ],
+          "answer": [
+            1
+          ]
+        }
+      ]
+    }
+  ]
+}

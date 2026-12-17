@@ -1,0 +1,673 @@
+{
+  "map": "a2",
+  "unit": 2,
+  "lesson": 3,
+  "adminLessonId": 67,
+  "unitTitle": "Learning and Practising",
+  "title": "Rèn luyện",
+  "xp": 20,
+  "steps": [
+    {
+      "index": 1,
+      "type": "card_match",
+      "title": "Memory Boost",
+      "count": 8,
+      "pairs": [
+        [
+          {
+            "text": "biology"
+          },
+          {
+            "text": "môn sinh học"
+          }
+        ],
+        [
+          {
+            "text": "chemistry"
+          },
+          {
+            "text": "môn hoá học"
+          }
+        ],
+        [
+          {
+            "text": "physics"
+          },
+          {
+            "text": "môn vật lý"
+          }
+        ],
+        [
+          {
+            "text": "language"
+          },
+          {
+            "text": "ngôn ngữ"
+          }
+        ],
+        [
+          {
+            "text": "course"
+          },
+          {
+            "text": "khoá học"
+          }
+        ],
+        [
+          {
+            "text": "college"
+          },
+          {
+            "text": "trường cao đẳng"
+          }
+        ],
+        [
+          {
+            "text": "enjoy + Ving"
+          },
+          {
+            "text": "thích làm gì"
+          }
+        ],
+        [
+          {
+            "text": "finish + Ving"
+          },
+          {
+            "text": "hoàn thành việc gì"
+          }
+        ]
+      ]
+    },
+    {
+      "index": 2,
+      "type": "listen_fill_blank",
+      "title": "Listen & Complete",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/8cdc7fbb-af87-402e-b898-2a164ccd9041-kayla-11497958.mp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            7
+          ],
+          "words": [
+            "We",
+            "learn",
+            "about",
+            "plants",
+            "and",
+            "animals",
+            "in",
+            "biology",
+            "lessons."
+          ],
+          "answer": [
+            "biology"
+          ],
+          "transcript": "We learn about plants and animals in biology lessons.",
+          "distractors": []
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/f9c0a226-65a8-4ad6-8f06-4477e4dac936-kayla-11497962.mp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            5
+          ],
+          "words": [
+            "Our",
+            "teacher",
+            "gives",
+            "us",
+            "clear",
+            "instructions",
+            "before",
+            "we",
+            "start",
+            "each",
+            "task."
+          ],
+          "answer": [
+            "instructions"
+          ],
+          "transcript": "Our teacher gives us clear instructions before we start each task.",
+          "distractors": []
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/ef0e8f6c-d282-43cb-9aa5-a9c9795ada61-kayla-11497965.mp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            3
+          ],
+          "words": [
+            "I",
+            "always",
+            "take",
+            "notes",
+            "during",
+            "science",
+            "lessons",
+            "to",
+            "remember",
+            "important",
+            "information."
+          ],
+          "answer": [
+            "notes"
+          ],
+          "transcript": "I always take notes during science lessons to remember important information.",
+          "distractors": []
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/377c174b-5ac8-494c-a801-16465801ae82-kayla-11497967.mp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            3
+          ],
+          "words": [
+            "Tom",
+            "is",
+            "a",
+            "beginner",
+            "at",
+            "playing",
+            "the",
+            "guitar.",
+            "He",
+            "started",
+            "learning",
+            "last",
+            "week."
+          ],
+          "answer": [
+            "beginner"
+          ],
+          "transcript": "Tom is a beginner at playing the guitar. He started learning last week.",
+          "distractors": []
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/f7c5266d-9fcb-4c95-9f88-f4a06dc80edb-kayla-11497968.mp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            5
+          ],
+          "words": [
+            "Students",
+            "usually",
+            "receive",
+            "their",
+            "exam",
+            "results",
+            "a",
+            "few",
+            "days",
+            "after",
+            "the",
+            "test."
+          ],
+          "answer": [
+            "results"
+          ],
+          "transcript": "Students usually receive their exam results a few days after the test.",
+          "distractors": []
+        },
+        {
+          "number": 6,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/7fb05bd3-2bcb-40d2-a847-9b14e65d364d-kayla-11497971.mp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            7
+          ],
+          "words": [
+            "My",
+            "sister",
+            "wants",
+            "to",
+            "study",
+            "at",
+            "a",
+            "university",
+            "after",
+            "finishing",
+            "school."
+          ],
+          "answer": [
+            "university"
+          ],
+          "transcript": "My sister wants to study at a university after finishing school.",
+          "distractors": []
+        },
+        {
+          "number": 7,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/6d372b2f-6fff-41ef-9acc-d15b4de4cfcf-kayla-11497974.mp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            4
+          ],
+          "words": [
+            "We",
+            "have",
+            "a",
+            "short",
+            "break",
+            "between",
+            "our",
+            "morning",
+            "lessons."
+          ],
+          "answer": [
+            "break"
+          ],
+          "transcript": "We have a short break between our morning lessons.",
+          "distractors": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "type": "listen_fill_blank",
+      "title": "Dictation Challenge",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/4a50c673-a771-4855-9992-87f9cc1447dc-kayla-11497977.mp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "words": [
+            "I",
+            "enjoy",
+            "learning",
+            "new",
+            "languages",
+            "at",
+            "school",
+            "."
+          ],
+          "answer": [
+            "enjoy",
+            "learning",
+            "new",
+            "languages"
+          ],
+          "transcript": "I enjoy learning new languages at school .",
+          "distractors": []
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/6403b231-e6d0-446d-a4cb-97a341fbf0a2-kayla-11497978.mp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "words": [
+            "My",
+            "sister",
+            "wants",
+            "to",
+            "study",
+            "chemistry",
+            "next",
+            "year",
+            "."
+          ],
+          "answer": [
+            "wants",
+            "to",
+            "study",
+            "chemistry"
+          ],
+          "transcript": "My sister wants to study chemistry next year .",
+          "distractors": []
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/a60bb4cc-e9eb-402b-bf58-ddf85908b7f6-we-finished-doing-our-revision-before-going-homemp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "words": [
+            "We",
+            "finished",
+            "doing",
+            "our",
+            "revision",
+            "before",
+            "going",
+            "home",
+            "."
+          ],
+          "answer": [
+            "finished",
+            "doing",
+            "our",
+            "revision"
+          ],
+          "transcript": "We finished doing our revision before going home .",
+          "distractors": []
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/88f05c24-95a9-44de-9e5c-cd2b11158253-tom-decided-to-join-a-physics-course-after-schoolmp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "words": [
+            "Tom",
+            "decided",
+            "to",
+            "join",
+            "a",
+            "physics",
+            "course",
+            "after",
+            "school",
+            "."
+          ],
+          "answer": [
+            "decided",
+            "to",
+            "join",
+            "a",
+            "physics",
+            "course"
+          ],
+          "transcript": "Tom decided to join a physics course after school .",
+          "distractors": []
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/c3a6ee11-bc44-4f78-81f7-af2086ac637c-the-pupils-enjoy-talking-to-their-friends-during-break-timemp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "words": [
+            "The",
+            "pupils",
+            "enjoy",
+            "talking",
+            "to",
+            "their",
+            "friends",
+            "during",
+            "break",
+            "time",
+            "."
+          ],
+          "answer": [
+            "enjoy",
+            "talking",
+            "to",
+            "their",
+            "friends"
+          ],
+          "transcript": "The pupils enjoy talking to their friends during break time .",
+          "distractors": []
+        },
+        {
+          "number": 6,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/76b8b85d-d2ac-465f-8d6f-9dde760aaf79-emma-wants-to-improve-her-english-level-this-termmp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "words": [
+            "Emma",
+            "wants",
+            "to",
+            "improve",
+            "her",
+            "English",
+            "level",
+            "this",
+            "term",
+            "."
+          ],
+          "answer": [
+            "wants",
+            "to",
+            "improve",
+            "her",
+            "English",
+            "level"
+          ],
+          "transcript": "Emma wants to improve her English level this term .",
+          "distractors": []
+        },
+        {
+          "number": 7,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/2f3f9499-b012-4dad-b690-2c207e211ad0-after-finishing-their-task-the-students-decided-to-take-a-short-breakmp3"
+          },
+          "points": 1,
+          "blankIndices": [
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "words": [
+            "After",
+            "finishing",
+            "their",
+            "task,",
+            "the",
+            "students",
+            "decided",
+            "to",
+            "take",
+            "a",
+            "short",
+            "break",
+            "."
+          ],
+          "answer": [
+            "decided",
+            "to",
+            "take",
+            "a",
+            "short",
+            "break"
+          ],
+          "transcript": "After finishing their task, the students decided to take a short break .",
+          "distractors": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "type": "listen_write",
+      "title": "Listen & Catch",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/12/128c7e04-a33b-495d-9f11-c6e6076e7528-axel-11599037.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "I like learning biology."
+          ],
+          "prompt": "",
+          "hint": "biology",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/12/3031d816-03ab-4a06-9815-3a672e84c1c9-axel-11599043.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "We have chemistry on Mondays."
+          ],
+          "prompt": "",
+          "hint": "chemistry",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/12/12dc41d9-2988-4c12-8518-30900e410696-axel-11599051.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "This is a famous university."
+          ],
+          "prompt": "",
+          "hint": "famous · university",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/12/6fdaa351-0140-44a5-9da4-ed1ba52213f2-axel-11599067.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "I need to do some revision for my English exam tomorrow."
+          ],
+          "prompt": "",
+          "hint": "need · revision · exam · tomorrow",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/12/63b86398-252d-46ec-ae67-09cedee2a212-axel-11599076.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "Please wait for further instruction."
+          ],
+          "prompt": "",
+          "hint": "wait · instruction",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/12/18764ab3-1d39-41c8-98d9-5c9a191a4836-axel-11599084.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "We must pass this exam."
+          ],
+          "prompt": "",
+          "hint": "must · pass",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/12/941035de-aae3-4616-b019-07261443c8cf-axel-11599087.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "If we fail this exam, our teacher will be sad."
+          ],
+          "prompt": "",
+          "hint": "fail · teacher · will",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

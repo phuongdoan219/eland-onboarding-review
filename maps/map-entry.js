@@ -10,9 +10,10 @@
   const bookmark = '<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 4h12v17l-6-4-6 4z"/></svg>';
   const gift = '<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 9h18v5H3zM5 14v7h14v-7M12 9v12M12 9H8a3 3 0 1 1 3-3zM12 9h4a3 3 0 1 0-3-3z"/></svg>';
 
-  function makeDialog(className, title, content) {
+  function makeDialog(className, screen, title, content) {
     const dialog = document.createElement('dialog');
     dialog.className = 'entry-dialog ' + className;
+    dialog.dataset.screen = screen;
     dialog.setAttribute('aria-label', title);
     dialog.innerHTML = content;
     document.body.append(dialog);
@@ -48,8 +49,8 @@
     const tools = document.createElement('div');
     tools.className = 'entry-map-tools';
     tools.innerHTML = `
-      <button type="button" class="entry-save-trigger" aria-haspopup="dialog" aria-label="Lưu lộ trình">${bookmark} <span>Lưu lộ trình</span></button>
-      <button type="button" class="entry-zalo-trigger" aria-haspopup="dialog" aria-label="Nhóm Zalo">
+      <button type="button" class="entry-save-trigger" data-track="save_link_open" aria-haspopup="dialog" aria-label="Lưu lộ trình">${bookmark} <span>Lưu lộ trình</span></button>
+      <button type="button" class="entry-zalo-trigger" data-track="zalo_icon" aria-haspopup="dialog" aria-label="Nhóm Zalo">
         <img src="../assets/zalo.svg" alt="" width="29" height="29">
         <span class="entry-zalo-label">Nhóm Zalo</span><span class="entry-zalo-tick" hidden aria-label="Đã mở lời mời tham gia">${check}</span>
       </button>`;
@@ -60,15 +61,15 @@
     journey.write('eland:grade', route.grade);
     journey.write('eland:map', key);
 
-    const saveDialog = makeDialog('entry-save-dialog', 'Lưu lộ trình', `
+    const saveDialog = makeDialog('entry-save-dialog', 'save_link_sheet', 'Lưu lộ trình', `
       <form method="dialog"><button type="submit" class="entry-close" aria-label="Đóng" autofocus>×</button></form>
       <h2>Lưu lộ trình</h2>
       <p class="entry-subtitle">${route.label} · ${route.area}</p>
       <p>Lưu lại để tối nay con tiếp tục học tiếng Anh miễn phí, mở là vào thẳng bản đồ này.</p>
       <div class="entry-save-actions">
-        <button type="button" class="entry-action entry-share">Gửi link vào Zalo</button>
-        <button type="button" class="entry-action entry-copy">Sao chép link</button>
-        <button type="button" class="entry-action entry-home-trigger" aria-expanded="false">Thêm vào màn hình chính</button>
+        <button type="button" class="entry-action entry-share" data-track="save_link_zalo">Gửi link vào Zalo</button>
+        <button type="button" class="entry-action entry-copy" data-track="save_link_copy">Sao chép link</button>
+        <button type="button" class="entry-action entry-home-trigger" data-track="save_link_home" aria-expanded="false">Thêm vào màn hình chính</button>
       </div>
       <div class="entry-share-fallback" hidden>
         <p role="status"></p>
@@ -141,6 +142,7 @@
 
     const nudge = document.createElement('p');
     nudge.className = 'entry-zalo-nudge';
+    nudge.dataset.screen = 'zalo_nudge';
     nudge.hidden = true;
     nudge.setAttribute('role', 'status');
     nudge.textContent = 'Vào nhóm Zalo để được nhắc con học mỗi tối nhé!';
@@ -151,8 +153,8 @@
       nudge.hidden = true;
     }
 
-    const zaloDialog = makeDialog('entry-zalo-dialog', 'Nhóm Zalo', `
-      <form method="dialog"><button type="submit" class="entry-close" aria-label="Đóng thẻ nhóm Zalo" autofocus>×</button></form>
+    const zaloDialog = makeDialog('entry-zalo-dialog', 'zalo_group_card', 'Nhóm Zalo', `
+      <form method="dialog"><button type="submit" class="entry-close" data-track="zalo_card_close" aria-label="Đóng thẻ nhóm Zalo" autofocus>×</button></form>
       <div class="entry-zalo-group">
         <img src="../assets/zalo-group-avatar.webp" alt="" width="52" height="52">
         <h2>ELand - Giúp Con Luyện Tiếng Anh Miễn Phí</h2>
@@ -162,7 +164,7 @@
         <li>${check} Dành riêng cho con lớp 1–9</li>
         <li>${check} Cùng con duy trì học mỗi ngày</li>
       </ul>
-      <a class="entry-action entry-share" target="_blank" rel="noopener noreferrer">Tham gia nhóm</a>`);
+      <a class="entry-action entry-share" data-track="zalo_card_join" target="_blank" rel="noopener noreferrer">Tham gia nhóm</a>`);
     const zaloJoin = zaloDialog.querySelector('a');
     zaloJoin.href = journey.zaloGroupUrl;
     zaloTrigger.addEventListener('click', () => {
@@ -207,8 +209,8 @@
     function openCommunity() {
       journey.write(communityShownKey, '1');
       const title = 'Lộ trình ' + route.area + ' của con đã sẵn sàng!';
-      const community = makeDialog('entry-community-dialog', title, `
-        <form method="dialog"><button type="submit" value="close" class="entry-close" aria-label="Đóng" autofocus>×</button></form>
+      const community = makeDialog('entry-community-dialog', 'community_sheet', title, `
+        <form method="dialog"><button type="submit" value="close" class="entry-close" data-track="community_close" aria-label="Đóng" autofocus>×</button></form>
         <h2>${title}</h2>
         <p class="entry-subtitle">${route.label} · ~400 từ · chỉ 10 phút mỗi ngày</p>
         <p class="entry-community-intro">Vào cộng đồng ELand để không bỏ lỡ buổi học nào:</p>
@@ -217,10 +219,10 @@
           <li>${check} Tài liệu tiếng Anh ${route.label.toLowerCase()} mới nhất, miễn phí</li>
           <li>${check} Dành riêng cho phụ huynh có con lớp 1–9</li>
         </ul>
-        <a class="entry-action entry-share entry-join" target="_blank" rel="noopener noreferrer">
+        <a class="entry-action entry-share entry-join" data-track="community_join" target="_blank" rel="noopener noreferrer">
           <img src="../assets/zalo.svg" alt="" width="22" height="22"> Tham gia Cộng đồng ELand miễn phí
         </a>
-        <form method="dialog"><button type="submit" value="learn_now" class="entry-text-action">Con đang ở cạnh? Vào học ngay →</button></form>`);
+        <form method="dialog"><button type="submit" value="learn_now" class="entry-text-action" data-track="community_learn_now">Con đang ở cạnh? Vào học ngay →</button></form>`);
       const join = community.querySelector('a');
       join.href = journey.zaloGroupUrl;
       join.addEventListener('click', () => {
@@ -244,7 +246,7 @@
         stage.querySelector('.entry-lesson-start')?.focus({ preventScroll: true });
       }, { once: true });
       community.showModal();
-      track('web_community_sheet_view');
+      track('web_community_sheet_view', { grade_group: route.grade });
     }
 
     let launching = false;
@@ -272,9 +274,11 @@
 
     if (firstVisit) {
       document.body.classList.add('entry-first-visit');
+      stage.dataset.screen = 'map_spotlight';
       stage.removeAttribute('aria-describedby');
       stage.setAttribute('aria-label', 'Bản đồ ' + route.area + ', Unit 1');
       const pin = $('#pins [data-unit="1"]');
+      pin.dataset.track = 'spotlight_unit1';
       pin.setAttribute('aria-label', 'Unit 1, có quà, vào bài 1');
       stage.insertAdjacentHTML('beforeend', `
         <div class="entry-wolf-guide ui">
@@ -284,7 +288,7 @@
             <p>Chuông ${route.area} đang ngủ ở đây. Vào bài đầu tiên, mình có quà cho bạn!</p>
           </div>
         </div>
-        <button type="button" class="entry-game entry-lesson-start ui">Vào bài 1 →</button>`);
+        <button type="button" class="entry-game entry-lesson-start ui" data-track="spotlight_start_lesson">Vào bài 1 →</button>`);
       const badge = document.createElement('span');
       badge.className = 'entry-gift-tag';
       badge.setAttribute('aria-hidden', 'true');
@@ -298,11 +302,11 @@
     }
 
     if (fromSavedLink) {
-      const welcome = makeDialog('entry-return-dialog', 'Chào mừng bạn quay lại!', `
+      const welcome = makeDialog('entry-return-dialog', 'map_return', 'Chào mừng bạn quay lại!', `
         <img src="../assets/${journey.mascot('07')}" alt="" width="144" height="144">
         <h2>Chào mừng bạn quay lại!</h2>
         <p>Bản đồ ${route.area} của bạn đã sẵn sàng.</p>
-        <form method="dialog"><button class="entry-game" autofocus>Vào phiêu lưu</button></form>`);
+        <form method="dialog"><button class="entry-game" data-track="return_continue" autofocus>Vào phiêu lưu</button></form>`);
       welcome.addEventListener('close', () => {
         const current = new URL(location.href);
         current.searchParams.delete('saved');
@@ -319,7 +323,7 @@
     window.addEventListener('pageshow', event => {
       if (event.persisted && (launching || firstVisit && journey.read(visitedKey) === '1')) location.reload();
     });
-    track('web_map_view', { first_visit: firstVisit });
+    track('web_map_view', { first_visit: firstVisit, grade_group: route.grade });
     return firstVisit;
   }
 

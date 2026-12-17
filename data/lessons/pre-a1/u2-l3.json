@@ -1,0 +1,410 @@
+{
+  "map": "pre-a1",
+  "unit": 2,
+  "lesson": 3,
+  "adminLessonId": 19,
+  "unitTitle": "Let’s count!",
+  "title": "Rèn luyện",
+  "xp": 20,
+  "steps": [
+    {
+      "index": 1,
+      "type": "card_match",
+      "title": "Memory Boost",
+      "instructions": "Con hãy lật thẻ và ghép đùng từ Tiếng Anh và Tiếng sao cho đúng nhất. Với phần ngữ pháp thì sẽ nối câu hỏi và câu trả lời tương ứng con nhé.",
+      "count": 5,
+      "pairs": [
+        [
+          {
+            "text": "one"
+          },
+          {
+            "text": "một"
+          }
+        ],
+        [
+          {
+            "text": "two"
+          },
+          {
+            "text": "hai"
+          }
+        ],
+        [
+          {
+            "text": "three"
+          },
+          {
+            "text": "ba"
+          }
+        ],
+        [
+          {
+            "text": "five"
+          },
+          {
+            "text": "năm"
+          }
+        ],
+        [
+          {
+            "text": "How old are you?"
+          },
+          {
+            "text": "I'm seven years old."
+          }
+        ]
+      ]
+    },
+    {
+      "index": 2,
+      "type": "listen_fill_blank",
+      "title": "Listen & Catch",
+      "instructions": "Con hãy nghe kĩ và điền các từ (không viết số) còn thiếu vào chỗ trống nhé.",
+      "count": 5,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/b2eb2264-af1a-461c-8ec1-04fcc3aec283-i-am-eight-years-oldmp3"
+          },
+          "points": 1.25,
+          "blankIndices": [
+            2
+          ],
+          "words": [
+            "I",
+            "am",
+            "eight",
+            "years",
+            "old."
+          ],
+          "answer": [
+            "eight"
+          ],
+          "transcript": "I am eight years old.",
+          "distractors": []
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/2826e581-4d8e-43e8-b1ab-20cf27d53984-are-you-thirteen-years-old.mp3"
+          },
+          "points": 1.25,
+          "blankIndices": [
+            2
+          ],
+          "words": [
+            "Are",
+            "you",
+            "thirteen",
+            "years",
+            "old?"
+          ],
+          "answer": [
+            "thirteen"
+          ],
+          "transcript": "Are you thirteen years old?",
+          "distractors": []
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/cd85f7ff-8ec2-4738-bdf1-5e38e329bf47-ben-is-fifteen-years-oldmp3"
+          },
+          "points": 1.25,
+          "blankIndices": [
+            2
+          ],
+          "words": [
+            "Ben",
+            "is",
+            "fifteen",
+            "years",
+            "old."
+          ],
+          "answer": [
+            "fifteen"
+          ],
+          "transcript": "Ben is fifteen years old.",
+          "distractors": []
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/01/af756405-c4e8-4174-a292-6f56fab580e9-i-m-not-sixteen.imseventeenmp3"
+          },
+          "points": 1.25,
+          "blankIndices": [
+            4
+          ],
+          "words": [
+            "I'm",
+            "not",
+            "sixteen.",
+            "I'm",
+            "seventeen."
+          ],
+          "answer": [
+            "seventeen."
+          ],
+          "transcript": "I'm not sixteen. I'm seventeen.",
+          "distractors": []
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/01/a932d490-a7da-4bb1-aff1-f205f7e0052f-my-brother-is-nineteen-years-oldmp3"
+          },
+          "points": 1.25,
+          "blankIndices": [
+            3
+          ],
+          "words": [
+            "My",
+            "brother",
+            "is",
+            "nineteen",
+            "years",
+            "old."
+          ],
+          "answer": [
+            "nineteen"
+          ],
+          "transcript": "My brother is nineteen years old.",
+          "distractors": []
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "type": "listen_fill_blank",
+      "title": "Listen & Complete",
+      "instructions": "Con hãy nghe kĩ và điền các từ (không viết số) còn thiếu vào chỗ trống nhé.",
+      "count": 5,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/27/7bce7dd3-db44-4a83-8640-3b1eca6da203-hello-my-name-is-ben.imsevenyearsoldmp3"
+          },
+          "points": 1.25,
+          "blankIndices": [
+            6
+          ],
+          "words": [
+            "Hello!",
+            "My",
+            "name",
+            "is",
+            "Ben.",
+            "I'm",
+            "seven",
+            "years",
+            "old."
+          ],
+          "answer": [
+            "seven"
+          ],
+          "transcript": "Hello! My name is Ben. I'm seven years old.",
+          "distractors": []
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/27/96fde07a-ecbb-4c5b-95b4-73c5b0844902-look-i-have-ten-balloonsmp3"
+          },
+          "points": 1.25,
+          "blankIndices": [
+            3
+          ],
+          "words": [
+            "Look!",
+            "I",
+            "have",
+            "ten",
+            "balloons."
+          ],
+          "answer": [
+            "ten"
+          ],
+          "transcript": "Look! I have ten balloons.",
+          "distractors": []
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/27/dc71db46-d30a-436c-a535-51a87379b28c-how-old-are-you-i-m-eightmp3"
+          },
+          "points": 1.25,
+          "blankIndices": [
+            5
+          ],
+          "words": [
+            "How",
+            "old",
+            "are",
+            "you?",
+            "I'm",
+            "eight",
+            "."
+          ],
+          "answer": [
+            "eight"
+          ],
+          "transcript": "How old are you? I'm eight .",
+          "distractors": []
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/27/bef629de-cd0a-4b06-88f5-85431892bc20-there-are-twelve-number-cards-on-the-tablemp3"
+          },
+          "points": 1.25,
+          "blankIndices": [
+            2
+          ],
+          "words": [
+            "There",
+            "are",
+            "twelve",
+            "number",
+            "cards",
+            "on",
+            "the",
+            "table."
+          ],
+          "answer": [
+            "twelve"
+          ],
+          "transcript": "There are twelve number cards on the table.",
+          "distractors": []
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/01/8e74b1a1-e626-49dd-83db-84f70429e6f6-are-you-fourteen-years-old-yes-i-ammp3"
+          },
+          "points": 1.25,
+          "blankIndices": [
+            2
+          ],
+          "words": [
+            "Are",
+            "you",
+            "fourteen",
+            "years",
+            "old?",
+            "Yes,",
+            "I",
+            "am."
+          ],
+          "answer": [
+            "fourteen"
+          ],
+          "transcript": "Are you fourteen years old? Yes, I am.",
+          "distractors": []
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "type": "listen_write",
+      "title": "Dictation Challenge",
+      "instructions": "Con hãy nghe kĩ và viết lại nội dung con nghe được nhé.",
+      "count": 5,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/32280a0d-98cc-49a0-ac5b-5329f65ff318-i-m-fivemp3"
+          },
+          "points": 1.25,
+          "answer": [
+            "I'm five."
+          ],
+          "prompt": "",
+          "hint": "five",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/3e964504-83ba-498c-ac5d-b1233b4aa9de-how-old-are-you.mp3"
+          },
+          "points": 1.25,
+          "answer": [
+            "How old are you?"
+          ],
+          "prompt": "",
+          "hint": "How · you",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/38b14882-6433-450b-b590-0aa133bb965d-i-m-ten-years-oldmp3"
+          },
+          "points": 1.25,
+          "answer": [
+            "I'm ten years old."
+          ],
+          "prompt": "",
+          "hint": "I'm · ten",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/e058150c-fd24-4e79-a56c-1303c9243768-are-you-twelve.mp3"
+          },
+          "points": 1.25,
+          "answer": [
+            "Are you twelve?"
+          ],
+          "prompt": "",
+          "hint": "Are · twelve",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/12/47c14c74-9304-4c50-bfce-9f0eeb4b19db-victoria-kid-11598522.mp3"
+          },
+          "points": 1.25,
+          "answer": [
+            "I'm twenty years old."
+          ],
+          "prompt": "",
+          "hint": "I'm · twenty",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

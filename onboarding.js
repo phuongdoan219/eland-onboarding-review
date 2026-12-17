@@ -118,7 +118,7 @@ function createELandOnboarding(root, openMap) {
 
   zaloJoin.href = ZALO_GROUP_URL;
   grid.innerHTML = ROUTES.map(route => `
-    <button type="button" class="ob-route-choice" data-select-route="${route.key}" aria-pressed="false">
+    <button type="button" class="ob-route-choice" data-select-route="${route.key}" data-track="parent_route_card" data-grade="${route.group}" aria-pressed="false">
       <img src="./assets/route-${route.key}-cover.webp" alt="" width="64" height="48">
       <span class="ob-route-copy">
         <strong class="ob-route-grade">${route.grade}</strong>
@@ -128,21 +128,19 @@ function createELandOnboarding(root, openMap) {
     </button>`).join('');
 
   childRoutes.innerHTML = ROUTES.map(route => `
-    <button type="button" class="ob-grade-card" data-child-route="${route.key}">
+    <button type="button" class="ob-grade-card" data-child-route="${route.key}" data-track="child_grade_card" data-grade="${route.group}">
       <img src="./assets/route-${route.key}-cover.webp" alt="" width="74" height="58">
       <span><strong>${route.grade}</strong><span>${route.area}</span></span>
     </button>`).join('');
 
   tabs.innerHTML = ROUTES.map(route => `
-    <button type="button" role="tab" id="ob-tab-${route.key}" data-detail-tab="${route.key}"
+    <button type="button" role="tab" id="ob-tab-${route.key}" data-detail-tab="${route.key}" data-track="parent_detail_tab" data-grade="${route.group}"
       aria-selected="false" aria-controls="ob-detail-panel" tabindex="-1">${route.grade}</button>`).join('');
   const tabButtons = Array.from(tabs.querySelectorAll('[role="tab"]'));
 
   function track(name, fields = {}) {
     const knownRole = role === 'parent' || role === 'child' ? { role } : {};
-    const details = { ...knownRole, ...fields };
-    window.gtag?.('event', name, details);
-    console.info('[track]', name, details);
+    window.ELandJourney.track(name, { ...knownRole, ...fields });
   }
 
   function trackZalo(name) {
@@ -265,6 +263,9 @@ function createELandOnboarding(root, openMap) {
       dialog.close();
     }
   });
+  dialog.addEventListener('close', () => {
+    track('web_parent_path_detail_close', { grade_group: detailRoute.group });
+  });
 
   function launchMap(route) {
     writeOnboardingStorage('localStorage', 'eland:grade', route.group);
@@ -280,6 +281,8 @@ function createELandOnboarding(root, openMap) {
   function handleButton(button, goTo) {
     if (button.hasAttribute('data-welcome-continue')) {
       track('web_onboarding_welcome_continue', { cta_text: button.textContent.trim() });
+    } else if (button.dataset.track === 'welcome_login') {
+      track('web_onboarding_login_click');
     } else if (button.hasAttribute('data-child-intro-continue')) {
       track('web_child_intro_continue');
     } else if (button.dataset.role) {

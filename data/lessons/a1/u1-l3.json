@@ -1,0 +1,407 @@
+{
+  "map": "a1",
+  "unit": 1,
+  "lesson": 3,
+  "adminLessonId": 43,
+  "unitTitle": "My Family and Me",
+  "title": "Rèn luyện",
+  "xp": 20,
+  "steps": [
+    {
+      "index": 1,
+      "type": "card_match",
+      "title": "Memory Boost",
+      "count": 8,
+      "pairs": [
+        [
+          {
+            "text": "aunt"
+          },
+          {
+            "text": "cô / dì"
+          }
+        ],
+        [
+          {
+            "text": "uncle"
+          },
+          {
+            "text": "chú / cậu"
+          }
+        ],
+        [
+          {
+            "text": "parent"
+          },
+          {
+            "text": "ba mẹ"
+          }
+        ],
+        [
+          {
+            "text": "grandparent"
+          },
+          {
+            "text": "ông bà"
+          }
+        ],
+        [
+          {
+            "text": "daughter"
+          },
+          {
+            "text": "con gái"
+          }
+        ],
+        [
+          {
+            "text": "son"
+          },
+          {
+            "text": "con trai"
+          }
+        ],
+        [
+          {
+            "text": "S +am/is/are + ..."
+          },
+          {
+            "text": "dùng để giới thiệu bản thân hoặc nói ai là ai trong gia đình"
+          }
+        ],
+        [
+          {
+            "text": "S + have got/has got + ..."
+          },
+          {
+            "text": "dùng để nói ai có gì hoặc gia đình có ai"
+          }
+        ]
+      ]
+    },
+    {
+      "index": 2,
+      "type": "listen_write",
+      "title": "Listen & Catch",
+      "instructions": "Học sinh lắng nghe và viết một từ.",
+      "count": 5,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/1e883183-1a46-4cad-b2e6-55289351a6ee-aunt.mp3"
+          },
+          "points": 1.25,
+          "answer": [
+            "aunt"
+          ],
+          "prompt": "",
+          "hint": "",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/1cac2cd9-0540-4e73-a19d-05e52c085432-uncle.mp3"
+          },
+          "points": 1.25,
+          "answer": [
+            "uncle"
+          ],
+          "prompt": "",
+          "hint": "",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/8ea7e12d-cd62-4648-ac42-e931b2891fc5-parent.mp3"
+          },
+          "points": 11.25,
+          "answer": [
+            "parent"
+          ],
+          "prompt": "",
+          "hint": "",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/2007e486-ba6d-42aa-8da2-d1b52bc46c28-baby.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "baby"
+          ],
+          "prompt": "",
+          "hint": "",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/3108e919-1d45-4f47-9b55-c68e714c81ed-beard.mp3"
+          },
+          "points": 1.25,
+          "answer": [
+            "beard"
+          ],
+          "prompt": "",
+          "hint": "",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "type": "listen_write",
+      "title": "Listen & Complete",
+      "instructions": "Học sinh lắng nghe và viết 3 từ.",
+      "count": 5,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/5d9594b0-044e-4980-a76f-c5be86eb69c8-aunt-anna.mp3"
+          },
+          "points": 1.25,
+          "answer": [
+            "aunt Anna"
+          ],
+          "prompt": "",
+          "hint": "",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/46036e43-fbb7-4532-8098-4f608f0e38f9-uncle-jack.mp3"
+          },
+          "points": 1.25,
+          "answer": [
+            "uncle Jack"
+          ],
+          "prompt": "",
+          "hint": "",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/dcff19f1-e4cb-4c61-884d-4b541d29cfb5-a-brown-beard.mp3"
+          },
+          "points": 1.25,
+          "answer": [
+            "a brown beard"
+          ],
+          "prompt": "",
+          "hint": "",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/30/1c3eb0bd-8de2-46d8-bff0-55079cb4cb1c-aunt-anna-s-son.mp3"
+          },
+          "points": 1.25,
+          "answer": [
+            "Aunt Anna's son"
+          ],
+          "prompt": "",
+          "hint": "",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/e9a52846-6291-44fc-9123-7a40a3159457-a-happy-family.mp3"
+          },
+          "points": 1.25,
+          "answer": [
+            "a happy family"
+          ],
+          "prompt": "",
+          "hint": "",
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "type": "listen_fill_blank",
+      "title": "Dictation Challenge",
+      "instructions": "Học sinh lắng nghe và điền 1 - 2 từ để hoàn thiện câu.",
+      "count": 5,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/7203afeb-1460-4810-ba11-d4d38cbae6e0-this-is-my-aunt-annamp3"
+          },
+          "points": 1.25,
+          "blankIndices": [
+            0,
+            1
+          ],
+          "words": [
+            "This",
+            "is",
+            "my",
+            "aunt",
+            "Anna."
+          ],
+          "answer": [
+            "This",
+            "is"
+          ],
+          "transcript": "This is my aunt Anna.",
+          "distractors": []
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/7e2c2f4d-6438-4d9c-aee6-056c8349666d-he-has-got-a-brown-beardmp3"
+          },
+          "points": 1.25,
+          "blankIndices": [
+            0,
+            1
+          ],
+          "words": [
+            "He",
+            "has",
+            "got",
+            "a",
+            "brown",
+            "beard."
+          ],
+          "answer": [
+            "He",
+            "has"
+          ],
+          "transcript": "He has got a brown beard.",
+          "distractors": []
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/ccac36f7-6a80-4bf3-923f-2d699754ab5f-is-he-your-aunt-s-son.mp3"
+          },
+          "points": 1.25,
+          "blankIndices": [
+            3
+          ],
+          "words": [
+            "Is",
+            "he",
+            "your",
+            "aunt’s",
+            "son?"
+          ],
+          "answer": [
+            "aunt’s"
+          ],
+          "transcript": "Is he your aunt’s son?",
+          "distractors": []
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/28/87558fa9-b2a4-418c-8472-fa978e65cde8-she-is-my-cousinmp3"
+          },
+          "points": 1.25,
+          "blankIndices": [
+            0,
+            1
+          ],
+          "words": [
+            "She",
+            "is",
+            "my",
+            "cousin."
+          ],
+          "answer": [
+            "She",
+            "is"
+          ],
+          "transcript": "She is my cousin.",
+          "distractors": []
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/11/02/700d0360-5a4f-492b-a22b-725ce3701316-leo-is-grandma-and-grandpa-s-granddaughtermp3"
+          },
+          "points": 1.25,
+          "blankIndices": [
+            5
+          ],
+          "words": [
+            "Leo",
+            "is",
+            "Grandma",
+            "and",
+            "Grandpa’s",
+            "granddaughter."
+          ],
+          "answer": [
+            "granddaughter."
+          ],
+          "transcript": "Leo is Grandma and Grandpa’s granddaughter.",
+          "distractors": []
+        }
+      ]
+    }
+  ]
+}

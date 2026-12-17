@@ -1,0 +1,667 @@
+{
+  "map": "a2",
+  "unit": 3,
+  "lesson": 2,
+  "adminLessonId": 74,
+  "unitTitle": "Choosing an Activity",
+  "title": "Giải mã",
+  "xp": 15,
+  "steps": [
+    {
+      "index": 1,
+      "type": "multiple_choice",
+      "title": "Memory Boost",
+      "count": 1,
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Why can’t the five friends choose one activity?",
+          "points": 1,
+          "options": [
+            {
+              "text": "Because they all like different activities."
+            },
+            {
+              "text": "Because all the activities are too difficult."
+            },
+            {
+              "text": "Because they all want to go home."
+            },
+            {
+              "text": "Because there are no activity cards."
+            }
+          ],
+          "answer": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "type": "video",
+      "title": "Watch What's Next",
+      "count": 1,
+      "media": {
+        "video": "https://youtu.be/xk641pnM0T4"
+      },
+      "transcript": [
+        {
+          "text": "THE MYSTERY ACTIVITY"
+        },
+        {
+          "text": "The video begins with Aaron holding the golden pass."
+        },
+        {
+          "text": "A staff member points to a sign with a star."
+        },
+        {
+          "text": "Staff member: “Follow the star.”"
+        },
+        {
+          "text": "Dylan: “Let’s go!”"
+        },
+        {
+          "text": "The friends walk through the school hall."
+        },
+        {
+          "text": "Narrator: “The golden pass leads them to a special activity room.”"
+        },
+        {
+          "text": "There are several activity stations: a small chessboard, model-making table, quiz cards and a video game screen."
+        },
+        {
+          "text": "Aaron: “Wow!”"
+        },
+        {
+          "text": "Marcus: “It’s not just one activity!”"
+        },
+        {
+          "text": "Nora: “It’s an activity challenge!”"
+        },
+        {
+          "text": "Aaron and Nora sit at the chessboard."
+        },
+        {
+          "text": "Aaron: “Chess is harder than playing cards.”"
+        },
+        {
+          "text": "Nora: “Yes, but it’s more interesting.”"
+        },
+        {
+          "text": "Dylan starts a quiz."
+        },
+        {
+          "text": "Dylan: “This quiz is easier than chess!”"
+        },
+        {
+          "text": "Marcus: “Maybe for you!”"
+        },
+        {
+          "text": "Everyone laughs."
+        },
+        {
+          "text": "Nora and Marcus work on a model."
+        },
+        {
+          "text": "Nora: “Model-making is more creative than a video game.”"
+        },
+        {
+          "text": "Marcus: “And it’s more difficult!”"
+        },
+        {
+          "text": "Aaron looks at the finished model."
+        },
+        {
+          "text": "Aaron: “But it looks great.”"
+        },
+        {
+          "text": "The last station opens."
+        },
+        {
+          "text": "There is a dance game on a screen."
+        },
+        {
+          "text": "Dylan: “A dance game!”"
+        },
+        {
+          "text": "Nora: “This is the most exciting activity!”"
+        },
+        {
+          "text": "The five friends dance together."
+        },
+        {
+          "text": "Hazel: “It’s easier than karate!”"
+        },
+        {
+          "text": "Marcus: “And more fun than golf!”"
+        },
+        {
+          "text": "The friends finish the challenge."
+        },
+        {
+          "text": "Narrator: “Now they know which activity they like best.”"
+        },
+        {
+          "text": "Aaron: “For me, model-making is the most interesting.”"
+        },
+        {
+          "text": "Dylan: “I still choose skateboarding.”"
+        },
+        {
+          "text": "Nora: “I choose the dance class.”"
+        },
+        {
+          "text": "Hazel: “I like yoga.”"
+        },
+        {
+          "text": "Marcus: “And I choose karate!”"
+        },
+        {
+          "text": "Everyone smiles."
+        },
+        {
+          "text": "Narrator: “Different activities, different choices!”"
+        }
+      ],
+      "missing": [
+        {
+          "field": "transcript.time",
+          "status": "thiếu"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "type": "multiple_choice",
+      "title": "Quick Check",
+      "count": 3,
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "What is behind the mystery door?",
+          "points": 1,
+          "options": [
+            {
+              "text": "One sports activity"
+            },
+            {
+              "text": "An activity challenge"
+            },
+            {
+              "text": "A classroom test"
+            }
+          ],
+          "answer": [
+            1
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "Which activity does Nora call the most exciting?",
+          "points": 1,
+          "options": [
+            {
+              "text": "The dance game"
+            },
+            {
+              "text": "Chess"
+            },
+            {
+              "text": "Model-making"
+            }
+          ],
+          "answer": [
+            0
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "Which activity does Aaron choose at the end?",
+          "points": 1,
+          "options": [
+            {
+              "text": "Yoga"
+            },
+            {
+              "text": "Model-making"
+            },
+            {
+              "text": "Karate"
+            }
+          ],
+          "answer": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "type": "grammar_board",
+      "title": "Grammar Box",
+      "count": 1,
+      "content": [],
+      "images": [
+        {
+          "alt": "13d8c595-6c6c-4fd5-905b-9d085cad7118.png",
+          "src": "https://d1n4ymvdpb894e.cloudfront.net/image/2026/11/02/4600588b-abe1-4c37-870e-d9ca40baded2-13d8c595-6c6c-4fd5-905b-9d085cad7118.png"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "type": "listen_arrange",
+      "title": "Grammar Discovery",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/719eff37-4bf4-484c-b8d5-0a0e81bb3b9b-i-think-yoga-is-easier-than-karatemp3"
+          },
+          "points": 1,
+          "answer": [
+            "I",
+            "think",
+            "yoga",
+            "is",
+            "easier",
+            "than",
+            "karate."
+          ],
+          "transcript": "I think yoga is easier than karate."
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/619de82d-ffe6-4625-97ae-76b160b6808d-which-activity-is-the-most-exciting.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "Which",
+            "activity",
+            "is",
+            "the",
+            "most",
+            "exciting?"
+          ],
+          "transcript": "Which activity is the most exciting?"
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/642cdffc-fbb9-4b68-b388-83da002ab80c-emma-finds-ballet-more-interesting-than-golfmp3"
+          },
+          "points": 1,
+          "answer": [
+            "Emma",
+            "finds",
+            "ballet",
+            "more",
+            "interesting",
+            "than",
+            "golf."
+          ],
+          "transcript": "Emma finds ballet more interesting than golf."
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/ccce74f7-8493-4ca0-a68b-6f69cef8905d-for-me-skiing-is-the-most-exciting-winter-sportmp3"
+          },
+          "points": 1,
+          "answer": [
+            "For",
+            "me,",
+            "skiing",
+            "is",
+            "the",
+            "most",
+            "exciting",
+            "winter",
+            "sport."
+          ],
+          "transcript": "For me, skiing is the most exciting winter sport."
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/25052ba0-18a2-4686-9857-c7aceff259cf-my-brother-thinks-skateboarding-is-harder-than-yogamp3"
+          },
+          "points": 1,
+          "answer": [
+            "My",
+            "brother",
+            "thinks",
+            "skateboarding",
+            "is",
+            "harder",
+            "than",
+            "yoga."
+          ],
+          "transcript": "My brother thinks skateboarding is harder than yoga."
+        },
+        {
+          "number": 6,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/72863b2b-b5f9-4608-9264-4d1d2e41fa4c-the-reading-club-is-quieter-than-the-dance-classmp3"
+          },
+          "points": 1,
+          "answer": [
+            "The",
+            "reading",
+            "club",
+            "is",
+            "quieter",
+            "than",
+            "the",
+            "dance",
+            "class."
+          ],
+          "transcript": "The reading club is quieter than the dance class."
+        },
+        {
+          "number": 7,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/c0f1b118-e7f2-400d-ab50-1ec9b9586ad8-which-is-the-easiest-activity-for-beginners.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "Which",
+            "is",
+            "the",
+            "easiest",
+            "activity",
+            "for",
+            "beginners?"
+          ],
+          "transcript": "Which is the easiest activity for beginners?"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "type": "multiple_choice",
+      "title": "Grammar Practice",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Which do you think is easier, yoga or judo?\nClues: yoga / easier / judo / for me",
+          "points": 1,
+          "options": [
+            {
+              "text": "I think yoga is easiest than judo for me."
+            },
+            {
+              "text": "I think yoga is easier than judo for me."
+            },
+            {
+              "text": "I think judo is easier than yoga for me."
+            },
+            {
+              "text": "I think yoga is more easier than judo for me."
+            }
+          ],
+          "answer": [
+            1
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "Which activity do you find more interesting, golf or skateboarding?\nClues: skateboarding / more interesting / golf",
+          "points": 1,
+          "options": [
+            {
+              "text": "I find golf more interesting than skateboarding."
+            },
+            {
+              "text": "I find skateboarding most interesting than golf."
+            },
+            {
+              "text": "I find skateboarding is more interesting than golf."
+            },
+            {
+              "text": "I find skateboarding more interesting as golf."
+            }
+          ],
+          "answer": [
+            0
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "Which is the most exciting activity for you: skiing, diving or windsurfing?\nClues: diving / the most exciting / love exploring underwater",
+          "points": 1,
+          "options": [
+            {
+              "text": "Diving is the most exciting activity for me because I love exploring underwater."
+            },
+            {
+              "text": "Skiing is the most exciting activity for me because I love exploring underwater."
+            },
+            {
+              "text": "Diving is the more exciting activity for me because I love exploring underwater."
+            },
+            {
+              "text": "Diving is most exciting activity for me because I love exploring underwater."
+            }
+          ],
+          "answer": [
+            0
+          ]
+        },
+        {
+          "number": 4,
+          "prompt": "Which club would you like to join, the art club or the reading club?\nClues: reading club / quieter / art club / enjoy books",
+          "points": 1,
+          "options": [
+            {
+              "text": "I would like to join the art club because it is quieter than the reading club."
+            },
+            {
+              "text": "I would like to join the reading club because it is quietest than the art club and I enjoy reading books."
+            },
+            {
+              "text": "I would like to join the reading club because it is quieter than the art club and I enjoy read books."
+            },
+            {
+              "text": "I would like to join the reading club because it is quieter than the art club and I enjoy reading books."
+            }
+          ],
+          "answer": [
+            3
+          ]
+        },
+        {
+          "number": 5,
+          "prompt": "Which is more difficult for your sister, ballet or yoga?\nClues: ballet / more difficult / yoga / for her",
+          "points": 1,
+          "options": [
+            {
+              "text": "Ballet is most difficult than yoga for my sister."
+            },
+            {
+              "text": "Ballet is more difficult than yoga for my sister."
+            },
+            {
+              "text": "Yoga is more difficult than ballet for my sister."
+            },
+            {
+              "text": "Ballet is more difficult as yoga for my sister."
+            }
+          ],
+          "answer": [
+            0
+          ]
+        },
+        {
+          "number": 6,
+          "prompt": "Which is the most interesting activity for your brother: a quiz, a video game or model-making?\nClues: model-making / the most interesting / enjoy building models",
+          "points": 1,
+          "options": [
+            {
+              "text": "My brother thinks model-making is the more interesting activity because he enjoys building models."
+            },
+            {
+              "text": "My brother thinks a quiz is the most interesting activity because he enjoys building models."
+            },
+            {
+              "text": "My brother thinks model-making is the most interesting activity because he enjoys building models."
+            },
+            {
+              "text": "My brother thinks model-making is the most interesting activity because he enjoys build models."
+            }
+          ],
+          "answer": [
+            2
+          ]
+        },
+        {
+          "number": 7,
+          "prompt": "Which activity would you choose for a beginner, karate or yoga?\nClues: choose yoga / easier / karate / beginner",
+          "points": 1,
+          "options": [
+            {
+              "text": "I would choose yoga because I think it is easier than karate for a beginner."
+            },
+            {
+              "text": "I would choose karate because I think it is easier than yoga for a beginner."
+            },
+            {
+              "text": "I would choose yoga because I think it is easiest than karate for a beginner."
+            },
+            {
+              "text": "I would choose yoga because I think it is more easier than karate for a beginner."
+            }
+          ],
+          "answer": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "type": "listen_find_error",
+      "title": "Grammar Challenge",
+      "instructions": "Hãy nghe audio, tìm ra lỗi sai và sửa lỗi. Chỉ nhập từ đúng (từ đã sửa) vào ô trống.",
+      "count": 7,
+      "questions": [
+        {
+          "number": 1,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/df0e0089-9a3d-43ed-b377-8c772708a6cb-i-think-yoga-is-easier-than-judomp3"
+          },
+          "points": 1,
+          "answer": [
+            "easier"
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/003e2f36-32b4-4d87-a29a-1e18f6ade7e1-emma-thinks-ballet-is-more-interesting-than-golfmp3"
+          },
+          "points": 1,
+          "answer": [
+            "than"
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/29542694-2a83-4909-9d03-6ef6526f3bf7-for-me-skiing-is-the-most-exciting-winter-sport.-2.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "most"
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/d5602a7b-e69c-4e56-879b-1196055944ce-my-brother-finds-skateboarding-harder-than-yogamp3"
+          },
+          "points": 1,
+          "answer": [
+            "than"
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/72863b2b-b5f9-4608-9264-4d1d2e41fa4c-the-reading-club-is-quieter-than-the-dance-classmp3"
+          },
+          "points": 1,
+          "answer": [
+            "quieter"
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/0f8c8912-0c0f-4e00-aee2-931428391c00-i-think-diving-is-more-interesting-than-swimming.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "more"
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "media": {
+            "audio": "https://d1n4ymvdpb894e.cloudfront.net/audio/2026/10/31/c0f1b118-e7f2-400d-ab50-1ec9b9586ad8-which-is-the-easiest-activity-for-beginners.mp3"
+          },
+          "points": 1,
+          "answer": [
+            "for"
+          ],
+          "missing": [
+            {
+              "field": "transcript",
+              "status": "thiếu"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="vi">
 <head>
+  <!-- GTM: dán mã container vào đây -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; form-action 'none'; base-uri 'none'">
@@ -19,6 +20,7 @@
 <link rel="icon" href="./assets/f38871835347383c43292fa0.png">
 </head>
 <body>
+  <!-- GTM: dán mã container vào đây -->
 <style>
   @font-face{font-family:Nunito;font-style:normal;font-weight:600;font-display:swap;src:url('./assets/45f437de32ff5973eb5616b4.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}
   @font-face{font-family:Nunito;font-style:normal;font-weight:800;font-display:swap;src:url('./assets/2363d3ed037283ebb961e8c4.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;}
@@ -874,12 +876,12 @@
     </nav>
 
     <div class="ob-zalo" data-zalo hidden>
-      <button type="button" class="ob-zalo-trigger" data-zalo-toggle aria-expanded="false" aria-controls="ob-zalo-panel" aria-label="Nhóm Zalo">
+      <button type="button" class="ob-zalo-trigger" data-zalo-toggle data-track="zalo_icon" aria-expanded="false" aria-controls="ob-zalo-panel" aria-label="Nhóm Zalo">
         <img src="./assets/zalo.svg" alt="" width="30" height="30">
         <span class="ob-zalo-label">Nhóm Zalo</span><span class="ob-zalo-tick" data-zalo-tick hidden aria-label="Đã mở lời mời tham gia">✓</span>
       </button>
-      <aside class="ob-zalo-panel" id="ob-zalo-panel" data-zalo-panel aria-labelledby="ob-zalo-title" hidden>
-        <button type="button" class="ob-close" data-zalo-close aria-label="Đóng thẻ nhóm Zalo">×</button>
+      <aside class="ob-zalo-panel" id="ob-zalo-panel" data-zalo-panel data-screen="zalo_group_card" aria-labelledby="ob-zalo-title" hidden>
+        <button type="button" class="ob-close" data-zalo-close data-track="zalo_card_close" aria-label="Đóng thẻ nhóm Zalo">×</button>
         <div class="ob-zalo-group">
           <img src="./assets/zalo-group-avatar.webp" alt="" width="52" height="52">
           <h2 id="ob-zalo-title">ELand - Giúp Con Luyện Tiếng Anh Miễn Phí</h2>
@@ -889,12 +891,12 @@
           <li>Dành riêng cho con lớp 1-9</li>
           <li>Cùng con duy trì học mỗi ngày</li>
         </ul>
-        <a class="ob-zalo-join" data-zalo-join target="_blank" rel="noopener noreferrer">Tham gia nhóm</a>
+        <a class="ob-zalo-join" data-zalo-join data-track="zalo_card_join" target="_blank" rel="noopener noreferrer">Tham gia nhóm</a>
       </aside>
     </div>
   </header>
 
-  <section class="eland-hero" data-pane="welcome" data-motion-paused aria-labelledby="eland-desktop-welcome">
+  <section class="eland-hero" data-pane="welcome" data-screen="welcome" data-motion-paused aria-labelledby="eland-desktop-welcome">
     <div class="eland-welcome-scene" aria-hidden="true">
       <div class="eland-motion-sprite eland-welcome-cloud eland-cloud-one">
         <img src="./assets/eland-welcome-cloud.webp" alt="" decoding="async">
@@ -915,8 +917,8 @@
       <div>
         <h1 class="eland-hero-title" id="eland-desktop-welcome"><span class="eland-hero-title-lead">Chinh Phục Tiếng Anh,</span> <span class="eland-hero-title-emphasis">Tự Tin Nghe Nói</span> <span class="eland-hero-title-tail">dành cho con lớp 1-2-3-4-5-6-7-8-9</span></h1>
         <div class="eland-hero-actions">
-          <button type="button" class="eland-button" data-show="role_select" data-welcome-continue>Học thử miễn phí</button>
-          <button type="button" class="eland-button eland-secondary" data-show="login">Đã có tài khoản</button>
+          <button type="button" class="eland-button" data-show="role_select" data-welcome-continue data-track="welcome_free_trial">Học thử miễn phí</button>
+          <button type="button" class="eland-button eland-secondary" data-show="login" data-track="welcome_login">Đã có tài khoản</button>
         </div>
       </div>
       <div class="eland-hero-art">
@@ -945,24 +947,24 @@
 
 
   <div class="ob-stage" hidden>
-    <section class="ob-flow ob-role" data-pane="role_select" aria-labelledby="ob-role-title" hidden>
+    <section class="ob-flow ob-role" data-pane="role_select" data-screen="role_select" aria-labelledby="ob-role-title" hidden>
       <div class="ob-heading">
-        <button type="button" class="ob-back" data-back="welcome" aria-label="Quay lại màn chào">←</button>
+        <button type="button" class="ob-back" data-back="welcome" data-track="back" data-from="role_select" aria-label="Quay lại màn chào">←</button>
         <h1 id="ob-role-title">Ai đang cầm máy nè?</h1>
       </div>
-      <button type="button" class="ob-role-card" data-role="parent">
+      <button type="button" class="ob-role-card" data-role="parent" data-track="role_parent">
         <img src="./assets/role-parent.webp" alt="" width="174" height="136">
         <span>Ba mẹ</span>
       </button>
-      <button type="button" class="ob-role-card ob-role-child" data-role="child">
+      <button type="button" class="ob-role-card ob-role-child" data-role="child" data-track="role_child">
         <img src="./assets/role-child.webp" alt="" width="174" height="136">
         <span>Bé</span>
       </button>
     </section>
 
-    <section class="ob-parent" data-pane="parent_path" aria-labelledby="ob-parent-title" hidden>
+    <section class="ob-parent" data-pane="parent_path" data-screen="parent_path" aria-labelledby="ob-parent-title" hidden>
       <div class="ob-parent-intro">
-        <button type="button" class="ob-back" data-back="role_select" aria-label="Quay lại màn chọn vai">←</button>
+        <button type="button" class="ob-back" data-back="role_select" data-track="back" data-from="parent_path" aria-label="Quay lại màn chọn vai">←</button>
         <div class="ob-parent-heading">
           <img src="./assets/eland-welcome-pose-07.webp" data-journey-mascot="07" alt="" width="56" height="56">
           <h1 id="ob-parent-title">Chào mừng ba mẹ đến với ELand!</h1>
@@ -972,27 +974,27 @@
       <div class="ob-parent-routes">
         <h2 id="ob-routes-title">Chọn lộ trình phù hợp với con:</h2>
         <div class="ob-route-grid" aria-labelledby="ob-routes-title" role="group" data-route-grid></div>
-        <button type="button" class="ob-route-detail-open" data-open-route aria-haspopup="dialog">Chi tiết từng lộ trình ›</button>
+        <button type="button" class="ob-route-detail-open" data-open-route data-track="parent_detail_open" aria-haspopup="dialog">Chi tiết từng lộ trình ›</button>
       </div>
       <div class="ob-parent-footer">
-        <button type="button" class="ob-pill" data-parent-cta>Học miễn phí ngay →</button>
+        <button type="button" class="ob-pill" data-parent-cta data-track="parent_cta_main">Học miễn phí ngay →</button>
       </div>
     </section>
 
-    <section class="ob-child-intro" data-pane="child_intro" aria-labelledby="ob-child-intro-title" hidden>
-      <button type="button" class="ob-back" data-back="role_select" aria-label="Quay lại màn chọn vai">←</button>
+    <section class="ob-child-intro" data-pane="child_intro" data-screen="child_intro" aria-labelledby="ob-child-intro-title" hidden>
+      <button type="button" class="ob-back" data-back="role_select" data-track="back" data-from="child_intro" aria-label="Quay lại màn chọn vai">←</button>
       <img class="ob-story-wolf" src="./assets/eland-welcome-pose-03.webp" data-journey-mascot="03" alt="" width="360" height="360">
       <div class="ob-story-footer">
         <div class="ob-speech ob-story-speech">
           <h1 id="ob-child-intro-title">Sói</h1>
           <p>Mình là Sói! 4 chiếc chuông thần bị ru ngủ mất rồi!</p>
         </div>
-        <button type="button" class="ob-game-button" data-show="child_grade" data-child-intro-continue>Mình sẽ giúp!</button>
+        <button type="button" class="ob-game-button" data-show="child_grade" data-child-intro-continue data-track="child_intro_continue">Mình sẽ giúp!</button>
       </div>
     </section>
 
-    <section class="ob-grade" data-pane="child_grade" aria-labelledby="ob-grade-title" hidden>
-      <button type="button" class="ob-back" data-back="child_intro" aria-label="Quay lại màn Gặp Sói">←</button>
+    <section class="ob-grade" data-pane="child_grade" data-screen="child_grade" aria-labelledby="ob-grade-title" hidden>
+      <button type="button" class="ob-back" data-back="child_intro" data-track="back" data-from="child_grade" aria-label="Quay lại màn Gặp Sói">←</button>
       <div class="ob-grade-speech">
         <img src="./assets/eland-welcome-pose-07.webp" data-journey-mascot="07" alt="" width="96" height="96">
         <p class="ob-speech">Chỉ có thần chú tiếng Anh mới đánh thức chuông dậy được. Tham gia hành trình học thần chú cùng mình nhé!</p>
@@ -1002,10 +1004,10 @@
     </section>
   </div>
 
-  <dialog class="ob-detail" aria-label="Chi tiết từng lộ trình" data-route-dialog>
+  <dialog class="ob-detail" aria-label="Chi tiết từng lộ trình" data-route-dialog data-screen="parent_path_detail">
     <div class="ob-grab" aria-hidden="true"></div>
     <form method="dialog">
-      <button type="submit" class="ob-close" aria-label="Đóng chi tiết lộ trình">×</button>
+      <button type="submit" class="ob-close" aria-label="Đóng chi tiết lộ trình" data-track="parent_detail_close">×</button>
     </form>
     <div class="ob-detail-tabs" role="tablist" aria-label="Lớp" data-detail-tabs></div>
     <div id="ob-detail-panel" role="tabpanel" tabindex="0">
@@ -1014,12 +1016,12 @@
       <p class="ob-level"></p>
       <dl class="ob-detail-list"></dl>
     </div>
-    <button type="button" class="ob-pill" data-detail-choose>Học miễn phí lộ trình này →</button>
+    <button type="button" class="ob-pill" data-detail-choose data-track="parent_cta_detail">Học miễn phí lộ trình này →</button>
   </dialog>
 
-  <section class="eland-auth-stage" data-pane="login" hidden aria-labelledby="eland-desktop-login">
+  <section class="eland-auth-stage" data-pane="login" data-screen="login" hidden aria-labelledby="eland-desktop-login">
     <div class="eland-auth-layout">
-      <button type="button" class="eland-link eland-auth-back" data-back="welcome" aria-label="Quay lại màn chọn cách vào"><span aria-hidden="true">←</span> Quay lại</button>
+      <button type="button" class="eland-link eland-auth-back" data-back="welcome" data-track="back" data-from="login" aria-label="Quay lại màn chọn cách vào"><span aria-hidden="true">←</span> Quay lại</button>
       <div class="eland-auth-card">
         <img class="eland-login-peek" src="./assets/eland-login-wolf-peek.webp" alt="" aria-hidden="true" width="237" height="250" loading="lazy">
         <h1 id="eland-desktop-login">Đăng nhập</h1>
@@ -1043,9 +1045,9 @@
     </div>
   </section>
 
-  <section class="eland-auth-stage" data-pane="signup" hidden aria-labelledby="eland-desktop-signup">
+  <section class="eland-auth-stage" data-pane="signup" data-screen="signup" hidden aria-labelledby="eland-desktop-signup">
     <div class="eland-auth-layout">
-      <button type="button" class="eland-link eland-auth-back" data-back="login" data-signup-back>Quay lại đăng nhập</button>
+      <button type="button" class="eland-link eland-auth-back" data-back="login" data-track="back" data-from="signup" data-signup-back>Quay lại đăng nhập</button>
       <div class="eland-auth-card">
         <h1 id="eland-desktop-signup">Tạo tài khoản phụ huynh</h1>
         <form class="eland-form" method="dialog" autocomplete="off" data-form="signup">
@@ -1079,7 +1081,7 @@
     <button type="button" class="eland-button" data-success-continue>Vào học ngay</button>
   </dialog>
 
-  <section class="eland-map" data-pane="map" hidden aria-labelledby="eland-desktop-map">
+  <section class="eland-map" data-pane="map" data-screen="map" hidden aria-labelledby="eland-desktop-map">
     <div class="eland-map-head">
       <div>
         <h1 id="eland-desktop-map">Học viện Ánh Sao</h1>
