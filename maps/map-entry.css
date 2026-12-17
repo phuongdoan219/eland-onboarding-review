@@ -294,7 +294,16 @@
   line-height: 1.12;
   text-shadow: 0 3px 0 #24114d, 0 6px 18px #160c38a3;
 }
-.gift-kicker { margin: 0 0 7px; color: #ffe49a; font-size: 15px; font-weight: 800; }
+.lesson-gift-stage:has(.gift-open-title:not([hidden])) {
+  grid-template-columns: minmax(0, 1fr);
+  padding-inline: 12px;
+}
+.lesson-gift h2:has(.gift-open-title:not([hidden])) { padding-inline: 0; }
+.gift-open-title { font-size: clamp(18px, 4.9vw, 27px); white-space: nowrap; }
+@media (max-width: 350px) {
+  .gift-open-title { white-space: normal; text-wrap: balance; }
+  .gift-open-title > span { white-space: nowrap; }
+}
 .gift-instruction { margin: 6px 0 18px; color: #f4e9ff; font-size: 17px; }
 .lesson-gift .entry-game { width: min(100%, 350px); }
 .lesson-gift .entry-game:focus-visible, .gift-box-trigger:focus-visible { outline: 2px solid #fff3a9; outline-offset: 4px; }

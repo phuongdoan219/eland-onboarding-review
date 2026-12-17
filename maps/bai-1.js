@@ -53,9 +53,9 @@
     stage.dataset.giftStage = 'open';
     stage.dataset.screen = 'gift_open';
     journey.track('web_lesson_gift_open', fields);
-    gift.querySelector('#gift-heading').textContent = 'Bộ trang phục cơ bản';
-    gift.querySelector('.gift-instruction').textContent = 'Mặc vào và cùng phiêu lưu nào!';
-    gift.querySelector('.gift-kicker').hidden = false;
+    gift.querySelector('.gift-closed-title').hidden = true;
+    gift.querySelector('.gift-open-title').hidden = false;
+    gift.querySelector('.gift-instruction').hidden = true;
     gift.querySelector('.gift-reveal').hidden = false;
     box.hidden = true;
     openButton.hidden = true;
