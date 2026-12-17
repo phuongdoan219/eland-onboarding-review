@@ -107,11 +107,13 @@
 .study[data-academy-lesson][data-screen="lesson"] {
   --academy-edge: var(--academy-lesson-edge, #7795c6);
   --academy-tint: var(--academy-lesson-tint, #f4f7ff);
+  --academy-width: min(100% - 16px,900px);
   --academy-cap: min(100dvh - 93px, max(574px, 100dvh - 205px));
   --academy-safe: env(safe-area-inset-bottom, 0px);
   --academy-surface: linear-gradient(166deg,
     color-mix(in srgb, var(--academy-tint) 93%, transparent),
     #ffffffed 46%, color-mix(in srgb, var(--academy-tint) 90%, transparent));
+  box-sizing: border-box;
   height: 100dvh;
   padding: 8px 0 0;
   overflow: clip;
@@ -127,7 +129,8 @@
   position: relative;
   display: grid;
   grid-template-rows: auto minmax(0,1fr);
-  width: min(100% - 16px,900px);
+  width: var(--academy-width);
+  min-height: 0;
   height: min(var(--academy-height), var(--academy-cap), 100dvh - 93px - var(--academy-safe));
   margin-inline: auto;
   overflow: hidden;
@@ -237,27 +240,68 @@
   box-shadow: inset 0 0 0 1px var(--academy-edge), 0 3px #e6e1ee;
 }
 .study[data-academy-lesson][data-screen="lesson"] .study-footer-actions { position: relative; }
-.study[data-academy-lesson][data-screen="lesson"] .study-footer:not([data-result]) .study-footer-actions::before,
-.study[data-academy-lesson][data-screen="lesson"] .study-footer[data-result]::before {
+.study[data-academy-lesson][data-screen="lesson"] .study-footer:not([data-result]) .study-footer-actions::before {
   content: "";
   position: absolute;
+  inset: -6px -6px -9px;
   z-index: -1;
   border: 1px solid var(--academy-edge);
   border-radius: 17px;
   background: var(--academy-surface);
   backdrop-filter: blur(13px) saturate(.8);
 }
-.study[data-academy-lesson][data-screen="lesson"] .study-footer-actions::before { inset: -6px -6px -9px; }
-.study[data-academy-lesson][data-screen="lesson"] .study-footer[data-result]::before {
-  inset: 3px max(8px, calc((100% - 1004px)/2)) 4px;
+.study[data-academy-lesson][data-screen="lesson"]:has(.study-footer[data-result]) {
+  display: flex;
+  flex-direction: column;
 }
-.study[data-academy-lesson][data-screen="lesson"] .study-footer[data-result="correct"]::before {
+.study[data-academy-lesson][data-screen="lesson"]:has(.study-footer[data-result]) .academy-glass {
+  border-end-start-radius: 0;
+  border-end-end-radius: 0;
+}
+.study[data-academy-lesson][data-screen="lesson"] .study-footer[data-result] {
+  position: relative;
+  inset: auto;
+  flex: none;
+  width: var(--academy-width);
+  margin-inline: auto;
+  padding-inline: 7px;
+  border: 1px solid;
+  border-top: 0;
+  border-radius: 0 0 23px 23px;
+  backdrop-filter: blur(13px) saturate(.8);
+  animation: none;
+}
+.study[data-academy-lesson][data-screen="lesson"] .study-footer[data-result] > div { width: 100%; }
+.study[data-academy-lesson][data-screen="lesson"] .study-footer[data-result="correct"] {
   background: #eefbf1f5;
   border-color: #83b798;
 }
-.study[data-academy-lesson][data-screen="lesson"] .study-footer[data-result="wrong"]::before {
+.study[data-academy-lesson][data-screen="lesson"] .study-footer[data-result="wrong"] {
   background: #fff1edf7;
   border-color: #d99486;
+}
+@media (min-width:768px) {
+  .study[data-academy-lesson][data-screen="lesson"] {
+    --academy-width: min(100% - 64px,1200px);
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding-top: 24px;
+  }
+  .academy-glass { flex: 1 1 0; height: auto; }
+  .study[data-academy-lesson][data-screen="lesson"] .study-footer {
+    position: relative;
+    inset: auto;
+    flex: none;
+    width: var(--academy-width);
+    margin-inline: auto;
+    padding-inline: 8px;
+  }
+  .study[data-academy-lesson][data-screen="lesson"] .study-footer > div { width: 100%; }
+  .study[data-academy-lesson][data-screen="lesson"]:has(.study-footer[data-result]) {
+    gap: 0;
+    padding-bottom: 24px;
+  }
 }
 @media (max-width:630px) {
   .academy-glass .study-header { padding: 5px 6px 8px; }
