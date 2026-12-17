@@ -90,6 +90,6 @@
   window.ELandJourney = {
     routes, basicSkin, read, write, hasBasicSkin, claimBasicSkin, mascot, track,
     knownLesson, learnedLessons, completedUnits, completeLesson, lessonTitles,
-    zaloGroupUrl: 'https://zalo.me/g/ELAND_PLACEHOLDER'
+    zaloGroupUrl: 'https://zalo.me/g/qagjrkrb1elgzmmihsdf'
   };
 })();
