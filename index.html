@@ -892,10 +892,6 @@
         <a class="ob-zalo-join" data-zalo-join target="_blank" rel="noopener noreferrer">Tham gia nhóm</a>
       </aside>
     </div>
-    <div class="ob-nudge" data-zalo-nudge role="status" hidden>
-      <img src="./assets/zalo.svg" width="25" height="25" alt="">
-      <span></span>
-    </div>
   </header>
 
   <section class="eland-hero" data-pane="welcome" data-motion-paused aria-labelledby="eland-desktop-welcome">
@@ -1180,12 +1176,13 @@
     const buyerPhoneKey = 'eland:preview-buyer-phone';
     let current;
     let verifiedSignupPhone = '';
-    const onboarding = createELandOnboarding(root, openMap, params);
+    const onboarding = createELandOnboarding(root, openMap);
 
     function mapUrl(flow, mapKey = fromGuest ? sourceMap : 'pre-a1') {
       const url = new URL(maps[mapKey], defaultMap);
       url.searchParams.set('flow', flow);
       if (flow === 'parent' || flow === 'child') url.searchParams.set('first', '1');
+      if (params.get('zalo_test') === '1') url.searchParams.set('zalo_test', '1');
       if (fromGuest && params.get('view') === 'overview') url.hash = 'toan-canh';
       return url;
     }

@@ -341,7 +341,7 @@
 }
 .ob-zalo-trigger img { border-radius: 50%; }
 .ob-zalo-tick { position: absolute; top: -3px; left: 28px; display: grid; place-items: center; width: 17px; height: 17px; color: white; background: #217a56; border: 1px solid white; border-radius: 50%; font-size: 11px; }
-.ob-zalo-panel, .ob-nudge {
+.ob-zalo-panel {
   position: absolute;
   right: 0;
   top: calc(100% + 11px);
@@ -352,7 +352,7 @@
   color: #182746;
   box-shadow: 0 7px 22px #35589a26;
 }
-.ob-zalo-panel::before, .ob-nudge::before {
+.ob-zalo-panel::before {
   content: "";
   position: absolute;
   top: -7px;
@@ -373,27 +373,9 @@
 .ob-zalo-panel li::before { content: "✓"; margin-right: 8px; color: var(--ob-blue); font-weight: 800; }
 .ob-zalo-join { display: grid; place-items: center; min-height: 44px; color: white; background: var(--ob-blue); border-radius: 13px; font-weight: 800; text-decoration: none; }
 .ob-zalo-join:focus-visible { outline: 3px solid var(--ob-purple); outline-offset: 3px; }
-.ob-nudge {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  width: min(338px, 100vw - 26px);
-  padding: 8px 12px;
-  top: 72px;
-  right: var(--ob-edge);
-  font-size: 14px;
-  line-height: 1.32;
-  font-weight: 800;
-}
-#eland-onboarding-desktop-1123:has(> .eland-hero:not([hidden])) .ob-nudge { top: 137px; right: clamp(22px,3.45vw,50px); }
-.ob-reminding .ob-zalo-trigger { animation: ob-nudge-shake 420ms ease-in-out; }
-@keyframes ob-nudge-shake {
-  25%, 75% { transform: rotate(-6deg); }
-  50% { transform: rotate(6deg); }
-}
 @keyframes ob-sheet-in { from { transform: translateY(100%); } }
 @media (prefers-reduced-motion: reduce) {
-  .ob-reminding .ob-zalo-trigger, .ob-detail[open], .ob-child-intro:not([hidden]), .ob-grade:not([hidden]) { animation: none !important; }
+  .ob-detail[open], .ob-child-intro:not([hidden]), .ob-grade:not([hidden]) { animation: none !important; }
 }
 
 @media (max-width: 780px) {
@@ -406,11 +388,9 @@
   .ob-zalo-trigger img { width: 34px; height: 34px; }
   .ob-zalo-label { display: none; }
   .ob-zalo, #eland-onboarding-desktop-1123:has(> .eland-hero:not([hidden])) .ob-zalo { top: 13px; right: 12px; }
-  .ob-zalo-panel::before, .ob-nudge::before { right: 17px; }
+  .ob-zalo-panel::before { right: 17px; }
   .ob-zalo-panel { top: calc(100% + 10px); padding: 16px; }
   .ob-zalo-group h2 { font-size: 17px; }
-  .ob-nudge, #eland-onboarding-desktop-1123:has(> .eland-hero:not([hidden])) .ob-nudge { top: 64px; right: 12px; width: min(302px,100vw - 24px); font-size: 13.5px; }
-  .ob-reminding .ob-stage:has(.ob-role:not([hidden])) { padding-top: 46px; }
 }
 
 @media (max-width: 650px) {

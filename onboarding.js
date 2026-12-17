@@ -3,7 +3,7 @@
 const ZALO_GROUP_URL = window.ELandJourney.zaloGroupUrl;
 const ROLE_KEY = 'eland:onboarding-role';
 const PARENT_SELECTION_KEY = 'eland:parent-path';
-const ZALO_JOINED_KEY = 'eland:zalo-joined';
+const ZALO_JOINED_KEY = window.ELandJourney.zaloJoinedKey;
 const CHILD_PANES = new Set(['child_intro', 'child_grade']);
 const ONBOARDING_PANES = new Set(['role_select', 'parent_path', ...CHILD_PANES]);
 const DETAIL_LABELS = [
@@ -95,7 +95,7 @@ function formatRouteDetail(copy) {
   return escaped.replace(/\*([^*]+)\*/g, '<i>$1</i>');
 }
 
-function createELandOnboarding(root, openMap, params) {
+function createELandOnboarding(root, openMap) {
   const stage = root.querySelector('.ob-stage');
   const grid = stage.querySelector('[data-route-grid]');
   const childRoutes = stage.querySelector('[data-child-routes]');
@@ -108,17 +108,13 @@ function createELandOnboarding(root, openMap, params) {
   const zaloPanel = zalo.querySelector('[data-zalo-panel]');
   const zaloJoin = zalo.querySelector('[data-zalo-join]');
   const zaloTick = zalo.querySelector('[data-zalo-tick]');
-  const nudge = root.querySelector('[data-zalo-nudge]');
-  const reminderInterval = params.get('zalo_test') === '1' ? 10000 : 300000;
 
   let screen;
   let role = readOnboardingStorage('localStorage', ROLE_KEY);
   const savedSelection = readOnboardingStorage('sessionStorage', PARENT_SELECTION_KEY);
   let selected = ROUTES.find(route => route.key === savedSelection) ?? ROUTES[0];
   let detailRoute;
-  let joined = readOnboardingStorage('localStorage', ZALO_JOINED_KEY) === '1';
-  let nudgeCount = 0;
-  let nudgeTimeout;
+  let joined = window.ELandJourney.read(ZALO_JOINED_KEY) === '1';
 
   zaloJoin.href = ZALO_GROUP_URL;
   grid.innerHTML = ROUTES.map(route => `
@@ -150,13 +146,7 @@ function createELandOnboarding(root, openMap, params) {
   }
 
   function trackZalo(name) {
-    track(name, { screen_id: screen, nudge_count: nudgeCount });
-  }
-
-  function closeNudge() {
-    clearTimeout(nudgeTimeout);
-    nudge.hidden = true;
-    root.classList.remove('ob-reminding');
+    track(name, { screen: screen, screen_id: screen });
   }
 
   function closeZalo(restoreFocus = false) {
@@ -167,53 +157,30 @@ function createELandOnboarding(root, openMap, params) {
     if (restoreFocus) zaloTrigger.focus();
   }
 
-  function remind() {
-    if (zalo.hidden || dialog.open || !zaloPanel.hidden || document.hidden || joined) return;
-    nudge.querySelector('span').textContent = CHILD_PANES.has(screen)
-      ? 'Nhờ ba mẹ vào nhóm Zalo để giữ hành trình nhé!'
-      : 'Vào nhóm Zalo để được nhắc con học mỗi tối nhé!';
-    nudge.hidden = false;
-    root.classList.add('ob-reminding');
-    nudgeCount += 1;
-    trackZalo('web_zalo_nudge_show');
-    nudgeTimeout = setTimeout(closeNudge, 6000);
-  }
-
-  const reminder = joined ? null : setInterval(remind, reminderInterval);
-
   function syncJoined() {
+    joined = window.ELandJourney.read(ZALO_JOINED_KEY) === '1';
     zaloTick.hidden = !joined;
-    if (joined) {
-      clearInterval(reminder);
-      closeNudge();
-    }
   }
 
   document.addEventListener('click', event => {
     if (!zalo.contains(event.target)) closeZalo();
-    if (!zalo.contains(event.target) && !nudge.contains(event.target)) closeNudge();
   });
   document.addEventListener('keydown', event => {
     if (event.key !== 'Escape' || dialog.open) return;
-    closeNudge();
     closeZalo(true);
   });
   window.addEventListener('storage', event => {
     if (event.key === ZALO_JOINED_KEY && event.newValue === '1') {
-      joined = true;
       syncJoined();
     }
   });
 
   zaloJoin.addEventListener('click', () => {
-    joined = true;
-    writeOnboardingStorage('localStorage', ZALO_JOINED_KEY, '1');
+    window.ELandJourney.joinZalo('header', { role, screen, screen_id: screen });
     syncJoined();
-    trackZalo('web_zalo_join_click');
     closeZalo(true);
   });
   zaloTrigger.addEventListener('click', () => {
-    closeNudge();
     if (!zaloPanel.hidden) {
       closeZalo(true);
       return;
@@ -261,7 +228,6 @@ function createELandOnboarding(root, openMap, params) {
   }
 
   function showDetails() {
-    closeNudge();
     closeZalo();
     renderDetail(selected);
     dialog.showModal();
@@ -358,7 +324,6 @@ function createELandOnboarding(root, openMap, params) {
     if (name !== previous) {
       if (dialog.open) dialog.close();
       closeZalo();
-      closeNudge();
     }
     screen = name;
     for (const image of stage.querySelectorAll('[data-journey-mascot]')) {
@@ -367,7 +332,8 @@ function createELandOnboarding(root, openMap, params) {
     const inFlow = ONBOARDING_PANES.has(name);
     stage.hidden = !inFlow;
     root.classList.toggle('ob-in-flow', inFlow);
-    zalo.hidden = !inFlow && name !== 'welcome';
+    zalo.hidden = name !== 'parent_path';
+    syncJoined();
 
     if (name === 'parent_path') {
       role = 'parent';
@@ -381,6 +347,7 @@ function createELandOnboarding(root, openMap, params) {
     if (!zalo.hidden) trackZalo('web_zalo_widget_view');
   }
 
+  window.addEventListener('pageshow', syncJoined);
   syncJoined();
   return { render, handleButton };
 }

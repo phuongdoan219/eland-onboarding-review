@@ -94,6 +94,36 @@
       journey.track('web_lesson_complete',{...fields,score});
       journey.write(key,'');
       root.innerHTML='<section class="study-empty"><h1>Hoàn thành bài học!</h1><p>'+esc(lesson.unitTitle)+' · '+esc(lesson.title)+'</p><p>Điểm luyện tập <strong>'+score+'</strong></p><a class="study-primary" href="'+esc(mapUrl.href)+'">Về bản đồ</a></section>';
+      if (journey.read(journey.zaloJoinedKey) !== '1') {
+        const result = query('.study-empty');
+        result.insertAdjacentHTML('beforeend', `
+          <aside class="study-zalo-invite">
+            <img src="../assets/zalo.svg" alt="" width="29" height="29">
+            <p>Ba mẹ vào nhóm Zalo để được nhắc con học mỗi tối</p>
+            <a class="entry-action entry-share" target="_blank" rel="noopener noreferrer">Tham gia nhóm</a>
+          </aside>`);
+        const invite = query('.study-zalo-invite');
+        const join = invite.querySelector('a');
+        join.href = journey.zaloGroupUrl;
+        join.addEventListener('click', () => {
+          const copied = journey.joinZalo('lesson_complete', fields, fields.map);
+          invite.remove();
+          query('a').focus();
+          copied.then(success => {
+            if (!success) return;
+            const status = document.createElement('p');
+            status.setAttribute('role', 'status');
+            status.textContent = journey.copiedMessage;
+            result.append(status);
+            setTimeout(() => status.remove(), 5000);
+          });
+        });
+        const syncInvite = () => {
+          if (journey.read(journey.zaloJoinedKey) === '1') invite.remove();
+        };
+        window.addEventListener('storage', syncInvite);
+        window.addEventListener('pageshow', syncInvite);
+      }
       query('a').focus();
     }
     function next(){

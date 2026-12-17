@@ -4,7 +4,9 @@
   const journey = window.ELandJourney;
   const $ = selector => document.querySelector(selector);
   const visitedKey = 'eland:map-visited';
-  const saveShownKey = 'eland:save-link-shown';
+  const communityShownKey = 'eland:community-sheet-shown';
+  const nudgeKey = 'eland:zalo-nudge-count';
+  const check = '<svg aria-hidden="true" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg>';
   const bookmark = '<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 4h12v17l-6-4-6 4z"/></svg>';
   const gift = '<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 9h18v5H3zM5 14v7h14v-7M12 9v12M12 9H8a3 3 0 1 1 3-3zM12 9h4a3 3 0 1 0-3-3z"/></svg>';
 
@@ -49,19 +51,18 @@
       <button type="button" class="entry-save-trigger" aria-haspopup="dialog" aria-label="Lưu lộ trình">${bookmark} <span>Lưu lộ trình</span></button>
       <button type="button" class="entry-zalo-trigger" aria-haspopup="dialog" aria-label="Nhóm Zalo">
         <img src="../assets/zalo.svg" alt="" width="29" height="29">
-        <span>Nhóm Zalo</span>
+        <span class="entry-zalo-label">Nhóm Zalo</span><span class="entry-zalo-tick" hidden aria-label="Đã mở lời mời tham gia">${check}</span>
       </button>`;
     topbar.append(tools);
     const [saveTrigger, zaloTrigger] = tools.querySelectorAll('button');
 
-    const savedUrl = new URL('../', location.href);
-    savedUrl.search = new URLSearchParams({ map: key, grade: route.grade, saved: '1' });
+    const savedUrl = journey.savedRouteUrl(key);
     journey.write('eland:grade', route.grade);
     journey.write('eland:map', key);
 
-    const saveDialog = makeDialog('entry-save-dialog', 'Lộ trình của con đã sẵn sàng!', `
+    const saveDialog = makeDialog('entry-save-dialog', 'Lưu lộ trình', `
       <form method="dialog"><button type="submit" class="entry-close" aria-label="Đóng" autofocus>×</button></form>
-      <h2>Lộ trình của con đã sẵn sàng!</h2>
+      <h2>Lưu lộ trình</h2>
       <p class="entry-subtitle">${route.label} · ${route.area}</p>
       <p>Lưu lại để tối nay con tiếp tục học tiếng Anh miễn phí, mở là vào thẳng bản đồ này.</p>
       <div class="entry-save-actions">
@@ -79,8 +80,7 @@
         <p><strong>iPhone</strong> <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 15V2m-4 4 4-4 4 4M7 9H4v12h16V9h-3"/></svg> Chia sẻ → Thêm vào màn hình chính.</p>
         <p><strong>Android</strong> Mở menu Chrome → Thêm vào màn hình chính.</p>
         <a target="_blank" rel="noopener noreferrer">Mở link lộ trình để thêm</a>
-      </div>
-      <form method="dialog"><button type="submit" class="entry-text-action">Con đang ở cạnh? Vào học ngay →</button></form>`);
+      </div>`);
     const copy = saveDialog.querySelector('.entry-copy');
     const fallback = saveDialog.querySelector('.entry-share-fallback');
     const linkInput = fallback.querySelector('input');
@@ -91,18 +91,18 @@
     linkInput.value = savedUrl.href;
     homeHelp.querySelector('a').href = savedUrl.href;
 
-    function openSave(source) {
+    function openSave() {
       copy.textContent = 'Sao chép link';
       fallback.hidden = true;
       homeHelp.hidden = true;
       homeTrigger.setAttribute('aria-expanded', 'false');
       saveDialog.showModal();
-      track('web_save_link_view', { source });
+      track('web_save_link_view', { source: 'header' });
     }
-    saveTrigger.addEventListener('click', () => openSave('map_header'));
+    saveTrigger.addEventListener('click', openSave);
     saveDialog.addEventListener('close', () => track('web_save_link_close'));
     copy.addEventListener('click', async () => {
-      track('web_save_link_click', { method: 'copy' });
+      track('web_save_link_click', { method: 'copy', source: 'header' });
       fallback.hidden = false;
       zaloWeb.hidden = true;
       const copied = await copyLink(linkInput);
@@ -110,7 +110,7 @@
       status.textContent = copied ? 'Đã sao chép link lộ trình.' : 'Chọn và sao chép link bên dưới.';
     });
     saveDialog.querySelector('.entry-share').addEventListener('click', async () => {
-      track('web_save_link_click', { method: 'zalo_share' });
+      track('web_save_link_click', { method: 'zalo_share', source: 'header' });
       if (navigator.share) {
         try {
           await navigator.share({ title: 'Lộ trình ELand của con', url: savedUrl.href });
@@ -126,28 +126,126 @@
         : 'Sao chép link rồi gửi qua Zalo cho mình hoặc người đang ở nhà với con.';
     });
     homeTrigger.addEventListener('click', () => {
-      if (homeHelp.hidden) track('web_save_link_click', { method: 'home_screen' });
+      if (homeHelp.hidden) track('web_save_link_click', { method: 'home_screen', source: 'header' });
       homeHelp.hidden = !homeHelp.hidden;
       homeTrigger.setAttribute('aria-expanded', String(!homeHelp.hidden));
     });
 
+    const joined = () => journey.read(journey.zaloJoinedKey) === '1';
+    const zaloTick = zaloTrigger.querySelector('.entry-zalo-tick');
+    zaloTrigger.hidden = firstVisit;
+    function syncJoined() {
+      zaloTick.hidden = !joined();
+      if (joined()) hideNudge();
+    }
+
+    const nudge = document.createElement('p');
+    nudge.className = 'entry-zalo-nudge';
+    nudge.hidden = true;
+    nudge.setAttribute('role', 'status');
+    nudge.textContent = 'Vào nhóm Zalo để được nhắc con học mỗi tối nhé!';
+    topbar.append(nudge);
+    let nudgeTimeout;
+    function hideNudge() {
+      clearTimeout(nudgeTimeout);
+      nudge.hidden = true;
+    }
+
     const zaloDialog = makeDialog('entry-zalo-dialog', 'Nhóm Zalo', `
-      <form method="dialog"><button type="submit" class="entry-close" aria-label="Đóng" autofocus>×</button></form>
-      <h2>Nhóm Zalo ELand</h2>
-      <p>Tham gia nhóm để được nhắc con học mỗi tối.</p>
+      <form method="dialog"><button type="submit" class="entry-close" aria-label="Đóng thẻ nhóm Zalo" autofocus>×</button></form>
+      <div class="entry-zalo-group">
+        <img src="../assets/zalo-group-avatar.webp" alt="" width="52" height="52">
+        <h2>ELand - Giúp Con Luyện Tiếng Anh Miễn Phí</h2>
+      </div>
+      <ul class="entry-benefits">
+        <li>${check} Chia sẻ tài liệu tiếng Anh mới nhất</li>
+        <li>${check} Dành riêng cho con lớp 1–9</li>
+        <li>${check} Cùng con duy trì học mỗi ngày</li>
+      </ul>
       <a class="entry-action entry-share" target="_blank" rel="noopener noreferrer">Tham gia nhóm</a>`);
     const zaloJoin = zaloDialog.querySelector('a');
     zaloJoin.href = journey.zaloGroupUrl;
     zaloTrigger.addEventListener('click', () => {
+      hideNudge();
       zaloDialog.showModal();
-      track('web_zalo_widget_open', { screen_id: 'map' });
+      track('web_zalo_widget_open', { screen: 'map', screen_id: 'map' });
     });
-    zaloDialog.addEventListener('close', () => track('web_zalo_widget_close', { screen_id: 'map' }));
+    zaloDialog.addEventListener('close', () => track('web_zalo_widget_close', { screen: 'map', screen_id: 'map' }));
     zaloJoin.addEventListener('click', () => {
-      journey.write('eland:zalo-joined', '1');
-      track('web_zalo_join_click', { screen_id: 'map' });
+      journey.joinZalo('header', { role, grade: route.grade, screen: 'map', screen_id: 'map' });
+      syncJoined();
       zaloDialog.close();
     });
+    window.addEventListener('storage', event => {
+      if (event.key === journey.zaloJoinedKey || event.key === null) syncJoined();
+    });
+    window.addEventListener('pageshow', syncJoined);
+    syncJoined();
+
+    if (!firstVisit) {
+      track('web_zalo_widget_view', { screen: 'map', screen_id: 'map' });
+      if (role === 'parent' && !joined()) {
+        const test = params.get('zalo_test') === '1';
+        let count = 0;
+        try { count = Math.min(3, Number(sessionStorage.getItem(nudgeKey)) || 0); } catch {}
+        function remind() {
+          if (joined() || count >= 3) return;
+          if (!document.hidden && !document.querySelector('dialog[open], #overlay:not([hidden])')) {
+            nudge.hidden = false;
+            nudgeTimeout = setTimeout(hideNudge, 6000);
+            count++;
+            try { sessionStorage.setItem(nudgeKey, String(count)); } catch {}
+            track('web_zalo_nudge_show', { screen: 'map', count });
+          }
+          if (count < 3) setTimeout(remind, test ? 10000 : 300000);
+        }
+        if (count < 3) setTimeout(remind, test ? 10000 : 60000);
+        document.addEventListener('click', hideNudge);
+      }
+    }
+
+    function openCommunity() {
+      journey.write(communityShownKey, '1');
+      const title = 'Lộ trình ' + route.area + ' của con đã sẵn sàng!';
+      const community = makeDialog('entry-community-dialog', title, `
+        <form method="dialog"><button type="submit" value="close" class="entry-close" aria-label="Đóng" autofocus>×</button></form>
+        <h2>${title}</h2>
+        <p class="entry-subtitle">${route.label} · ~400 từ · chỉ 10 phút mỗi ngày</p>
+        <p class="entry-community-intro">Vào cộng đồng ELand để không bỏ lỡ buổi học nào:</p>
+        <ul class="entry-benefits">
+          <li>${check} Nhắc con học mỗi tối, mở là vào đúng bản đồ này</li>
+          <li>${check} Tài liệu tiếng Anh ${route.label.toLowerCase()} mới nhất, miễn phí</li>
+          <li>${check} Dành riêng cho phụ huynh có con lớp 1–9</li>
+        </ul>
+        <a class="entry-action entry-share entry-join" target="_blank" rel="noopener noreferrer">
+          <img src="../assets/zalo.svg" alt="" width="22" height="22"> Tham gia Cộng đồng ELand miễn phí
+        </a>
+        <form method="dialog"><button type="submit" value="learn_now" class="entry-text-action">Con đang ở cạnh? Vào học ngay →</button></form>`);
+      const join = community.querySelector('a');
+      join.href = journey.zaloGroupUrl;
+      join.addEventListener('click', () => {
+        const copied = journey.joinZalo('community_sheet', { role, grade: route.grade }, key);
+        community.close('join');
+        syncJoined();
+        copied.then(success => {
+          if (!success) return;
+          const toast = document.createElement('p');
+          toast.className = 'entry-copy-confirmation';
+          toast.setAttribute('role', 'status');
+          toast.textContent = journey.copiedMessage;
+          stage.append(toast);
+          setTimeout(() => toast.remove(), 5000);
+        });
+      });
+      community.addEventListener('close', () => {
+        if (community.returnValue !== 'join') {
+          track('web_community_sheet_close', { method: community.returnValue === 'learn_now' ? 'learn_now' : 'close' });
+        }
+        stage.querySelector('.entry-lesson-start')?.focus({ preventScroll: true });
+      }, { once: true });
+      community.showModal();
+      track('web_community_sheet_view');
+    }
 
     let launching = false;
     function launchLesson(source, unit = 1, lessonNumber = 1) {
@@ -156,6 +254,7 @@
       if (source) track('web_map_unit1_click', { source });
       const lesson = new URL('./bai-1.html', location.href);
       lesson.search = new URLSearchParams({ map: key, unit, lesson: lessonNumber, flow });
+      if (params.get('zalo_test') === '1') lesson.searchParams.set('zalo_test', '1');
       const current = new URL(location.href);
       current.searchParams.delete('first');
       current.searchParams.delete('saved');
@@ -213,9 +312,8 @@
       }, { once: true });
       welcome.showModal();
       track('web_return_view', { entry: 'saved_link' });
-    } else if (firstVisit && role === 'parent' && journey.read(saveShownKey) !== '1') {
-      journey.write(saveShownKey, '1');
-      openSave('map_parent');
+    } else if (firstVisit && role === 'parent' && !joined() && journey.read(communityShownKey) !== '1') {
+      openCommunity();
     }
 
     window.addEventListener('pageshow', event => {

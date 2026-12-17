@@ -17,6 +17,7 @@
   const fields = { role, grade: route.grade, map, unit, lesson };
   const mapUrl = new URL('./' + route.file, location.href);
   mapUrl.search = new URLSearchParams({ flow: role ?? (flow === 'signup' ? 'signup' : 'survey'), resume: '1' });
+  if (params.get('zalo_test') === '1') mapUrl.searchParams.set('zalo_test', '1');
   document.querySelector('.lesson-exit').href = mapUrl.href;
   document.querySelector('.lesson-kicker').textContent = route.area + ' · Unit ' + unit;
   const gift = document.querySelector('.lesson-gift');

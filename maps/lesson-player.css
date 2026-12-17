@@ -94,3 +94,14 @@
   .entry-lesson-page:has(.study:not([hidden])) > .lesson-companion { bottom: 82px; left: 2px; }
   .study-pairs { grid-template-columns: repeat(3,minmax(0,1fr)); }
 }
+
+.study-zalo-invite {
+  display: grid; grid-template-columns: 29px minmax(0,1fr) auto; gap: 12px; align-items: center;
+  margin: 23px 0 0; padding: 12px; border-radius: 14px; border: 1px solid #dceaff; background: #f4f9ff;
+  text-align: left;
+}
+.study-zalo-invite p { margin: 0; font-size: 15px; }
+.study-zalo-invite .entry-action { min-height: 43px; width: auto; padding: 8px 12px; }
+@media(max-width: 420px) {
+  .study-zalo-invite .entry-action { grid-column: 2; justify-self: start; }
+}

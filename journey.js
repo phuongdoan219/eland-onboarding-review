@@ -7,6 +7,30 @@
     'pre-a2': { file: '08-map-prea2-vuong-quoc-pha-le-20-unit.html', grade: '6-7', label: 'Lớp 6–7', area: 'Sa mạc Cát Đỏ' },
     a2: { file: '09-map-a2-thanh-pho-phieu-luu-30-unit.html', grade: '8-9', label: 'Lớp 8–9', area: 'Thành phố Trên Sóng' }
   };
+  const zaloGroupUrl = 'https://zalo.me/g/qagjrkrb1elgzmmihsdf';
+  const zaloJoinedKey = 'eland:zalo-joined';
+  const copiedMessage = 'Đã sao chép link lộ trình của con. Ba mẹ dán vào tin nhắn Zalo để tối mở lại nhé.';
+
+  function savedRouteUrl(map) {
+    const url = new URL('/', location.href);
+    url.search = new URLSearchParams({ map, grade: routes[map].grade, saved: '1' });
+    return url;
+  }
+
+  function joinZalo(source, fields, map) {
+    let copied = Promise.resolve(false);
+    if (map) {
+      try {
+        copied = navigator.clipboard.writeText(savedRouteUrl(map).href).then(() => true, () => false);
+      } catch {
+        // Let the link open normally in browsers without clipboard access.
+      }
+    }
+    write(zaloJoinedKey, '1');
+    track('web_zalo_join_click', { ...fields, source });
+    return copied;
+  }
+
   const basicSkin = 'soi-mac-dinh';
   const previewUnits = 3;
   const lessonTitles = ['Khám phá', 'Giải mã', 'Rèn luyện', 'Tỏa sáng'];
@@ -90,6 +114,6 @@
   window.ELandJourney = {
     routes, basicSkin, read, write, hasBasicSkin, claimBasicSkin, mascot, track,
     knownLesson, learnedLessons, completedUnits, completeLesson, lessonTitles,
-    zaloGroupUrl: 'https://zalo.me/g/qagjrkrb1elgzmmihsdf'
+    zaloGroupUrl, zaloJoinedKey, copiedMessage, savedRouteUrl, joinZalo
   };
 })();

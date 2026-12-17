@@ -385,12 +385,12 @@
 @media (max-width: 650px) {
   .entry-map-tools { gap: 5px; }
   .entry-map-tools .entry-zalo-trigger { width: 44px; padding: 0; }
-  .entry-zalo-trigger span { display: none; }
+  .entry-zalo-trigger .entry-zalo-label { display: none; }
   body:not(.entry-first-visit) .entry-save-trigger { width: 44px; padding: 0; }
   body:not(.entry-first-visit) .entry-save-trigger span { display: none; }
   body:not(.entry-first-visit) .topbar .map-header-actions { order: 1; }
   .entry-first-visit .topbar { flex-wrap: nowrap; }
-  .entry-save-dialog {
+  .entry-save-dialog, .entry-community-dialog {
     position: fixed;
     inset: auto 0 0;
     width: 100%;
@@ -403,4 +403,36 @@
 @media (prefers-reduced-motion: reduce) {
   .entry-first-visit #pins[data-unit-theme] .pin[data-unit="1"]::before { animation: none; }
   .entry-first-visit #pins[data-unit-theme] .pin[data-unit="1"] { transition: none; }
+}
+
+.entry-zalo-trigger { position: relative; }
+.entry-zalo-tick {
+  position: absolute; top: -4px; left: 26px; display: grid; place-items: center; width: 17px; height: 17px;
+  color: white; background: #217a56; border: 1px solid white; border-radius: 50%;
+}
+.entry-map-tools .entry-zalo-tick svg { width: 12px; height: 12px; stroke-width: 3; }
+.entry-zalo-nudge {
+  position: absolute; right: 14px; top: calc(100% + 9px); z-index: 2; max-width: min(320px, calc(100% - 28px));
+  margin: 0; padding: 10px 13px; border: 1px solid #cde0ff; border-radius: 13px; background: white;
+  color: #18345e; font: 800 14px/1.4 Nunito, "Segoe UI", sans-serif; box-shadow: 0 4px 16px #12306430;
+  pointer-events: none;
+}
+.entry-zalo-group { display: flex; gap: 10px; align-items: center; padding-right: 31px; }
+.entry-zalo-group img { border-radius: 50%; flex: none; }
+.entry-zalo-group h2 { font-size: 19px; margin: 0; }
+.entry-benefits { display: grid; gap: 9px; margin: 14px 0 18px; padding: 0; list-style: none; }
+.entry-benefits li { display: flex; gap: 8px; align-items: start; }
+.entry-benefits svg { width: 18px; height: 18px; margin-top: 2px; color: #17664b; stroke-width: 2.6; }
+.entry-community-dialog .entry-community-intro { margin: 15px 0 0; }
+.entry-community-dialog .entry-subtitle { margin-top: 8px; }
+.entry-action.entry-join { display: flex; gap: 8px; justify-content: center; align-items: center; min-height: 52px; }
+.entry-join img { border-radius: 50%; flex: none; }
+.entry-copy-confirmation {
+  position: absolute; z-index: 10; bottom: 82px; left: 50%; transform: translateX(-50%);
+  width: min(410px, calc(100% - 30px)); margin: 0; padding: 10px 14px; border-radius: 12px;
+  background: #211e3a; color: white; text-align: center; font: 700 14px/1.4 Nunito, "Segoe UI", sans-serif;
+  pointer-events: none;
+}
+@media (min-width: 651px) {
+  .entry-save-dialog { position: fixed; inset: 82px 22px auto auto; margin: 0; width: min(380px, calc(100% - 40px)); }
 }
