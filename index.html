@@ -16,6 +16,7 @@
 </style>
 <link rel="stylesheet" href="./site-chrome.css">
 <link rel="stylesheet" href="./onboarding.css">
+<link rel="icon" href="./assets/f38871835347383c43292fa0.png">
 </head>
 <body>
 <style>
@@ -967,7 +968,7 @@
       <div class="ob-parent-intro">
         <button type="button" class="ob-back" data-back="role_select" aria-label="Quay lại màn chọn vai">←</button>
         <div class="ob-parent-heading">
-          <img src="./assets/eland-welcome-pose-07.webp" alt="" width="56" height="56">
+          <img src="./assets/eland-welcome-pose-07.webp" data-journey-mascot="07" alt="" width="56" height="56">
           <h1 id="ob-parent-title">Chào mừng ba mẹ đến với ELand!</h1>
         </div>
         <p>Con luyện nghe – nói tiếng Anh qua những chuyến phiêu lưu kì thú, với phương pháp <strong>REDS độc quyền</strong> giúp con cải thiện giao tiếp chỉ với 10 phút mỗi ngày.</p>
@@ -984,7 +985,7 @@
 
     <section class="ob-child-intro" data-pane="child_intro" aria-labelledby="ob-child-intro-title" hidden>
       <button type="button" class="ob-back" data-back="role_select" aria-label="Quay lại màn chọn vai">←</button>
-      <img class="ob-story-wolf" src="./assets/eland-welcome-pose-03.webp" alt="" width="360" height="360">
+      <img class="ob-story-wolf" src="./assets/eland-welcome-pose-03.webp" data-journey-mascot="03" alt="" width="360" height="360">
       <div class="ob-story-footer">
         <div class="ob-speech ob-story-speech">
           <h1 id="ob-child-intro-title">Sói</h1>
@@ -997,7 +998,7 @@
     <section class="ob-grade" data-pane="child_grade" aria-labelledby="ob-grade-title" hidden>
       <button type="button" class="ob-back" data-back="child_intro" aria-label="Quay lại màn Gặp Sói">←</button>
       <div class="ob-grade-speech">
-        <img src="./assets/eland-welcome-pose-07.webp" alt="" width="96" height="96">
+        <img src="./assets/eland-welcome-pose-07.webp" data-journey-mascot="07" alt="" width="96" height="96">
         <p class="ob-speech">Chỉ có thần chú tiếng Anh mới đánh thức chuông dậy được. Tham gia hành trình học thần chú cùng mình nhé!</p>
       </div>
       <h1 id="ob-grade-title">Bạn học lớp mấy?</h1>
@@ -1145,6 +1146,7 @@
   </div>
 </footer>
 
+<script src="./journey.js"></script>
 <script src="./onboarding.js"></script>
 <script>
   (() => {
@@ -1159,15 +1161,16 @@
     const successDialog = root.querySelector('#eland-signup-success-dialog');
     const continueButton = successDialog.querySelector('[data-success-continue]');
     const signupBack = root.querySelector('[data-signup-back]');
-    // The map keys follow the four grade groups shown in question 1.
-    const maps = {
-      'pre-a1': '06d-map-noi-cau-20-unit.html',
-      a1: '07-map-a1-rung-thi-tham-30-unit.html',
-      'pre-a2': '08-map-prea2-vuong-quoc-pha-le-20-unit.html',
-      a2: '09-map-a2-thanh-pho-phieu-luu-30-unit.html'
-    };
+    const routes = window.ELandJourney.routes;
+    const maps = Object.fromEntries(Object.entries(routes).map(([key, route]) => [key, route.file]));
     const params = new URLSearchParams(window.location.search);
     const sourceMap = params.get('map');
+    if (params.get('saved') === '1' && Object.hasOwn(routes, sourceMap) && params.get('grade') === routes[sourceMap].grade) {
+      const savedMap = new URL('./maps/' + maps[sourceMap], location.href);
+      savedMap.searchParams.set('saved', '1');
+      location.replace(savedMap);
+      return;
+    }
     const source = params.get('from');
     const fromGuest = Object.hasOwn(maps, sourceMap) && ['guest-profile', 'guest-map'].includes(source);
     const defaultMap = new URL('./maps/' + maps['pre-a1'], window.location.href);
@@ -1378,6 +1381,10 @@
     const button = hero.querySelector('[data-welcome-greeting]');
     const toggle = hero.querySelector('[data-welcome-motion-toggle]');
     const wolf = button.querySelector('.eland-wolf');
+    if (window.ELandJourney.hasBasicSkin()) wolf.src = './assets/soi-mac-dinh.webp';
+    window.addEventListener('pageshow', event => {
+      if (event.persisted && window.ELandJourney.hasBasicSkin() && !wolf.src.endsWith('/soi-mac-dinh.webp')) location.reload();
+    });
     const poseContainer = button.querySelector('.eland-wolf-poses');
     const star = button.querySelector('.eland-greeting-star');
     const butterfly = button.querySelector('.eland-welcome-butterfly');
@@ -1425,7 +1432,7 @@
         image.className = 'eland-wolf-pose';
         image.alt = '';
         image.draggable = false;
-        image.src = './assets/eland-welcome-pose-' + id + '.webp';
+        image.src = './assets/' + window.ELandJourney.mascot(id);
         await image.decode();
         return { id, image };
       });

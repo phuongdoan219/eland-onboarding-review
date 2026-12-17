@@ -1,6 +1,6 @@
 'use strict';
 
-const ZALO_GROUP_URL = 'https://zalo.me/g/ELAND_PLACEHOLDER';
+const ZALO_GROUP_URL = window.ELandJourney.zaloGroupUrl;
 const ROLE_KEY = 'eland:onboarding-role';
 const PARENT_SELECTION_KEY = 'eland:parent-path';
 const ZALO_JOINED_KEY = 'eland:zalo-joined';
@@ -361,6 +361,9 @@ function createELandOnboarding(root, openMap, params) {
       closeNudge();
     }
     screen = name;
+    for (const image of stage.querySelectorAll('[data-journey-mascot]')) {
+      image.src = './assets/' + window.ELandJourney.mascot(image.dataset.journeyMascot);
+    }
     const inFlow = ONBOARDING_PANES.has(name);
     stage.hidden = !inFlow;
     root.classList.toggle('ob-in-flow', inFlow);

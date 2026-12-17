@@ -255,7 +255,18 @@
     if (!document.hidden) sync();
   });
 
+  function autoOpen() {
+    const params = new URLSearchParams(location.search);
+    if (document.body.classList.contains('entry-first-visit') || params.get('resume') === '1' ||
+        document.querySelector('.entry-dialog[open]')) return;
+    const day = vietnamDay();
+    if (read(shownKey) !== String(day) && read(checkPrefix + day) !== '1') open();
+  }
+
   sync();
-  const day = vietnamDay();
-  if (read(shownKey) !== String(day) && read(checkPrefix + day) !== '1') open();
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', autoOpen, { once: true });
+  } else {
+    autoOpen();
+  }
 })();

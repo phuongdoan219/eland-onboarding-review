@@ -151,10 +151,14 @@ body{background:#327997}.stage{background:#327997}.world{width:1px;height:1px;ov
 </style>
 <link rel="stylesheet" href="./map-header.css">
 <link rel="stylesheet" href="./map-unit-adventure.css">
+<link rel="stylesheet" href="./map-entry.css">
+<link rel="icon" href="../assets/f38871835347383c43292fa0.png">
 <script defer src="./map-unit-adventure.js"></script>
 </head>
 <body data-onboarding-url="../index.html">
 <script src="./map-actions.js"></script>
+<script src="../journey.js"></script>
+<script src="./map-entry.js"></script>
 <svg class="icons" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
 <symbol id="star" viewBox="0 0 24 24"><path d="m12 2 2.5 6.8 7.3.3-5.7 4.6 1.9 7.1-6-4-6 4 1.9-7.1L2.2 9.1l7.3-.3Z"/></symbol>
 <symbol id="target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2"/><path d="M12 1v4m0 14v4M1 12h4m14 0h4"/></symbol>
@@ -347,7 +351,7 @@ body{background:#327997}.stage{background:#327997}.world{width:1px;height:1px;ov
   const model=createModel(),stage=$('#stage'),world=$('#world'),storageKey='eland-a2-map-30-unit-v1';
   let saved={};try{const value=JSON.parse(localStorage.getItem(storageKey)||'{}');if(value&&typeof value==='object')saved=value;}catch{}
   const state=createState(saved),rect=stage.getBoundingClientRect(),camera=makeCamera(rect.width,rect.height,model.bounds);
-  let zone=Math.floor((state.active-1)/4),overview=false,suppressUntil=0,toastTimer,restoreFocus=null;
+  let zone=Math.floor((state.active-1)/4),overview=false,suppressUntil=0,toastTimer,restoreFocus=null,firstVisit=false;
   const pointers=new Map();let gesture=null;
   const icon=id=>`<svg aria-hidden="true"><use href="#${id}"/></svg>`;
   const escape=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -487,6 +491,7 @@ body{background:#327997}.stage{background:#327997}.world{width:1px;height:1px;ov
     else if(ps.length===1)gesture={mode:'pan',last:{...ps[0]},origin:{...ps[0]},moved:gesture?.moved||false};else gesture=null;
   }
   stage.addEventListener('pointerdown',e=>{
+    if(firstVisit)return;
     if(e.button!==undefined&&e.button!==0)return;
     if(e.target.closest('.ui'))return;
     pointers.set(e.pointerId,point(e));
@@ -508,7 +513,7 @@ body{background:#327997}.stage{background:#327997}.world{width:1px;height:1px;ov
   });
   function endPointer(e){if(!pointers.has(e.pointerId))return;const moved=gesture?.moved;pointers.delete(e.pointerId);try{stage.releasePointerCapture(e.pointerId)}catch{};if(moved)suppressUntil=performance.now()+250;rebase();if(!pointers.size)stage.classList.remove('dragging');}
   stage.addEventListener('pointerup',endPointer);stage.addEventListener('pointercancel',endPointer);stage.addEventListener('lostpointercapture',e=>{if(pointers.has(e.pointerId))endPointer(e);});
-  stage.addEventListener('wheel',e=>{if(e.target.closest('.ui'))return;e.preventDefault();const p=point(e),delta=e.deltaY*(e.deltaMode===1?16:e.deltaMode===2?camera.height:1);zoom(Math.exp(-clamp(delta,-500,500)*.0015),p.x,p.y);},{passive:false});
+  stage.addEventListener('wheel',e=>{if(firstVisit||e.target.closest('.ui'))return;e.preventDefault();const p=point(e),delta=e.deltaY*(e.deltaMode===1?16:e.deltaMode===2?camera.height:1);zoom(Math.exp(-clamp(delta,-500,500)*.0015),p.x,p.y);},{passive:false});
   document.addEventListener('keydown',e=>{
     if(!$('#overlay').hidden){
       if(e.key==='Escape'){e.preventDefault();closeDialog();return;}
@@ -517,14 +522,24 @@ body{background:#327997}.stage{background:#327997}.world{width:1px;height:1px;ov
         if(e.shiftKey&&(document.activeElement===first||document.activeElement===$('#dialog'))){e.preventDefault();last?.focus();}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first?.focus();}
       }return;
     }
-    if(e.target.closest?.('input,textarea,select'))return;
+    if(firstVisit||e.target.closest?.('dialog,input,textarea,select'))return;
     const keys=['+','=','-','_','Home','End','ArrowLeft','ArrowRight','ArrowUp','ArrowDown'];if(!keys.includes(e.key))return;
     if(e.key.startsWith('Arrow')&&e.target.closest?.('.ui'))return;
     e.preventDefault();if(e.key==='Home')fit();else if(e.key==='End')locate();else if(e.key==='+'||e.key==='=')zoom(1.25);else if(e.key==='-'||e.key==='_')zoom(.8);else{camera.pan(e.key==='ArrowLeft'?100:e.key==='ArrowRight'?-100:0,e.key==='ArrowUp'?100:e.key==='ArrowDown'?-100:0);render();}
   });
-  window.addEventListener('resize',()=>{const r=stage.getBoundingClientRect();camera.resize(r.width,r.height);if(overview)camera.fitWorld();render();});
+  function focusSpotlight(){
+    const first=unit(1);overview=false;
+    camera.focus(first.x,first.y,Math.max(normalScale(),.75));
+    camera.x=camera.width/2-first.x*camera.scale;
+    camera.y=camera.height*.43-first.y*camera.scale;
+    render();
+  }
+  window.addEventListener('resize',()=>{const r=stage.getBoundingClientRect();camera.resize(r.width,r.height);if(firstVisit){focusSpotlight();return;}if(overview)camera.fitWorld();render();});
   window.WonderlandMapDemo={getSnapshot:()=>({completed:state.completed,active:state.active,selected:state.selected,zone,overview,pointerCount:pointers.size,camera:{x:camera.x,y:camera.y,scale:camera.scale,min:camera.min,max:camera.max,width:camera.width,height:camera.height}})};
   goZone(zone);state.selected=state.active;updateContent();if(window.location?.hash==='#toan-canh')fit();
+  firstVisit=window.ELandMapEntry.init();
+  const viewport=stage.getBoundingClientRect();camera.resize(viewport.width,viewport.height);
+  if(firstVisit)focusSpotlight();else if(overview)fit();else render();
 })();
 
 </script>

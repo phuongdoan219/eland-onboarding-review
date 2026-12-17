@@ -1,0 +1,67 @@
+(() => {
+  'use strict';
+
+  const routes = {
+    'pre-a1': { file: '06d-map-noi-cau-20-unit.html', grade: '1-3', label: 'Lớp 1–3', area: 'Học viện Ánh Sao' },
+    a1: { file: '07-map-a1-rung-thi-tham-30-unit.html', grade: '4-5', label: 'Lớp 4–5', area: 'Rừng Thì Thầm' },
+    'pre-a2': { file: '08-map-prea2-vuong-quoc-pha-le-20-unit.html', grade: '6-7', label: 'Lớp 6–7', area: 'Sa mạc Cát Đỏ' },
+    a2: { file: '09-map-a2-thanh-pho-phieu-luu-30-unit.html', grade: '8-9', label: 'Lớp 8–9', area: 'Thành phố Trên Sóng' }
+  };
+  const basicSkin = 'soi-mac-dinh';
+
+  function read(key) {
+    for (const store of ['localStorage', 'sessionStorage']) {
+      try {
+        const value = window[store].getItem(key);
+        if (value !== null) return value;
+      } catch {
+        // Embedded browsers may restrict storage.
+      }
+    }
+    return null;
+  }
+
+  function write(key, value) {
+    for (const store of ['localStorage', 'sessionStorage']) {
+      try {
+        window[store].setItem(key, value);
+        return;
+      } catch {
+        // Keep state for this tab if only session storage is available.
+      }
+    }
+  }
+
+  function wardrobe() {
+    try {
+      const value = JSON.parse(read('eland:wardrobe'));
+      return Array.isArray(value) ? value : [];
+    } catch {
+      return [];
+    }
+  }
+
+  function hasBasicSkin() {
+    return wardrobe().includes(basicSkin);
+  }
+
+  function claimBasicSkin() {
+    const items = wardrobe();
+    if (!items.includes(basicSkin)) write('eland:wardrobe', JSON.stringify([...items, basicSkin]));
+    write('eland:skin', basicSkin);
+  }
+
+  function mascot(pose) {
+    return hasBasicSkin() ? 'soi-mac-dinh.webp' : 'eland-welcome-pose-' + pose + '.webp';
+  }
+
+  function track(name, fields = {}) {
+    window.gtag?.('event', name, fields);
+    console.info('[track]', name, fields);
+  }
+
+  window.ELandJourney = {
+    routes, basicSkin, read, write, hasBasicSkin, claimBasicSkin, mascot, track,
+    zaloGroupUrl: 'https://zalo.me/g/ELAND_PLACEHOLDER'
+  };
+})();
