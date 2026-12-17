@@ -14,6 +14,28 @@
   --caption-inset: #f5d7912b;
 }
 
+body:has(#pins[data-unit-theme="pre-a1"]) .unit-lessons .unit-lesson {
+  position: relative;
+  border-color: var(--lesson-edge);
+  border-bottom-width: 2px;
+}
+body:has(#pins[data-unit-theme="pre-a1"]) .unit-lesson[data-lesson="1"] { --lesson-edge: #7795c6; }
+body:has(#pins[data-unit-theme="pre-a1"]) .unit-lesson[data-lesson="2"] { --lesson-edge: #79a998; }
+body:has(#pins[data-unit-theme="pre-a1"]) .unit-lesson[data-lesson="3"] { --lesson-edge: #c99b79; }
+body:has(#pins[data-unit-theme="pre-a1"]) .unit-lesson[data-lesson="4"] { --lesson-edge: #c6a34b; }
+body:has(#pins[data-unit-theme="pre-a1"]) .unit-lessons .unit-lesson[aria-pressed="true"] {
+  box-shadow: 0 0 0 2px color-mix(in srgb,var(--lesson-edge) 30%,transparent);
+}
+body:has(#pins[data-unit-theme="pre-a1"]) .unit-lesson:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  left: 30px;
+  top: calc(100% + 2px);
+  height: 10px;
+  border-left: 3px dotted #a998bf;
+  pointer-events: none;
+}
+
 #pins[data-unit-theme="a1"] {
   --unit-atlas-x: 33.333333%;
   --unit-number-y: 65%;
