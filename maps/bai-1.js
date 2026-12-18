@@ -10,6 +10,7 @@
   }
 
   const route = journey.routes[map];
+  const testMode = map === 'pre-a1' && params.get('kiemthu') === '1';
   const flow = params.get('flow');
   const role = ['parent', 'child'].includes(flow) ? flow : null;
   const unit = Number(params.get('unit') ?? 1);
@@ -40,9 +41,9 @@
 
   function begin() {
     companion.hidden = false;
-    if (journey.knownLesson(map, unit, lesson)) {
+    if (testMode || journey.knownLesson(map, unit, lesson)) {
       lessonArea.hidden = true;
-      window.ELandLessonPlayer.mount({ journey, fields, mapUrl, showFallback });
+      window.ELandLessonPlayer.mount({ journey, fields, mapUrl, showFallback, testMode });
     } else {
       showFallback();
     }
@@ -87,6 +88,8 @@
     gift.close();
     begin();
   }
+
+  if (testMode) { begin(); return; }
 
   journey.write('eland:map-visited', '1');
   journey.track('web_lesson_start', fields);

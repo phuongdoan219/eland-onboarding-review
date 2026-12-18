@@ -1,0 +1,93 @@
+.lesson-test {
+  position: fixed;
+  top: 12px;
+  left: 8px;
+  z-index: 6;
+  width: min(100% - 16px, 470px);
+  margin: 0;
+  pointer-events:none;
+  color: #302148;
+  font-size: 14px;
+}
+.lesson-test summary {
+  display: grid;
+  place-items: center;
+  width: max-content;
+  min-height: 36px;
+  padding-inline: 12px;
+  border: 1px solid #ded0f3;
+  border-radius: 9px;
+  background: #faf5ff;
+  cursor: pointer;
+  pointer-events:auto;
+  font-weight: 800;
+  list-style: none;
+}
+.lesson-test summary::-webkit-details-marker { display: none; }
+.lesson-test-icon { display: none; }
+.lesson-test-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  max-height: min(245px, 36dvh);
+  margin-top: 4px;
+  padding: 7px;
+  border: 1px solid #ded0f3;
+  border-radius: 12px;
+  background: #faf5ff;
+  overflow: auto;
+  pointer-events:auto;
+}
+.lesson-test-panel > :not(.lesson-test-list) { flex: none; }
+.lesson-test-position, .lesson-test-status { margin: 0; font-weight: 800; }
+.lesson-test-actions { display: flex; flex-wrap: wrap; gap: 4px; }
+.lesson-test-actions button {
+  padding: 4px 7px;
+  border: 1px solid #d1c0ed;
+  border-radius: 6px;
+  background: #fff;
+  color: #502c92;
+  font: inherit;
+  font-weight: 800;
+  cursor: pointer;
+}
+.lesson-test-actions button:disabled { opacity: .55; cursor: default; }
+.lesson-test-links { display: grid; gap: 1px; }
+.lesson-test a { color: #502c92; }
+.lesson-test-list {
+  min-height: 40px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+.lesson-test-list a {
+  display: flex;
+  justify-content: space-between;
+  gap: 6px;
+  padding: 5px 7px;
+  border-bottom: 1px solid #e7def4;
+  text-decoration: none;
+}
+.lesson-test-list a:hover, .lesson-test-list [aria-current] { background: #e9ddfd; }
+.lesson-test-list span { flex: none; }
+.lesson-test :focus-visible { outline: 2px solid #6b43c4; outline-offset: -2px; }
+.lesson-test-mode .study:has([data-result="correct"]) :is([data-test-pick],[data-pair][aria-pressed="true"],[data-answer]) {
+  color: #276338;
+  background: #e7f9e9;
+  border-color: #83b798;
+}
+.lesson-test-mode .study:has([data-result="wrong"]) :is([data-test-pick],[data-pair][aria-pressed="true"],[data-answer]) {
+  color: #a63748;
+  background: #ffefee;
+  border-color: #d99486;
+}
+@media (max-width: 767px) {
+  .lesson-test { top:auto; bottom:81px; left:auto; right:8px; }
+  .lesson-test summary { margin-left:auto; width:26px; min-height:25px; padding:0; border-radius:8px; font-size:11px; }
+  .lesson-test-label { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
+  .lesson-test-icon { display:inline; }
+  .lesson-test-panel { position:absolute; bottom:29px; right:0; width:100%; max-height:min(410px, 67dvh); }
+  .lesson-test-mode:has(.study[data-state]) .lesson-test { bottom:113px; }
+}
