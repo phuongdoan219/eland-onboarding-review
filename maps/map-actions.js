@@ -39,11 +39,13 @@
     }
   }
 
-  if (new URLSearchParams(window.location.search).get('flow') !== 'signup') {
+  const params = new URLSearchParams(location.search);
+  const testMode = location.pathname.endsWith('/06d-map-noi-cau-20-unit.html') && params.get('kiemthu') === '1';
+  if (!testMode && params.get('flow') !== 'signup') {
     clearBuyerPhone();
     window.addEventListener('pageshow', clearBuyerPhone);
   }
-  window.addEventListener('wonderland:logout', clearBuyerPhone);
+  if (!testMode) window.addEventListener('wonderland:logout', clearBuyerPhone);
 
   function bind(openDialog) {
     const attendanceScript = document.createElement('script');

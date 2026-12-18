@@ -43,6 +43,17 @@
     const role = ['parent', 'child'].includes(requestedFlow) ? requestedFlow
       : fromSavedLink && ['parent', 'child'].includes(storedRole) ? storedRole : null;
     const flow = role ?? (requestedFlow === 'signup' ? 'signup' : 'survey');
+    if (key === 'pre-a1' && params.get('kiemthu') === '1') {
+      window.addEventListener('wonderland:open-lesson', event => {
+        const { unitId, lessonNumber } = event.detail;
+        if (event.defaultPrevented || !journey.knownLesson(key, unitId, lessonNumber)) return;
+        event.preventDefault();
+        const lesson = new URL('./bai-1.html', location.href);
+        lesson.search = new URLSearchParams({ map: key, unit: unitId, lesson: lessonNumber, flow, kiemthu: '1' });
+        location.assign(lesson);
+      });
+      return false;
+    }
     const firstVisit = journey.read(visitedKey) !== '1' && params.get('resume') !== '1';
     const track = (name, fields) => journey.track(name, { role, grade: route.grade, ...fields });
     const topbar = $('.topbar');

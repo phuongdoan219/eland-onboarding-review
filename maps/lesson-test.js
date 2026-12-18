@@ -45,6 +45,8 @@ export function mountTestPanel({ root, fields, lesson, jumpToTestStep, previewAn
   const oldVercel = new URL('https://eland-onboarding-web.vercel.app/maps/bai-1.html');
   oldVercel.search = new URLSearchParams({ map: fields.map, unit: fields.unit, lesson: fields.lesson });
   if (fields.role) oldVercel.searchParams.set('flow', fields.role);
+  const testMap = new URL('./06d-map-noi-cau-20-unit.html', location.href);
+  testMap.search = new URLSearchParams({ flow: fields.role ?? 'survey', kiemthu: '1' });
   panel.innerHTML = `
     <summary aria-label="Kiểm thử" title="Kiểm thử"><svg class="lesson-test-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6m-5 0v7l-5.2 8.2a1.8 1.8 0 0 0 1.5 2.8h11.4a1.8 1.8 0 0 0 1.5-2.8L14 10V3M8 15h8"/></svg></summary>
     <div class="lesson-test-panel" aria-label="Bảng kiểm thử">
@@ -56,6 +58,7 @@ export function mountTestPanel({ root, fields, lesson, jumpToTestStep, previewAn
         <button type="button" data-test-result="wrong">Chọn sai</button>
       </div>
       <nav class="lesson-test-links" aria-label="Đối chiếu bài học">
+        <a href="${testMap.href}">Mở bản đồ kiểm thử</a>
         <a href="https://eland.edu.vn/map" target="_blank" rel="noopener noreferrer">Mở bài này trên website chính</a>
         ${fields.unit<=3?`<a href="${oldVercel.href}" target="_blank" rel="noopener noreferrer">Mở bài này trên link chính Vercel</a>`:''}
       </nav>
