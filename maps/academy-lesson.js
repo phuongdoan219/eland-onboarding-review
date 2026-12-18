@@ -5,9 +5,9 @@ const icons = {
   flag: '<path d="M5 21V4m0 2c4-3 8 3 14 0v8c-6 3-10-3-14 0"/>',
   play: '<path fill="currentColor" stroke="none" d="M8 5v14l11-7z"/>',
   sound: '<path d="M4 10v4h3l5 4V6l-5 4zm12-1a4 4 0 0 1 0 6m2-8a7 7 0 0 1 0 10"/>',
+  stop: '<rect x="6" y="6" width="12" height="12" rx="2" fill="currentColor" stroke="none"/>',
   mic: '<rect x="9" y="3" width="6" height="12" rx="3"/><path d="M6 11v1a6 6 0 0 0 12 0v-1m-6 7v3m-3 0h6"/>',
   clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
-  camera: '<rect x="3" y="6" width="18" height="13" rx="2"/><circle cx="12" cy="12.5" r="3"/><path d="M7 6l2-3h6l2 3"/>',
   book: '<path d="M4 6h6a2 2 0 0 1 2 2v12a2 2 0 0 0-2-2H4z M20 6h-6a2 2 0 0 0-2 2v12a2 2 0 0 1 2-2h6z"/>',
   bolt: '<path d="m13 2-8 12h6l-1 8 9-12h-6z"/>',
   back: '<path d="M4 11a8 8 0 1 1 3 7m-3-11v5h5"/>',
@@ -105,21 +105,40 @@ export function academyPrompt(ctx) {
         <span aria-hidden="true">${icon('star')}</span><span hidden>${picture(card.image)}${esc(card.text)}</span></button>`).join('')+'</div><span class="academy-count" data-pairs>0/'+item.pairs.length+' cặp</span>');
   }
   if (spoken) {
-    const shadow = t==='dubbing';
-    const tabs = shadow ? ctx.scenes() : `<div class="chip-grid order" aria-label="Chọn câu">${item.questions.map((_,i)=>
-      `<button type="button" class="chip" data-scene="${i}" aria-pressed="${i===index}">${i+1}</button>`).join('')}<small class="voice-score">Điểm mô phỏng</small></div>`;
     const sampleButton = `<button type="button" class="play" ${q.media?.audio?'data-voice-sample':'data-speak'} aria-label="Nghe câu mẫu">${icon('play')}</button>`;
-    const voice = `<div class="voice">${tabs}<div class="bubble">${sampleButton}<span class="example">${esc(q.prompt)}</span>${shadow?'':button('Từng từ','sound','data-voice-words')}
-      ${q.media?.audio?`<audio class="voice-sample" src="${esc(q.media.audio)}" preload="none" hidden></audio>`:''}</div>
+    const sampleAudio = q.media?.audio?`<audio class="voice-sample" src="${esc(q.media.audio)}" preload="none" hidden></audio>`:'';
+    const recordActions = `<div class="shortcut" data-record-actions>
+      ${button('Nghe lại','play','data-replay'+(recording?'':' disabled'))}${button('Thu lại','mic','data-rerecord'+(recording?'':' disabled'))}</div>`;
+    const recordingStatus = `<div role="status" data-recording>${recording?sound(recording):''}</div>`;
+    if (t==='dubbing') {
+      const preview = poster(item.media?.video,{start:q.media?.start,end:q.media?.end},item.media?.poster);
+      return heading('Thu giọng của em khớp với lời thoại','',help)+`<div class="speaking shadow">
+        <div class="shadow-video">${preview}${ctx.scenes()}</div>
+        <div class="voice">
+          <div class="bubble">${sampleButton}<div><small>Lời thoại</small><span class="example">${esc(q.prompt)}</span></div>${sampleAudio}</div>
+          <section class="rec studio" aria-label="Phòng thu lồng tiếng" data-take-state="${recording?'recorded':'ready'}">
+            <div class="studio-header"><h2>Bản thu của em</h2><span class="studio-state" role="status" data-take-status>${recording?'Đã thu xong':'Sẵn sàng'}</span></div>
+            <div class="studio-display">${wave}<span class="clock" data-clock aria-label="Thời gian thu âm">00:00</span></div>
+            <div class="studio-controls">
+              <button type="button" class="studio-record" data-record>
+                ${icon('mic','class="studio-start"')}${icon('stop','class="studio-stop"')}<span data-record-label>Bắt đầu thu</span>
+              </button>
+              ${recordActions}
+            </div>
+            ${recordingStatus}
+          </section>
+        </div>
+      </div>`;
+    }
+    const tabs = `<div class="chip-grid order" aria-label="Chọn câu">${item.questions.map((_,i)=>
+      `<button type="button" class="chip" data-scene="${i}" aria-pressed="${i===index}">${i+1}</button>`).join('')}<small class="voice-score">Điểm mô phỏng</small></div>`;
+    return heading('Nghe Mây nói, rồi đến lượt em!','',help)+`<div class="speaking repeat"><div class="voice">
+      ${tabs}<div class="bubble">${sampleButton}<span class="example">${esc(q.prompt)}</span>${button('Từng từ','sound','data-voice-words')}${sampleAudio}</div>
       <div class="rec${recording?' recorded':''}">${wave}<div class="mic-row">
-        <button type="button" class="mic" data-record aria-label="${shadow?'Bắt đầu lồng tiếng':'Bắt đầu nói'}">${icon('mic')}</button>
+        <button type="button" class="mic" data-record aria-label="Bắt đầu nói">${icon('mic')}</button>
         <span class="clock" data-clock>00:00</span></div>
-        <p class="rec-instruction">${shadow?'Bắt đầu lồng tiếng':'Bấm mic để bắt đầu nói'}</p>
-        <div role="status" data-recording>${recording?sound(recording):''}</div>
-        <div class="shortcut" data-record-actions>
-          ${button('Nghe lại','play','data-replay'+(recording?'':' disabled'))}${button('Thu lại','mic','data-rerecord'+(recording?'':' disabled'))}</div></div></div>`;
-    return heading(shadow?'Thu giọng của em khớp với lời thoại':'Nghe Mây nói, rồi đến lượt em!','',help)+
-      `<div class="speaking ${shadow?'shadow':'repeat'}">${shadow?'<div class="shadow-video">'+poster(item.media?.video,{start:q.media?.start,end:q.media?.end},item.media?.poster)+'<span class="camera-note">'+icon('camera')+' Camera bật khi em cho phép</span></div>':''}${voice}</div>`;
+        <p class="rec-instruction">Bấm mic để bắt đầu nói</p>
+        ${recordingStatus}${recordActions}</div></div></div>`;
   }
   if (!ctx.hasAnswer) return heading(item.title)+ '<p>Thiếu dữ liệu để kiểm tra bước này.</p>';
   const reviewHost = scroll('', 'data-review-video hidden');
@@ -164,7 +183,8 @@ export function academyPrompt(ctx) {
 }
 
 export function sceneTabs(index, total, recorded) {
-  const positions = [...new Set([index>0?index-1:total-1,index,index+1<total?index+1:0])];
+  const first = Math.max(0,Math.min(index-1,total-3));
+  const positions = Array.from({length:Math.min(total,3)},(_,offset)=>first+offset);
   const target = i => (i+total)%total;
   return `<div class="scene-line" aria-label="Carousel chọn cảnh">
     <button type="button" data-scene="${target(index-1)}" aria-label="Cảnh trước">${icon('left')}</button>

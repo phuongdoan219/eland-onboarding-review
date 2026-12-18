@@ -292,7 +292,19 @@
     }
     async function record(button){
       const status=query('[data-recording]');
-      if(recorder?.state==='recording'){recorder.stop();button.textContent='Bắt đầu nói';return;}
+      const studio=button.closest('.studio');
+      const showTakeState=(state, label)=>{
+        if(!studio)return;
+        studio.dataset.takeState=state;
+        studio.querySelector('[data-take-status]').textContent=label;
+        button.querySelector('[data-record-label]').textContent=state==='recording'?'Dừng thu':'Bắt đầu thu';
+      };
+      if(recorder?.state==='recording'){
+        recorder.stop();
+        if(studio)button.disabled=true;
+        else button.textContent='Bắt đầu nói';
+        return;
+      }
       if(micPending)return;
       if(!navigator.mediaDevices?.getUserMedia||!window.MediaRecorder){status.textContent='Trình duyệt chưa hỗ trợ ghi âm.';return;}
       const version=generation;
@@ -310,14 +322,25 @@
           clearInterval(recordTimer);
           input.getTracks().forEach(track=>track.stop());
           if(version!==generation)return;
-          if(!chunks.length){status.textContent='Chưa ghi được âm thanh. Hãy thử lại.';return;}
+          if(studio)button.disabled=false;
+          if(!chunks.length){
+            showTakeState('ready','Sẵn sàng');
+            status.textContent='Chưa ghi được âm thanh. Hãy thử lại.';
+            return;
+          }
+          showTakeState('recorded','Đã thu xong');
           recording=URL.createObjectURL(new Blob(chunks,{type:current.mimeType}));
           status.innerHTML=audio(recording);const controls=query('[data-record-actions]');if(controls)controls.querySelectorAll('button').forEach(el=>el.disabled=false);updateCheck();
         };
         current.start();
         const clock=query('[data-clock]'), start=performance.now();
+        if(studio){
+          showTakeState('recording','Đang thu');
+          clock.textContent='00:00';
+          studio.querySelectorAll('[data-record-actions] button').forEach(control=>{control.disabled=true;});
+        }
         if(clock)recordTimer=setInterval(()=>{const seconds=Math.floor((performance.now()-start)/1000);clock.textContent=String(Math.floor(seconds/60)).padStart(2,'0')+':'+String(seconds%60).padStart(2,'0');},250);
-        button.textContent='Dừng ghi âm';
+        if(!studio)button.textContent='Dừng ghi âm';
       }catch{if(version===generation)status.textContent='Chưa thể dùng mic. Kiểm tra quyền rồi thử lại.';}
       finally{if(version===generation)micPending=false;}
     }
