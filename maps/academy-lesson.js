@@ -62,6 +62,26 @@ function questionHeading(title, eyebrow, tools, esc, copy) {
   return '<div class="head"><h1>'+esc(title)+'</h1>'+(tools&&!eyebrow?'<div class="tools">'+tools+'</div>':'')+'</div>'+(eyebrow?'<div class="question-row"><div><span class="eyebrow">'+eyebrow+'</span>'+(copy?'<strong class="question-copy">'+esc(copy)+'</strong>':'')+'</div>'+(tools?'<div class="tools">'+tools+'</div>':'')+'</div>':'');
 }
 
+function dubbingCues(questions, selected, esc) {
+  const sentences = new Intl.Segmenter('en', { granularity: 'sentence' });
+  return questions.map((line, scene) => {
+    const start = Number(line.media?.start) || 0;
+    const end = Number(line.media?.end) || start;
+    const parts = Array.from(sentences.segment(line.transcript || line.prompt || ''), part => part.segment.trim());
+    const weights = parts.map(text => text.length+4);
+    const duration = end-start;
+    const total = weights.reduce((sum, weight) => sum+weight, 0);
+    let elapsed = 0;
+    return parts.map((text, i) => {
+      // Lesson data gives clip boundaries. Divide that interval among its sentences.
+      const cueStart = start+elapsed;
+      elapsed += duration*weights[i]/total;
+      const cueEnd = i===parts.length-1 ? end : start+elapsed;
+      return `<p data-cue-start="${cueStart}" data-cue-end="${cueEnd}"${scene===selected&&i===0?' aria-current="true"':''}>${esc(text)}</p>`;
+    }).join('');
+  }).join('');
+}
+
 export function academyPrompt(ctx) {
   const { item, q, index, count, esc, picture, video, sound, bank, deck, pair, choice, typed, ordered,
     spoken, recording } = ctx;
@@ -112,12 +132,14 @@ export function academyPrompt(ctx) {
       ${button('Nghe lại','play','data-replay'+(recording?'':' disabled'))}${button('Thu lại','mic','data-rerecord'+(recording?'':' disabled'))}</div>`;
     const recordingStatus = `<div role="status" data-recording>${recording?sound(recording):''}</div>`;
     if (t==='dubbing') {
+      const cues = dubbingCues(item.questions,index,esc);
       const preview = poster(item.media?.video,{start:q.media?.start,end:q.media?.end},item.media?.poster);
       return heading('Thu giọng của em khớp với lời thoại','',help)+`<div class="speaking shadow">
-        <div class="shadow-video">
-          ${preview}
+        <div class="shadow-video" data-studio-video="${esc(item.media?.video)}" data-clip-start="${Number(q.media?.start)||0}" data-clip-end="${Number(q.media?.end)||0}">
+          <div class="studio-media">${preview}<div class="studio-countdown" data-studio-countdown role="status" hidden></div></div>
+          <p class="studio-video-message" data-video-status role="status"></p>
           <div class="studio-scene-footer">
-            <div class="bubble">${sampleButton}<div><small>Lời thoại</small><span class="example">${esc(q.prompt)}</span></div>${sampleAudio}</div>
+            <div class="bubble">${sampleButton}<div class="studio-script"><small>Lời thoại</small><div class="studio-transcript" tabindex="0" aria-label="Lời thoại theo cảnh">${cues}</div></div>${sampleAudio}</div>
             <div class="studio-camera" data-studio-camera>
               <video autoplay muted playsinline hidden aria-label="Hình xem trước từ camera của em"></video>
               <button type="button" data-camera-toggle>${icon('camera')}<span>Bật camera</span></button>

@@ -44,6 +44,7 @@
     const ui=academy?await import('./academy-lesson.js'):null;
     const statuses=new Map();
     const camera=ui?.createStudioCamera(root);
+    const bindStudioVideo=academy?(await import('./studio-video.js')).bindStudioVideo:null;
     const track=(name,data)=>{if(!testMode)journey.track(name,data);};
     const companion=document.querySelector('.lesson-companion');
     const key='eland:lesson-play:v1:'+fields.map+':'+fields.unit+':'+fields.lesson;
@@ -82,6 +83,7 @@
     let testPanel;
     let picks=[], matched=new Set(), checked=false, pairBusy=false;
     let generation=0, micPending=false, recorder, stream, recording, recordTimer;
+    let studioVideo, takePreparation;
     const step=()=>lesson.steps[cursor];
     const question=()=>step().questions?.[index]??{};
     const query=selector=>root.querySelector(selector);
@@ -100,6 +102,8 @@
     function clear(){
       generation++;
       micPending=false;
+      takePreparation?.abort();takePreparation=null;
+      studioVideo?.destroy();studioVideo=null;
       clearInterval(recordTimer);
       if(recorder?.state==='recording')recorder.stop();
       stream?.getTracks().forEach(track=>track.stop()); stream=null; recorder=null;
@@ -234,6 +238,7 @@
           '<dialog class="study-help"><form method="dialog"><button aria-label="Đóng">×</button></form><h2>Hướng dẫn</h2><p>'+esc(item.instructions||q.hint||'Hãy hoàn thành phần luyện tập.')+'</p></dialog>';
         ui.bindAcademyMedia(root);
         camera.sync();
+        studioVideo=bindStudioVideo(root);
         testPanel?.update(cursor,assessable());
         persist();
         track('web_lesson_step_view',{...fields,step:item.index,type:item.type,question:index+1});
@@ -296,13 +301,16 @@
     async function record(button){
       const status=query('[data-recording]');
       const studio=button.closest('.studio');
+      const studioActions=studio?.querySelectorAll('[data-record-actions] button');
       const showTakeState=(state, label)=>{
         if(!studio)return;
         studio.dataset.takeState=state;
         studio.querySelector('[data-take-status]').textContent=label;
-        button.querySelector('[data-record-label]').textContent=state==='recording'?'Dừng thu':'Bắt đầu thu';
+        button.querySelector('[data-record-label]').textContent=state==='recording'?'Dừng thu':state==='countdown'?'Hủy đếm ngược':'Bắt đầu thu';
       };
+      if(takePreparation){takePreparation.abort();return;}
       if(recorder?.state==='recording'){
+        studioVideo?.pause();
         recorder.stop();
         if(studio)button.disabled=true;
         else button.textContent='Bắt đầu nói';
@@ -316,15 +324,38 @@
         const input=await navigator.mediaDevices.getUserMedia({audio:true});
         if(version!==generation){input.getTracks().forEach(track=>track.stop());return;}
         stream=input;
+        if(studioVideo){
+          const preparation=new AbortController();
+          takePreparation=preparation;
+          showTakeState('countdown','Chuẩn bị thu');
+          studioActions.forEach(control=>{control.disabled=true;});
+          status.querySelector('audio')?.pause();
+          query('.voice-sample')?.pause();
+          window.speechSynthesis?.cancel();
+          try {
+            await studioVideo.prepare(preparation.signal);
+          } catch {
+            input.getTracks().forEach(track=>track.stop());
+            if(version!==generation)return;
+            studioVideo.pause();
+            studioActions.forEach(control=>{control.disabled=!recording;});
+            showTakeState(recording?'recorded':'ready',recording?'Đã thu xong':'Sẵn sàng');
+            if(!preparation.signal.aborted)studio.querySelector('[data-take-status]').textContent='Video chưa phát được';
+            return;
+          } finally {
+            if(takePreparation===preparation)takePreparation=null;
+          }
+          if(version!==generation)return;
+        }
         if(recording)URL.revokeObjectURL(recording);
         recording=null;status.textContent='';updateCheck();
         const current=new MediaRecorder(input), chunks=[];
         recorder=current;
         current.ondataavailable=e=>{if(e.data.size)chunks.push(e.data);};
         current.onstop=()=>{
-          clearInterval(recordTimer);
           input.getTracks().forEach(track=>track.stop());
           if(version!==generation)return;
+          clearInterval(recordTimer);
           if(studio)button.disabled=false;
           if(!chunks.length){
             showTakeState('ready','Sẵn sàng');
@@ -340,11 +371,17 @@
         if(studio){
           showTakeState('recording','Đang thu');
           clock.textContent='00:00';
-          studio.querySelectorAll('[data-record-actions] button').forEach(control=>{control.disabled=true;});
         }
         if(clock)recordTimer=setInterval(()=>{const seconds=Math.floor((performance.now()-start)/1000);clock.textContent=String(Math.floor(seconds/60)).padStart(2,'0')+':'+String(seconds%60).padStart(2,'0');},250);
         if(!studio)button.textContent='Dừng ghi âm';
-      }catch{if(version===generation)status.textContent='Chưa thể dùng mic. Kiểm tra quyền rồi thử lại.';}
+      }catch{
+        if(version===generation){
+          stream?.getTracks().forEach(track=>track.stop());
+          studioVideo?.pause();
+          showTakeState(recording?'recorded':'ready',recording?'Đã thu xong':'Sẵn sàng');
+          status.textContent='Chưa thể dùng mic. Kiểm tra quyền rồi thử lại.';
+        }
+      }
       finally{if(version===generation)micPending=false;}
     }
     function flip(id,button){
@@ -385,7 +422,10 @@
       }
       else if(d.scene!==undefined||d.vocabPrev!==undefined||d.vocabNext!==undefined){clear();index=within(d.scene!==undefined?Number(d.scene):index+(d.vocabPrev!==undefined?-1:1),count(step())-1);render();}
       else if(d.report!==undefined){query('.academy-report-panel').showModal();}
-      else if(d.lessonVideo!==undefined){b.closest('.poster').innerHTML=video(d.videoUrl,{start:d.videoStart?Number(d.videoStart):null,end:d.videoEnd?Number(d.videoEnd):null,autoplay:true});}
+      else if(d.lessonVideo!==undefined){
+        if(studioVideo)studioVideo.preview();
+        else b.closest('.poster').innerHTML=video(d.videoUrl,{start:d.videoStart?Number(d.videoStart):null,end:d.videoEnd?Number(d.videoEnd):null,autoplay:true});
+      }
       else if(d.voiceWords!==undefined&&window.speechSynthesis){
         window.speechSynthesis.cancel();
         const text=String(q.transcript??q.prompt??'').trim();
