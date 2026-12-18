@@ -253,6 +253,7 @@
       else if(academyTyped(t)||typed.has(t))next.disabled=[...root.querySelectorAll('[data-answer]')].some(el=>!el.value.trim());
       else if(ordering(t)){
         next.disabled=picks.length!==q.answer.length;
+        query('[data-target]')?.toggleAttribute('data-filled',picks.length>0);
         root.querySelectorAll('[data-slot]').forEach((el,i)=>el.textContent=bank()[picks[i]]??'___');
       }else if(spoken.has(t))next.disabled=!recording;
       else if(pairTypes.has(t))next.disabled=matched.size!==item.pairs.length*2;

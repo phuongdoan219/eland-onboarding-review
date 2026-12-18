@@ -74,6 +74,7 @@ export function academyPrompt(ctx) {
   const media = q.media ?? item.media;
   const transcript = q.transcript ?? item.transcript;
   const sample = media?.audio ? sound(media.audio) : typeof transcript==='string' ? spokenSample() : '';
+  const numbered = sample.replace('>', '>'+(number?'<span class="player-counter">'+number+'</span>':''));
   const anchors = html => '<div class="anchors">'+html+'</div>';
   if (t==='video') {
     const lines = (item.transcript??[]).map(line=>line.time==null
@@ -88,18 +89,20 @@ export function academyPrompt(ctx) {
     const words = cards.slice(index*5,index*5+5).map(card=>`<article class="word">
       ${picture(card.image,card.meaning||card.word)}<h2>${esc(card.word)}</h2>
       <small>${esc(card.phonetic)}</small><p><b>${esc(card.meaning)}</b></p><p>${esc(card.example)}</p>${sound(card.audio)}</article>`).join('');
-    return heading('Bỏ túi những từ mới','Từ '+(index*5+1)+'–'+Math.min((index+1)*5,cards.length)+' / '+cards.length,'')+
-      scroll('<div class="vocab">'+words+'</div>')+`<div class="vocab-pages">${index?button('','left','data-vocab-prev aria-label="Nhóm trước"'):''} Nhóm ${index+1} / ${count} ${index+1<count?button('','right','data-vocab-next aria-label="Nhóm tiếp theo"'):''}</div>`;
+    return heading('Bỏ túi những từ mới','','')+
+      '<aside class="transcript vocabulary"><h2>Từ '+(index*5+1)+'–'+Math.min((index+1)*5,cards.length)+' / '+cards.length+'</h2>'+scroll('<div class="vocab">'+words+'</div>')+'</aside>'+`<div class="vocab-pages">${index?button('','left','data-vocab-prev aria-label="Nhóm trước"'):''} Nhóm ${index+1} / ${count} ${index+1<count?button('','right','data-vocab-next aria-label="Nhóm tiếp theo"'):''}</div>`;
   }
   if (t==='grammar_board'||t==='text_block') {
     const reading = (item.content??[]).map(line=>'<p class="body-copy">'+esc(line)+'</p>').join('')+
       (item.images??[]).map(image=>picture(image.src||image,image.alt||'Bảng ngữ pháp','grammar-image')).join('');
-    return heading(item.title,'','')+scroll(reading);
+    const firstBoard=item.images?.[0]?.src?.includes('4e4e70d0-e38f-4e9a-b240-7ef429954d60');
+    const parts=firstBoard?'<div class="grammar-mobile">'+picture('../assets/academy/grammar-title.webp','Hello, friends!')+'<div>'+['structure','use','examples','notes'].map((part,i)=>picture('../assets/academy/grammar-'+part+'.webp',['Cấu trúc','Cách dùng','Ví dụ','Lưu ý'][i])).join('')+'</div></div>':'';
+    return heading(item.title,'','')+scroll(firstBoard?'<div class="grammar-desktop">'+reading+'</div>'+parts:reading);
   }
   if (pair) {
-    return heading('Lật thẻ tìm cặp từ và nghĩa','<span data-pairs>0/'+item.pairs.length+' cặp</span>',tools)+
+    return heading('Lật thẻ tìm cặp từ và nghĩa','',tools)+
       anchors('<div class="tiles">'+deck.map(({card},i)=>`<button type="button" class="tile" data-pair="${i}" aria-label="Lật thẻ ${i+1}" aria-pressed="false">
-        <span aria-hidden="true">${icon('star')}</span><span hidden>${picture(card.image)}${esc(card.text)}</span></button>`).join('')+'</div>');
+        <span aria-hidden="true">${icon('star')}</span><span hidden>${picture(card.image)}${esc(card.text)}</span></button>`).join('')+'</div><span class="academy-count" data-pairs>0/'+item.pairs.length+' cặp</span>');
   }
   if (spoken) {
     const shadow = t==='dubbing';
@@ -115,7 +118,7 @@ export function academyPrompt(ctx) {
         <div role="status" data-recording>${recording?sound(recording):''}</div>
         <div class="shortcut" data-record-actions${recording?'':' hidden'}>
           ${button('Nghe lại','play','data-replay')}${button('Thu lại','mic','data-rerecord')}</div></div></div>`;
-    return heading(shadow?'Thu giọng của em khớp với lời thoại':'Nghe Mây nói, rồi đến lượt em!',shadow?'Lồng tiếng':'',help)+
+    return heading(shadow?'Thu giọng của em khớp với lời thoại':'Nghe Mây nói, rồi đến lượt em!','',help)+
       `<div class="speaking ${shadow?'shadow':'repeat'}">${shadow?poster(item.media?.video,{start:q.media?.start,end:q.media?.end},item.media?.poster):''}${voice}</div>`;
   }
   if (!ctx.hasAnswer) return heading(item.title)+ '<p>Thiếu dữ liệu để kiểm tra bước này.</p>';
@@ -139,14 +142,14 @@ export function academyPrompt(ctx) {
       const sentence=q.words.map((word,i)=>q.blankIndices.includes(i)
         ? `<input class="put" data-answer aria-label="Ô trống ${++blank}" autocomplete="off" spellcheck="false" placeholder="___">`
         : '<span>'+esc(word)+'</span>').join(' ');
-      return heading('Nghe rồi gõ từ còn thiếu',number,help)+sample+anchors('<div class="sentence">'+sentence+'</div>');
+      return heading(item.title==='Listen & Complete'?'Nghe và hoàn thành câu':'Nghe và điền từ còn thiếu','',help)+numbered+anchors('<div class="sentence">'+sentence+'</div>');
     }
     const dict=t==='listen_write';
     const shortcuts=dict?'<div class="dictation"><div class="modes">'+button('Cơ bản','book','data-dict-mode="basic" aria-pressed="true"')+
       button('Nâng cao','bolt','data-dict-mode="advanced" aria-pressed="false"')+'</div><div class="shortcut">'+
       button('Nghe','sound','data-audio-shortcut="1"')+button('Nghe chậm','clock','data-audio-shortcut=".75"')+'</div></div>':'';
     const prompt=dict?'Nghe rồi viết lại câu em nghe được':'Nghe rồi tìm và sửa từ sai';
-    return heading(prompt,number,help)+shortcuts+sample+anchors(
+    return heading(prompt,'',help)+shortcuts+numbered+anchors(
       (dict?'':`<div class="sentence">${esc(q.prompt)}</div>`)+
       `<label class="field">${dict?'':'Nhập từ/cụm đúng'}<input class="put" data-answer autocomplete="off" spellcheck="false"
         aria-label="${dict?'Câu em nghe được':'Nhập từ/cụm đúng'}" placeholder="${dict?'Gõ câu em nghe được…':''}"></label>
@@ -155,9 +158,9 @@ export function academyPrompt(ctx) {
   const phrase=t==='listen_phrase_match';
   const slots = q.answer.map((_,i)=>`<button type="button" class="chip" data-slot="${i}" aria-label="Vị trí ${i+1}">___</button>`).join('');
   return heading(phrase?'Nghe rồi ghép các từ thành cụm đúng':'Nghe rồi xếp các từ thành câu đúng',
-    phrase?index+'/'+count+' cụm':number,phrase?'':help)+sample+
-    anchors(`<div class="tray"><div class="chip-grid order">${slots}</div></div><div class="chip-grid order">
-      ${bank.map((word,i)=>`<button type="button" class="chip" data-token="${i}">${esc(word)}</button>`).join('')}</div></div>`);
+    '',phrase?'':help)+(phrase?sample:numbered)+
+    anchors(`<div class="tray"><span class="tray-empty">Chạm thẻ từ bên dưới để ${phrase?'ghép cụm':'xếp câu'}</span><div class="chip-grid order" data-target>${slots}</div></div><div class="chip-grid order">
+      ${bank.map((word,i)=>`<button type="button" class="chip" data-token="${i}">${esc(word)}</button>`).join('')}</div>${phrase?'<span class="academy-count">Đã ghép '+index+' / '+count+' cụm</span>':''}`);
 }
 
 export function sceneTabs(index, total, recorded) {
