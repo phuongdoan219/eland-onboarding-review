@@ -1,8 +1,11 @@
 .lesson-test {
-  position: relative;
+  position: fixed;
+  top: 12px;
+  left: 8px;
   z-index: 6;
   width: min(100% - 16px, 470px);
-  margin: 6px 0 0 8px;
+  margin: 0;
+  pointer-events:none;
   color: #302148;
   font-size: 14px;
 }
@@ -16,6 +19,7 @@
   border-radius: 9px;
   background: #faf5ff;
   cursor: pointer;
+  pointer-events:auto;
   font-weight: 800;
   list-style: none;
 }
@@ -32,6 +36,7 @@
   border-radius: 12px;
   background: #faf5ff;
   overflow: auto;
+  pointer-events:auto;
 }
 .lesson-test-panel > :not(.lesson-test-list) { flex: none; }
 .lesson-test-position, .lesson-test-status { margin: 0; font-weight: 800; }
@@ -68,15 +73,6 @@
 .lesson-test-list a:hover, .lesson-test-list [aria-current] { background: #e9ddfd; }
 .lesson-test-list span { flex: none; }
 .lesson-test :focus-visible { outline: 2px solid #6b43c4; outline-offset: -2px; }
-@media (max-width: 1679px) {
-  .lesson-test-mode .study[data-academy-lesson][data-screen="lesson"] {
-    --test-stage-height: calc(100dvh - 6px - var(--lesson-test-height, 40px));
-    --academy-cap: min(var(--test-stage-height) - 100px, max(574px, 100dvh - 205px));
-    height: var(--test-stage-height);
-    min-height: var(--test-stage-height);
-    padding-top: 8px;
-  }
-}
 .lesson-test-mode .study:has([data-result="correct"]) :is([data-test-pick],[data-pair][aria-pressed="true"],[data-answer]) {
   color: #276338;
   background: #e7f9e9;
@@ -88,16 +84,10 @@
   border-color: #d99486;
 }
 @media (max-width: 767px) {
-  .lesson-test summary { width: 36px; padding: 0; border-radius: 50%; }
-  .lesson-test-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-  .lesson-test-icon { display: inline; }
-}
-@media (min-width: 1680px) {
-  .lesson-test {
-    position: absolute;
-    inset: 6px auto auto 8px;
-    width: min(226px, (100% - 1200px) / 2 - 16px);
-    margin: 0;
-  }
-  .lesson-test-panel { max-height: calc(100dvh - 62px); }
+  .lesson-test { top:auto; bottom:81px; left:auto; right:8px; }
+  .lesson-test summary { margin-left:auto; width:26px; min-height:25px; padding:0; border-radius:8px; font-size:11px; }
+  .lesson-test-label { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
+  .lesson-test-icon { display:inline; }
+  .lesson-test-panel { position:absolute; bottom:29px; right:0; width:100%; max-height:min(410px, 67dvh); }
+  .lesson-test-mode:has(.study[data-state]) .lesson-test { bottom:113px; }
 }

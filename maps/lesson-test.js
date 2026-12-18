@@ -1,7 +1,12 @@
+import { academySamples } from './academy-samples.js';
+
 const variants = {
   'Memory Boost': { multiple_choice: 'Trắc nghiệm', card_match: 'Ghép cặp' },
-  'Word Challenge': { listen_choose_multi: 'Chọn nhiều đáp án', listen_choose: 'Chọn một đáp án' },
-  'Grammar Practice': { listen_find_error: 'Sửa lỗi sai', multiple_choice: 'Trắc nghiệm', listen_choose: 'Nghe và chọn' }
+  'Word Challenge': { listen_choose_multi: 'Chọn nhiều', listen_choose: 'Chọn hình',
+    listen_phrase_match: 'Ghép cụm', card_match: 'Lật thẻ' },
+  'Word Practice': { listen_choose: 'Chọn từ', listen_choose_multi: 'Chọn nhiều' },
+  'Grammar Practice': { listen_find_error: 'Sửa từ', multiple_choice: 'Trắc nghiệm', listen_choose: 'Nghe và chọn' },
+  'Grammar Challenge': { listen_find_error: 'Sửa từ', listen_choose: 'Nghe và chọn' }
 };
 
 function lessonLink(unit, lesson, step) {
@@ -25,7 +30,7 @@ async function loadAcademy(current) {
         }));
     }
   }
-  return Promise.all(lessons);
+  return Promise.all([...lessons, ...academySamples]);
 }
 
 export function mountTestPanel({ root, fields, lesson, jumpToTestStep, previewAnswer }) {
@@ -52,33 +57,30 @@ export function mountTestPanel({ root, fields, lesson, jumpToTestStep, previewAn
       </div>
       <nav class="lesson-test-links" aria-label="Đối chiếu bài học">
         <a href="https://eland.edu.vn/map" target="_blank" rel="noopener noreferrer">Mở bài này trên website chính</a>
-        <a href="${oldVercel.href}" target="_blank" rel="noopener noreferrer">Mở bài này trên link chính Vercel</a>
+        ${fields.unit<=3?`<a href="${oldVercel.href}" target="_blank" rel="noopener noreferrer">Mở bài này trên link chính Vercel</a>`:''}
       </nav>
       <p class="lesson-test-status" role="status">Đang tải danh sách dạng bài…</p>
-      <ol class="lesson-test-list" aria-label="Dạng bài Unit 1–3"></ol>
+      <ol class="lesson-test-list" aria-label="Dạng bài Unit 1–5"></ol>
     </div>`;
   root.before(panel);
   document.body.classList.add('lesson-test-mode');
-  const layout = new ResizeObserver(() => {
-    root.style.setProperty('--lesson-test-height', Math.ceil(panel.getBoundingClientRect().height)+'px');
-  });
-  layout.observe(panel);
-
   const find = selector => panel.querySelector(selector);
   const previous = find('[data-test-prev]'), next = find('[data-test-next]');
   const status = find('.lesson-test-status');
   const list = find('.lesson-test-list');
   const results = [...panel.querySelectorAll('[data-test-result]')];
-  const lessonIndex = (fields.unit-1)*4+fields.lesson-1;
+  const lessonIndex = () => academy?.findIndex(item => item.unit === fields.unit && item.lesson === fields.lesson);
   let cursor = 0, canPreview = false, academy;
 
   function update(step, hasAnswer) {
     cursor = step;
     canPreview = hasAnswer;
     find('.lesson-test-position').textContent =
-      'Unit '+fields.unit+' · Bài '+fields.lesson+' · Bước '+(cursor+1)+' / '+lesson.steps.length;
-    previous.disabled = cursor === 0 && (!academy || lessonIndex === 0);
-    next.disabled = cursor === lesson.steps.length-1 && (!academy || lessonIndex === academy.length-1);
+      'Unit '+fields.unit+' · Bài '+fields.lesson+' · '+(fields.unit > 3
+        ? 'Mẫu bước '+lesson.steps[cursor].index
+        : 'Bước '+(cursor+1)+' / '+lesson.steps.length);
+    previous.disabled = cursor === 0 && (!academy || lessonIndex() === 0);
+    next.disabled = cursor === lesson.steps.length-1 && (!academy || lessonIndex() === academy.length-1);
     results.forEach(button => { button.disabled = !canPreview; });
     list.querySelectorAll('a').forEach(link => {
       const current = Number(link.dataset.unit) === fields.unit &&
@@ -94,13 +96,19 @@ export function mountTestPanel({ root, fields, lesson, jumpToTestStep, previewAn
       jumpToTestStep(step);
       return;
     }
-    const adjacent = academy?.[lessonIndex+offset];
+    const adjacent = academy?.[lessonIndex()+offset];
     if (adjacent) location.href = lessonLink(adjacent.unit, adjacent.lesson, offset < 0 ? adjacent.steps.length : 1);
   }
 
   previous.addEventListener('click', () => move(-1));
   next.addEventListener('click', () => move(1));
   results.forEach(button => button.addEventListener('click', () => previewAnswer(button.dataset.testResult === 'correct')));
+  panel.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && panel.open) {
+      panel.open = false;
+      panel.querySelector('summary').focus();
+    }
+  });
   list.addEventListener('click', event => {
     const link = event.target.closest('a');
     if (!link || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey ||

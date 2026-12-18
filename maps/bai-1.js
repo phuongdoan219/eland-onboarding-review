@@ -43,9 +43,12 @@
     await journey.itemsReady;
     companion.src = '../assets/' + journey.mascot('cho');
     companion.hidden = false;
-    if (journey.knownLesson(map, unit, lesson)) {
+    const sample = testMode && unit > 3
+      ? (await import('./academy-samples.js')).academySamples.find(item => item.unit === unit && item.lesson === lesson)
+      : undefined;
+    if (journey.knownLesson(map, unit, lesson) || sample) {
       lessonArea.hidden = true;
-      window.ELandLessonPlayer.mount({ journey, fields, mapUrl, showFallback, testMode });
+      window.ELandLessonPlayer.mount({ journey, fields, mapUrl, showFallback, testMode, sample });
     } else {
       showFallback();
     }
