@@ -220,3 +220,13 @@
  .academy-work .grammar-mobile img{max-width:100%;height:auto;border-radius:7px}
  .academy-work .vocabulary .word img{height:63px}
 }
+.academy-work .voice-score{align-self:center;color:#24594c;border-radius:8px;background:var(--mint);padding:4px 6px;font-weight:800}
+.academy-work .shadow-video{position:relative;min-width:0}
+.academy-work .camera-note{position:absolute;right:7px;top:7px;display:flex;align-items:center;gap:3px;padding:3px 5px;border:1px solid var(--edge);border-radius:8px;background:#fbf7ff;color:#503487;font-size:11px;font-weight:800}
+.academy-work .camera-note svg{width:13px;height:13px}
+.academy-work [data-voice-words]{margin-left:auto}
+.academy-work [data-record-actions] button:disabled{opacity:.66}
+@media(max-width:600px) and (max-height:740px){
+ .academy-work .speaking.shadow .shadow-video{width:min(100%,245px);justify-self:center}
+ .academy-work .speaking.shadow .poster{width:100%}
+}

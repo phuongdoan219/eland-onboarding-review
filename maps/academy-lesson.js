@@ -81,7 +81,7 @@ export function academyPrompt(ctx) {
       ? `<p${/^Scene /i.test(line.text)?' class="scene-start"':''}>${esc(line.text)}</p>`
       : `<button type="button" data-time="${Number(line.time)}">${esc(line.text)}</button>`).join('');
     const player = poster(item.media?.video,{},item.media?.poster,true);
-    return heading(item.title,'','')+`<div class="storygrid">${player}${lines?
+    return heading(item.title==='Watch the Story'?'Xem câu chuyện':'Xem câu chuyện tiếp theo','','')+`<div class="storygrid">${player}${lines?
       '<aside class="transcript"><h2>Transcript</h2>'+scroll(lines)+'</aside>':''}</div>`;
   }
   if (t==='vocabulary_board') {
@@ -97,7 +97,7 @@ export function academyPrompt(ctx) {
       (item.images??[]).map(image=>picture(image.src||image,image.alt||'Bảng ngữ pháp','grammar-image')).join('');
     const firstBoard=item.images?.[0]?.src?.includes('4e4e70d0-e38f-4e9a-b240-7ef429954d60');
     const parts=firstBoard?'<div class="grammar-mobile">'+picture('../assets/academy/grammar-title.webp','Hello, friends!')+'<div>'+['structure','use','examples','notes'].map((part,i)=>picture('../assets/academy/grammar-'+part+'.webp',['Cấu trúc','Cách dùng','Ví dụ','Lưu ý'][i])).join('')+'</div></div>':'';
-    return heading(item.title,'','')+scroll(firstBoard?'<div class="grammar-desktop">'+reading+'</div>'+parts:reading);
+    return heading('Khám phá cấu trúc câu','','')+scroll(firstBoard?'<div class="grammar-desktop">'+reading+'</div>'+parts:reading);
   }
   if (pair) {
     return heading('Lật thẻ tìm cặp từ và nghĩa','',tools)+
@@ -107,19 +107,19 @@ export function academyPrompt(ctx) {
   if (spoken) {
     const shadow = t==='dubbing';
     const tabs = shadow ? ctx.scenes() : `<div class="chip-grid order" aria-label="Chọn câu">${item.questions.map((_,i)=>
-      `<button type="button" class="chip" data-scene="${i}" aria-pressed="${i===index}">${i+1}</button>`).join('')}</div>`;
+      `<button type="button" class="chip" data-scene="${i}" aria-pressed="${i===index}">${i+1}</button>`).join('')}<small class="voice-score">Điểm mô phỏng</small></div>`;
     const sampleButton = `<button type="button" class="play" ${q.media?.audio?'data-voice-sample':'data-speak'} aria-label="Nghe câu mẫu">${icon('play')}</button>`;
-    const voice = `<div class="voice">${tabs}<div class="bubble">${sampleButton}<span class="example">${esc(q.prompt)}</span>
+    const voice = `<div class="voice">${tabs}<div class="bubble">${sampleButton}<span class="example">${esc(q.prompt)}</span>${shadow?'':button('Từng từ','sound','data-voice-words')}
       ${q.media?.audio?`<audio class="voice-sample" src="${esc(q.media.audio)}" preload="none" hidden></audio>`:''}</div>
       <div class="rec${recording?' recorded':''}">${wave}<div class="mic-row">
         <button type="button" class="mic" data-record aria-label="${shadow?'Bắt đầu lồng tiếng':'Bắt đầu nói'}">${icon('mic')}</button>
         <span class="clock" data-clock>00:00</span></div>
         <p class="rec-instruction">${shadow?'Bắt đầu lồng tiếng':'Bấm mic để bắt đầu nói'}</p>
         <div role="status" data-recording>${recording?sound(recording):''}</div>
-        <div class="shortcut" data-record-actions${recording?'':' hidden'}>
-          ${button('Nghe lại','play','data-replay')}${button('Thu lại','mic','data-rerecord')}</div></div></div>`;
+        <div class="shortcut" data-record-actions>
+          ${button('Nghe lại','play','data-replay'+(recording?'':' disabled'))}${button('Thu lại','mic','data-rerecord'+(recording?'':' disabled'))}</div></div></div>`;
     return heading(shadow?'Thu giọng của em khớp với lời thoại':'Nghe Mây nói, rồi đến lượt em!','',help)+
-      `<div class="speaking ${shadow?'shadow':'repeat'}">${shadow?poster(item.media?.video,{start:q.media?.start,end:q.media?.end},item.media?.poster):''}${voice}</div>`;
+      `<div class="speaking ${shadow?'shadow':'repeat'}">${shadow?'<div class="shadow-video">'+poster(item.media?.video,{start:q.media?.start,end:q.media?.end},item.media?.poster)+'<span class="camera-note">'+icon('camera')+' Camera bật khi em cho phép</span></div>':''}${voice}</div>`;
   }
   if (!ctx.hasAnswer) return heading(item.title)+ '<p>Thiếu dữ liệu để kiểm tra bước này.</p>';
   const reviewHost = scroll('', 'data-review-video hidden');

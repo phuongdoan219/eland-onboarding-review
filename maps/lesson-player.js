@@ -228,7 +228,7 @@
           pair:pairTypes.has(t)&&item.pairs?.length,choice:choices.has(t),typed:academyTyped(t),ordered:ordering(t),
           spoken:spoken.has(t),recording,hasAnswer:assessable(),scenes:()=>ui.sceneTabs(index,count(item),0)});
         root.innerHTML=ui.academyFrame({fields,lesson,cursor,index,href:esc(mapUrl.href),statuses,body,esc,
-          locked:assessable(),action:assessable()?'Kiểm tra':t==='video'?'Luyện tập':'Tiếp tục'})+
+          locked:assessable(),action:t==='vocabulary_board'&&index+1<count(item)?'5 từ tiếp theo':spoken.has(t)?'Hoàn thành':assessable()?'Kiểm tra':t==='video'?'Luyện tập':'Tiếp tục'})+
           '<dialog class="study-help"><form method="dialog"><button aria-label="Đóng">×</button></form><h2>Hướng dẫn</h2><p>'+esc(item.instructions||q.hint||'Hãy hoàn thành phần luyện tập.')+'</p></dialog>';
         ui.bindAcademyMedia(root);
         testPanel?.update(cursor,assessable());
@@ -312,7 +312,7 @@
           if(version!==generation)return;
           if(!chunks.length){status.textContent='Chưa ghi được âm thanh. Hãy thử lại.';return;}
           recording=URL.createObjectURL(new Blob(chunks,{type:current.mimeType}));
-          status.innerHTML=audio(recording);const controls=query('[data-record-actions]');if(controls)controls.hidden=false;updateCheck();
+          status.innerHTML=audio(recording);const controls=query('[data-record-actions]');if(controls)controls.querySelectorAll('button').forEach(el=>el.disabled=false);updateCheck();
         };
         current.start();
         const clock=query('[data-clock]'), start=performance.now();
@@ -353,6 +353,11 @@
       else if(d.scene!==undefined||d.vocabPrev!==undefined||d.vocabNext!==undefined){clear();index=within(d.scene!==undefined?Number(d.scene):index+(d.vocabPrev!==undefined?-1:1),count(step())-1);render();}
       else if(d.report!==undefined){query('.academy-report-panel').showModal();}
       else if(d.lessonVideo!==undefined){b.closest('.poster').innerHTML=video(d.videoUrl,{start:d.videoStart?Number(d.videoStart):null,end:d.videoEnd?Number(d.videoEnd):null,autoplay:true});}
+      else if(d.voiceWords!==undefined&&window.speechSynthesis){
+        window.speechSynthesis.cancel();
+        const text=String(q.transcript??q.prompt??'').trim();
+        if(text){const utterance=new SpeechSynthesisUtterance(text.split(/\s+/).join(' ... '));utterance.lang='en-GB';window.speechSynthesis.speak(utterance);}
+      }
       else if(d.voiceSample!==undefined){b.parentElement.querySelector('audio')?.play().catch(()=>{});}
       else if(d.replay!==undefined){query('[data-recording] audio')?.play().catch(()=>{});}
       else if(d.rerecord!==undefined){record(query('[data-record]'));}
