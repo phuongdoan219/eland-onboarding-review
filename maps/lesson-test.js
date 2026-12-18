@@ -46,7 +46,7 @@ export function mountTestPanel({ root, fields, lesson, jumpToTestStep, previewAn
   oldVercel.search = new URLSearchParams({ map: fields.map, unit: fields.unit, lesson: fields.lesson });
   if (fields.role) oldVercel.searchParams.set('flow', fields.role);
   panel.innerHTML = `
-    <summary><span class="lesson-test-label">Kiểm thử</span><span class="lesson-test-icon" aria-hidden="true">KT</span></summary>
+    <summary aria-label="Kiểm thử" title="Kiểm thử"><svg class="lesson-test-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6m-5 0v7l-5.2 8.2a1.8 1.8 0 0 0 1.5 2.8h11.4a1.8 1.8 0 0 0 1.5-2.8L14 10V3M8 15h8"/></svg></summary>
     <div class="lesson-test-panel" aria-label="Bảng kiểm thử">
       <p class="lesson-test-position" aria-live="polite"></p>
       <div class="lesson-test-actions">

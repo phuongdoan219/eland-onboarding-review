@@ -1,6 +1,6 @@
 .lesson-test {
   position: fixed;
-  top: 12px;
+  bottom: 94px;
   left: 8px;
   z-index: 6;
   width: min(100% - 16px, 470px);
@@ -12,20 +12,29 @@
 .lesson-test summary {
   display: grid;
   place-items: center;
-  width: max-content;
-  min-height: 36px;
-  padding-inline: 12px;
-  border: 1px solid #ded0f3;
-  border-radius: 9px;
-  background: #faf5ff;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border: 1px solid #d9cbee;
+  border-radius: 8px;
+  background: #f6efff;
+  color: #4a3476;
+  opacity: .72;
   cursor: pointer;
-  pointer-events:auto;
-  font-weight: 800;
+  pointer-events: auto;
   list-style: none;
 }
+.lesson-test summary:hover,
+.lesson-test summary:focus-visible,
+.lesson-test[open] summary { opacity: 1; }
 .lesson-test summary::-webkit-details-marker { display: none; }
-.lesson-test-icon { display: none; }
+.lesson-test-icon { width: 16px; height: 16px; }
 .lesson-test-panel {
+  position: absolute;
+  bottom: calc(100% + 6px);
+  left: 0;
+  width: 100%;
+  box-sizing: border-box;
   display: flex;
   flex-direction: column;
   gap: 5px;
@@ -83,17 +92,8 @@
   background: #ffefee;
   border-color: #d99486;
 }
-@media (max-width: 767px) {
-  .lesson-test { top:auto; bottom:81px; left:auto; right:8px; }
-  .lesson-test summary { margin-left:auto; width:26px; min-height:25px; padding:0; border-radius:8px; font-size:11px; }
-  .lesson-test-label { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
-  .lesson-test-icon { display:inline; }
-  .lesson-test-panel { position:absolute; bottom:29px; right:0; width:100%; max-height:min(410px, 67dvh); }
-  .lesson-test-mode:has(.study[data-state]) .lesson-test { bottom:113px; }
-}
-@media(max-width:600px){
- .lesson-test-mode .lesson-test{left:3px;right:auto;bottom:91px}
- .lesson-test-mode:has(.academy-dock[data-result]) .lesson-test{bottom:136px}
- .lesson-test-mode .lesson-test summary{margin-left:0}
- .lesson-test-mode .lesson-test-panel{left:0;right:auto}
+@media (max-width: 600px) {
+  .lesson-test { bottom: 87px; }
+  .lesson-test-mode:has(.academy-dock[data-result]) .lesson-test { bottom: 133px; }
+  .lesson-test-panel { max-height: min(410px, 67dvh); }
 }
