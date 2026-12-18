@@ -43,6 +43,7 @@
     const academy=fields.map==='pre-a1';
     const ui=academy?await import('./academy-lesson.js'):null;
     const statuses=new Map();
+    const camera=ui?.createStudioCamera(root);
     const track=(name,data)=>{if(!testMode)journey.track(name,data);};
     const companion=document.querySelector('.lesson-companion');
     const key='eland:lesson-play:v1:'+fields.map+':'+fields.unit+':'+fields.lesson;
@@ -147,6 +148,7 @@
         window.addEventListener('storage', syncInvite);
         window.addEventListener('pageshow', syncInvite);
       }
+      camera?.sync();
       query('a').focus();
     }
     function next(){
@@ -231,6 +233,7 @@
           locked:assessable(),action:t==='vocabulary_board'&&index+1<count(item)?'5 từ tiếp theo':spoken.has(t)?'Hoàn thành':assessable()?'Kiểm tra':t==='video'?'Luyện tập':'Tiếp tục'})+
           '<dialog class="study-help"><form method="dialog"><button aria-label="Đóng">×</button></form><h2>Hướng dẫn</h2><p>'+esc(item.instructions||q.hint||'Hãy hoàn thành phần luyện tập.')+'</p></dialog>';
         ui.bindAcademyMedia(root);
+        camera.sync();
         testPanel?.update(cursor,assessable());
         persist();
         track('web_lesson_step_view',{...fields,step:item.index,type:item.type,question:index+1});

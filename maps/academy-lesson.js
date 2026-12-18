@@ -5,6 +5,7 @@ const icons = {
   flag: '<path d="M5 21V4m0 2c4-3 8 3 14 0v8c-6 3-10-3-14 0"/>',
   play: '<path fill="currentColor" stroke="none" d="M8 5v14l11-7z"/>',
   sound: '<path d="M4 10v4h3l5 4V6l-5 4zm12-1a4 4 0 0 1 0 6m2-8a7 7 0 0 1 0 10"/>',
+  camera: '<rect x="3" y="6" width="13" height="12" rx="2"/><path d="m16 10 5-3v10l-5-3"/>',
   stop: '<rect x="6" y="6" width="12" height="12" rx="2" fill="currentColor" stroke="none"/>',
   mic: '<rect x="9" y="3" width="6" height="12" rx="3"/><path d="M6 11v1a6 6 0 0 0 12 0v-1m-6 7v3m-3 0h6"/>',
   clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
@@ -115,7 +116,14 @@ export function academyPrompt(ctx) {
       return heading('Thu giọng của em khớp với lời thoại','',help)+`<div class="speaking shadow">
         <div class="shadow-video">
           ${preview}
-          <div class="bubble">${sampleButton}<div><small>Lời thoại</small><span class="example">${esc(q.prompt)}</span></div>${sampleAudio}</div>
+          <div class="studio-scene-footer">
+            <div class="bubble">${sampleButton}<div><small>Lời thoại</small><span class="example">${esc(q.prompt)}</span></div>${sampleAudio}</div>
+            <div class="studio-camera" data-studio-camera>
+              <video autoplay muted playsinline hidden aria-label="Hình xem trước từ camera của em"></video>
+              <button type="button" data-camera-toggle>${icon('camera')}<span>Bật camera</span></button>
+            </div>
+            <p class="studio-camera-message" data-camera-message role="status"></p>
+          </div>
         </div>
         <section class="rec studio" aria-label="Phòng thu lồng tiếng" data-take-state="${recording?'recorded':'ready'}">
           ${ctx.scenes()}
@@ -183,6 +191,86 @@ export function academyPrompt(ctx) {
     '',phrase?'':help)+(phrase?sample:numbered)+
     anchors(`<div class="tray"><span class="tray-empty">Chạm thẻ từ bên dưới để ${phrase?'ghép cụm':'xếp câu'}</span><div class="chip-grid order" data-target>${slots}</div></div><div class="chip-grid order">
       ${bank.map((word,i)=>`<button type="button" class="chip" data-token="${i}">${esc(word)}</button>`).join('')}</div>${phrase?'<span class="academy-count">Đã ghép '+index+' / '+count+' cụm</span>':''}`);
+}
+
+export function createStudioCamera(root) {
+  let stream = null;
+  let pending = null;
+  let message = '';
+
+  function stop() {
+    pending = null;
+    stream?.getTracks().forEach(track => track.stop());
+    stream = null;
+    message = '';
+  }
+
+  function sync() {
+    const camera = root.querySelector('[data-studio-camera]');
+    if (!camera) {
+      stop();
+      return;
+    }
+
+    const preview = camera.querySelector('video');
+    const toggle = camera.querySelector('[data-camera-toggle]');
+    if (preview.srcObject !== stream) preview.srcObject = stream;
+    preview.hidden = !stream;
+    camera.toggleAttribute('data-camera-active', Boolean(stream));
+    toggle.disabled = Boolean(pending);
+    toggle.querySelector('span').textContent = stream ? 'Tắt camera' : pending ? 'Đang mở…' : 'Bật camera';
+    root.querySelector('[data-camera-message]').textContent = message;
+  }
+
+  async function toggleCamera() {
+    if (stream) {
+      stop();
+      sync();
+      return;
+    }
+    if (pending) return;
+    if (!navigator.mediaDevices?.getUserMedia) {
+      message = 'Trình duyệt chưa hỗ trợ camera.';
+      sync();
+      return;
+    }
+
+    message = '';
+    const request = navigator.mediaDevices.getUserMedia({ video: { facingMode: 'user' }, audio: false });
+    pending = request;
+    sync();
+    try {
+      const cameraStream = await request;
+      if (pending !== request) {
+        cameraStream.getTracks().forEach(track => track.stop());
+        return;
+      }
+      stream = cameraStream;
+      cameraStream.getVideoTracks()[0]?.addEventListener('ended', () => {
+        if (stream !== cameraStream) return;
+        stop();
+        message = 'Camera đã ngắt kết nối.';
+        sync();
+      }, { once: true });
+    } catch {
+      if (pending === request) message = 'Chưa mở được camera. Em có thể tiếp tục thu âm.';
+    } finally {
+      if (pending === request) {
+        pending = null;
+        sync();
+      }
+    }
+  }
+
+  root.addEventListener('click', event => {
+    if (event.target.closest('[data-camera-toggle]')) toggleCamera();
+  });
+  window.addEventListener('pagehide', () => {
+    stop();
+    sync();
+  });
+
+  return { sync };
 }
 
 export function sceneTabs(index, total) {
