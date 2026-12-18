@@ -202,6 +202,7 @@ button{font:inherit}
 }
 .game[aria-disabled="true"]{background:#eee6f6;color:#625373;border-color:#bea8d9}
 .dock.result{background:var(--result);border-color:#ffffff80}
+.dock.result .dock-stars{display:none}
 .dock.result .game{color:var(--result);border-color:#fff;box-shadow:0 4px #0004}
 .feedback{margin:0;font-size:24px;font-weight:800;line-height:1.12;max-width:calc(100% - 305px)}
 .feedback small{font-size:inherit;font-weight:800}
@@ -329,6 +330,8 @@ button{font:inherit}
   :scope[data-state="correct"] .answer[aria-pressed="true"]::after { content:"✓"; margin-left:auto; }
   :scope[data-state="wrong"] .answer[aria-pressed="true"]::after { content:"×"; margin-left:auto; }
   .answer.picture::after { grid-column:1; }
+  .choices .answer { width:100%; }
+  .chip-grid > div > .chip { width:100%; }
   .put { width:100%; }
   .sentence .put { width:5em; }
   .sentence .put:only-child { margin-inline:2px; }
@@ -343,6 +346,7 @@ button{font:inherit}
   .rec [data-recording]:empty { display:none; }
   .rec.recorded .mic-row,.rec.recorded .rec-instruction { display:none; }
   .rec .shortcut { justify-content:center; }
+  .rec [data-recording] .player { margin-inline:auto; }
   .dots button { width:11px; height:11px; padding:0; border:2px solid #9a7bc9; border-radius:50%; background:white; }
   .dots button[aria-current] { background:#7852c3; }
   .game:disabled { background:#eee6f6; color:#625373; border-color:#bea8d9; }

@@ -456,6 +456,7 @@
         query('.rec').classList.add('recorded');
         query('[data-recording]').textContent='Bản thu minh họa';
         query('[data-record-actions]').hidden=false;
+        query('[data-replay]').disabled=true;
         if(query('[data-scene-status]'))query('[data-scene-status]').textContent='Đã thu 1/'+count(step())+' cảnh';
       }else if(pairTypes.has(t)){
         const cards=deck();
@@ -615,6 +616,9 @@
         index=within(Number(d.scene),count(step())-1);
         recording=sceneAudio.get(index);
         render();
+      }else if(d.replay!==undefined){
+        const player=query('[data-recording] audio');
+        if(player){player.currentTime=0;playAudio(player,query('[data-recording] small'));}
       }else if(d.rerecord!==undefined){
         if(checked)return;
         if(recording)URL.revokeObjectURL(recording);

@@ -112,7 +112,8 @@ export function academyPrompt(ctx) {
         <span class="clock" data-clock>00:00</span></div>
         <p class="rec-instruction">${shadow?'Bắt đầu lồng tiếng':'Bấm mic để bắt đầu nói'}</p>
         <div role="status" data-recording>${recording?sound(recording):''}</div>
-        <div class="shortcut" data-record-actions${recording?'':' hidden'}>${button('Thu lại','mic','data-rerecord')}</div></div></div>`;
+        <div class="shortcut" data-record-actions${recording?'':' hidden'}>
+          ${button('Nghe lại','play','data-replay')}${button('Thu lại','mic','data-rerecord')}</div></div></div>`;
     return heading(shadow?'Thu giọng của em khớp với lời thoại':'Nghe Mây nói, rồi đến lượt em!',shadow?'Lồng tiếng':'',help)+
       `<div class="speaking ${shadow?'shadow':'repeat'}">${shadow?poster(item.media?.video,{start:q.media?.start,end:q.media?.end},item.media?.poster):''}${voice}</div>`;
   }
