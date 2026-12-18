@@ -91,3 +91,9 @@
   .lesson-test-panel { position:absolute; bottom:29px; right:0; width:100%; max-height:min(410px, 67dvh); }
   .lesson-test-mode:has(.study[data-state]) .lesson-test { bottom:113px; }
 }
+@media(max-width:600px){
+ .lesson-test-mode .lesson-test{left:3px;right:auto;bottom:91px}
+ .lesson-test-mode:has(.academy-dock[data-result]) .lesson-test{bottom:136px}
+ .lesson-test-mode .lesson-test summary{margin-left:0}
+ .lesson-test-mode .lesson-test-panel{left:0;right:auto}
+}

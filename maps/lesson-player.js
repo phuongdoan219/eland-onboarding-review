@@ -76,11 +76,11 @@
     let cursor=within(saved?.cursor,lesson.steps.length-1);
     if(testMode)cursor=within(Number(new URLSearchParams(location.search).get('buoc'))-1,lesson.steps.length-1);
     let maxSeen=within(Math.max(cursor,saved?.maxSeen||0),lesson.steps.length-1);
-    let index=within(saved?.index,count(lesson.steps[cursor])-1);
+    let index=within(testMode?Number(new URLSearchParams(location.search).get('cau'))-1:saved?.index,count(lesson.steps[cursor])-1);
     let scores=saved?.scores && typeof saved.scores==='object'?saved.scores:{};
     let testPanel;
     let picks=[], matched=new Set(), checked=false, pairBusy=false;
-    let generation=0, micPending=false, recorder, stream, recording;
+    let generation=0, micPending=false, recorder, stream, recording, recordTimer;
     const step=()=>lesson.steps[cursor];
     const question=()=>step().questions?.[index]??{};
     const query=selector=>root.querySelector(selector);
@@ -99,6 +99,7 @@
     function clear(){
       generation++;
       micPending=false;
+      clearInterval(recordTimer);
       if(recorder?.state==='recording')recorder.stop();
       stream?.getTracks().forEach(track=>track.stop()); stream=null; recorder=null;
       if(recording) URL.revokeObjectURL(recording); recording=null;
@@ -150,7 +151,7 @@
     }
     function next(){
       if(academy&&!assessable())statuses.set(cursor+':'+index,true);
-      if(academy&&index+1===count(step()))statuses.set(cursor+':done',true);
+      if(academy&&Array.from({length:count(step())},(_,i)=>statuses.has(cursor+':'+i)).every(Boolean))statuses.set(cursor+':done',true);
       clear();
       if(index+1<count(step()))index++;
       else if(cursor+1<lesson.steps.length){cursor++;index=0;maxSeen=Math.max(maxSeen,cursor);}
@@ -305,13 +306,17 @@
         recorder=current;
         current.ondataavailable=e=>{if(e.data.size)chunks.push(e.data);};
         current.onstop=()=>{
+          clearInterval(recordTimer);
           input.getTracks().forEach(track=>track.stop());
           if(version!==generation)return;
           if(!chunks.length){status.textContent='Chưa ghi được âm thanh. Hãy thử lại.';return;}
           recording=URL.createObjectURL(new Blob(chunks,{type:current.mimeType}));
           status.innerHTML=audio(recording);const controls=query('[data-record-actions]');if(controls)controls.hidden=false;updateCheck();
         };
-        current.start();button.textContent='Dừng ghi âm';
+        current.start();
+        const clock=query('[data-clock]'), start=performance.now();
+        if(clock)recordTimer=setInterval(()=>{const seconds=Math.floor((performance.now()-start)/1000);clock.textContent=String(Math.floor(seconds/60)).padStart(2,'0')+':'+String(seconds%60).padStart(2,'0');},250);
+        button.textContent='Dừng ghi âm';
       }catch{if(version===generation)status.textContent='Chưa thể dùng mic. Kiểm tra quyền rồi thử lại.';}
       finally{if(version===generation)micPending=false;}
     }
@@ -368,6 +373,7 @@
       else if(d.time!==undefined)query('[data-video]').innerHTML=video(step().media?.video,{start:Number(d.time),autoplay:true});
       else if(d.review!==undefined){
         const holder=query('[data-review-video]');holder.hidden=!holder.hidden;
+        b.setAttribute('aria-expanded',String(!holder.hidden));
         holder.innerHTML=holder.hidden?'':video(q.media.review,{start:q.media.start,end:q.media.end,autoplay:true});
       }else if(d.help!==undefined)query('.study-help').showModal();
       else if(d.speak!==undefined&&q.transcript&&window.speechSynthesis){
