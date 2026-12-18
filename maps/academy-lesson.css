@@ -201,3 +201,4 @@
  .academy-work:has(.speaking.shadow) .question-row{padding:4px 10px;min-height:34px}
  .academy-work:has(.speaking.shadow) .academy-content{gap:10px}
 }
+.academy-prompt-group{display:grid;gap:var(--inner);min-width:0}

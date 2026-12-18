@@ -175,7 +175,11 @@ export function sceneTabs(index, total, recorded) {
 
 export function academyFrame({ fields, lesson, cursor, index, href, statuses, body, action, locked, esc }) {
   const stages = lesson.steps;
-  const dots = stages.map((item, i) => {
+  const displayed=lesson.sampleStageCount?Array.from({length:lesson.sampleStageCount},(_,i)=>stages.findIndex(item=>item.index===i+1)):stages.map((_,i)=>i);
+  const activePosition=displayed.indexOf(cursor);
+  const dots = displayed.map((i, position) => {
+    if(i<0)return '<span class="academy-stage pending" aria-label="Chặng '+(position+1)+' · chưa có dữ liệu mẫu"><img alt="" src="../assets/academy/map-unit-lavender.webp"></span>';
+    const item=stages[i];
     const current = i === cursor;
     const done = statuses.get(i+':done') === true;
     return '<button type="button" class="academy-stage '+(current?'current':done?'done':'pending')+'" data-stage="'+i+'" aria-expanded="false" '+(current?'aria-current="step" ':'')+
@@ -184,7 +188,7 @@ export function academyFrame({ fields, lesson, cursor, index, href, statuses, bo
   }).join('');
   return '<header class="academy-top"><a class="academy-exit" href="'+href+'" aria-label="Thoát bài học">'+icon('close')+'</a>'+
     '<div class="academy-name"><strong>Unit '+fields.unit+' · Lesson '+fields.lesson+'</strong><small>'+esc(stages[cursor].title)+'</small></div>'+
-    '<nav class="academy-track" aria-label="Các chặng của bài học" style="--done:'+(100*cursor/Math.max(1,stages.length-1))+'%"><span class="academy-rail" aria-hidden="true"></span>'+dots+'</nav></header>'+
+    '<nav class="academy-track" aria-label="Các chặng của bài học" style="--done:'+(100*activePosition/Math.max(1,displayed.length-1))+'%"><span class="academy-rail" aria-hidden="true"></span>'+dots+'</nav></header>'+
     '<section class="academy-work">'+body+'</section>'+
     '<footer class="study-footer academy-dock"><div><div class="academy-feedback"><picture hidden data-feedback-wolf><source media="(max-width: 600px)"><img alt=""></picture>'+
     '<div><strong data-feedback role="status"></strong><small data-feedback-detail></small></div></div><div class="academy-actions">'+
@@ -223,9 +227,17 @@ export function bindAcademyMedia(root) {
   content.className='academy-content';
   const head=work.firstElementChild;
   content.append(...[...work.children].slice(1));
+  const question=content.querySelector(':scope > .question-row');
+  const controls=content.querySelector(':scope > .player');
+  if(question&&controls){
+    const group=document.createElement('div');group.className='academy-prompt-group';
+    question.before(group);group.append(question,controls);
+  }
   work.append(content);
   const center=()=>{
-    const available=work.clientHeight-head.offsetTop-head.offsetHeight-parseFloat(getComputedStyle(work).paddingBottom);
+    const headBottom=head.getBoundingClientRect().bottom+window.scrollY;
+    const footerHeight=root.querySelector('.academy-dock').offsetHeight;
+    const available=innerHeight-headBottom-footerHeight;
     const spare=Math.round((available-content.offsetHeight)*.45);
     content.style.marginTop=Math.max(0,spare)+'px';
   };

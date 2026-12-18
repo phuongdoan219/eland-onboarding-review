@@ -3,7 +3,7 @@
 const vocabulary = 'classroom ruler teacher bag page pencil school poster chair classmate crayon book line paper pen'.split(' ');
 const phrases = ['mystery bag', 'blue bag', 'our classroom', 'a pencil', 'happy class'];
 const tokens = [...new Set(phrases.flatMap(phrase => phrase.split(' ')))];
-const sample = (unit, lesson, title, steps) => ({ map: 'pre-a1', unit, lesson, unitTitle: title, title, steps });
+const sample = (unit, lesson, title, steps) => ({ map: 'pre-a1', unit, lesson, unitTitle: title, title, sampleStageCount: lesson===2?7:6, steps });
 export const academySamples = [
   sample(4, 1, 'My Learning Space', [
     { index: 5, title: 'Word Practice', type: 'listen_choose_multi', layout: 'cloud',
