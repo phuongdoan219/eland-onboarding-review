@@ -113,21 +113,24 @@ export function academyPrompt(ctx) {
     if (t==='dubbing') {
       const preview = poster(item.media?.video,{start:q.media?.start,end:q.media?.end},item.media?.poster);
       return heading('Thu giọng của em khớp với lời thoại','',help)+`<div class="speaking shadow">
-        <div class="shadow-video">${preview}${ctx.scenes()}</div>
-        <div class="voice">
+        <div class="shadow-video">
+          ${preview}
           <div class="bubble">${sampleButton}<div><small>Lời thoại</small><span class="example">${esc(q.prompt)}</span></div>${sampleAudio}</div>
-          <section class="rec studio" aria-label="Phòng thu lồng tiếng" data-take-state="${recording?'recorded':'ready'}">
+        </div>
+        <section class="rec studio" aria-label="Phòng thu lồng tiếng" data-take-state="${recording?'recorded':'ready'}">
+          ${ctx.scenes()}
+          <div class="studio-take">
             <div class="studio-header"><h2>Bản thu của em</h2><span class="studio-state" role="status" data-take-status>${recording?'Đã thu xong':'Sẵn sàng'}</span></div>
             <div class="studio-display">${wave}<span class="clock" data-clock aria-label="Thời gian thu âm">00:00</span></div>
-            <div class="studio-controls">
-              <button type="button" class="studio-record" data-record>
-                ${icon('mic','class="studio-start"')}${icon('stop','class="studio-stop"')}<span data-record-label>Bắt đầu thu</span>
-              </button>
-              ${recordActions}
-            </div>
-            ${recordingStatus}
-          </section>
-        </div>
+          </div>
+          <div class="studio-controls">
+            <button type="button" class="studio-record" data-record>
+              ${icon('mic','class="studio-start"')}${icon('stop','class="studio-stop"')}<span data-record-label>Bắt đầu thu</span>
+            </button>
+            ${recordActions}
+          </div>
+          ${recordingStatus}
+        </section>
       </div>`;
     }
     const tabs = `<div class="chip-grid order" aria-label="Chọn câu">${item.questions.map((_,i)=>
@@ -182,17 +185,18 @@ export function academyPrompt(ctx) {
       ${bank.map((word,i)=>`<button type="button" class="chip" data-token="${i}">${esc(word)}</button>`).join('')}</div>${phrase?'<span class="academy-count">Đã ghép '+index+' / '+count+' cụm</span>':''}`);
 }
 
-export function sceneTabs(index, total, recorded) {
+export function sceneTabs(index, total) {
   const first = Math.max(0,Math.min(index-1,total-3));
   const positions = Array.from({length:Math.min(total,3)},(_,offset)=>first+offset);
   const target = i => (i+total)%total;
-  return `<div class="scene-line" aria-label="Carousel chọn cảnh">
-    <button type="button" data-scene="${target(index-1)}" aria-label="Cảnh trước">${icon('left')}</button>
-    <div class="scene-viewport">${positions.map(i=>`<button type="button" data-scene="${i}"${i===index?' aria-current="true"':''}>Cảnh ${i+1}</button>`).join('')}</div>
-    <button type="button" data-scene="${target(index+1)}" aria-label="Cảnh sau">${icon('right')}</button></div>
-    <div class="scene-status"><div class="dots" aria-label="Chọn cảnh">${Array.from({length:total},(_,i)=>
-      `<button type="button" data-scene="${i}" aria-label="Cảnh ${i+1}"${i===index?' aria-current="true"':''}></button>`).join('')}</div>
-      <p data-scene-status>Đã thu ${recorded}/${total} cảnh</p></div>`;
+  return `<div class="studio-scenes" role="group" aria-label="Chọn cảnh">
+    <div class="scene-line">
+      <button type="button" data-scene="${target(index-1)}" data-scene-nav="prev" aria-label="Cảnh trước" ${total<=1?'disabled':''}>${icon('left')}</button>
+      <div class="scene-viewport">${positions.map(i=>`<button type="button" data-scene="${i}"${i===index?' aria-current="true"':''}>Cảnh ${i+1}</button>`).join('')}</div>
+      <button type="button" data-scene="${target(index+1)}" data-scene-nav="next" aria-label="Cảnh sau" ${total<=1?'disabled':''}>${icon('right')}</button>
+    </div>
+    <div class="scene-status"><progress max="${total}" value="${index+1}" aria-label="Vị trí cảnh"></progress><span>Cảnh ${index+1}/${total}</span></div>
+  </div>`;
 }
 
 

@@ -226,7 +226,7 @@
         const body=ui.academyPrompt({item,q,index,count:count(item),esc,picture,video,
           sound:src=>src?ui.compactAudio(src,esc):'',bank:ordering(t)?bank():[],deck:pairTypes.has(t)&&item.pairs?.length?deck():[],
           pair:pairTypes.has(t)&&item.pairs?.length,choice:choices.has(t),typed:academyTyped(t),ordered:ordering(t),
-          spoken:spoken.has(t),recording,hasAnswer:assessable(),scenes:()=>ui.sceneTabs(index,count(item),0)});
+          spoken:spoken.has(t),recording,hasAnswer:assessable(),scenes:()=>ui.sceneTabs(index,count(item))});
         root.innerHTML=ui.academyFrame({fields,lesson,cursor,index,href:esc(mapUrl.href),statuses,body,esc,
           locked:assessable(),action:t==='vocabulary_board'&&index+1<count(item)?'5 từ tiếp theo':spoken.has(t)?'Hoàn thành':assessable()?'Kiểm tra':t==='video'?'Luyện tập':'Tiếp tục'})+
           '<dialog class="study-help"><form method="dialog"><button aria-label="Đóng">×</button></form><h2>Hướng dẫn</h2><p>'+esc(item.instructions||q.hint||'Hãy hoàn thành phần luyện tập.')+'</p></dialog>';
@@ -372,6 +372,13 @@
           if(!testMode&&(chosen>maxSeen||(chosen===cursor&&questionIndex>index&&!statuses.has(chosen+':'+questionIndex))))return;
           clear();cursor=chosen;index=questionIndex;render();
         });
+      }
+      else if(d.scene!==undefined&&b.closest('.studio-scenes')){
+        const selected=Number(d.scene);
+        if(selected===index)return;
+        clear();index=selected;render();
+        const focus=d.sceneNav?'[data-scene-nav="'+d.sceneNav+'"]':'.scene-viewport [aria-current]';
+        query(focus)?.focus({preventScroll:true});
       }
       else if(d.scene!==undefined||d.vocabPrev!==undefined||d.vocabNext!==undefined){clear();index=within(d.scene!==undefined?Number(d.scene):index+(d.vocabPrev!==undefined?-1:1),count(step())-1);render();}
       else if(d.report!==undefined){query('.academy-report-panel').showModal();}
