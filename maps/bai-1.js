@@ -14,6 +14,7 @@
   const role = ['parent', 'child'].includes(flow) ? flow : null;
   const unit = Number(params.get('unit') ?? 1);
   const lesson = Number(params.get('lesson') ?? 1);
+  const testMode = map === 'pre-a1' && params.get('kiemthu') === '1';
   const fields = { role, grade: route.grade, map, unit, lesson };
   const mapUrl = new URL('./' + route.file, location.href);
   mapUrl.search = new URLSearchParams({ flow: role ?? (flow === 'signup' ? 'signup' : 'survey'), resume: '1' });
@@ -44,7 +45,7 @@
     companion.hidden = false;
     if (journey.knownLesson(map, unit, lesson)) {
       lessonArea.hidden = true;
-      window.ELandLessonPlayer.mount({ journey, fields, mapUrl, showFallback });
+      window.ELandLessonPlayer.mount({ journey, fields, mapUrl, showFallback, testMode });
     } else {
       showFallback();
     }
@@ -90,6 +91,10 @@
     begin();
   }
 
+  if (testMode) {
+    begin();
+    return;
+  }
   journey.write('eland:map-visited', '1');
   journey.track('web_lesson_start', fields);
   if (journey.hasBasicSkin() || unit !== 1 || lesson !== 1) {

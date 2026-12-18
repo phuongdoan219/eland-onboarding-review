@@ -58,7 +58,7 @@
       (poster?'poster="'+esc(poster)+'" ':'')+'src="'+esc(media.href+fragment)+'"></video>';
   }
 
-  async function mount({journey,fields,mapUrl,showFallback}) {
+  async function mount({journey,fields,mapUrl,showFallback,testMode}) {
     const root=document.querySelector('[data-study]');
     if(!root||!root.hidden)return;
     root.hidden=false;
@@ -97,8 +97,9 @@
       }
     });
     const maxScore = Object.values(definitions).reduce((sum,q)=>sum+q.raw,0);
-    const initial = learning.history(fields);
-    const practice = new URLSearchParams(location.search).get('practice') === 'incorrect';
+    const track = (...args) => { if (!testMode) journey.track(...args); };
+    const initial = testMode ? { questions: {} } : learning.history(fields);
+    const practice = !testMode && new URLSearchParams(location.search).get('practice') === 'incorrect';
     const currentTargets = Object.keys(definitions).filter(id=>initial.questions[id] &&
       initial.questions[id].latest<initial.questions[id].max);
     const fullKey='eland:lesson-play:v1:'+fields.map+':'+fields.unit+':'+fields.lesson;
@@ -106,7 +107,7 @@
     const savedPractice=practice ? readRun(practiceKey) : null;
     const targets=practice ? (savedPractice?.run?.targets || currentTargets).filter(id=>Object.hasOwn(definitions,id)) : [];
     const key=targets.length ? practiceKey : fullKey;
-    const saved=targets.length ? savedPractice : readRun(fullKey);
+    const saved=testMode ? null : targets.length ? savedPractice : readRun(fullKey);
     const run=saved?.run || {
       id: crypto.randomUUID(), targets,
       mastered: Object.keys(definitions).every(id=>initial.questions[id]?.latest===initial.questions[id]?.max && initial.questions[id])
@@ -124,11 +125,11 @@
     let scores=saved?.scores && typeof saved.scores==='object'?saved.scores:{};
     let picks=[], matched=new Set(), checked=false, pairBusy=false;
     let generation=0, micPending=false, recorder, stream, recording;
-    let scrollObserver;
+    let scrollObserver, tester;
     const step=()=>lesson.steps[cursor];
     const question=()=>step().questions?.[index]??{};
     const query=selector=>root.querySelector(selector);
-    const persist=()=>journey.write(key,JSON.stringify({cursor,maxSeen,index,scores,run,answers,targetIndex}));
+    const persist=()=>{if(!testMode)journey.write(key,JSON.stringify({cursor,maxSeen,index,scores,run,answers,targetIndex}));};
     function readRun(slot){try{return JSON.parse(journey.read(slot));}catch{return null;}}
     function realAnswer(q) { return !q.missing?.some(x=>['answer','options','interaction','pairs'].includes(x.field)); }
     function count(item){
@@ -154,17 +155,19 @@
       finishing=true;
       query('[data-next]').disabled=true;
       await recorded;
-      const ep=await learning.finish(fields,run,definitions,answers);
+      const ep=testMode?0:await learning.finish(fields,run,definitions,answers);
       const score=Math.round(Object.values(scores).reduce((a,b)=>a+Number(b||0),0)*100)/100;
       const denominator=targets.length?targets.reduce((sum,id)=>sum+definitions[id].raw,0):maxScore;
       const percent=denominator?Math.min(100,score/denominator*100):0;
       const stars=percent>=100?3:percent>=75?2:percent>=50?1:0;
-      if(!targets.length){
-        journey.completeLesson(fields.map,fields.unit,fields.lesson);
-        journey.saveLessonStars(fields.map,fields.unit,fields.lesson,stars);
+      if(!testMode){
+        if(!targets.length){
+          journey.completeLesson(fields.map,fields.unit,fields.lesson);
+          journey.saveLessonStars(fields.map,fields.unit,fields.lesson,stars);
+        }
+        track('web_lesson_complete',{...fields,score});
+        journey.write(key,'');
       }
-      journey.track('web_lesson_complete',{...fields,score});
-      journey.write(key,'');
       scrollObserver?.disconnect();
       root.dataset.screen='lesson_complete';
       const nextUnit = fields.lesson===4 ? fields.unit+1 : fields.unit;
@@ -172,11 +175,12 @@
       const hasNext=journey.knownLesson(fields.map,nextUnit,nextLesson);
       const nextUrl=new URL(location.href);
       nextUrl.searchParams.delete('practice');
+      if(testMode)nextUrl.searchParams.delete('buoc');
       nextUrl.searchParams.set('unit',nextUnit);
       nextUrl.searchParams.set('lesson',nextLesson);
       const reviewUrl=new URL(location.href);
       reviewUrl.searchParams.set('practice','incorrect');
-      const canCorrect=learning.canReview(fields);
+      const canCorrect=!testMode&&learning.canReview(fields);
       root.innerHTML=`<section class="study-empty study-completion">
         <div class="study-completion-counter"><span class="reward-counter" data-star-count><span aria-hidden="true">★</span><b></b></span></div>
         ${wolf('xong-bai','study-celebrate')}<h1>${targets.length?'Hoàn thành ôn tập!':'Hoàn thành bài học!'}</h1><p>${esc(lesson.unitTitle)} · ${esc(lesson.title)}</p>
@@ -186,8 +190,8 @@
         <div class="study-result-actions">${hasNext?`<a class="study-primary" data-track="lesson_next" href="${esc(nextUrl.href)}">Học bài tiếp</a>`:''}
         <a class="${hasNext?'study-secondary':'study-primary'}" data-track="lesson_complete_back_map" href="${esc(mapUrl.href)}">Về bản đồ</a>
         ${canCorrect?`<a class="study-secondary" data-track="lesson_review_incorrect" href="${esc(reviewUrl.href)}">Ôn câu sai</a>`:''}</div></section>`;
-      query('[data-track=lesson_next]')?.addEventListener('click',()=>journey.track('lesson_next',{...fields,next_unit:nextUnit,next_lesson:nextLesson}));
-      if (journey.read(journey.zaloJoinedKey) !== '1') {
+      query('[data-track=lesson_next]')?.addEventListener('click',()=>track('lesson_next',{...fields,next_unit:nextUnit,next_lesson:nextLesson}));
+      if (!testMode && journey.read(journey.zaloJoinedKey) !== '1') {
         const result = query('.study-empty');
         result.insertAdjacentHTML('beforeend', `
           <aside class="study-zalo-invite">
@@ -219,7 +223,8 @@
       }
       query('a').focus();
       rewards.refreshCounters();
-      if(!targets.length)rewards.grantLesson(fields);
+      if(!testMode&&!targets.length)rewards.grantLesson(fields);
+      tester?.update(cursor,false);
     }
     function next(){
       if(finishing)return;
@@ -230,7 +235,7 @@
         render();
         return;
       }
-      const completedStep = assessable() && index+1===count(step()) ? step().index : null;
+      const completedStep = !testMode && assessable() && index+1===count(step()) ? step().index : null;
       clear();
       if(index+1<count(step()))index++;
       else if(cursor+1<lesson.steps.length){cursor++;index=0;maxSeen=Math.max(maxSeen,cursor);}
@@ -297,6 +302,7 @@
     }
     function render(){
       const item=step();
+      if(testMode)root.dataset.screen='lesson';
       scrollObserver?.disconnect();
       if (academy) {
         const height = item.title === 'Memory Boost'
@@ -327,8 +333,9 @@
       }
       persist();
       rewards.refreshCounters();
-      query('.study-exit').addEventListener('cancel',()=>journey.track('lesson_exit_cancel',fields));
-      journey.track('web_lesson_step_view',{...fields,step:item.index,type:item.type,question:index+1});
+      query('.study-exit').addEventListener('cancel',()=>track('lesson_exit_cancel',fields));
+      track('web_lesson_step_view',{...fields,step:item.index,type:item.type,question:index+1});
+      tester?.update(cursor,assessable()&&!spoken.has(item.type));
     }
     function updateCheck(){
       const item=step(), t=item.type, q=question(), next=query('[data-next]');
@@ -340,17 +347,18 @@
       }else if(spoken.has(t))next.disabled=!recording;
       else if(pairTypes.has(t))next.disabled=matched.size!==item.pairs.length*2;
     }
-    function check(){
+    function check(previewResult){
       const item=step(),t=item.type,q=question();
       let correct=true;
       if(choices.has(t))correct=picks.length===q.answer.length&&picks.every(i=>q.answer.includes(i));
       else if(typed.has(t))correct=q.answer.some(answer=>normalize(answer)===normalize(query('[data-answer]').value));
       else if(orderedTypes.has(t))correct=same(picks.map(i=>bank()[i]),q.answer);
+      correct=previewResult??correct;
       const sim=spoken.has(t);
       const name=cursor+':'+index;
       const ratio=sim ? .8 : Number(correct), definition=definitions[name];
       scores[name]=Math.max(Number(scores[name])||0,(q.points||1)*ratio);
-      if(definition){
+      if(definition&&!testMode){
         answers[name]=ratio;
         recorded=Promise.resolve(learning.submit(fields,name,definition.skill,definition.raw*25/maxScore,ratio));
       }
@@ -368,7 +376,60 @@
       query('[data-retry]').hidden=correct;
       query('[data-next]').textContent='Tiếp tục';
       root.querySelectorAll('[data-choice],[data-token],[data-slot],[data-pair],[data-answer],[data-record]').forEach(el=>el.disabled=true);
-      journey.track('web_lesson_answer',{...fields,step:item.index,type:t,question:index+1,correct,...(sim?{simulated:true}:{})});
+      track('web_lesson_answer',{...fields,step:item.index,type:t,question:index+1,correct,...(sim?{simulated:true}:{})});
+    }
+    function jumpToTestStep(to){
+      clear();
+      cursor=within(to,lesson.steps.length-1);
+      maxSeen=lesson.steps.length-1;
+      index=0;
+      finishing=false;
+      render();
+    }
+    function previewAnswer(correct){
+      if(finishing||!assessable()||spoken.has(step().type))return;
+      clear();
+      render();
+      const t=step().type,q=question();
+      if(choices.has(t)){
+        const wrong=q.options.findIndex((_,i)=>!q.answer.includes(i));
+        const selection=correct?q.answer:wrong>=0?[wrong]:q.answer.slice(0,-1);
+        selection.forEach(i=>query('[data-choice="'+i+'"]').click());
+      }else if(typed.has(t)){
+        query('[data-answer]').value=correct?q.answer[0]:'…';
+      }else if(orderedTypes.has(t)){
+        const words=bank();
+        const chosen=q.answer.map(word=>{
+          const token=words.findIndex(value=>value===word);
+          words[token]=null;
+          return token;
+        });
+        if(!correct){
+          const other=words.findIndex(word=>word!==null);
+          if(other>=0)chosen[0]=other;
+          else if(chosen.length>1)chosen.reverse();
+        }
+        chosen.forEach(i=>{
+          const token=query('[data-token="'+i+'"]');
+          token.click();
+          token.dataset.testPick='';
+        });
+        root.querySelectorAll('[data-slot]').forEach(slot=>{slot.dataset.testPick='';});
+      }else if(pairTypes.has(t)){
+        const cards=deck();
+        if(correct)step().pairs.forEach((_,n)=>cards.forEach((card,i)=>{
+          if(card.n===n)flip(i,query('[data-pair="'+i+'"]'));
+        }));
+        else [0,cards.findIndex(card=>card.n!==cards[0].n)].filter(i=>i>=0).forEach(i=>{
+          const card=query('[data-pair="'+i+'"]');
+          card.setAttribute('aria-pressed','true');
+          card.firstElementChild.hidden=true;
+          card.lastElementChild.hidden=false;
+        });
+      }
+      const next=query('[data-next]');
+      next.disabled=false;
+      check(correct);
     }
     async function record(button){
       const status=query('[data-recording]');
@@ -436,10 +497,10 @@
     root.addEventListener('click',e=>{
       const link=e.target.closest('a');
       if(link?.matches('[data-study-exit]')){e.preventDefault();query('.study-exit').showModal();}
-      if(link?.matches('[data-track=lesson_exit_confirm]')){journey.track('lesson_exit_confirm',fields);journey.write(key,'');}
+      if(!testMode&&link?.matches('[data-track=lesson_exit_confirm]')){track('lesson_exit_confirm',fields);journey.write(key,'');}
       const b=e.target.closest('button');if(!b)return;
       const d=b.dataset,q=question();
-      if(d.track==='lesson_exit_cancel'){journey.track('lesson_exit_cancel',fields);query('.study-exit').close();}
+      if(d.track==='lesson_exit_cancel'){track('lesson_exit_cancel',fields);query('.study-exit').close();}
       else if(d.play!==undefined){
         const panel=b.closest('.study-sound'), player=panel.querySelector('audio');
         if(player.paused){
@@ -473,6 +534,12 @@
       }else if(d.record!==undefined)record(b);
     });
     window.addEventListener('pagehide',clear);
+    if(testMode){
+      const { mountTestPanel } = await import('./lesson-test.js');
+      tester=mountTestPanel({root,fields,lesson,jumpToTestStep,previewAnswer});
+      jumpToTestStep(Number(new URLSearchParams(location.search).get('buoc'))-1);
+      return;
+    }
     render();
     rewards.showPending();
   }
