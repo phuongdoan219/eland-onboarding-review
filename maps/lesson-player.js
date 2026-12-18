@@ -376,8 +376,9 @@
         b.setAttribute('aria-expanded',String(!holder.hidden));
         holder.innerHTML=holder.hidden?'':video(q.media.review,{start:q.media.start,end:q.media.end,autoplay:true});
       }else if(d.help!==undefined)query('.study-help').showModal();
-      else if(d.speak!==undefined&&q.transcript&&window.speechSynthesis){
-        const utterance=new SpeechSynthesisUtterance(q.transcript);utterance.rate=Number(query('[data-speech-rate][aria-current=true]')?.dataset.speechRate)||1;utterance.lang='en-GB';
+      else if(d.speak!==undefined&&window.speechSynthesis){
+        const text=q.transcript??step().transcript;if(typeof text!=='string'||!text)return;
+        const utterance=new SpeechSynthesisUtterance(text);utterance.rate=Number(query('[data-speech-rate][aria-current=true]')?.dataset.speechRate)||1;utterance.lang='en-GB';
         window.speechSynthesis.cancel();window.speechSynthesis.speak(utterance);
       }else if(d.record!==undefined)record(b);
       else if(d.speechRate!==undefined)root.querySelectorAll('[data-speech-rate]').forEach(el=>el.setAttribute('aria-current',el===b));
